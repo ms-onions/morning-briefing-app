@@ -203,7 +203,7 @@
             <input
               type="text"
               id="weatherCityInput"
-              placeholder="지역 검색 (동탄, 서울, 판교, 제주...)"
+              placeholder="지역 검색 (동탄, 서울, 판교, 전주...)"
               class="w-full pl-3.5 pr-3 py-2 rounded-xl text-xs sm:text-sm bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-700/80 focus:outline-none focus:ring-2 focus:ring-sky-500/50 focus:border-sky-500 transition shadow-2xs"
             />
           </div>
@@ -225,6 +225,7 @@
         <button type="button" onclick="searchWeatherRegion('대구', 35.8714, 128.6014, '대구광역시')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-800 hover:bg-sky-50 hover:border-sky-400 hover:text-sky-700 dark:hover:text-sky-400 transition">대구</button>
         <button type="button" onclick="searchWeatherRegion('부산', 35.1796, 129.0756, '부산광역시')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-800 hover:bg-sky-50 hover:border-sky-400 hover:text-sky-700 dark:hover:text-sky-400 transition">부산</button>
         <button type="button" onclick="searchWeatherRegion('광주', 35.1595, 126.8526, '광주광역시')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-800 hover:bg-sky-50 hover:border-sky-400 hover:text-sky-700 dark:hover:text-sky-400 transition">광주</button>
+        <button type="button" onclick="searchWeatherRegion('전주', 35.8242, 127.1480, '전북특별자치도 전주시')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-800 hover:bg-sky-50 hover:border-sky-400 hover:text-sky-700 dark:hover:text-sky-400 transition">전주</button>
         <button type="button" onclick="searchWeatherRegion('제주', 33.4996, 126.5312, '제주특별자치도 제주시')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-800 hover:bg-sky-50 hover:border-sky-400 hover:text-sky-700 dark:hover:text-sky-400 transition">제주</button>
       </div>
 
@@ -498,6 +499,8 @@
         newsBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/25 transition-all';
         marketBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all';
       }
+
+      window.scrollTo(0, 0);
     }
 
     // =========================================================================
@@ -534,6 +537,7 @@
         '광주': { lat: 35.1595, lon: 126.8526, label: '광주광역시' },
         '울산': { lat: 35.5384, lon: 129.3114, label: '울산광역시' },
         '세종': { lat: 36.4800, lon: 127.2890, label: '세종특별자치시' },
+        '전주': { lat: 35.8242, lon: 127.1480, label: '전북특별자치도 전주시' },
         '제주': { lat: 33.4996, lon: 126.5312, label: '제주특별자치도 제주시' },
         '서귀포': { lat: 33.2541, lon: 126.5601, label: '제주특별자치도 서귀포시' }
       };
