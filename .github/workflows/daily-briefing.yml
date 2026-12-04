@@ -1,0 +1,38 @@
+name: Daily Morning Briefing Update
+
+on:
+  schedule:
+    # 매일 UTC 21:50 = 한국시간(KST) 오전 06:50 실행
+    - cron: '50 21 * * *'
+  workflow_dispatch: # GitHub Actions 탭에서 수동 즉시 실행 가능
+
+permissions:
+  contents: write
+
+jobs:
+  update-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install yfinance requests feedparser beautifulsoup4 pytz
+
+      - name: Fetch latest market and news data
+        run: |
+          python scripts/fetch_briefing.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add public/data/briefing.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update daily morning briefing data"
+          git push
