@@ -204,7 +204,7 @@
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
         <h2 class="text-lg sm:text-xl font-bold">4. 💹 미국 주요 빅테크 주가 (10종목)</h2>
-        <span class="text-xs text-slate-500 dark:text-slate-400">MSFT · GOOGL · TSLA 최상단 고정 · TTM 밸류에이션</span>
+        <span class="text-xs text-slate-500 dark:text-slate-400">TTM 밸류에이션 기준</span>
       </div>
       <div class="bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm">
         <table class="w-full text-xs sm:text-sm border-collapse table-fixed sm:table-auto">
@@ -220,11 +220,11 @@
       </div>
     </section>
 
-    <!-- 5. 주요 빅테크 뉴스 (1행 2열) -->
+    <!-- 5. 주요 빅테크 뉴스 (1행 2열 · MSFT/GOOGL/TSLA 최우선) -->
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
-        <h2 class="text-lg sm:text-xl font-bold">5. 📰 주요 빅테크 뉴스 (5건)</h2>
-        <span class="text-xs text-slate-500 dark:text-slate-400">최근 주요 기사 피드</span>
+        <h2 class="text-lg sm:text-xl font-bold">5. 📰 주요 빅테크 뉴스</h2>
+        <span class="text-xs text-slate-500 dark:text-slate-400">MSFT · GOOGL · TSLA 우선 · 최근 주요 기사</span>
       </div>
       <div id="bigTechNewsList" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
     </section>
@@ -674,9 +674,15 @@
         `;
       }).join('');
 
-      // 빅테크 뉴스 (1행 2열)
+      // 빅테크 뉴스 (MSFT · GOOGL · TSLA 최우선 정렬 후 나머지 표시)
+      const priorityRegex = /(msft|microsoft|마이크로소프트|googl|goog|google|alphabet|구글|알파벳|tsla|tesla|테슬라)/i;
+      const rawBtNews = [...(briefingData.bigTechNews || [])];
+      const priorityNews = rawBtNews.filter(n => priorityRegex.test(`${n.title} ${n.summary}`));
+      const otherNews = rawBtNews.filter(n => !priorityRegex.test(`${n.title} ${n.summary}`));
+      const sortedBtNews = [...priorityNews, ...otherNews];
+
       const btNewsEl = document.getElementById('bigTechNewsList');
-      btNewsEl.innerHTML = (briefingData.bigTechNews || []).map(n => `
+      btNewsEl.innerHTML = sortedBtNews.map(n => `
         <article class="card space-y-2">
           <div class="space-y-1">
             <span class="text-[11px] font-semibold text-slate-500 block">${n.source}</span>
