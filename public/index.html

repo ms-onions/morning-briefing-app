@@ -24,11 +24,14 @@
       background: #ffffff;
       border: 1px solid #cbd5e1;
       border-radius: 12px;
-      padding: 16px;
+      padding: 12px 14px;
       box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+    @media (min-width: 640px) {
+      .card { padding: 16px; }
     }
     .dark .card {
       background: #0f172a;
@@ -38,10 +41,10 @@
       background-color: #dcfce7;
       color: #15803d;
       border: 1px solid #86efac;
-      padding: 2px 10px;
+      padding: 2px 8px;
       border-radius: 9999px;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.72rem;
       display: inline-block;
       white-space: nowrap;
     }
@@ -49,10 +52,10 @@
       background-color: #fee2e2;
       color: #b91c1c;
       border: 1px solid #fca5a5;
-      padding: 2px 10px;
+      padding: 2px 8px;
       border-radius: 9999px;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.72rem;
       display: inline-block;
       white-space: nowrap;
     }
@@ -60,12 +63,18 @@
       background-color: #fef3c7;
       color: #b45309;
       border: 1px solid #fcd34d;
-      padding: 2px 10px;
+      padding: 2px 8px;
       border-radius: 9999px;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.72rem;
       display: inline-block;
       white-space: nowrap;
+    }
+    @media (min-width: 640px) {
+      .badge-up, .badge-down, .badge-fear {
+        padding: 2px 10px;
+        font-size: 0.8rem;
+      }
     }
   </style>
 </head>
@@ -112,22 +121,22 @@
   <!-- ===================================================================== -->
   <main id="marketView" class="flex-1 w-full max-w-6xl mx-auto p-3 sm:p-6 space-y-8">
 
-    <!-- 1. 미국 증시 -->
+    <!-- 1. 미국 증시 (1행 2열) -->
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
         <h2 class="text-lg sm:text-xl font-bold">1. 🇺🇸 미국 증시</h2>
         <span class="text-xs text-slate-500 dark:text-slate-400">직전 정규장 마감 기준</span>
       </div>
-      <div id="indicesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      <div id="indicesGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
     </section>
 
-    <!-- 2. 시장 심리 및 위험 지표 -->
+    <!-- 2. 시장 심리 및 위험 지표 (1행 2열) -->
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
         <h2 class="text-lg sm:text-xl font-bold">2. 📊 시장 심리 및 위험 지표</h2>
         <span class="text-xs text-slate-500 dark:text-slate-400">전 지표 직전 대비 변동폭·변동률 반영</span>
       </div>
-      <div id="macroGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      <div id="macroGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
     </section>
 
     <!-- 3. 미국 주요 빅테크 주가 (10종목) -->
@@ -150,13 +159,13 @@
       </div>
     </section>
 
-    <!-- 4. 주요 빅테크 뉴스 -->
+    <!-- 4. 주요 빅테크 뉴스 (1행 2열) -->
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
         <h2 class="text-lg sm:text-xl font-bold">4. 📰 주요 빅테크 뉴스 (5건)</h2>
         <span class="text-xs text-slate-500 dark:text-slate-400">최근 주요 기사 피드</span>
       </div>
-      <div id="bigTechNewsList" class="space-y-3"></div>
+      <div id="bigTechNewsList" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
     </section>
 
     <!-- 5. 한국 지역별 날씨 (자유 지역 검색 + 빠른 도시 선택) -->
@@ -415,7 +424,6 @@
       const q = queryText.trim();
       if (!q) return;
 
-      // 자주 찾는 국내 주요 지역 좌표 내장 매핑 (검색 정확도 극대화)
       const PRESETS = {
         '동탄': { lat: 37.2006, lon: 127.0736, label: '경기도 화성시 동탄' },
         '화성': { lat: 37.1995, lon: 126.8312, label: '경기도 화성시' },
@@ -549,19 +557,19 @@
     }
 
     function renderMarketSection() {
-      // 1. 미국 4대 지수
+      // 1. 미국 4대 지수 (1행 2열)
       const idxEl = document.getElementById('indicesGrid');
       idxEl.innerHTML = (briefingData.indices || []).map(item => `
         <div class="card">
-          <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">${item.name} (${item.sub})</div>
-          <div class="flex items-center justify-between gap-2 mt-2">
-            <span class="text-2xl font-extrabold tabular-nums">${item.price.toLocaleString()}</span>
+          <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">${item.name} (${item.sub})</div>
+          <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+            <span class="text-lg sm:text-2xl font-extrabold tabular-nums">${item.price.toLocaleString()}</span>
             ${fmtBadge(item.diff, item.pct, 'p')}
           </div>
         </div>
       `).join('');
 
-      // 2. 시장 심리 및 위험 지표 (6개)
+      // 2. 시장 심리 및 위험 지표 (1행 2열 · 6개)
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
       if (m.fearGreed) {
@@ -569,57 +577,57 @@
         const fgSign = fg.diff >= 0 ? '+' : '';
         macroEl.innerHTML = `
           <div class="card">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">CNN Fear &amp; Greed</div>
-            <div class="flex items-center justify-between gap-2 mt-2">
-              <span class="text-xl font-extrabold tabular-nums">${fg.score}</span>
+            <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">CNN Fear &amp; Greed</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+              <span class="text-lg sm:text-xl font-extrabold tabular-nums">${fg.score}</span>
               <span class="badge-fear">${fg.label}</span>
             </div>
-            <p class="text-[11px] text-slate-500 mt-1.5">직전(${fg.prev}) 대비 ${fgSign}${fg.diff}p (${fgSign}${fg.pct}%)</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">직전(${fg.prev}) 대비 ${fgSign}${fg.diff}p (${fgSign}${fg.pct}%)</p>
           </div>
 
           <div class="card">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">VIX (변동성 지수)</div>
-            <div class="flex items-center justify-between gap-2 mt-2">
-              <span class="text-xl font-extrabold tabular-nums">${m.vix.price}</span>
+            <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">VIX (변동성 지수)</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+              <span class="text-lg sm:text-xl font-extrabold tabular-nums">${m.vix.price}</span>
               ${fmtBadge(m.vix.diff, m.vix.pct, 'p')}
             </div>
-            <p class="text-[11px] text-slate-500 mt-1.5">직전 거래일 대비 변동폭·변동률</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">직전 거래일 대비 변동폭·변동률</p>
           </div>
 
           <div class="card">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">미국 10년물 국채금리</div>
-            <div class="flex items-center justify-between gap-2 mt-2">
-              <span class="text-xl font-extrabold tabular-nums">${m.us10y.price}%</span>
+            <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">미국 10년물 국채금리</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+              <span class="text-lg sm:text-xl font-extrabold tabular-nums">${m.us10y.price}%</span>
               ${fmtBadge(m.us10y.diff, m.us10y.pct, '%p')}
             </div>
-            <p class="text-[11px] text-slate-500 mt-1.5">직전 거래일 대비 금리 변동폭·변동률</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">직전 거래일 대비 금리 변동폭·변동률</p>
           </div>
 
           <div class="card">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">WTI (서부텍사스산원유)</div>
-            <div class="flex items-center justify-between gap-2 mt-2">
-              <span class="text-xl font-extrabold tabular-nums">$${m.wti.price}/bbl</span>
+            <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">WTI (서부텍사스산원유)</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+              <span class="text-lg sm:text-xl font-extrabold tabular-nums">$${m.wti.price}/bbl</span>
               ${fmtBadge(m.wti.diff, m.wti.pct, '$')}
             </div>
-            <p class="text-[11px] text-slate-500 mt-1.5">선물 기준 · 직전 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">선물 기준 · 직전 대비</p>
           </div>
 
           <div class="card">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">금 (Gold · COMEX)</div>
-            <div class="flex items-center justify-between gap-2 mt-2">
-              <span class="text-xl font-extrabold tabular-nums">$${m.gold.price.toLocaleString()}/oz</span>
+            <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">금 (Gold · COMEX)</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+              <span class="text-lg sm:text-xl font-extrabold tabular-nums">$${m.gold.price.toLocaleString()}/oz</span>
               ${fmtBadge(m.gold.diff, m.gold.pct, '$')}
             </div>
-            <p class="text-[11px] text-slate-500 mt-1.5">선물 기준 · 직전 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">선물 기준 · 직전 대비</p>
           </div>
 
           <div class="card">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">원/달러 환율 (USD/KRW)</div>
-            <div class="flex items-center justify-between gap-2 mt-2">
-              <span class="text-xl font-extrabold tabular-nums">${m.usdkrw.price.toLocaleString()}원</span>
+            <div class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">원/달러 환율 (USD/KRW)</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2">
+              <span class="text-lg sm:text-xl font-extrabold tabular-nums">${m.usdkrw.price.toLocaleString()}원</span>
               ${fmtBadge(m.usdkrw.diff, m.usdkrw.pct, '원')}
             </div>
-            <p class="text-[11px] text-slate-500 mt-1.5">시장 환율 · 직전 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">시장 환율 · 직전 대비</p>
           </div>
         `;
       }
@@ -641,17 +649,17 @@
         `;
       }).join('');
 
-      // 4. 빅테크 뉴스 5건
+      // 4. 빅테크 뉴스 5건 (1행 2열)
       const btNewsEl = document.getElementById('bigTechNewsList');
       btNewsEl.innerHTML = (briefingData.bigTechNews || []).map(n => `
         <article class="card space-y-2">
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-            <h3 class="font-bold text-sm sm:text-base">${n.title}</h3>
-            <span class="text-xs text-slate-500 shrink-0">${n.source}</span>
+          <div class="space-y-1">
+            <span class="text-[11px] font-semibold text-slate-500 block">${n.source}</span>
+            <h3 class="font-bold text-xs sm:text-base leading-snug line-clamp-2">${n.title}</h3>
           </div>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${n.summary}</p>
-          <div>
-            <a href="${n.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 transition">
+          <p class="text-[11px] sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-3">${n.summary}</p>
+          <div class="pt-1">
+            <a href="${n.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 transition">
               원문 보기 ↗
             </a>
           </div>
@@ -849,18 +857,15 @@
     // 6. 초기 실행 이벤트
     // =========================================================================
     document.addEventListener('DOMContentLoaded', () => {
-      // 다크모드
       document.getElementById('themeToggle').addEventListener('click', () => {
         document.documentElement.classList.toggle('dark');
       });
 
-      // 날씨 지역 검색
       document.getElementById('weatherSearchForm').addEventListener('submit', (e) => {
         e.preventDefault();
         searchWeatherByQuery(document.getElementById('weatherCityInput').value);
       });
 
-      // 뉴스 탭 & 카테고리 필터
       document.querySelectorAll('.region-tab').forEach(btn => {
         btn.addEventListener('click', () => {
           newsState.region = btn.dataset.region;
@@ -913,7 +918,6 @@
         showToast('선택한 기사가 복사되었습니다.');
       });
 
-      // 저장된 마지막 날씨 지역 또는 기본값(동탄) 로드
       const savedRegion = JSON.parse(localStorage.getItem('mb_weather_region') || 'null');
       if (savedRegion) {
         searchWeatherRegion(savedRegion.shortName, savedRegion.lat, savedRegion.lon, savedRegion.displayLabel);
