@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>아침 날씨·미국시장 & 모닝 경제 뉴스 통합 브리핑</title>
+  <title>날씨/미국증시/경제뉴스 브리핑</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <script>
@@ -85,7 +85,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight">아침 날씨·미국시장 &amp; 모닝 경제 브리핑</h1>
+          <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight">날씨/미국증시/경제뉴스 브리핑</h1>
           <p id="headerSubtitle" class="text-slate-300 text-xs sm:text-sm mt-0.5">데이터 불러오는 중...</p>
         </div>
 
@@ -93,7 +93,12 @@
           <span id="weatherLocationBadge" class="text-xs bg-slate-800 border border-slate-600 px-3 py-1.5 rounded-lg text-slate-200">
             위치: 경기도 화성시 동탄
           </span>
-          <button id="themeToggle" aria-label="테마 전환" title="다크/라이트 모드 전환" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition">
+          <button id="refreshBtn" type="button" onclick="refreshAllData()" aria-label="새로고침" title="데이터 새로고침" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition">
+            <svg id="refreshIcon" class="w-4 h-4 transition-transform duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+            </svg>
+          </button>
+          <button id="themeToggle" type="button" aria-label="테마 전환" title="다크/라이트 모드 전환" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 transition">
             <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
             </svg>
@@ -107,7 +112,7 @@
       <!-- 메인 대시보드 전환 탭 -->
       <div class="flex items-center gap-2 pt-1">
         <button id="tabMarketBtn" onclick="switchMainTab('market')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white shadow-sm transition">
-          🇺🇸 미국시장 · 날씨 · 일정
+          🌤️ 날씨 · 미국시장 · 일정
         </button>
         <button id="tabNewsBtn" onclick="switchMainTab('news')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 hover:text-white transition">
           📰 모닝 경제 뉴스 (국내 10 · 해외 10)
@@ -117,62 +122,15 @@
   </header>
 
   <!-- ===================================================================== -->
-  <!-- VIEW 1: 미국시장 · 빅테크 · 한국 지역별 날씨 · 주요 일정 -->
+  <!-- VIEW 1: 한국 지역별 날씨 · 미국시장 · 빅테크 · 주요 일정 -->
   <!-- ===================================================================== -->
   <main id="marketView" class="flex-1 w-full max-w-6xl mx-auto p-3 sm:p-6 space-y-8">
 
-    <!-- 1. 미국 증시 (1행 2열) -->
-    <section class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
-        <h2 class="text-lg sm:text-xl font-bold">1. 🇺🇸 미국 증시</h2>
-        <span class="text-xs text-slate-500 dark:text-slate-400">직전 정규장 마감 기준</span>
-      </div>
-      <div id="indicesGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
-    </section>
-
-    <!-- 2. 시장 심리 및 위험 지표 (1행 2열) -->
-    <section class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
-        <h2 class="text-lg sm:text-xl font-bold">2. 📊 시장 심리 및 위험 지표</h2>
-        <span class="text-xs text-slate-500 dark:text-slate-400">전 지표 직전 대비 변동폭·변동률 반영</span>
-      </div>
-      <div id="macroGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
-    </section>
-
-    <!-- 3. 미국 주요 빅테크 주가 (10종목) -->
-    <section class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
-        <h2 class="text-lg sm:text-xl font-bold">3. 💹 미국 주요 빅테크 주가 (10종목)</h2>
-        <span class="text-xs text-slate-500 dark:text-slate-400">MSFT · GOOGL · TSLA 최상단 고정 · TTM 밸류에이션</span>
-      </div>
-      <div class="bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm">
-        <table class="w-full text-xs sm:text-sm border-collapse table-fixed sm:table-auto">
-          <thead class="bg-slate-100 dark:bg-slate-800 border-b border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200">
-            <tr>
-              <th class="w-[18%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">티커</th>
-              <th class="w-[34%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">주가 / 등락률</th>
-              <th class="w-[48%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">PER · PBR · ROE</th>
-            </tr>
-          </thead>
-          <tbody id="bigTechTableBody" class="divide-y divide-slate-200 dark:divide-slate-800 tabular-nums"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 4. 주요 빅테크 뉴스 (1행 2열) -->
-    <section class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
-        <h2 class="text-lg sm:text-xl font-bold">4. 📰 주요 빅테크 뉴스 (5건)</h2>
-        <span class="text-xs text-slate-500 dark:text-slate-400">최근 주요 기사 피드</span>
-      </div>
-      <div id="bigTechNewsList" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
-    </section>
-
-    <!-- 5. 한국 지역별 날씨 (자유 지역 검색 + 빠른 도시 선택) -->
+    <!-- 1. 한국 지역별 날씨 (자유 지역 검색 + 빠른 도시 선택) -->
     <section class="space-y-4">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 border-b border-slate-300 dark:border-slate-700 pb-2.5">
         <div>
-          <h2 class="text-lg sm:text-xl font-bold">5. 🌤️ 한국 지역별 날씨 (<span id="weatherCityTitle">경기도 화성시 동탄</span>)</h2>
+          <h2 class="text-lg sm:text-xl font-bold">1. 🌤️ 한국 지역별 날씨 (<span id="weatherCityTitle">경기도 화성시 동탄</span>)</h2>
           <span class="text-xs text-slate-500 dark:text-slate-400">어제 관측 · 오늘 · 향후 7일 예보 (한국 내 시·군·구·동 검색 지원)</span>
         </div>
 
@@ -222,6 +180,53 @@
           </tbody>
         </table>
       </div>
+    </section>
+
+    <!-- 2. 미국 증시 (1행 2열) -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
+        <h2 class="text-lg sm:text-xl font-bold">2. 🇺🇸 미국 증시</h2>
+        <span class="text-xs text-slate-500 dark:text-slate-400">직전 정규장 마감 기준</span>
+      </div>
+      <div id="indicesGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
+    </section>
+
+    <!-- 3. 시장 심리 및 위험 지표 (1행 2열) -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
+        <h2 class="text-lg sm:text-xl font-bold">3. 📊 시장 심리 및 위험 지표</h2>
+        <span class="text-xs text-slate-500 dark:text-slate-400">전 지표 직전 대비 변동폭·변동률 반영</span>
+      </div>
+      <div id="macroGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
+    </section>
+
+    <!-- 4. 미국 주요 빅테크 주가 (10종목) -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
+        <h2 class="text-lg sm:text-xl font-bold">4. 💹 미국 주요 빅테크 주가 (10종목)</h2>
+        <span class="text-xs text-slate-500 dark:text-slate-400">MSFT · GOOGL · TSLA 최상단 고정 · TTM 밸류에이션</span>
+      </div>
+      <div class="bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm">
+        <table class="w-full text-xs sm:text-sm border-collapse table-fixed sm:table-auto">
+          <thead class="bg-slate-100 dark:bg-slate-800 border-b border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+            <tr>
+              <th class="w-[18%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">티커</th>
+              <th class="w-[34%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">주가 / 등락률</th>
+              <th class="w-[48%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">PER · PBR · ROE</th>
+            </tr>
+          </thead>
+          <tbody id="bigTechTableBody" class="divide-y divide-slate-200 dark:divide-slate-800 tabular-nums"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 5. 주요 빅테크 뉴스 (1행 2열) -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
+        <h2 class="text-lg sm:text-xl font-bold">5. 📰 주요 빅테크 뉴스 (5건)</h2>
+        <span class="text-xs text-slate-500 dark:text-slate-400">최근 주요 기사 피드</span>
+      </div>
+      <div id="bigTechNewsList" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
     </section>
 
     <!-- 6. 주요 일정 -->
@@ -366,6 +371,7 @@
     // 1. 상태 관리 및 초기 데이터
     // =========================================================================
     let briefingData = null;
+    let currentWeatherRegion = { shortName: '동탄', lat: 37.2006, lon: 127.0736, displayLabel: '경기도 화성시 동탄' };
     let newsState = {
       region: 'all',
       category: 'all',
@@ -384,7 +390,7 @@
     };
 
     // =========================================================================
-    // 2. 메인 탭 전환 (미국시장·날씨 vs 모닝 경제 뉴스)
+    // 2. 메인 탭 전환 (날씨·미국시장 vs 모닝 경제 뉴스)
     // =========================================================================
     function switchMainTab(tab) {
       const marketView = document.getElementById('marketView');
@@ -467,15 +473,16 @@
     }
 
     async function searchWeatherRegion(shortName, lat, lon, displayLabel) {
+      currentWeatherRegion = { shortName, lat, lon, displayLabel };
       document.getElementById('weatherCityTitle').textContent = displayLabel;
       document.getElementById('weatherLocationBadge').textContent = `위치: ${displayLabel}`;
-      localStorage.setItem('mb_weather_region', JSON.stringify({ shortName, lat, lon, displayLabel }));
+      localStorage.setItem('mb_weather_region', JSON.stringify(currentWeatherRegion));
 
       const tbody = document.getElementById('weatherTableBody');
       tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-slate-400">${displayLabel} 날씨를 조회하는 중...</td></tr>`;
 
       try {
-        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&past_days=1&forecast_days=8`;
+        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&past_days=1&forecast_days=8&_=${Date.now()}`;
         const res = await fetch(url);
         const data = await res.json();
         const d = data.daily;
@@ -526,11 +533,29 @@
     }
 
     // =========================================================================
-    // 4. briefing.json 로드 및 화면 렌더링
+    // 4. briefing.json 로드, 새로고침 및 화면 렌더링
     // =========================================================================
+    let spinAngle = 0;
+
+    async function refreshAllData() {
+      const icon = document.getElementById('refreshIcon');
+      const btn = document.getElementById('refreshBtn');
+      spinAngle += 360;
+      if (icon) icon.style.transform = `rotate(${spinAngle}deg)`;
+      if (btn) btn.disabled = true;
+
+      await Promise.all([
+        loadBriefingData(),
+        searchWeatherRegion(currentWeatherRegion.shortName, currentWeatherRegion.lat, currentWeatherRegion.lon, currentWeatherRegion.displayLabel)
+      ]);
+
+      if (btn) btn.disabled = false;
+      showToast('최신 데이터로 새로고침되었습니다.');
+    }
+
     async function loadBriefingData() {
       try {
-        const res = await fetch(`./data/briefing.json?t=${Date.now()}`);
+        const res = await fetch(`./data/briefing.json?t=${Date.now()}`, { cache: 'no-store' });
         briefingData = await res.json();
       } catch (e) {
         console.warn('briefing.json 로드 실패, 기본 샘플 표시');
@@ -557,7 +582,7 @@
     }
 
     function renderMarketSection() {
-      // 1. 미국 4대 지수 (1행 2열)
+      // 미국 4대 지수 (1행 2열)
       const idxEl = document.getElementById('indicesGrid');
       idxEl.innerHTML = (briefingData.indices || []).map(item => `
         <div class="card">
@@ -569,7 +594,7 @@
         </div>
       `).join('');
 
-      // 2. 시장 심리 및 위험 지표 (1행 2열 · 6개)
+      // 시장 심리 및 위험 지표 (1행 2열 · 6개)
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
       if (m.fearGreed) {
@@ -632,7 +657,7 @@
         `;
       }
 
-      // 3. 빅테크 10종목 표
+      // 빅테크 10종목 표
       const btBody = document.getElementById('bigTechTableBody');
       btBody.innerHTML = (briefingData.bigTech || []).map(st => {
         const sign = st.pct >= 0 ? '+' : '';
@@ -649,7 +674,7 @@
         `;
       }).join('');
 
-      // 4. 빅테크 뉴스 (1행 2열)
+      // 빅테크 뉴스 (1행 2열)
       const btNewsEl = document.getElementById('bigTechNewsList');
       btNewsEl.innerHTML = (briefingData.bigTechNews || []).map(n => `
         <article class="card space-y-2">
@@ -666,7 +691,7 @@
         </article>
       `).join('');
 
-      // 6. 주요 일정
+      // 주요 일정
       const schEl = document.getElementById('scheduleList');
       schEl.innerHTML = (briefingData.schedule || []).map(s => `
         <li>• <strong>${s.date}</strong> — ${s.desc}</li>
@@ -918,10 +943,9 @@
 
       const savedRegion = JSON.parse(localStorage.getItem('mb_weather_region') || 'null');
       if (savedRegion) {
-        searchWeatherRegion(savedRegion.shortName, savedRegion.lat, savedRegion.lon, savedRegion.displayLabel);
-      } else {
-        searchWeatherRegion('동탄', 37.2006, 127.0736, '경기도 화성시 동탄');
+        currentWeatherRegion = savedRegion;
       }
+      searchWeatherRegion(currentWeatherRegion.shortName, currentWeatherRegion.lat, currentWeatherRegion.lon, currentWeatherRegion.displayLabel);
 
       loadBriefingData();
     });
