@@ -1,5 +1,6 @@
 import json
 import os
+import re
 from datetime import datetime, timedelta
 import pytz
 import requests
@@ -106,7 +107,6 @@ def fetch_macro_indicators():
 
 
 def fetch_big_tech():
-    # MSFT, GOOGL, TSLA 최상단 고정 + 나머지 7종목
     tickers = ["MSFT", "GOOGL", "TSLA", "AAPL", "NVDA", "AMZN", "META", "AVGO", "MU", "AMD"]
     items = []
     for sym in tickers:
@@ -135,17 +135,14 @@ def fetch_big_tech():
     return items
 
 
-def fetch_rss_news(url, region, limit=10):
-    """RSS 피드에서 경제/테크 뉴스 수집"""
-    feed = feedparser.parse(url)
+def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=10, tag_prefix=None):
     news_list = []
     categories = ["증시·금융", "거시·정책", "반도체·AI", "환율·채권", "글로벌·산업"]
-    for idx, entry in enumerate(feed.entries[:limit], start=1):
+    for offset, entry in enumerate(entries[:limit]):
+        idx = start_idx + offset
         title = entry.get("title", "").strip()
         link = entry.get("link", "#").strip()
         summary = entry.get("summary", entry.get("description", "")).strip()
-        # HTML 태그 제거 간단 처리
-        import re
         summary = re.sub(r"<[^>]+>", "", summary).strip()
         if len(summary) > 220:
             summary = summary[:217] + "..."
@@ -154,11 +151,10 @@ def fetch_rss_news(url, region, limit=10):
 
         source = entry.get("source", {}).get("title") if isinstance(entry.get("source"), dict) else None
         if not source:
-            source = "매일경제" if region == "domestic" else "Yahoo Finance"
+            source = default_source
 
-        # 키워드 기반 카테고리 자동 분류
         cat = categories[idx % len(categories)]
-        if any(k in title for k in ["반도체", "AI", "엔비디아", "NVIDIA", "칩", "TSMC", "삼성전자", "하이닉스"]):
+        if any(k in title for k in ["반도체", "AI", "엔비디아", "NVIDIA", "칩", "TSMC", "삼성전자", "하이닉스", "MSFT", "GOOGL", "TSLA", "Microsoft", "Google", "Tesla"]):
             cat = "반도체·AI"
         elif any(k in title for k in ["환율", "금리", "국채", "달러", "엔화", "연준", "Fed", "한은"]):
             cat = "환율·채권"
@@ -167,8 +163,11 @@ def fetch_rss_news(url, region, limit=10):
         elif any(k in title for k in ["예산", "정부", "정책", "관세", "성장률", "물가", "고용"]):
             cat = "거시·정책"
 
+        prefix_code = "kr" if region == "domestic" else "gl"
+        kw_list = [tag_prefix, cat, source] if tag_prefix else [cat, source, "모닝브리핑"]
+
         news_list.append({
-            "id": f"{'kr' if region == 'domestic' else 'gl'}-{idx:02d}",
+            "id": f"{prefix_code}-{idx:02d}",
             "region": region,
             "regionLabel": "국내" if region == "domestic" else "해외",
             "badgeNum": f"{idx:02d}",
@@ -178,11 +177,68 @@ def fetch_rss_news(url, region, limit=10):
             "background": f"{title} 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
             "metrics": f"기준 시각 {NOW_KST.strftime('%Y-%m-%d %H:%M')} KST 주요 언론 보도 집계.",
             "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
-            "keywords": [cat, source, "모닝브리핑"],
+            "keywords": [k for k in kw_list if k],
             "source": source,
             "url": link,
         })
     return news_list
+
+
+def fetch_rss_news(url, region, limit=10):
+    """RSS 피드에서 경제/테크 뉴스 수집"""
+    feed = feedparser.parse(url)
+    default_src = "매일경제" if region == "domestic" else "Yahoo Finance"
+    return parse_entries_to_items(feed.entries, region, default_src, start_idx=1, limit=limit)
+
+
+def fetch_priority_bigtech_news(limit=6):
+    """MSFT · GOOGL · TSLA 최우선 검색 후 나머지 빅테크 뉴스로 6건 채우기"""
+    priority_queries = [
+        ("MSFT", "MSFT OR Microsoft stock"),
+        ("GOOGL", "GOOGL OR Alphabet OR Google stock"),
+        ("TSLA", "TSLA OR Tesla stock"),
+    ]
+    collected = []
+    seen_links = set()
+
+    # 1순위: MSFT, GOOGL, TSLA 개별 검색으로 최상단 우선 확보
+    for ticker, query in priority_queries:
+        if len(collected) >= limit:
+            break
+        url = f"https://news.google.com/rss/search?q={requests.utils.quote(query)}&hl=en-US&gl=US&ceid=US:en"
+        feed = feedparser.parse(url)
+        items = parse_entries_to_items(
+            feed.entries,
+            region="global",
+            default_source="Google News",
+            start_idx=len(collected) + 1,
+            limit=2,
+            tag_prefix=ticker,
+        )
+        for item in items:
+            if item["url"] not in seen_links and len(collected) < limit:
+                seen_links.add(item["url"])
+                item["badgeNum"] = f"{len(collected) + 1:02d}"
+                collected.append(item)
+
+    # 2순위: 남은 자리(6건 기준)를 기타 빅테크 뉴스로 보충
+    if len(collected) < limit:
+        fallback_url = "https://news.google.com/rss/search?q=NVDA+OR+AAPL+OR+AMZN+OR+META+stock&hl=en-US&gl=US&ceid=US:en"
+        fb_feed = feedparser.parse(fallback_url)
+        fb_items = parse_entries_to_items(
+            fb_feed.entries,
+            region="global",
+            default_source="Google News",
+            start_idx=len(collected) + 1,
+            limit=limit,
+        )
+        for item in fb_items:
+            if item["url"] not in seen_links and len(collected) < limit:
+                seen_links.add(item["url"])
+                item["badgeNum"] = f"{len(collected) + 1:02d}"
+                collected.append(item)
+
+    return collected[:limit]
 
 
 def build_schedule():
@@ -209,20 +265,13 @@ def build_schedule():
 def main():
     os.makedirs("public/data", exist_ok=True)
 
-    # 국내 경제 RSS (매일경제 경제) / 해외 경제 RSS (Google News 글로벌 경제 한국어)
     domestic_news = fetch_rss_news("https://www.mk.co.kr/rss/30100041/", "domestic", 10)
     global_news = fetch_rss_news(
         "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko",
         "global",
         10,
     )
-
-    # 빅테크 주요 뉴스 (상위 5건)
-    tech_news_raw = fetch_rss_news(
-        "https://news.google.com/rss/search?q=MSFT+OR+GOOGL+OR+TSLA+OR+NVDA+OR+AAPL+stock&hl=en-US&gl=US&ceid=US:en",
-        "global",
-        5,
-    )
+    tech_news_raw = fetch_priority_bigtech_news(limit=6)
 
     payload = {
         "updatedAt": NOW_KST.strftime("%Y년 %m월 %d일(%a) 오전 %H:%M KST"),
