@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>날씨/미국증시/경제뉴스 브리핑</title>
+  <title>Daily Briefing (날씨/증시/뉴스)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <script>
@@ -85,7 +85,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight">날씨/미국증시/경제뉴스 브리핑</h1>
+          <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight">Daily Briefing (날씨/증시/뉴스)</h1>
           <p id="headerSubtitle" class="text-slate-300 text-xs sm:text-sm mt-0.5">데이터 불러오는 중...</p>
         </div>
 
@@ -200,7 +200,7 @@
       <div id="macroGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
     </section>
 
-    <!-- 4. 미국 주요 빅테크 주가 (10종목) -->
+    <!-- 4. 미국 주요 빅테크 주가 (10종목 · 열 분리) -->
     <section class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-b border-slate-300 dark:border-slate-700 pb-2">
         <h2 class="text-lg sm:text-xl font-bold">4. 💹 미국 주요 빅테크 주가 (10종목)</h2>
@@ -210,9 +210,11 @@
         <table class="w-full text-xs sm:text-sm border-collapse table-fixed sm:table-auto">
           <thead class="bg-slate-100 dark:bg-slate-800 border-b border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200">
             <tr>
-              <th class="w-[18%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">티커</th>
-              <th class="w-[34%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">주가 / 등락률</th>
-              <th class="w-[48%] sm:w-auto py-2.5 px-2.5 sm:px-4 text-left">PER · PBR · ROE</th>
+              <th class="w-[16%] sm:w-auto py-2.5 px-2 sm:px-4 text-left">티커</th>
+              <th class="w-[33%] sm:w-auto py-2.5 px-2 sm:px-4 text-left">주가 / 등락률</th>
+              <th class="w-[17%] sm:w-auto py-2.5 px-1.5 sm:px-4 text-right">PER</th>
+              <th class="w-[16%] sm:w-auto py-2.5 px-1.5 sm:px-4 text-right">PBR</th>
+              <th class="w-[18%] sm:w-auto py-2.5 px-2 sm:px-4 text-right">ROE</th>
             </tr>
           </thead>
           <tbody id="bigTechTableBody" class="divide-y divide-slate-200 dark:divide-slate-800 tabular-nums"></tbody>
@@ -239,7 +241,7 @@
   </main>
 
   <!-- ===================================================================== -->
-  <!-- VIEW 2: 모닝 경제 뉴스 브리핑 (국내 10선 · 해외 10선 — 각 1행 2열) -->
+  <!-- VIEW 2: 모닝 경제 뉴스 브리핑 (국내 10선 · 해외 10선 — 각 1행 2열 + 썸네일) -->
   <!-- ===================================================================== -->
   <section id="newsView" class="hidden flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 space-y-5">
 
@@ -340,6 +342,9 @@
         <button onclick="closeDetailModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200">✕</button>
       </div>
       <div class="p-6 overflow-y-auto space-y-5">
+        <div id="modalImageWrap" class="hidden overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700">
+          <img id="modalImage" src="" alt="" class="w-full max-h-56 object-cover" onerror="this.parentElement.classList.add('hidden')" />
+        </div>
         <div>
           <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold leading-snug"></h3>
           <div class="mt-2 text-xs text-slate-500">언론사: <strong id="modalSource"></strong></div>
@@ -390,7 +395,7 @@
     };
 
     // =========================================================================
-    // 2. 메인 탭 전환 (날씨·미국시장 vs 모닝 경제 뉴스)
+    // 2. 메인 탭 전환
     // =========================================================================
     function switchMainTab(tab) {
       const marketView = document.getElementById('marketView');
@@ -412,7 +417,7 @@
     }
 
     // =========================================================================
-    // 3. 한국 지역별 실시간 날씨 조회 (Open-Meteo Geocoding + Forecast API)
+    // 3. 한국 지역별 실시간 날씨 조회
     // =========================================================================
     const WMO_DESC = {
       0: '맑음', 1: '대체로 맑음', 2: '구름 조금', 3: '흐림',
@@ -657,19 +662,21 @@
         `;
       }
 
-      // 빅테크 10종목 표
+      // 빅테크 10종목 표 (PER / PBR / ROE 열 분리)
       const btBody = document.getElementById('bigTechTableBody');
       btBody.innerHTML = (briefingData.bigTech || []).map(st => {
         const sign = st.pct >= 0 ? '+' : '';
         const color = st.pct >= 0 ? 'text-green-700 dark:text-green-400' : 'text-red-600 dark:text-red-400';
-        const perTxt = st.per !== null ? `PER ${st.per}` : 'PER -';
-        const pbrTxt = st.pbr !== null ? `PBR ${st.pbr}` : 'PBR -';
-        const roeTxt = st.roe !== null ? `ROE ${st.roe}%` : 'ROE -';
+        const perTxt = st.per !== null ? `${st.per}` : '-';
+        const pbrTxt = st.pbr !== null ? `${st.pbr}` : '-';
+        const roeTxt = st.roe !== null ? `${st.roe}%` : '-';
         return `
           <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/60">
-            <td class="py-2.5 px-2.5 sm:px-4 font-extrabold">${st.ticker}</td>
-            <td class="py-2.5 px-2.5 sm:px-4 font-semibold">$${st.price.toFixed(2)} · <span class="${color} font-bold">${sign}${st.pct}%</span></td>
-            <td class="py-2.5 px-2.5 sm:px-4 text-slate-700 dark:text-slate-300 break-words">${perTxt} · ${pbrTxt} · ${roeTxt}</td>
+            <td class="py-2.5 px-2 sm:px-4 font-extrabold">${st.ticker}</td>
+            <td class="py-2.5 px-2 sm:px-4 font-semibold">$${st.price.toFixed(2)} · <span class="${color} font-bold">${sign}${st.pct}%</span></td>
+            <td class="py-2.5 px-1.5 sm:px-4 text-right text-slate-700 dark:text-slate-300">${perTxt}</td>
+            <td class="py-2.5 px-1.5 sm:px-4 text-right text-slate-700 dark:text-slate-300">${pbrTxt}</td>
+            <td class="py-2.5 px-2 sm:px-4 text-right text-slate-700 dark:text-slate-300">${roeTxt}</td>
           </tr>
         `;
       }).join('');
@@ -705,7 +712,7 @@
     }
 
     // =========================================================================
-    // 5. 모닝 경제 뉴스 섹션 렌더링 및 필터 (1행 2열 카드 최적화)
+    // 5. 모닝 경제 뉴스 섹션 렌더링 및 필터 (1행 2열 + 작은 대표 이미지)
     // =========================================================================
     function matchNewsFilter(item) {
       if (newsState.region === 'bookmarked' && !newsState.bookmarks.includes(item.id)) return false;
@@ -723,6 +730,11 @@
       const isRead = newsState.readIds.includes(item.id);
       const catStyle = CATEGORY_COLORS[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
       const numBadge = item.region === 'domestic' ? 'bg-blue-600 text-white' : 'bg-indigo-600 text-white';
+      const thumbHTML = item.image
+        ? `<div class="mb-2.5 overflow-hidden rounded-lg border border-slate-200/80 dark:border-slate-700/80 bg-slate-100 dark:bg-slate-800">
+             <img src="${item.image}" alt="" loading="lazy" class="w-full h-24 sm:h-32 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.style.display='none'" />
+           </div>`
+        : '';
 
       return `
         <article class="group bg-white dark:bg-slate-900 rounded-xl sm:rounded-2xl p-3 sm:p-5 border ${isRead ? 'border-slate-200/60 dark:border-slate-800/60 opacity-90' : 'border-slate-200 dark:border-slate-800'} shadow-xs hover:shadow-md hover:border-blue-400 transition-all flex flex-col justify-between">
@@ -741,6 +753,8 @@
                 </button>
               </div>
             </div>
+
+            ${thumbHTML}
 
             <div class="text-[10px] sm:text-xs font-semibold text-slate-400 mb-1 truncate">${item.source}</div>
 
@@ -842,6 +856,15 @@
       if (!item) return;
       newsState.activeModalItem = item;
       markAsReadSilent(id);
+
+      const modalImgWrap = document.getElementById('modalImageWrap');
+      const modalImg = document.getElementById('modalImage');
+      if (item.image) {
+        modalImg.src = item.image;
+        modalImgWrap.classList.remove('hidden');
+      } else {
+        modalImgWrap.classList.add('hidden');
+      }
 
       document.getElementById('modalBadges').innerHTML = `<span class="px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-blue-100 text-blue-800">${item.regionLabel} #${item.badgeNum}</span><span class="px-2.5 py-0.5 rounded-md text-xs font-semibold border border-slate-300">${item.category}</span>`;
       document.getElementById('modalTitle').textContent = item.title;
