@@ -2,6 +2,7 @@ import json
 import os
 import re
 from datetime import datetime, timedelta
+from concurrent.futures import ThreadPoolExecutor
 import pytz
 import requests
 import yfinance as yf
@@ -14,6 +15,10 @@ WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
 
 def fmt_date_ko(dt):
     return f"{dt.strftime('%Y-%m-%d')} ({WEEKDAYS_KO[dt.weekday()]})"
+
+
+def fmt_datetime_en_wd(dt):
+    return dt.strftime("%Y년 %m월 %d일(%a) %H:%M KST")
 
 
 def get_quote_change(ticker_symbol, decimals=2):
@@ -135,6 +140,57 @@ def fetch_big_tech():
     return items
 
 
+def extract_rss_image(entry, raw_summary):
+    """RSS 항목에서 이미지 URL 추출 (media_content -> enclosure -> summary img)"""
+    media_content = entry.get("media_content", [])
+    if isinstance(media_content, list) and len(media_content) > 0:
+        url = media_content[0].get("url", "")
+        if url.startswith("http"):
+            return url
+
+    media_thumb = entry.get("media_thumbnail", [])
+    if isinstance(media_thumb, list) and len(media_thumb) > 0:
+        url = media_thumb[0].get("url", "")
+        if url.startswith("http"):
+            return url
+
+    for link_obj in entry.get("links", []):
+        if str(link_obj.get("type", "")).startswith("image/"):
+            href = link_obj.get("href", "")
+            if href.startswith("http"):
+                return href
+
+    img_match = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', raw_summary or "", re.IGNORECASE)
+    if img_match:
+        return img_match.group(1)
+
+    return ""
+
+
+def fetch_og_image_for_item(item):
+    """RSS에 이미지가 없는 기사는 기사 페이지의 og:image 메타 태그 조회"""
+    if item.get("image"):
+        return item
+    url = item.get("url", "")
+    if not url or url == "#":
+        return item
+    try:
+        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+        res = requests.get(url, headers=headers, timeout=5, allow_redirects=True)
+        html = res.text[:25000]
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']', html, re.IGNORECASE)
+        if not m:
+            m = re.search(r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+property=["\']og:image["\']', html, re.IGNORECASE)
+        if m:
+            img_url = m.group(1).strip()
+            # Google News 기본 로고 이미지는 제외
+            if "lh3.googleusercontent.com" not in img_url and "gstatic.com" not in img_url:
+                item["image"] = img_url
+    except Exception:
+        pass
+    return item
+
+
 def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=10, tag_prefix=None):
     news_list = []
     categories = ["증시·금융", "거시·정책", "반도체·AI", "환율·채권", "글로벌·산업"]
@@ -142,8 +198,10 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         idx = start_idx + offset
         title = entry.get("title", "").strip()
         link = entry.get("link", "#").strip()
-        summary = entry.get("summary", entry.get("description", "")).strip()
-        summary = re.sub(r"<[^>]+>", "", summary).strip()
+        raw_summary = entry.get("summary", entry.get("description", "")).strip()
+        img_url = extract_rss_image(entry, raw_summary)
+
+        summary = re.sub(r"<[^>]+>", "", raw_summary).strip()
         if len(summary) > 220:
             summary = summary[:217] + "..."
         if not summary:
@@ -174,6 +232,7 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
             "category": cat,
             "title": title,
             "summary": summary,
+            "image": img_url,
             "background": f"{title} 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
             "metrics": f"기준 시각 {NOW_KST.strftime('%Y-%m-%d %H:%M')} KST 주요 언론 보도 집계.",
             "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
@@ -185,10 +244,13 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
 
 
 def fetch_rss_news(url, region, limit=10):
-    """RSS 피드에서 경제/테크 뉴스 수집"""
+    """RSS 피드에서 경제/테크 뉴스 수집 및 대표 이미지 보강"""
     feed = feedparser.parse(url)
     default_src = "매일경제" if region == "domestic" else "Yahoo Finance"
-    return parse_entries_to_items(feed.entries, region, default_src, start_idx=1, limit=limit)
+    items = parse_entries_to_items(feed.entries, region, default_src, start_idx=1, limit=limit)
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        items = list(executor.map(fetch_og_image_for_item, items))
+    return items
 
 
 def fetch_priority_bigtech_news(limit=6):
@@ -201,7 +263,6 @@ def fetch_priority_bigtech_news(limit=6):
     collected = []
     seen_links = set()
 
-    # 1순위: MSFT, GOOGL, TSLA 개별 검색으로 최상단 우선 확보
     for ticker, query in priority_queries:
         if len(collected) >= limit:
             break
@@ -221,7 +282,6 @@ def fetch_priority_bigtech_news(limit=6):
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
 
-    # 2순위: 남은 자리(6건 기준)를 기타 빅테크 뉴스로 보충
     if len(collected) < limit:
         fallback_url = "https://news.google.com/rss/search?q=NVDA+OR+AAPL+OR+AMZN+OR+META+stock&hl=en-US&gl=US&ceid=US:en"
         fb_feed = feedparser.parse(fallback_url)
@@ -274,7 +334,7 @@ def main():
     tech_news_raw = fetch_priority_bigtech_news(limit=6)
 
     payload = {
-        "updatedAt": NOW_KST.strftime("%Y년 %m월 %d일(%a) 오전 %H:%M KST"),
+        "updatedAt": fmt_datetime_en_wd(NOW_KST),
         "dateStr": NOW_KST.strftime("%Y-%m-%d"),
         "indices": fetch_indices(),
         "macro": fetch_macro_indicators(),
