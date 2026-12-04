@@ -183,7 +183,6 @@ def fetch_og_image_for_item(item):
             m = re.search(r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+property=["\']og:image["\']', html, re.IGNORECASE)
         if m:
             img_url = m.group(1).strip()
-            # Google News 기본 로고 이미지는 제외
             if "lh3.googleusercontent.com" not in img_url and "gstatic.com" not in img_url:
                 item["image"] = img_url
     except Exception:
@@ -254,7 +253,7 @@ def fetch_rss_news(url, region, limit=10):
 
 
 def fetch_priority_bigtech_news(limit=6):
-    """MSFT · GOOGL · TSLA 최우선 검색 후 나머지 빅테크 뉴스로 6건 채우기"""
+    """MSFT · GOOGL · TSLA 최우선 검색 후 나머지 빅테크 뉴스로 6건 채우기 + 대표 이미지 수집"""
     priority_queries = [
         ("MSFT", "MSFT OR Microsoft stock"),
         ("GOOGL", "GOOGL OR Alphabet OR Google stock"),
@@ -298,7 +297,10 @@ def fetch_priority_bigtech_news(limit=6):
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
 
-    return collected[:limit]
+    result = collected[:limit]
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        result = list(executor.map(fetch_og_image_for_item, result))
+    return result
 
 
 def build_schedule():
