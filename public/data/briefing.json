@@ -1,0 +1,673 @@
+{
+  "updatedAt": "2026년 12월 04일(Fri) 오전 13:46 KST",
+  "dateStr": "2026-12-04",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "sub": "대형주",
+      "price": 7405.98,
+      "diff": 4.72,
+      "pct": 0.06
+    },
+    {
+      "name": "NASDAQ Composite",
+      "sub": "기술주",
+      "price": 24773.02,
+      "diff": 84.01,
+      "pct": 0.34
+    },
+    {
+      "name": "Dow Jones",
+      "sub": "우량주",
+      "price": 51156.9,
+      "diff": -100.42,
+      "pct": -0.2
+    },
+    {
+      "name": "Russell 2000",
+      "sub": "중소형주",
+      "price": 2778.7,
+      "diff": -2.54,
+      "pct": -0.09
+    }
+  ],
+  "macro": {
+    "fearGreed": {
+      "score": 47.2,
+      "prev": 32.4,
+      "diff": 14.8,
+      "pct": 45.68,
+      "label": "중립 (Neutral)"
+    },
+    "vix": {
+      "price": 18.46,
+      "diff": 0.08,
+      "pct": 0.44
+    },
+    "us10y": {
+      "price": 5.076,
+      "diff": -0.0,
+      "pct": -0.0
+    },
+    "wti": {
+      "price": 83.53,
+      "diff": -3.46,
+      "pct": -3.98
+    },
+    "gold": {
+      "price": 3707.5,
+      "diff": 28.0,
+      "pct": 0.76
+    },
+    "usdkrw": {
+      "price": 1316.22,
+      "diff": -9.36,
+      "pct": -0.71
+    }
+  },
+  "bigTech": [
+    {
+      "ticker": "MSFT",
+      "price": 467.11,
+      "diff": -9.43,
+      "pct": -1.98,
+      "per": 24.38,
+      "pbr": 7.37,
+      "roe": 34.22
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 291.71,
+      "diff": 0.08,
+      "pct": 0.03,
+      "per": 15.23,
+      "pbr": 5.44,
+      "roe": 44.29
+    },
+    {
+      "ticker": "TSLA",
+      "price": 424.76,
+      "diff": 0.17,
+      "pct": 0.04,
+      "per": 466.77,
+      "pbr": 18.8,
+      "roe": 3.84
+    },
+    {
+      "ticker": "AAPL",
+      "price": 346.85,
+      "diff": -4.1,
+      "pct": -1.17,
+      "per": 38.62,
+      "pbr": 44.97,
+      "roe": 142.26
+    },
+    {
+      "ticker": "NVDA",
+      "price": 150.57,
+      "diff": -1.15,
+      "pct": -0.76,
+      "per": 16.17,
+      "pbr": 13.61,
+      "roe": 117.36
+    },
+    {
+      "ticker": "AMZN",
+      "price": 258.78,
+      "diff": -3.69,
+      "pct": -1.41,
+      "per": 20.92,
+      "pbr": 4.56,
+      "roe": 27.42
+    },
+    {
+      "ticker": "META",
+      "price": 627.51,
+      "diff": -18.79,
+      "pct": -2.91,
+      "per": 20.7,
+      "pbr": 5.89,
+      "roe": 32.26
+    },
+    {
+      "ticker": "AVGO",
+      "price": 344.08,
+      "diff": 3.72,
+      "pct": 1.09,
+      "per": 41.71,
+      "pbr": 16.48,
+      "roe": 44.25
+    },
+    {
+      "ticker": "MU",
+      "price": 761.1,
+      "diff": 41.59,
+      "pct": 5.78,
+      "per": 9.68,
+      "pbr": 6.22,
+      "roe": 88.26
+    },
+    {
+      "ticker": "AMD",
+      "price": 490.43,
+      "diff": 32.68,
+      "pct": 7.14,
+      "per": 104.79,
+      "pbr": 11.76,
+      "roe": 11.96
+    }
+  ],
+  "bigTechNews": [
+    {
+      "id": "gl-01",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "01",
+      "category": "거시·정책",
+      "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "summary": "Apple Inc. (AAPL) Stock Price, News, Quote & History&nbsp;&nbsp;Yahoo! Finance Canada",
+      "background": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "거시·정책",
+        "Yahoo! Finance Canada",
+        "모닝브리핑"
+      ],
+      "source": "Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5"
+    },
+    {
+      "id": "gl-02",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "02",
+      "category": "반도체·AI",
+      "title": "Nvidia (NASDAQ: NVDA) stock price forecast after Jensen Huang’s Senate hearing - Beinsure",
+      "summary": "Nvidia (NASDAQ: NVDA) stock price forecast after Jensen Huang’s Senate hearing&nbsp;&nbsp;Beinsure",
+      "background": "Nvidia (NASDAQ: NVDA) stock price forecast after Jensen Huang’s Senate hearing - Beinsure 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "반도체·AI",
+        "Beinsure",
+        "모닝브리핑"
+      ],
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOG1jM3B2YUEydGVCVVhQSE1IVTdzNUphdURWOTl1VWJLZjVEalpMME1XSDhIVUFtTWdsck1ZT1Y1MGNFTG5lb2UyNnpjTm5YT2VJMWZIQVhXbkt4X1NNRU5Ja0I0YkNmZUNrWTNIcGpUUDFia21OaWg5SjR3REdIWTZVZFpRbDdkTmc?oc=5"
+    },
+    {
+      "id": "gl-03",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "03",
+      "category": "환율·채권",
+      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 - Nasdaq",
+      "summary": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029&nbsp;&nbsp;Nasdaq",
+      "background": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 - Nasdaq 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "Nasdaq",
+        "모닝브리핑"
+      ],
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekZGalZiNF9ValN0b0xjWC01UkJwSFVLV2YwT2FzS09LdGMtUFRjcDZrcXlhOGhRbnRYXzJGbkpkQnVZcGRudEw0ZHJQWjUxb2dLYUg5c3lEZG1MVzdRVTMxUExSWC1tdnRBWVNsVlZRWlBSSjRkaVJid05TR3JfYmNwcTNVb0Y0SHhEZHIxR2JiNjRQdWgxbTd4bGs2MERqdGhRVw?oc=5"
+    },
+    {
+      "id": "gl-04",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "04",
+      "category": "글로벌·산업",
+      "title": "Buy, Sell Or Hold Nvidia Stock At $152? - Trefis",
+      "summary": "Buy, Sell Or Hold Nvidia Stock At $152?&nbsp;&nbsp;Trefis",
+      "background": "Buy, Sell Or Hold Nvidia Stock At $152? - Trefis 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "글로벌·산업",
+        "Trefis",
+        "모닝브리핑"
+      ],
+      "source": "Trefis",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSE8zZlV6TDNFX2NDbXpMR0JhMVVpUGQ0UWVuSkN5d0lqVHhyWG9NUF82cEpKcVJtenJZY1E4ekxBcVFwb0laSFFjbHNSeVpaSXRLSzFOaDZ4S2xVNThadHdJd2liZGpXVTVKeDdwSzRpS0xWM3J0QUhaN20xUExLYkNtUnlPR1drdlNYMlFMdzd1Sk9oZHZpWEk2bjFldw?oc=5"
+    },
+    {
+      "id": "gl-05",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "05",
+      "category": "반도체·AI",
+      "title": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space - Benzinga",
+      "summary": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space&nbsp;&nbsp;Benzinga",
+      "background": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space - Benzinga 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "반도체·AI",
+        "Benzinga",
+        "모닝브리핑"
+      ],
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1BEM25aRWJRYkFwMmlfb1dPNGVMMGl1NmdIMk03SklpUlRHdFgxZ2Etdy1hVnpncTJ4dkRMMFA5Yndvd2FybW5WajJRZDBld3lzUE5KQ1JiNzNSOXVfcXBrSFFVVEhnZF9nZlZaTTJnT2tHUjBjTGJqbWhXYVBRVnowanpCRDJXc0FiMFU3eVlONzNUWkVROGRUcFdrcHhva1dvVjJfV284eU52MTJ3THJlSnVlNHV6OFR3a011UnYxa2Y0czE0VUsyVmQyXzQ3X3RiUFJn?oc=5"
+    }
+  ],
+  "economyNews": [
+    {
+      "id": "kr-01",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "01",
+      "category": "거시·정책",
+      "title": "비행기서 내렸더니 캐리어가 박살…어디까지 보상 받을 수 있을까?",
+      "summary": "여행 중 항공기에 위탁한 캐리어가 파손됐다면 항공사에 배상을 요구하거나 여행자보험을 통해 보상받을 수 있다. 캐리어 본체가 파손된 경우뿐 아니라 바퀴나 손잡이 등 일부 부품이 망가..",
+      "background": "비행기서 내렸더니 캐리어가 박살…어디까지 보상 받을 수 있을까? 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12226109"
+    },
+    {
+      "id": "kr-02",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "02",
+      "category": "환율·채권",
+      "title": "저신용자엔 금리인하, 고신용자는 마통…신협 ‘3저 대출’ 출시",
+      "summary": "저소득자 금리 부담 덜어주고  중신용자에겐 대출한도 우대신협이 중저신용자부터 우량신용자까지 신용도별 맞춤 신용대출 상품 3종을 새롭게 출시했다. 중저신용자를 대상으로는 금리 감면 ..",
+      "background": "저신용자엔 금리인하, 고신용자는 마통…신협 ‘3저 대출’ 출시 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12226033"
+    },
+    {
+      "id": "kr-03",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "03",
+      "category": "환율·채권",
+      "title": "‘임차료 걱정 마세요’…우리銀, 소상공인에 430억원 운영자금 공급",
+      "summary": "업력 1년 이상 소상공인 대상 지역·업종 구분 않고 지원해우리은행이 임차료 등 고정비 부담이 커진 소상공인을 위해 금융지원에 나선다. 4일 우리은행은 신용보증재단중앙회와 함께 이날..",
+      "background": "‘임차료 걱정 마세요’…우리銀, 소상공인에 430억원 운영자금 공급 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12226031"
+    },
+    {
+      "id": "kr-04",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "04",
+      "category": "글로벌·산업",
+      "title": "[단독] 8번째 매각 나선 KDB생명, 기업은행과 인수 단독협상",
+      "summary": "한국투자금융지주 협상 결렬 보름만 자본확충 규모 양측 협상이 관건KDB생명이 IBK기업은행과 단독으로 인수협상을 진행하는 것으로 확인됐다. 지난달 한국투자금융지주와의 협상이 결렬된..",
+      "background": "[단독] 8번째 매각 나선 KDB생명, 기업은행과 인수 단독협상 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "글로벌·산업",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12226001"
+    },
+    {
+      "id": "kr-05",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "05",
+      "category": "증시·금융",
+      "title": "“벌이 7500만원 되나요? 딱 평균입니다”…한국人 가구 소득 얼마나 되나",
+      "summary": "가구 평균소득 7587만원…증가율 6년來 최저 상위 20%가 전체 가구소득의 47.3% 차지지난해 가구당 평균 소득은 7587만원으로 1년 전보다 2.1% 늘어나는 데 그쳤다. 소..",
+      "background": "“벌이 7500만원 되나요? 딱 평균입니다”…한국人 가구 소득 얼마나 되나 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "증시·금융",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12225901"
+    },
+    {
+      "id": "kr-06",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "06",
+      "category": "환율·채권",
+      "title": "김정남 신한은행장 내정자 “글로벌 디지털 리테일 추진…미진출국 지분투자”",
+      "summary": "출근길에 기자들과 만나  리딩뱅크 구상·전략 공개 기업금융·자산관리 균형 가계대출서 감소하는 수익 AI 효율화 통해 벌충 계획 “잘하는 분야서 격차낼것”김정남 신한은행장 내정자가 ..",
+      "background": "김정남 신한은행장 내정자 “글로벌 디지털 리테일 추진…미진출국 지분투자” 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12225899"
+    },
+    {
+      "id": "kr-07",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "07",
+      "category": "거시·정책",
+      "title": "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업",
+      "summary": "국민의힘 240억·민주당 87억 내년 국방예산 72.6조 확정 전작권·자주국방 32% 증액국회가 총지출 825조원 규모의 내년도 예산안을 합의 처리하는 과정에서 예산결산특별위원회와..",
+      "background": "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12225739"
+    },
+    {
+      "id": "kr-08",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "08",
+      "category": "환율·채권",
+      "title": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데",
+      "summary": "반도체 수출기업 달러 매도에  장중 한때 1310원대까지 올라 내년 전망은 1200~1400원대   대외변수에 내년 전망 안갯속달러당 원화값이 2년여 만에 장중 1310원대로 올라..",
+      "background": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12225738"
+    },
+    {
+      "id": "kr-09",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "09",
+      "category": "글로벌·산업",
+      "title": "정쟁에 발목잡힌 K방산·원전…1.4조 수출금융기금, 받아놓고도 못 쓴다",
+      "summary": "입법 미비로 전략기금 ‘헛바퀴’ 기업 기여금 놓고 여야 갈등 베트남 원전 수출 등 악영향원자력발전·방위산업 등 대형 산업 수출을 돕기 위한 1조4000억원 규모의 전략수출금융기금이..",
+      "background": "정쟁에 발목잡힌 K방산·원전…1.4조 수출금융기금, 받아놓고도 못 쓴다 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "글로벌·산업",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12225737"
+    },
+    {
+      "id": "kr-10",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "10",
+      "category": "거시·정책",
+      "title": "금융위 신임 사무처장에 전요섭 금융정책국장",
+      "summary": "금융위원회가 신임 사무처장에 전요섭 금융정책국장(사진)을 임명했다고 3일 밝혔다.\n지난 10월 신진창 전 사무처장이 금융위 부위원장으로 승진하면서 공석이 된 지 한 달 반여 만이다..",
+      "background": "금융위 신임 사무처장에 전요섭 금융정책국장 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "모닝브리핑"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12225558"
+    },
+    {
+      "id": "gl-01",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "01",
+      "category": "반도체·AI",
+      "title": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지 - 한겨레",
+      "summary": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지&nbsp;&nbsp;한겨레트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"&nbsp;&nbsp;JTBC엔비디아 안보 논란…쿠다 장벽 허무는 빅테크&nbsp;&nbsp;지디넷코리아젠슨 황 \"메가스피드, 제품상자 점검 막아 판매금지기업 등재\"&nbsp;&nbsp;연합뉴스[뉴스프레소] 젠슨 황,...",
+      "background": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지 - 한겨레 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "반도체·AI",
+        "한겨레",
+        "모닝브리핑"
+      ],
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5"
+    },
+    {
+      "id": "gl-02",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "02",
+      "category": "환율·채권",
+      "title": "이 대통령 “수출 1조 달러 넘어 세계 수출 4강 눈앞…실용적 국익외교 이어갈 것” - KBS 뉴스",
+      "summary": "이 대통령 “수출 1조 달러 넘어 세계 수출 4강 눈앞…실용적 국익외교 이어갈 것”&nbsp;&nbsp;KBS 뉴스수출 1조 달러가 준 기회, 놓쳐선 안 될 시간&nbsp;&nbsp;대한민국 정책브리핑\"대한민국, 수출 1조 달러 시대 열었다\"…무역협회, 제63회 '무역의 날' 개최&nbsp;&nbsp;뉴시스이재명 대통령 무역의 날 기념식 참석…수출 1조 달러 달성에 \"빛나는 성취\"&nb...",
+      "background": "이 대통령 “수출 1조 달러 넘어 세계 수출 4강 눈앞…실용적 국익외교 이어갈 것” - KBS 뉴스 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "KBS 뉴스",
+        "모닝브리핑"
+      ],
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZDNPT1BuMTBsam55TXZmcWNQTDZrZ2UyTkh1Q20zcmNqc0hvWkZFZXJxY0YtQVdBM0lZTFdVWGFmRFNHNk91X3ZfNlR5YXF4Qy1fN1NrTVExTzg?oc=5"
+    },
+    {
+      "id": "gl-03",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "03",
+      "category": "환율·채권",
+      "title": "비만치료제 국내 재판매 불법 게시물 92건 적발 - KBS 뉴스",
+      "summary": "비만치료제 국내 재판매 불법 게시물 92건 적발&nbsp;&nbsp;KBS 뉴스\"한국보다 5배나 싸다고?\"…배 타고 일본 몰려가더니 결국&nbsp;&nbsp;한국경제대마도 '스시자로' 없어지나?...일본 우정당국도 냉장 택배 중단&nbsp;&nbsp;YTN 사이언스[단독] 日 대마도 “한국 ‘스시자로 원정대’, 지역사회 안전 위협”&nbsp;&nbsp;국민일보“온라인서 비만치료제 사지 ...",
+      "background": "비만치료제 국내 재판매 불법 게시물 92건 적발 - KBS 뉴스 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "KBS 뉴스",
+        "모닝브리핑"
+      ],
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnRFZ0Yi14ZGNVVUpsbzNIZGdlWjktRDlZaTBENmxhYnBWQTlDS2V4NGlpUkw4ZXJfaUFvclZhaFBkNEhrNzM0VEM4aXh4SDR6Zm43Z2dsQmxoRWc?oc=5"
+    },
+    {
+      "id": "gl-04",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "04",
+      "category": "증시·금융",
+      "title": "[속보] 코스피, 상승분 반납하고 2% 하락 전환...코스닥은 3% 넘게 급락 - 조선일보",
+      "summary": "[속보] 코스피, 상승분 반납하고 2% 하락 전환...코스닥은 3% 넘게 급락&nbsp;&nbsp;조선일보코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화&nbsp;&nbsp;매일경제 마켓코스피 5,500선 돌파, FOMC 피벗 기대와 AI 보안 경보&nbsp;&nbsp;네이버페이 머니스토리코스피, 5천6백 선 넘어가며 7거래일째 상승세 유지&nbsp;&nbsp;YT...",
+      "background": "[속보] 코스피, 상승분 반납하고 2% 하락 전환...코스닥은 3% 넘게 급락 - 조선일보 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "증시·금융",
+        "조선일보",
+        "모닝브리핑"
+      ],
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5"
+    },
+    {
+      "id": "gl-05",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "05",
+      "category": "반도체·AI",
+      "title": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저 - 네이버페이 머니스토리",
+      "summary": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저&nbsp;&nbsp;네이버페이 머니스토리美 \"암호 체계 바꿔라\" 경고에 보안주 14% 급등… 다우는 8거래일 만에 하락&nbsp;&nbsp;조선일보젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'&nbsp;&nbsp;YTN\"AI가 암호 뚫는다\" 공포에 코인 대폭락…시총 264조원 증발[뉴욕마감]&nbsp;&nbsp;머니투데이...",
+      "background": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저 - 네이버페이 머니스토리 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "반도체·AI",
+        "네이버페이 머니스토리",
+        "모닝브리핑"
+      ],
+      "source": "네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5"
+    },
+    {
+      "id": "gl-06",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "06",
+      "category": "거시·정책",
+      "title": "'젠슨 황 악재' 이제 끝?…증권가가 눈여겨보는 종목들 [분석+] - 한국경제",
+      "summary": "'젠슨 황 악재' 이제 끝?…증권가가 눈여겨보는 종목들 [분석+]&nbsp;&nbsp;한국경제“아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다&nbsp;&nbsp;마켓인\"많이 올랐잖아\"...슬그머니 나온 '증안펀드 신중론'&nbsp;&nbsp;파이낸셜뉴스산타랠리 오나…\"주도주 지킬까, 순환매 갈아탈까\"&nbsp;&nbsp;머니투데이반도체 중심 코스피회복…허해남 대표가 주목하는 핵...",
+      "background": "'젠슨 황 악재' 이제 끝?…증권가가 눈여겨보는 종목들 [분석+] - 한국경제 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "거시·정책",
+        "한국경제",
+        "모닝브리핑"
+      ],
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UWdyTHF6UzVrN2ZudWRUc0pOa1NJNXkwdjdfWkZFS1J3Y3VYUUVKUTdpTVk1d2JqM1dxOHNjUTVPTV9XRmN5Sy1ReHV6MTNzaU5UOFR6Nmt0QQ?oc=5"
+    },
+    {
+      "id": "gl-07",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "07",
+      "category": "반도체·AI",
+      "title": "[외환] 역외 숏·산타랠리 조짐에 연일 연저점 - 연합인포맥스",
+      "summary": "[외환] 역외 숏·산타랠리 조짐에 연일 연저점&nbsp;&nbsp;연합인포맥스‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저&nbsp;&nbsp;경향신문“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데&nbsp;&nbsp;매일경제 마켓강달러에도 반도체 네고…환율 연저점 또 낮추나&nbsp;&nbsp;마켓인[외환] 네고·코스피 상승에 1...",
+      "background": "[외환] 역외 숏·산타랠리 조짐에 연일 연저점 - 연합인포맥스 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "반도체·AI",
+        "연합인포맥스",
+        "모닝브리핑"
+      ],
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVU1NemYzUmRuWUo0aGY2MjRGb19zNFhQbl9GaGRGc2lpR3VoeGpvU0s1a3djenlKcnl0ZTVtZjBIRzJKbnVvNUNnVGs1eDFydFhpTF9TWHdmbjJISDAweW5TOFV2bUktRDdHdlVUR1_SAXRBVV95cUxOcG16UkVUdnFWZm9tU3VDWHBpTW5uVlVUQm96N2wtek93ZXJ0Nm5GNU5QZXI0X2dBaklqNFlSS0ZDN0tEakhiQV90X3ZVUGpVcXprbUFBd3g5Z1pVbnA5WDNjX08ya191THl3dk1Dd3FZVjdnWQ?oc=5"
+    },
+    {
+      "id": "gl-08",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "08",
+      "category": "환율·채권",
+      "title": "“자고 있어도 부를 수 있는 노비로 여기나”…DL 쇄신안에 노조 “이해욱 회장 공개사과하고 물러나야”, 경찰은 고발인 조사 - JTBC",
+      "summary": "“자고 있어도 부를 수 있는 노비로 여기나”…DL 쇄신안에 노조 “이해욱 회장 공개사과하고 물러나야”, 경찰은 고발인 조사&nbsp;&nbsp;JTBC“강원도 별장 가서 개밥 주고 와라” “주말에 김장해라”…상상 초월하는 회장님들의 ‘갑질’&nbsp;&nbsp;문화일보한밤 400명 소집의 청구서 '행동주의에 던져질 DL이앤씨'&nbsp;&nbsp;인베스트조선DL이앤씨, 회장 업무지시 제...",
+      "background": "“자고 있어도 부를 수 있는 노비로 여기나”…DL 쇄신안에 노조 “이해욱 회장 공개사과하고 물러나야”, 경찰은 고발인 조사 - JTBC 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "환율·채권",
+        "JTBC",
+        "모닝브리핑"
+      ],
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzaXVxbDc3Y3ZISEhzM3Z1Y3pxcTR1TXBwczA5MjNjZFdtZ2hrQzlBa0FySjlHUmFINHB4QzlkNVFQTlVJV0h5RW5PQmRJSm1Nc19FZQ?oc=5"
+    },
+    {
+      "id": "gl-09",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "09",
+      "category": "글로벌·산업",
+      "title": "\"계약직 인턴·신입도 무관\"…20대 여성 개발자 피켓 들고 '길거리 구직' - 뉴스1",
+      "summary": "\"계약직 인턴·신입도 무관\"…20대 여성 개발자 피켓 들고 '길거리 구직'&nbsp;&nbsp;뉴스1구로디지털단지서 거리구직 나선 20대女개발자 화제&nbsp;&nbsp;문화일보“즉시 출근 가능, 신입·인턴·계약직 상관 없음”…피켓 들고 거리 나선 20대女 개발자&nbsp;&nbsp;전자신문이력서 대신 피켓 들고 거리로 나온 2000년생…AI 시대 취업난의 단면&nbsp;&nbsp;주간...",
+      "background": "\"계약직 인턴·신입도 무관\"…20대 여성 개발자 피켓 들고 '길거리 구직' - 뉴스1 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "글로벌·산업",
+        "뉴스1",
+        "모닝브리핑"
+      ],
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3LXBuX2dBb09EUVJlMlBZclBPT3dDNFYya25iNWNsMzNLVVpVUnhNTkdpZy0zNG81VkhlY1pybU1KTVdoNjdiMWI4RDE0dVZLNUdIejI1aVU2SUw5Y3l5ZDJR?oc=5"
+    },
+    {
+      "id": "gl-10",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "10",
+      "category": "증시·금융",
+      "title": "[뉴스in뉴스] 서울 아파트값 95주 만에 하락…홈플러스 인수 의향자 등장 - KBS 뉴스",
+      "summary": "[뉴스in뉴스] 서울 아파트값 95주 만에 하락…홈플러스 인수 의향자 등장&nbsp;&nbsp;KBS 뉴스‘세금 공포’에 고가 급매 쏟아져… “당분간 조정 가능성”&nbsp;&nbsp;조선일보[그래픽] 부동산 전문가가 본 ‘서울 집값 하락 전환’&nbsp;&nbsp;뉴시스“거래하고 싶어도 못 해요”…한강벨트 덮친 ‘거래 동맥경화’[르포]&nbsp;&nbsp;이데일리[김영익의 이코노믹스]...",
+      "background": "[뉴스in뉴스] 서울 아파트값 95주 만에 하락…홈플러스 인수 의향자 등장 - KBS 뉴스 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
+      "metrics": "기준 시각 2026-12-04 13:46 KST 주요 언론 보도 집계.",
+      "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
+      "keywords": [
+        "증시·금융",
+        "KBS 뉴스",
+        "모닝브리핑"
+      ],
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Wm12LTdzRU13VVJDaVJBQW1aSTJzcDk2eXdZRVloSTAxNEFYZEVjaUd5aFYyN1Y3Mjd3WjVFNkhxenZ5UUtkU1FRc195cTluY2dNaHFkdkRWbkpILWJVZkgwVlNaQQ?oc=5"
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2026-12-04 (금)",
+      "desc": "미국 주간 주요 고용·거시 지표 발표 및 주간 증시 마감 (22:30 KST 전후 주요 지표 확인)"
+    },
+    {
+      "date": "2026-12-05 (토)",
+      "desc": "주말 (미국 증시 정규장 휴장 및 주요 공식 지표 발표 없음)"
+    },
+    {
+      "date": "2026-12-06 (일)",
+      "desc": "주말 (미국 증시 정규장 휴장 및 주요 공식 지표 발표 없음)"
+    },
+    {
+      "date": "2026-12-07 (월)",
+      "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 경제지표·기업 이벤트 점검"
+    },
+    {
+      "date": "2026-12-08 (화)",
+      "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 경제지표·기업 이벤트 점검"
+    },
+    {
+      "date": "2026-12-09 (수)",
+      "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 경제지표·기업 이벤트 점검"
+    },
+    {
+      "date": "2026-12-10 (목)",
+      "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 경제지표·기업 이벤트 점검"
+    },
+    {
+      "date": "2026-12-11 (금)",
+      "desc": "미국 주간 주요 고용·거시 지표 발표 및 주간 증시 마감 (22:30 KST 전후 주요 지표 확인)"
+    }
+  ]
+}
