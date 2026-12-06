@@ -1,4 +1,5 @@
 import base64
+import html as html_lib
 import json
 import os
 import re
@@ -263,10 +264,17 @@ def extract_rss_image(entry, raw_summary):
     return ""
 
 
-def fetch_og_image_for_item(item):
-    """RSS에 이미지가 없는 기사는 실제 원문 URL을 추적해 og:image 또는 twitter:image 조회"""
-    if item.get("image"):
-        return item
+def clean_html_text(raw_html):
+    text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_html, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html_lib.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+
+def enrich_article_details(item):
+    """원문 URL에 접속해 대표 이미지(og:image)와 원문 본문 내용을 최대한 추출"""
     url = item.get("url", "")
     if not url or url == "#":
         return item
@@ -278,22 +286,58 @@ def fetch_og_image_for_item(item):
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
         }
-        res = requests.get(target_url, headers=headers, timeout=6, allow_redirects=True)
-        html = res.text[:55000]
+        res = requests.get(target_url, headers=headers, timeout=7, allow_redirects=True)
+        raw_html = res.text[:140000]
 
-        patterns = [
-            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
-            r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+property=["\']og:image["\']',
-            r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
-            r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+name=["\']twitter:image["\']',
+        # 1) 대표 이미지 추출 (아직 없는 경우)
+        if not item.get("image"):
+            img_patterns = [
+                r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
+                r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+property=["\']og:image["\']',
+                r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
+                r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+name=["\']twitter:image["\']',
+            ]
+            for pat in img_patterns:
+                m = re.search(pat, raw_html, re.IGNORECASE)
+                if m:
+                    img_url = m.group(1).strip().replace("&amp;", "&")
+                    if not any(bad in img_url for bad in ["lh3.googleusercontent.com", "gstatic.com", "google.com/images"]):
+                        item["image"] = img_url
+                        break
+
+        # 2) 본문 문단(<p>) 추출해 원문 내용 최대한 확보
+        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", raw_html, flags=re.DOTALL | re.IGNORECASE)
+        noise_keywords = [
+            "무단전재", "재배포 금지", "저작권자", "기자 =", "특파원 =",
+            "Sign up", "Subscribe", "All rights reserved", "Cookie", "Privacy Policy",
+            "Terms of Service", "로그인", "회원가입", "구독하기"
         ]
-        for pat in patterns:
-            m = re.search(pat, html, re.IGNORECASE)
-            if m:
-                img_url = m.group(1).strip().replace("&amp;", "&")
-                if not any(bad in img_url for bad in ["lh3.googleusercontent.com", "gstatic.com", "google.com/images"]):
-                    item["image"] = img_url
-                    break
+        cleaned_paras = []
+        seen_p = set()
+        for p_html in paragraphs:
+            p_txt = clean_html_text(p_html)
+            if len(p_txt) < 35:
+                continue
+            if any(nk in p_txt for nk in noise_keywords):
+                continue
+            if p_txt not in seen_p:
+                seen_p.add(p_txt)
+                cleaned_paras.append(p_txt)
+            if sum(len(x) for x in cleaned_paras) >= 1450:
+                break
+
+        if cleaned_paras:
+            full_body = "\n\n".join(cleaned_paras)
+            if len(full_body) > 1500:
+                full_body = full_body[:1497] + "..."
+            item["fullContent"] = full_body
+        else:
+            # 본문 파싱 불가 시 og:description + 기존 요약 결합
+            og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
+            if og_desc_m:
+                og_desc = clean_html_text(og_desc_m.group(1))
+                if len(og_desc) > len(item.get("fullContent", "")):
+                    item["fullContent"] = og_desc
     except Exception:
         pass
     return item
@@ -309,7 +353,8 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         raw_summary = entry.get("summary", entry.get("description", "")).strip()
         img_url = extract_rss_image(entry, raw_summary)
 
-        summary = re.sub(r"<[^>]+>", "", raw_summary).strip()
+        full_rss_text = clean_html_text(raw_summary)
+        summary = full_rss_text
         if len(summary) > 220:
             summary = summary[:217] + "..."
         if not summary:
@@ -340,10 +385,8 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
             "category": cat,
             "title": title,
             "summary": summary,
+            "fullContent": full_rss_text if len(full_rss_text) >= len(summary) else summary,
             "image": img_url,
-            "background": f"{title} 이슈와 관련해 국내외 금융시장 및 산업계 전반의 수급과 정책 방향이 주목받고 있습니다.",
-            "metrics": f"기준 시각 {NOW_KST.strftime('%Y-%m-%d %H:%M')} KST 주요 언론 보도 집계.",
-            "implication": "단기 변동성 확대 가능성과 업종별 차별화 흐름을 함께 점검할 필요가 있습니다.",
             "keywords": [k for k in kw_list if k],
             "source": source,
             "url": link,
@@ -352,17 +395,17 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
 
 
 def fetch_rss_news(url, region, limit=10):
-    """RSS 피드에서 경제/테크 뉴스 수집 및 대표 이미지 보강"""
+    """RSS 피드에서 경제/테크 뉴스 수집 및 원문 본문·이미지 보강"""
     feed = feedparser.parse(url)
     default_src = "매일경제" if region == "domestic" else "Reuters / MarketWatch"
     items = parse_entries_to_items(feed.entries, region, default_src, start_idx=1, limit=limit)
     with ThreadPoolExecutor(max_workers=8) as executor:
-        items = list(executor.map(fetch_og_image_for_item, items))
+        items = list(executor.map(enrich_article_details, items))
     return items
 
 
 def fetch_global_news_with_images(limit=10):
-    """해외 경제 뉴스: 썸네일 이미지가 풍부한 글로벌 경제 RSS 우선 수집"""
+    """해외 경제 뉴스: 이미지 및 원문 접근성이 좋은 글로벌 경제 RSS 수집"""
     feeds = [
         ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
         ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
@@ -389,12 +432,12 @@ def fetch_global_news_with_images(limit=10):
                 collected.append(item)
 
     with ThreadPoolExecutor(max_workers=8) as executor:
-        collected = list(executor.map(fetch_og_image_for_item, collected))
+        collected = list(executor.map(enrich_article_details, collected))
     return collected
 
 
 def fetch_priority_bigtech_news(limit=6):
-    """MSFT · GOOGL · TSLA 최우선 + 나머지 빅테크 뉴스 6건 (Yahoo Finance 종목 공식 RSS 우선 사용으로 썸네일 이미지 확보)"""
+    """MSFT · GOOGL · TSLA 최우선 + 나머지 빅테크 뉴스 6건 (원문 본문 + 썸네일 이미지 확보)"""
     priority_feeds = [
         ("MSFT", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT&region=US&lang=en-US", "Yahoo Finance · MSFT"),
         ("GOOGL", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US", "Yahoo Finance · GOOGL"),
@@ -443,7 +486,7 @@ def fetch_priority_bigtech_news(limit=6):
 
     result = collected[:limit]
     with ThreadPoolExecutor(max_workers=8) as executor:
-        result = list(executor.map(fetch_og_image_for_item, result))
+        result = list(executor.map(enrich_article_details, result))
     return result
 
 
