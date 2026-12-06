@@ -156,7 +156,7 @@
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             경기도 화성시 동탄
           </span>
-          <button id="refreshBtn" type="button" onclick="refreshAllData()" aria-label="새로고침" title="데이터 새로고침" class="p-2 sm:p-2.5 rounded-xl bg-white/90 hover:bg-indigo-50 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-indigo-600 dark:text-indigo-300 border border-indigo-100 dark:border-slate-700/70 shadow-2xs transition active:scale-95">
+          <button id="refreshBtn" type="button" onclick="refreshAllData()" aria-label="새로고침" title="전체 데이터 실시간 수집 및 새로고침" class="p-2 sm:p-2.5 rounded-xl bg-white/90 hover:bg-indigo-50 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-indigo-600 dark:text-indigo-300 border border-indigo-100 dark:border-slate-700/70 shadow-2xs transition active:scale-95">
             <svg id="refreshIcon" class="w-4 h-4 transition-transform duration-500" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
             </svg>
@@ -192,7 +192,7 @@
   <!-- ===================================================================== -->
   <main id="marketView" class="flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8 space-y-8 sm:space-y-10">
 
-    <!-- 1. 한국 지역별 날씨 (날짜 행 클릭 시 시간대별 상세 모달) -->
+    <!-- 1. 한국 지역별 날씨 -->
     <section class="space-y-3.5">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5">
         <div class="flex items-center gap-2.5">
@@ -254,7 +254,7 @@
       </div>
     </section>
 
-    <!-- 2. 미국 증시 (1행 2열 · 클릭 시 과거 변동이력 차트 모달) -->
+    <!-- 2. 미국 증시 -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -266,7 +266,7 @@
       <div id="indicesGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 3. 시장 심리 및 위험 지표 (1행 2열 · 3번 배지 색상과 동일한 퓨시아 분홍색 좌측 보더 통일) -->
+    <!-- 3. 시장 심리 및 위험 지표 -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -278,7 +278,7 @@
       <div id="macroGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 4. 미국 주요 빅테크 주가 (10종목 · 클릭 시 과거 변동이력 차트) -->
+    <!-- 4. 미국 주요 빅테크 주가 (10종목) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -303,7 +303,7 @@
       </div>
     </section>
 
-    <!-- 5. 주요 일정 (FOMC, 거시지표, 빅테크 실적 발표 등 확장) -->
+    <!-- 5. 주요 일정 -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -393,7 +393,7 @@
 
     <!-- 해외 경제 + 주요 빅테크 뉴스 섹션 (해외 탭 활성 시 표시) -->
     <div id="globalWrapperSection" class="hidden space-y-9">
-      <!-- 주요 빅테크 뉴스 (대표 썸네일 이미지 포함) -->
+      <!-- 주요 빅테크 뉴스 -->
       <section id="bigTechNewsSection" class="space-y-3.5">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
@@ -425,7 +425,7 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 1: 뉴스 세부내용 모달 -->
+  <!-- MODAL 1: 뉴스 세부내용 모달 (핵심 요약 + 원문 주요 내용 단일 통합 타일) -->
   <!-- ===================================================================== -->
   <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
@@ -445,10 +445,11 @@
           <div class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400 mb-1.5">핵심 요약</div>
           <p id="modalSummary" class="text-sm leading-relaxed"></p>
         </div>
-        <div id="modalDeepDive" class="space-y-2.5 text-sm leading-relaxed"></div>
+        <!-- 기존 1~3번 3개 타일을 1개 통합 원문 타일로 변경 -->
+        <div id="modalDeepDive" class="text-sm leading-relaxed"></div>
       </div>
       <div class="px-6 py-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 flex items-center justify-between">
-        <button id="modalCopyBtn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition">요약 복사</button>
+        <button id="modalCopyBtn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition">내용 복사</button>
         <div class="flex items-center gap-2">
           <button onclick="closeDetailModal()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400">닫기</button>
           <a id="modalOriginalLink" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-sm shadow-indigo-500/20 transition">원문 보기 ↗</a>
@@ -507,7 +508,6 @@
       </div>
 
       <div class="p-5 sm:p-6 overflow-y-auto space-y-4">
-        <!-- 현재가 및 일별 / 주별 / 월별 전환 버튼 -->
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-baseline gap-2.5">
             <span id="histCurrentPrice" class="text-2xl sm:text-3xl font-black tabular-nums">-</span>
@@ -520,15 +520,12 @@
           </div>
         </div>
 
-        <!-- 기간 요약 카드 (기간 변동률 / 최고 / 최저) -->
         <div id="histStatsRow" class="grid grid-cols-3 gap-2.5"></div>
 
-        <!-- SVG 인터랙티브 라인 차트 -->
         <div class="p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-800">
           <div id="histChartContainer" class="w-full h-48 sm:h-56 flex items-center justify-center"></div>
         </div>
 
-        <!-- 최근 데이터 테이블 -->
         <div class="border border-slate-200/80 dark:border-slate-800 rounded-2xl overflow-hidden max-h-48 overflow-y-auto">
           <table class="w-full text-xs text-center border-collapse">
             <thead class="bg-slate-50 dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-bold sticky top-0">
@@ -557,12 +554,21 @@
 
   <script>
     // =========================================================================
+    // 0. GitHub Actions 원격 실행 설정 (새로고침 클릭 시 전체 데이터 재수집)
+    // =========================================================================
+    const GH_OWNER = '본인_깃허브_아이디';      // 예: 'honggildong'
+    const GH_REPO = 'morning-briefing-app';   // 저장소 이름
+    const WORKFLOW_FILE = 'briefing.yml';     // .github/workflows/ 안의 파일 이름
+    const GH_TOKEN = '';                      // 발급받은 Fine-grained token ('github_pat_...') 입력
+
+    // =========================================================================
     // 1. 상태 관리 및 초기 데이터
     // =========================================================================
     let briefingData = null;
-    let currentMainTab = 'market'; // 'market' | 'domestic' | 'global'
+    let currentMainTab = 'market';
     let currentWeatherRegion = { shortName: '동탄', lat: 37.2006, lon: 127.0736, displayLabel: '경기도 화성시 동탄' };
     let cachedWeatherFullData = null;
+    let isRemoteSyncing = false;
 
     let newsState = {
       bookmarkOnly: false,
@@ -600,7 +606,7 @@
     };
 
     // =========================================================================
-    // 2. 메인 탭 전환 (날씨·시장·일정 / 국내 경제 / 해외·빅테크)
+    // 2. 메인 탭 전환
     // =========================================================================
     function switchMainTab(tab) {
       currentMainTab = tab;
@@ -837,33 +843,110 @@
     }
 
     // =========================================================================
-    // 4. briefing.json 로드, 새로고침 및 화면 렌더링
+    // 4. 전체 항목 실시간 수집(GitHub Actions 원격 실행 + 자동 감지) 및 렌더링
     // =========================================================================
     let spinAngle = 0;
 
+    async function triggerWorkflowDispatch() {
+      if (!GH_TOKEN || GH_OWNER.startsWith('본인_')) return false;
+      const endpoint = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${WORKFLOW_FILE}/dispatches`;
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${GH_TOKEN}`,
+          'Accept': 'application/vnd.github+json',
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ ref: 'main' })
+      });
+      return res.ok;
+    }
+
+    async function fetchLatestBriefingJson() {
+      const res = await fetch(`./data/briefing.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return await res.json();
+    }
+
+    function applyBriefingData(data) {
+      briefingData = data;
+      document.getElementById('headerSubtitle').textContent = `기준 시각: ${briefingData.updatedAt}`;
+      renderMarketSection();
+      renderNewsSection();
+    }
+
+    async function pollUntilBriefingUpdated(previousUpdatedAt) {
+      isRemoteSyncing = true;
+      const subtitleEl = document.getElementById('headerSubtitle');
+      const maxAttempts = 10;
+
+      for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+        subtitleEl.textContent = `실시간 데이터 수집 및 배포 반영 대기 중... (${attempt * 15}초)`;
+        await new Promise(resolve => setTimeout(resolve, 15000));
+
+        try {
+          const freshData = await fetchLatestBriefingJson();
+          if (freshData && freshData.updatedAt && freshData.updatedAt !== previousUpdatedAt) {
+            applyBriefingData(freshData);
+            isRemoteSyncing = false;
+            showToast('전체 항목이 현재 시각 기준으로 업데이트되었습니다!');
+            return;
+          }
+        } catch (e) {
+          // 배포 진행 중 일시 오류 무시
+        }
+      }
+
+      isRemoteSyncing = false;
+      if (briefingData) {
+        subtitleEl.textContent = `기준 시각: ${briefingData.updatedAt}`;
+      }
+      showToast('데이터 수집이 지연되고 있습니다. 잠시 후 한 번 더 눌러 주세요.');
+    }
+
     async function refreshAllData() {
+      if (isRemoteSyncing) {
+        showToast('이미 전체 데이터 수집이 진행 중입니다. 잠시만 기다려 주세요.');
+        return;
+      }
+
       const icon = document.getElementById('refreshIcon');
       const btn = document.getElementById('refreshBtn');
       spinAngle += 360;
       if (icon) icon.style.transform = `rotate(${spinAngle}deg)`;
       if (btn) btn.disabled = true;
 
+      const prevUpdatedAt = briefingData ? briefingData.updatedAt : '';
+
       await Promise.all([
         loadBriefingData(),
         searchWeatherRegion(currentWeatherRegion.shortName, currentWeatherRegion.lat, currentWeatherRegion.lon, currentWeatherRegion.displayLabel)
       ]);
 
+      let dispatched = false;
+      try {
+        dispatched = await triggerWorkflowDispatch();
+      } catch (e) {
+        console.warn('원격 수집 요청 실패:', e);
+      }
+
       if (btn) btn.disabled = false;
-      showToast('최신 데이터로 새로고침되었습니다.');
+
+      if (dispatched) {
+        showToast('날씨 갱신 완료! 증시·뉴스 전체 수집을 시작합니다 (약 1분 소요)...');
+        pollUntilBriefingUpdated(prevUpdatedAt);
+      } else {
+        showToast('최신 데이터로 새로고침되었습니다.');
+      }
     }
 
     async function loadBriefingData() {
       try {
-        const res = await fetch(`./data/briefing.json?t=${Date.now()}`, { cache: 'no-store' });
-        briefingData = await res.json();
+        const data = await fetchLatestBriefingJson();
+        applyBriefingData(data);
       } catch (e) {
         console.warn('briefing.json 로드 실패, 기본 샘플 표시');
-        briefingData = {
+        applyBriefingData({
           updatedAt: '자동 수집 대기 중 (Actions 실행 후 자동 반영)',
           indices: [],
           macro: {},
@@ -871,12 +954,8 @@
           bigTechNews: [],
           economyNews: [],
           schedule: []
-        };
+        });
       }
-
-      document.getElementById('headerSubtitle').textContent = `기준 시각: ${briefingData.updatedAt}`;
-      renderMarketSection();
-      renderNewsSection();
     }
 
     function fmtBadge(diff, pct, unit = '') {
@@ -886,7 +965,7 @@
     }
 
     function renderMarketSection() {
-      // 2. 미국 4대 지수 (1행 2열 · 클릭 시 변동이력 차트)
+      // 2. 미국 4대 지수
       const idxEl = document.getElementById('indicesGrid');
       idxEl.innerHTML = (briefingData.indices || []).map((item, idx) => `
         <div onclick="openHistoryModal('index', ${idx})" class="bento-card cursor-pointer border-l-4 border-l-indigo-500 hover:border-indigo-400" title="클릭하여 과거 변동이력 차트 보기">
@@ -901,7 +980,7 @@
         </div>
       `).join('');
 
-      // 3. 시장 심리 및 위험 지표 (6개 타일 모두 3번 제목 배지와 같은 퓨시아 분홍색 좌측 보더로 통일)
+      // 3. 시장 심리 및 위험 지표
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
       if (m.fearGreed) {
@@ -968,7 +1047,7 @@
         `;
       }
 
-      // 4. 빅테크 10종목 표 (행 클릭 시 변동이력 차트 모달)
+      // 4. 빅테크 10종목 표
       const btBody = document.getElementById('bigTechTableBody');
       btBody.innerHTML = (briefingData.bigTech || []).map((st, idx) => {
         const sign = st.pct >= 0 ? '+' : '';
@@ -987,7 +1066,7 @@
         `;
       }).join('');
 
-      // 5. 주요 일정 (카테고리 배지 + 확장된 FOMC·실적·거시지표 일정)
+      // 5. 주요 일정
       const schEl = document.getElementById('scheduleList');
       schEl.innerHTML = (briefingData.schedule || []).map(s => {
         const cat = s.category || '일정';
@@ -1005,7 +1084,7 @@
     }
 
     // =========================================================================
-    // 5. 과거 변동이력 차트 모달 로직 (일별 / 주별 / 월별)
+    // 5. 과거 변동이력 차트 모달 로직
     // =========================================================================
     function openHistoryModal(group, key) {
       if (!briefingData) return;
@@ -1202,7 +1281,10 @@
       if (newsState.category !== 'all' && item.category !== newsState.category) return false;
       if (newsState.search.trim() !== '') {
         const q = newsState.search.trim().toLowerCase();
-        const hit = item.title.toLowerCase().includes(q) || item.summary.toLowerCase().includes(q) || item.source.toLowerCase().includes(q);
+        const hit = item.title.toLowerCase().includes(q)
+          || item.summary.toLowerCase().includes(q)
+          || (item.fullContent || '').toLowerCase().includes(q)
+          || item.source.toLowerCase().includes(q);
         if (!hit) return false;
       }
       return true;
@@ -1347,6 +1429,13 @@
       }
     }
 
+    function escapeHTML(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
     function openDetailModal(id) {
       const allItems = [...(briefingData.economyNews || []), ...(briefingData.bigTechNews || [])];
       const item = allItems.find(n => n.id === id);
@@ -1367,10 +1456,22 @@
       document.getElementById('modalTitle').textContent = item.title;
       document.getElementById('modalSource').textContent = item.source;
       document.getElementById('modalSummary').textContent = item.summary;
+
+      // 원문 본문을 최대 분량으로 단일 통합 타일에 렌더링
+      const rawBody = (item.fullContent && item.fullContent.trim()) ? item.fullContent.trim() : item.summary;
+      const formattedBodyHTML = escapeHTML(rawBody)
+        .split(/\n{2,}/)
+        .map(p => `<p class="mb-3 last:mb-0">${p}</p>`)
+        .join('');
+
       document.getElementById('modalDeepDive').innerHTML = `
-        <div class="p-4 rounded-2xl border border-indigo-100 dark:border-slate-800 bg-white/60 dark:bg-slate-800/30"><div class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400 mb-1">1. 핵심 배경</div><p>${item.background}</p></div>
-        <div class="p-4 rounded-2xl border border-emerald-100 dark:border-slate-800 bg-white/60 dark:bg-slate-800/30"><div class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400 mb-1">2. 주요 수치 및 팩트</div><p>${item.metrics}</p></div>
-        <div class="p-4 rounded-2xl border border-amber-100 dark:border-slate-800 bg-white/60 dark:bg-slate-800/30"><div class="text-xs font-extrabold text-amber-600 dark:text-amber-400 mb-1">3. 시장 시사점</div><p>${item.implication}</p></div>
+        <div class="p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/80 dark:bg-slate-800/40">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">원문 주요 내용</span>
+            <span class="text-[11px] text-slate-400">전체 기사는 하단 '원문 보기 ↗' 확인</span>
+          </div>
+          <div class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${formattedBodyHTML}</div>
+        </div>
       `;
       document.getElementById('modalOriginalLink').href = item.url;
 
@@ -1409,7 +1510,7 @@
       document.getElementById('toastMessage').textContent = msg;
       t.classList.remove('hidden');
       t.classList.add('flex');
-      setTimeout(() => { t.classList.add('hidden'); t.classList.remove('flex'); }, 2400);
+      setTimeout(() => { t.classList.add('hidden'); t.classList.remove('flex'); }, 3200);
     }
 
     // =========================================================================
@@ -1476,8 +1577,9 @@
       document.getElementById('modalCopyBtn').addEventListener('click', () => {
         const item = newsState.activeModalItem;
         if (!item) return;
-        navigator.clipboard.writeText(`[${item.regionLabel} ${item.badgeNum}] ${item.title}\n${item.summary}\n원문: ${item.url}`);
-        showToast('선택한 기사가 복사되었습니다.');
+        const bodyText = item.fullContent || item.summary;
+        navigator.clipboard.writeText(`[${item.regionLabel} ${item.badgeNum}] ${item.title}\n\n${bodyText}\n\n원문: ${item.url}`);
+        showToast('선택한 기사 내용이 복사되었습니다.');
       });
 
       const savedRegion = JSON.parse(localStorage.getItem('mb_weather_region') || 'null');
