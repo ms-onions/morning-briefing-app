@@ -41,9 +41,13 @@
         radial-gradient(at 10% 80%, rgba(16, 185, 129, 0.12) 0px, transparent 50%);
     }
     .bento-card {
-      background: rgba(255, 255, 255, 0.86);
+      background: rgba(255, 255, 255, 0.88);
       backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-top: 1px solid rgba(255, 255, 255, 0.95);
+      border-right: 1px solid rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.95);
+      border-left-width: 1px;
+      border-left-color: rgba(255, 255, 255, 0.95);
       border-radius: 20px;
       padding: 14px 16px;
       box-shadow: 0 4px 20px -4px rgba(79, 70, 229, 0.07), 0 1px 3px 0 rgba(15, 23, 42, 0.04);
@@ -55,18 +59,17 @@
     .bento-card:hover {
       transform: translateY(-2px);
       box-shadow: 0 12px 28px -6px rgba(79, 70, 229, 0.14);
-      border-color: rgba(129, 140, 248, 0.6);
     }
     @media (min-width: 640px) {
       .bento-card { padding: 18px 20px; }
     }
     .dark .bento-card {
-      background: rgba(15, 23, 42, 0.78);
-      border-color: rgba(51, 65, 85, 0.65);
+      background: rgba(15, 23, 42, 0.8);
+      border-top-color: rgba(51, 65, 85, 0.65);
+      border-right-color: rgba(51, 65, 85, 0.65);
+      border-bottom-color: rgba(51, 65, 85, 0.65);
+      border-left-color: rgba(51, 65, 85, 0.65);
       box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.45);
-    }
-    .dark .bento-card:hover {
-      border-color: rgba(129, 140, 248, 0.5);
     }
     .badge-up {
       background: linear-gradient(135deg, #ecfdf5 0%, #a7f3d0 100%);
@@ -169,13 +172,16 @@
         </div>
       </div>
 
-      <!-- 컬러풀 세그먼트 필 메인 탭 -->
-      <div class="inline-flex items-center p-1 rounded-2xl bg-indigo-100/60 dark:bg-slate-800/80 border border-indigo-200/50 dark:border-slate-700/70 w-full sm:w-auto">
-        <button id="tabMarketBtn" onclick="switchMainTab('market')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all">
-          🌤️ 날씨 · 미국시장 · 일정
+      <!-- 3단 세그먼트 필 메인 탭 (날씨·미국시장·일정 / 국내 뉴스 / 해외·빅테크 뉴스) -->
+      <div class="grid grid-cols-3 sm:inline-flex items-center p-1 rounded-2xl bg-indigo-100/60 dark:bg-slate-800/80 border border-indigo-200/50 dark:border-slate-700/70 w-full sm:w-auto gap-1">
+        <button id="tabMarketBtn" onclick="switchMainTab('market')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all truncate">
+          🌤️ 날씨·시장·일정
         </button>
-        <button id="tabNewsBtn" onclick="switchMainTab('news')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all">
-          📰 모닝 경제 뉴스 (20)
+        <button id="tabDomesticBtn" onclick="switchMainTab('domestic')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all truncate">
+          🇰🇷 국내 경제 (10)
+        </button>
+        <button id="tabGlobalBtn" onclick="switchMainTab('global')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all truncate">
+          🌍 해외·빅테크
         </button>
       </div>
     </div>
@@ -186,14 +192,14 @@
   <!-- ===================================================================== -->
   <main id="marketView" class="flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8 space-y-8 sm:space-y-10">
 
-    <!-- 1. 한국 지역별 날씨 -->
+    <!-- 1. 한국 지역별 날씨 (날짜 행 클릭 시 시간대별 상세 모달) -->
     <section class="space-y-3.5">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5">
         <div class="flex items-center gap-2.5">
           <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-sky-500 to-blue-600 text-white text-xs font-extrabold shadow-xs">1</span>
           <div>
             <h2 class="text-base sm:text-lg font-extrabold tracking-tight">한국 지역별 날씨 · <span id="weatherCityTitle" class="text-sky-600 dark:text-sky-400">경기도 화성시 동탄</span></h2>
-            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">어제 관측 · 오늘 · 향후 7일 예보</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">날짜를 누르면 시간대별 세부 날씨를 볼 수 있습니다</p>
           </div>
         </div>
 
@@ -248,47 +254,47 @@
       </div>
     </section>
 
-    <!-- 2. 미국 증시 (1행 2열) -->
+    <!-- 2. 미국 증시 (1행 2열 · 클릭 시 과거 변동이력 차트 모달) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
           <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 text-white text-xs font-extrabold shadow-xs">2</span>
           <h2 class="text-base sm:text-lg font-extrabold tracking-tight">미국 증시</h2>
         </div>
-        <span class="text-[11px] sm:text-xs font-semibold text-indigo-600/80 dark:text-indigo-400">직전 정규장 마감</span>
+        <span class="text-[11px] sm:text-xs font-semibold text-indigo-600/80 dark:text-indigo-400">타일 클릭 시 변동이력 차트</span>
       </div>
       <div id="indicesGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 3. 시장 심리 및 위험 지표 (1행 2열) -->
+    <!-- 3. 시장 심리 및 위험 지표 (1행 2열 · 왼쪽 외곽 컬러 보더 + 클릭 시 과거 변동이력 차트) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
           <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-fuchsia-500 to-rose-500 text-white text-xs font-extrabold shadow-xs">3</span>
           <h2 class="text-base sm:text-lg font-extrabold tracking-tight">시장 심리 및 위험 지표</h2>
         </div>
-        <span class="text-[11px] sm:text-xs font-semibold text-fuchsia-600/80 dark:text-fuchsia-400">직전 대비 변동</span>
+        <span class="text-[11px] sm:text-xs font-semibold text-fuchsia-600/80 dark:text-fuchsia-400">타일 클릭 시 변동이력 차트</span>
       </div>
       <div id="macroGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 4. 미국 주요 빅테크 주가 (10종목 · 열 분리) -->
+    <!-- 4. 미국 주요 빅테크 주가 (10종목 · 클릭 시 과거 변동이력 차트) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
           <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-600 text-white text-xs font-extrabold shadow-xs">4</span>
           <h2 class="text-base sm:text-lg font-extrabold tracking-tight">미국 주요 빅테크 주가 (10종목)</h2>
         </div>
-        <span class="text-[11px] sm:text-xs font-semibold text-emerald-600/80 dark:text-emerald-400">TTM 밸류에이션 기준</span>
+        <span class="text-[11px] sm:text-xs font-semibold text-emerald-600/80 dark:text-emerald-400">종목 클릭 시 변동이력 차트</span>
       </div>
       <div class="bg-white/90 dark:bg-slate-900/85 backdrop-blur-md border border-white/90 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm">
         <table class="w-full text-xs sm:text-sm border-collapse table-fixed sm:table-auto">
           <thead class="bg-gradient-to-r from-emerald-50/90 via-teal-50/90 to-cyan-50/90 dark:from-slate-800/80 dark:to-slate-800/80 border-b border-emerald-100/80 dark:border-slate-800 text-slate-600 dark:text-slate-300 text-[11px] sm:text-xs font-extrabold">
             <tr>
-              <th class="w-[16%] sm:w-auto py-3 px-2.5 sm:px-4 text-left">티커</th>
+              <th class="w-[18%] sm:w-auto py-3 px-2.5 sm:px-4 text-left">티커</th>
               <th class="w-[33%] sm:w-auto py-3 px-2 sm:px-4 text-left">주가 / 등락</th>
-              <th class="w-[17%] sm:w-auto py-3 px-1.5 sm:px-4 text-right">PER</th>
-              <th class="w-[16%] sm:w-auto py-3 px-1.5 sm:px-4 text-right">PBR</th>
+              <th class="w-[16%] sm:w-auto py-3 px-1.5 sm:px-4 text-right">PER</th>
+              <th class="w-[15%] sm:w-auto py-3 px-1.5 sm:px-4 text-right">PBR</th>
               <th class="w-[18%] sm:w-auto py-3 px-2.5 sm:px-4 text-right">ROE</th>
             </tr>
           </thead>
@@ -297,23 +303,14 @@
       </div>
     </section>
 
-    <!-- 5. 주요 빅테크 뉴스 (1행 2열 + 대표 이미지) -->
+    <!-- 5. 주요 일정 (FOMC, 거시지표, 빅테크 실적 발표 등 확장) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
-          <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-violet-500 to-purple-600 text-white text-xs font-extrabold shadow-xs">5</span>
-          <h2 class="text-base sm:text-lg font-extrabold tracking-tight">주요 빅테크 뉴스</h2>
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-amber-500 to-orange-500 text-white text-xs font-extrabold shadow-xs">5</span>
+          <h2 class="text-base sm:text-lg font-extrabold tracking-tight">주요 일정 · FOMC · 실적 · 거시지표 (KST)</h2>
         </div>
-        <span class="text-[11px] sm:text-xs font-semibold text-violet-600/80 dark:text-violet-400">최근 주요 기사</span>
-      </div>
-      <div id="bigTechNewsList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
-    </section>
-
-    <!-- 6. 주요 일정 -->
-    <section class="space-y-3.5">
-      <div class="flex items-center gap-2.5">
-        <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-amber-500 to-orange-500 text-white text-xs font-extrabold shadow-xs">6</span>
-        <h2 class="text-base sm:text-lg font-extrabold tracking-tight">주요 일정 · 향후 7일 (KST)</h2>
+        <span class="text-[11px] sm:text-xs font-semibold text-amber-600/80 dark:text-amber-400">향후 14일</span>
       </div>
       <div class="bento-card">
         <ul id="scheduleList" class="divide-y divide-slate-100/80 dark:divide-slate-800/80 text-xs sm:text-sm text-slate-700 dark:text-slate-300"></ul>
@@ -322,26 +319,20 @@
   </main>
 
   <!-- ===================================================================== -->
-  <!-- VIEW 2: 모닝 경제 뉴스 브리핑 (국내 10선 · 해외 10선 — 각 1행 2열 + 대표 이미지) -->
+  <!-- VIEW 2: 모닝 경제 뉴스 (국내 / 해외·빅테크 분리 탭) -->
   <!-- ===================================================================== -->
-  <section id="newsView" class="hidden flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8 space-y-5">
+  <section id="newsView" class="hidden flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8 space-y-6">
 
     <!-- 뉴스 필터 컨트롤 바 -->
     <div class="bg-white/90 dark:bg-slate-900/85 backdrop-blur-md p-3.5 sm:p-4 rounded-2xl border border-white/90 dark:border-slate-800 shadow-sm space-y-3">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <!-- 전체 / 국내 / 해외 / 북마크 탭 -->
+        <!-- 전체 / 북마크 보기 토글 -->
         <div class="flex flex-wrap items-center gap-1 bg-indigo-50/90 dark:bg-slate-800/90 p-1 rounded-xl w-fit">
-          <button data-region="all" class="region-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition">
-            전체 (20)
+          <button data-bookmark-filter="all" class="bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition">
+            전체 기사
           </button>
-          <button data-region="domestic" class="region-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-indigo-700 dark:hover:text-white transition">
-            🇰🇷 국내 (10)
-          </button>
-          <button data-region="global" class="region-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-indigo-700 dark:hover:text-white transition">
-            🌍 해외 (10)
-          </button>
-          <button data-region="bookmarked" class="region-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-indigo-700 dark:hover:text-white transition flex items-center gap-1">
-            <span>★ 북마크</span>
+          <button data-bookmark-filter="bookmarked" class="bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-indigo-700 dark:hover:text-white transition flex items-center gap-1">
+            <span>★ 북마크만</span>
             <span id="bookmarkCountBadge" class="text-xs font-extrabold text-amber-500">0</span>
           </button>
         </div>
@@ -361,8 +352,8 @@
             <button id="clearNewsSearchBtn" class="hidden absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-xs font-bold">✕</button>
           </div>
 
-          <button id="copyAllNewsBtn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-2xs transition shrink-0">
-            <span>전체 복사</span>
+          <button id="copyTabNewsBtn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-2xs transition shrink-0">
+            <span>현재 탭 복사</span>
           </button>
         </div>
       </div>
@@ -382,31 +373,45 @@
     <!-- 상태 요약 바 -->
     <div class="flex items-center justify-between px-1">
       <div class="flex items-center gap-3 text-xs text-slate-600 dark:text-slate-400">
-        <span>검색 결과 <strong id="visibleCount" class="text-indigo-600 dark:text-indigo-400 font-extrabold">20</strong>건</span>
+        <span>표시 <strong id="visibleCount" class="text-indigo-600 dark:text-indigo-400 font-extrabold">10</strong>건</span>
         <span class="text-slate-300 dark:text-slate-700">|</span>
-        <span>읽음 <strong id="readCount" class="text-emerald-600 dark:text-emerald-400 font-extrabold">0</strong>/20</span>
+        <span>읽음 <strong id="readCount" class="text-emerald-600 dark:text-emerald-400 font-extrabold">0</strong>건</span>
       </div>
       <button id="resetNewsFiltersBtn" class="hidden text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">필터 초기화</button>
     </div>
 
-    <!-- 국내 / 해외 섹션 (각 섹션 내부가 1행 2열 그리드) -->
-    <div id="newsColumnsWrapper" class="space-y-9">
-      <section id="domesticSection" class="space-y-3.5">
+    <!-- 국내 경제 뉴스 섹션 (국내 탭 활성 시 표시) -->
+    <section id="domesticSection" class="space-y-3.5">
+      <div class="flex items-center justify-between">
+        <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2">
+          <span>🇰🇷 국내 경제 주요 뉴스</span>
+        </h2>
+        <span id="domesticBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-2xs">10건</span>
+      </div>
+      <div id="domesticList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
+    </section>
+
+    <!-- 해외 경제 + 주요 빅테크 뉴스 섹션 (해외 탭 활성 시 표시) -->
+    <div id="globalWrapperSection" class="hidden space-y-9">
+      <!-- 주요 빅테크 뉴스 (해외 탭으로 이동) -->
+      <section id="bigTechNewsSection" class="space-y-3.5">
         <div class="flex items-center justify-between">
-          <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2">
-            <span>🇰🇷 국내 경제 주요 뉴스</span>
-          </h2>
-          <span id="domesticBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-2xs">10건</span>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-violet-500 to-purple-600 text-white text-xs font-extrabold shadow-xs">★</span>
+            <h2 class="text-base sm:text-lg font-extrabold tracking-tight">주요 빅테크 뉴스</h2>
+          </div>
+          <span id="bigTechBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-violet-500 to-purple-600 text-white shadow-2xs">6건</span>
         </div>
-        <div id="domesticList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
+        <div id="bigTechNewsList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
       </section>
 
+      <!-- 해외 경제 주요 뉴스 -->
       <section id="globalSection" class="space-y-3.5">
         <div class="flex items-center justify-between">
           <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2">
             <span>🌍 해외 경제 주요 뉴스</span>
           </h2>
-          <span id="globalBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-violet-500 to-fuchsia-500 text-white shadow-2xs">10건</span>
+          <span id="globalBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-fuchsia-500 to-rose-500 text-white shadow-2xs">10건</span>
         </div>
         <div id="globalList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
       </section>
@@ -415,11 +420,13 @@
     <div id="emptyNewsState" class="hidden bento-card p-12 text-center">
       <div class="text-3xl mb-2">📰</div>
       <h3 class="text-base font-bold">조건에 해당하는 뉴스가 없습니다</h3>
-      <button onclick="resetNewsFilters()" class="mt-4 px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold mx-auto">전체 뉴스 보기</button>
+      <button onclick="resetNewsFilters()" class="mt-4 px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold mx-auto">필터 초기화</button>
     </div>
   </section>
 
-  <!-- 세부내용 모달 창 -->
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: 뉴스 세부내용 모달 -->
+  <!-- ===================================================================== -->
   <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
       <div class="px-6 py-4 border-b border-indigo-100/80 dark:border-slate-800 flex items-center justify-between gap-3 bg-gradient-to-r from-indigo-50/80 to-sky-50/80 dark:from-slate-800/60 dark:to-slate-800/60">
@@ -450,6 +457,98 @@
     </div>
   </div>
 
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: 날씨 날짜별 시간대 상세 모달 -->
+  <!-- ===================================================================== -->
+  <div id="weatherDetailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-sky-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-6 py-4 border-b border-sky-100/80 dark:border-slate-800 flex items-center justify-between gap-3 bg-gradient-to-r from-sky-50/90 to-indigo-50/90 dark:from-slate-800/60 dark:to-slate-800/60">
+        <div>
+          <span class="text-xs font-extrabold text-sky-600 dark:text-sky-400" id="wdModalCity">경기도 화성시 동탄</span>
+          <h3 class="text-base sm:text-lg font-extrabold" id="wdModalDateTitle">상세 날씨 예보</h3>
+        </div>
+        <button onclick="closeWeatherModal()" class="w-8 h-8 rounded-full flex items-center justify-center text-slate-500 hover:bg-white/80 dark:hover:bg-slate-800 transition">✕</button>
+      </div>
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-4">
+        <div id="wdSummaryCards" class="grid grid-cols-3 gap-2.5"></div>
+        <div class="border border-slate-200/80 dark:border-slate-800 rounded-2xl overflow-hidden">
+          <table class="w-full text-xs sm:text-sm text-center border-collapse">
+            <thead class="bg-slate-50 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400 text-[11px] font-bold">
+              <tr>
+                <th class="py-2.5 px-2">시각</th>
+                <th class="py-2.5 px-2 text-left">날씨</th>
+                <th class="py-2.5 px-2">기온</th>
+                <th class="py-2.5 px-2">강수확률</th>
+                <th class="py-2.5 px-2">습도</th>
+                <th class="py-2.5 px-2">풍속</th>
+              </tr>
+            </thead>
+            <tbody id="wdHourlyBody" class="divide-y divide-slate-100 dark:divide-slate-800 tabular-nums"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="px-6 py-3.5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 flex justify-end">
+        <button onclick="closeWeatherModal()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-sky-600 hover:bg-sky-500 text-white transition">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: 증시 · 지표 · 빅테크 과거 변동이력 차트 모달 -->
+  <!-- ===================================================================== -->
+  <div id="historyModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-6 py-4 border-b border-indigo-100/80 dark:border-slate-800 flex items-center justify-between gap-3 bg-gradient-to-r from-indigo-50/90 to-violet-50/90 dark:from-slate-800/60 dark:to-slate-800/60">
+        <div>
+          <span class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400" id="histModalSub">과거 ~ 현재 변동 이력</span>
+          <h3 class="text-base sm:text-xl font-extrabold" id="histModalTitle">S&amp;P 500</h3>
+        </div>
+        <button onclick="closeHistoryModal()" class="w-8 h-8 rounded-full flex items-center justify-center text-slate-500 hover:bg-white/80 dark:hover:bg-slate-800 transition">✕</button>
+      </div>
+
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-4">
+        <!-- 현재가 및 일별 / 주별 / 월별 전환 버튼 -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-baseline gap-2.5">
+            <span id="histCurrentPrice" class="text-2xl sm:text-3xl font-black tabular-nums">-</span>
+            <span id="histCurrentBadge"></span>
+          </div>
+          <div class="inline-flex p-1 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700">
+            <button type="button" data-tf="daily" onclick="switchHistoryTimeframe('daily')" class="tf-btn px-3 py-1 rounded-lg text-xs font-extrabold bg-indigo-600 text-white transition">일별 (1M)</button>
+            <button type="button" data-tf="weekly" onclick="switchHistoryTimeframe('weekly')" class="tf-btn px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 transition">주별 (6M)</button>
+            <button type="button" data-tf="monthly" onclick="switchHistoryTimeframe('monthly')" class="tf-btn px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 transition">월별 (2Y)</button>
+          </div>
+        </div>
+
+        <!-- 기간 요약 카드 (기간 변동률 / 최고 / 최저) -->
+        <div id="histStatsRow" class="grid grid-cols-3 gap-2.5"></div>
+
+        <!-- SVG 인터랙티브 라인 차트 -->
+        <div class="p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-800">
+          <div id="histChartContainer" class="w-full h-48 sm:h-56 flex items-center justify-center"></div>
+        </div>
+
+        <!-- 최근 데이터 테이블 -->
+        <div class="border border-slate-200/80 dark:border-slate-800 rounded-2xl overflow-hidden max-h-48 overflow-y-auto">
+          <table class="w-full text-xs text-center border-collapse">
+            <thead class="bg-slate-50 dark:bg-slate-800 text-slate-500 dark:text-slate-400 font-bold sticky top-0">
+              <tr>
+                <th class="py-2 px-3 text-left">날짜/기간</th>
+                <th class="py-2 px-3 text-right">종가/수치</th>
+                <th class="py-2 px-3 text-right">직전 대비</th>
+              </tr>
+            </thead>
+            <tbody id="histTableBody" class="divide-y divide-slate-100 dark:divide-slate-800 tabular-nums"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="px-6 py-3.5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 flex justify-end">
+        <button onclick="closeHistoryModal()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 hover:bg-indigo-500 text-white transition">닫기</button>
+      </div>
+    </div>
+  </div>
+
   <!-- 토스트 알림 -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-2xl bg-slate-900/95 dark:bg-slate-800/95 backdrop-blur-md text-white text-xs sm:text-sm font-semibold shadow-xl border border-indigo-500/40">
     <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs font-bold">✓</span>
@@ -461,14 +560,22 @@
     // 1. 상태 관리 및 초기 데이터
     // =========================================================================
     let briefingData = null;
+    let currentMainTab = 'market'; // 'market' | 'domestic' | 'global'
     let currentWeatherRegion = { shortName: '동탄', lat: 37.2006, lon: 127.0736, displayLabel: '경기도 화성시 동탄' };
+    let cachedWeatherFullData = null;
+
     let newsState = {
-      region: 'all',
+      bookmarkOnly: false,
       category: 'all',
       search: '',
       bookmarks: JSON.parse(localStorage.getItem('mb_bookmarks') || '[]'),
       readIds: JSON.parse(localStorage.getItem('mb_read_ids') || '[]'),
       activeModalItem: null
+    };
+
+    let historyModalState = {
+      item: null,
+      timeframe: 'daily'
     };
 
     const CATEGORY_COLORS = {
@@ -479,32 +586,68 @@
       '글로벌·산업': 'bg-rose-50 text-rose-700 border-rose-200/80 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800'
     };
 
+    const SCHEDULE_BADGE_COLORS = {
+      '연준·FOMC': 'bg-rose-100 text-rose-700 dark:bg-rose-950/80 dark:text-rose-300',
+      '연준·물가': 'bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-950/80 dark:text-fuchsia-300',
+      '거시지표': 'bg-blue-100 text-blue-700 dark:bg-blue-950/80 dark:text-blue-300',
+      '기업실적': 'bg-violet-100 text-violet-700 dark:bg-violet-950/80 dark:text-violet-300',
+      '파생·만기': 'bg-amber-100 text-amber-700 dark:bg-amber-950/80 dark:text-amber-300',
+      '고용지표': 'bg-sky-100 text-sky-700 dark:bg-sky-950/80 dark:text-sky-300',
+      '휴장': 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
+      '증시·수급': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950/80 dark:text-emerald-300',
+      '주간마감': 'bg-indigo-100 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300',
+      '정규장': 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
+    };
+
     // =========================================================================
-    // 2. 메인 탭 전환
+    // 2. 메인 탭 전환 (날씨·시장·일정 / 국내 경제 / 해외·빅테크)
     // =========================================================================
     function switchMainTab(tab) {
+      currentMainTab = tab;
       const marketView = document.getElementById('marketView');
       const newsView = document.getElementById('newsView');
-      const marketBtn = document.getElementById('tabMarketBtn');
-      const newsBtn = document.getElementById('tabNewsBtn');
+      const domesticSec = document.getElementById('domesticSection');
+      const globalWrapSec = document.getElementById('globalWrapperSection');
+
+      const tabButtons = {
+        market: document.getElementById('tabMarketBtn'),
+        domestic: document.getElementById('tabDomesticBtn'),
+        global: document.getElementById('tabGlobalBtn')
+      };
+
+      const activeStyles = {
+        market: 'px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all truncate',
+        domestic: 'px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-sm shadow-blue-500/25 transition-all truncate',
+        global: 'px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white shadow-sm shadow-violet-500/25 transition-all truncate'
+      };
+      const inactiveStyle = 'px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all truncate';
+
+      Object.keys(tabButtons).forEach(k => {
+        tabButtons[k].className = k === tab ? activeStyles[k] : inactiveStyle;
+      });
 
       if (tab === 'market') {
         marketView.classList.remove('hidden');
         newsView.classList.add('hidden');
-        marketBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all';
-        newsBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all';
+      } else if (tab === 'domestic') {
+        marketView.classList.add('hidden');
+        newsView.classList.remove('hidden');
+        domesticSec.classList.remove('hidden');
+        globalWrapSec.classList.add('hidden');
+        renderNewsSection();
       } else {
         marketView.classList.add('hidden');
         newsView.classList.remove('hidden');
-        newsBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/25 transition-all';
-        marketBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all';
+        domesticSec.classList.add('hidden');
+        globalWrapSec.classList.remove('hidden');
+        renderNewsSection();
       }
 
       window.scrollTo(0, 0);
     }
 
     // =========================================================================
-    // 3. 한국 지역별 실시간 날씨 조회
+    // 3. 한국 지역별 실시간 날씨 조회 + 날짜별 상세 날씨 모달
     // =========================================================================
     const WMO_DESC = {
       0: '☀️ 맑음', 1: '🌤️ 대체로 맑음', 2: '⛅ 구름 조금', 3: '☁️ 흐림',
@@ -575,9 +718,10 @@
       tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-slate-400">${displayLabel} 날씨를 조회하는 중...</td></tr>`;
 
       try {
-        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&past_days=1&forecast_days=8&_=${Date.now()}`;
+        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max&hourly=temperature_2m,weather_code,precipitation_probability,relative_humidity_2m,wind_speed_10m&timezone=Asia%2FSeoul&past_days=1&forecast_days=8&_=${Date.now()}`;
         const res = await fetch(url);
         const data = await res.json();
+        cachedWeatherFullData = data;
         const d = data.daily;
 
         const rows = d.time.map((dateStr, idx) => {
@@ -591,13 +735,13 @@
           const pop = d.precipitation_probability_max ? d.precipitation_probability_max[idx] : null;
 
           let label = '';
-          let rowClass = 'hover:bg-sky-50/50 dark:hover:bg-slate-800/40 transition-colors';
+          let rowClass = 'cursor-pointer hover:bg-sky-100/60 dark:hover:bg-slate-800/60 transition-colors';
           if (idx === 0) {
             label = '<span class="font-medium text-slate-400">어제</span>';
-            rowClass = 'bg-slate-50/40 dark:bg-slate-800/20 text-slate-500';
+            rowClass = 'cursor-pointer bg-slate-50/40 dark:bg-slate-800/20 text-slate-500 hover:bg-sky-100/50';
           } else if (idx === 1) {
             label = '<span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-extrabold bg-gradient-to-r from-sky-500 to-blue-600 text-white shadow-2xs">오늘</span>';
-            rowClass = 'font-bold bg-sky-50/70 dark:bg-indigo-950/35';
+            rowClass = 'cursor-pointer font-bold bg-sky-50/80 dark:bg-indigo-950/40 hover:bg-sky-100/80';
           } else if (idx === 2) {
             label = '<span class="font-semibold text-slate-700 dark:text-slate-200">내일</span>';
           } else {
@@ -608,9 +752,9 @@
           const popClass = pop !== null && pop >= 60 && idx > 0 ? 'font-extrabold text-sky-600 dark:text-sky-400' : 'text-slate-500';
 
           return `
-            <tr class="${rowClass}">
+            <tr onclick="openWeatherDetailModal('${dateStr}', ${idx})" class="${rowClass}" title="클릭하여 시간대별 상세 날씨 보기">
               <td class="py-2.5 px-2.5 sm:px-4 text-left">${label}</td>
-              <td class="py-2.5 px-2.5 sm:px-4 text-left">${fullDate}</td>
+              <td class="py-2.5 px-2.5 sm:px-4 text-left underline decoration-sky-300/70 underline-offset-4">${fullDate}</td>
               <td class="py-2.5 px-2.5 sm:px-4 text-left font-medium">${desc}</td>
               <td class="py-2.5 px-2.5 sm:px-4 font-bold text-blue-600 dark:text-blue-400">${tMin}°</td>
               <td class="py-2.5 px-2.5 sm:px-4 font-bold text-rose-600 dark:text-rose-400">${tMax}°</td>
@@ -623,6 +767,73 @@
       } catch (e) {
         tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-rose-500">날씨 데이터를 불러오지 못했습니다.</td></tr>`;
       }
+    }
+
+    function openWeatherDetailModal(dateStr, dayIdx) {
+      if (!cachedWeatherFullData || !cachedWeatherFullData.hourly) return;
+      const d = cachedWeatherFullData.daily;
+      const h = cachedWeatherFullData.hourly;
+
+      const dt = new Date(dateStr + 'T00:00:00+09:00');
+      const wd = WEEKDAYS_KO[dt.getDay()];
+      document.getElementById('wdModalCity').textContent = currentWeatherRegion.displayLabel;
+      document.getElementById('wdModalDateTitle').textContent = `${dateStr} (${wd}) 상세 날씨`;
+
+      const tMin = Math.round(d.temperature_2m_min[dayIdx]);
+      const tMax = Math.round(d.temperature_2m_max[dayIdx]);
+      const popMax = d.precipitation_probability_max ? d.precipitation_probability_max[dayIdx] : '-';
+      const windMax = d.wind_speed_10m_max ? Math.round(d.wind_speed_10m_max[dayIdx]) : '-';
+
+      document.getElementById('wdSummaryCards').innerHTML = `
+        <div class="p-3 rounded-2xl bg-sky-50/80 dark:bg-slate-800/70 border border-sky-100 dark:border-slate-700 text-center">
+          <div class="text-[11px] font-bold text-slate-500">최저 / 최고 기온</div>
+          <div class="text-sm sm:text-base font-black mt-1"><span class="text-blue-600">${tMin}°</span> / <span class="text-rose-600">${tMax}°</span></div>
+        </div>
+        <div class="p-3 rounded-2xl bg-indigo-50/80 dark:bg-slate-800/70 border border-indigo-100 dark:border-slate-700 text-center">
+          <div class="text-[11px] font-bold text-slate-500">최대 강수확률</div>
+          <div class="text-sm sm:text-base font-black text-indigo-600 dark:text-indigo-400 mt-1">${popMax !== null ? popMax + '%' : '-'}</div>
+        </div>
+        <div class="p-3 rounded-2xl bg-emerald-50/80 dark:bg-slate-800/70 border border-emerald-100 dark:border-slate-700 text-center">
+          <div class="text-[11px] font-bold text-slate-500">최대 풍속</div>
+          <div class="text-sm sm:text-base font-black text-emerald-600 dark:text-emerald-400 mt-1">${windMax} km/h</div>
+        </div>
+      `;
+
+      const rows = [];
+      for (let i = 0; i < h.time.length; i++) {
+        if (h.time[i].startsWith(dateStr)) {
+          const hourNum = parseInt(h.time[i].slice(11, 13), 10);
+          if (hourNum % 3 === 0) {
+            const wCode = h.weather_code[i];
+            const wDesc = WMO_DESC[wCode] || '⛅ 구름 많음';
+            const temp = Math.round(h.temperature_2m[i]);
+            const pop = h.precipitation_probability ? h.precipitation_probability[i] : '-';
+            const hum = h.relative_humidity_2m ? h.relative_humidity_2m[i] : '-';
+            const wind = h.wind_speed_10m ? Math.round(h.wind_speed_10m[i]) : '-';
+            rows.push(`
+              <tr>
+                <td class="py-2.5 px-2 font-bold text-slate-700 dark:text-slate-200">${String(hourNum).padStart(2, '0')}:00</td>
+                <td class="py-2.5 px-2 text-left font-medium">${wDesc}</td>
+                <td class="py-2.5 px-2 font-extrabold text-slate-900 dark:text-white">${temp}°</td>
+                <td class="py-2.5 px-2 text-sky-600 dark:text-sky-400 font-semibold">${pop !== null ? pop + '%' : '-'}</td>
+                <td class="py-2.5 px-2 text-slate-500">${hum}%</td>
+                <td class="py-2.5 px-2 text-slate-500">${wind}km/h</td>
+              </tr>
+            `);
+          }
+        }
+      }
+
+      document.getElementById('wdHourlyBody').innerHTML = rows.join('') || `<tr><td colspan="6" class="py-4 text-slate-400">시간대별 상세 데이터가 없습니다.</td></tr>`;
+      const modal = document.getElementById('weatherDetailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeWeatherModal() {
+      const modal = document.getElementById('weatherDetailModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
     }
 
     // =========================================================================
@@ -675,10 +886,10 @@
     }
 
     function renderMarketSection() {
-      // 2. 미국 4대 지수 (1행 2열)
+      // 2. 미국 4대 지수 (1행 2열 · 클릭 시 변동이력 차트)
       const idxEl = document.getElementById('indicesGrid');
-      idxEl.innerHTML = (briefingData.indices || []).map(item => `
-        <div class="bento-card border-l-4 border-l-indigo-500">
+      idxEl.innerHTML = (briefingData.indices || []).map((item, idx) => `
+        <div onclick="openHistoryModal('index', ${idx})" class="bento-card cursor-pointer border-l-4 border-l-indigo-500 hover:border-indigo-400" title="클릭하여 과거 변동이력 차트 보기">
           <div class="flex items-center justify-between gap-1">
             <span class="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-slate-100 truncate">${item.name}</span>
             <span class="text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-300 shrink-0">${item.sub}</span>
@@ -690,7 +901,7 @@
         </div>
       `).join('');
 
-      // 3. 시장 심리 및 위험 지표 (1행 2열 · 6개)
+      // 3. 시장 심리 및 위험 지표 (1행 2열 · 2번 미국증시처럼 왼쪽 외곽 컬러 보더 적용 + 클릭 시 변동이력)
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
       if (m.fearGreed) {
@@ -698,7 +909,7 @@
         const fgSign = fg.diff >= 0 ? '+' : '';
         const fgPct = Math.min(100, Math.max(0, Number(fg.score) || 0));
         macroEl.innerHTML = `
-          <div class="bento-card">
+          <div onclick="openHistoryModal('macro', 'fearGreed')" class="bento-card cursor-pointer border-l-4 border-l-amber-500">
             <div class="text-xs font-extrabold text-amber-600 dark:text-amber-400">CNN Fear &amp; Greed</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${fg.score}</span>
@@ -710,64 +921,64 @@
             <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">직전(${fg.prev}) 대비 ${fgSign}${fg.diff}p (${fgSign}${fg.pct}%)</p>
           </div>
 
-          <div class="bento-card">
+          <div onclick="openHistoryModal('macro', 'vix')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
             <div class="text-xs font-extrabold text-fuchsia-600 dark:text-fuchsia-400">VIX (변동성 지수)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${m.vix.price}</span>
               ${fmtBadge(m.vix.diff, m.vix.pct, 'p')}
             </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비 · 차트 보기</p>
           </div>
 
-          <div class="bento-card">
+          <div onclick="openHistoryModal('macro', 'us10y')" class="bento-card cursor-pointer border-l-4 border-l-blue-500">
             <div class="text-xs font-extrabold text-blue-600 dark:text-blue-400">미국 10년물 국채금리</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${m.us10y.price}%</span>
               ${fmtBadge(m.us10y.diff, m.us10y.pct, '%p')}
             </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비 · 차트 보기</p>
           </div>
 
-          <div class="bento-card">
+          <div onclick="openHistoryModal('macro', 'wti')" class="bento-card cursor-pointer border-l-4 border-l-orange-500">
             <div class="text-xs font-extrabold text-orange-600 dark:text-orange-400">WTI (서부텍사스산원유)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">$${m.wti.price}</span>
               ${fmtBadge(m.wti.diff, m.wti.pct, '$')}
             </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">배럴당 선물 · 직전 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">배럴당 선물 · 차트 보기</p>
           </div>
 
-          <div class="bento-card">
+          <div onclick="openHistoryModal('macro', 'gold')" class="bento-card cursor-pointer border-l-4 border-l-yellow-500">
             <div class="text-xs font-extrabold text-yellow-600 dark:text-yellow-400">금 (Gold · COMEX)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">$${m.gold.price.toLocaleString()}</span>
               ${fmtBadge(m.gold.diff, m.gold.pct, '$')}
             </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">온스당 선물 · 직전 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">온스당 선물 · 차트 보기</p>
           </div>
 
-          <div class="bento-card">
+          <div onclick="openHistoryModal('macro', 'usdkrw')" class="bento-card cursor-pointer border-l-4 border-l-emerald-500">
             <div class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">원/달러 환율 (USD/KRW)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${m.usdkrw.price.toLocaleString()}원</span>
               ${fmtBadge(m.usdkrw.diff, m.usdkrw.pct, '원')}
             </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">시장 환율 · 직전 대비</p>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">시장 환율 · 차트 보기</p>
           </div>
         `;
       }
 
-      // 4. 빅테크 10종목 표 (PER / PBR / ROE 열 분리)
+      // 4. 빅테크 10종목 표 (행 클릭 시 변동이력 차트 모달)
       const btBody = document.getElementById('bigTechTableBody');
-      btBody.innerHTML = (briefingData.bigTech || []).map(st => {
+      btBody.innerHTML = (briefingData.bigTech || []).map((st, idx) => {
         const sign = st.pct >= 0 ? '+' : '';
         const color = st.pct >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
         const perTxt = st.per !== null ? `${st.per}` : '-';
         const pbrTxt = st.pbr !== null ? `${st.pbr}` : '-';
         const roeTxt = st.roe !== null ? `${st.roe}%` : '-';
         return `
-          <tr class="hover:bg-emerald-50/40 dark:hover:bg-slate-800/40 transition-colors">
-            <td class="py-3 px-2.5 sm:px-4 font-extrabold text-slate-900 dark:text-white">${st.ticker}</td>
+          <tr onclick="openHistoryModal('bigTech', ${idx})" class="cursor-pointer hover:bg-emerald-50/60 dark:hover:bg-slate-800/60 transition-colors" title="클릭하여 ${st.ticker} 과거 변동이력 보기">
+            <td class="py-3 px-2.5 sm:px-4 font-extrabold text-indigo-700 dark:text-indigo-300 underline decoration-indigo-300/60 underline-offset-4">${st.ticker}</td>
             <td class="py-3 px-2 sm:px-4 font-bold">$${st.price.toFixed(2)} <span class="${color} font-extrabold ml-0.5">${sign}${st.pct}%</span></td>
             <td class="py-3 px-1.5 sm:px-4 text-right font-medium text-slate-600 dark:text-slate-300">${perTxt}</td>
             <td class="py-3 px-1.5 sm:px-4 text-right font-medium text-slate-600 dark:text-slate-300">${pbrTxt}</td>
@@ -776,54 +987,220 @@
         `;
       }).join('');
 
-      // 5. 빅테크 뉴스 (MSFT · GOOGL · TSLA 최우선 정렬 + 대표 이미지 썸네일)
-      const priorityRegex = /(msft|microsoft|마이크로소프트|googl|goog|google|alphabet|구글|알파벳|tsla|tesla|테슬라)/i;
-      const rawBtNews = [...(briefingData.bigTechNews || [])];
-      const priorityNews = rawBtNews.filter(n => priorityRegex.test(`${n.title} ${n.summary}`));
-      const otherNews = rawBtNews.filter(n => !priorityRegex.test(`${n.title} ${n.summary}`));
-      const sortedBtNews = [...priorityNews, ...otherNews];
-
-      const btNewsEl = document.getElementById('bigTechNewsList');
-      btNewsEl.innerHTML = sortedBtNews.map(n => {
-        const thumbHTML = n.image
-          ? `<div class="mb-2.5 overflow-hidden rounded-xl border border-violet-100 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
-               <img src="${n.image}" alt="" loading="lazy" class="w-full h-24 sm:h-32 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.style.display='none'" />
-             </div>`
-          : '';
+      // 5. 주요 일정 (카테고리 배지 + 확장된 FOMC·실적·거시지표 일정)
+      const schEl = document.getElementById('scheduleList');
+      schEl.innerHTML = (briefingData.schedule || []).map(s => {
+        const cat = s.category || '일정';
+        const badgeCls = SCHEDULE_BADGE_COLORS[cat] || 'bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300';
         return `
-          <article class="group bento-card space-y-2.5">
-            <div>
-              ${thumbHTML}
-              <div class="space-y-1.5">
-                <span class="inline-block text-[10px] sm:text-[11px] font-bold text-violet-600 dark:text-violet-400 bg-violet-50 dark:bg-violet-950/60 px-2 py-0.5 rounded-md">${n.source}</span>
-                <h3 class="font-extrabold text-xs sm:text-base leading-snug line-clamp-2 text-slate-900 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-400 transition">${n.title}</h3>
-              </div>
-              <p class="mt-1.5 text-[11px] sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-3">${n.summary}</p>
+          <li class="py-2.5 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3">
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="font-extrabold text-amber-600 dark:text-amber-400 text-xs sm:text-sm">${s.date}</span>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold ${badgeCls}">${cat}</span>
             </div>
-            <div class="pt-1">
-              <a href="${n.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold bg-gradient-to-r from-violet-50 to-indigo-50 hover:from-violet-600 hover:to-indigo-600 text-violet-700 hover:text-white dark:from-slate-800 dark:to-slate-800 dark:text-slate-200 dark:hover:from-violet-600 dark:hover:to-indigo-600 transition">
-                원문 보기 ↗
-              </a>
-            </div>
-          </article>
+            <span class="text-slate-700 dark:text-slate-300 leading-snug">${s.desc}</span>
+          </li>
         `;
       }).join('');
-
-      // 6. 주요 일정
-      const schEl = document.getElementById('scheduleList');
-      schEl.innerHTML = (briefingData.schedule || []).map(s => `
-        <li class="py-2.5 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
-          <span class="font-extrabold text-amber-600 dark:text-amber-400 shrink-0">${s.date}</span>
-          <span class="text-slate-700 dark:text-slate-300">${s.desc}</span>
-        </li>
-      `).join('');
     }
 
     // =========================================================================
-    // 5. 모닝 경제 뉴스 섹션 렌더링 및 필터 (1행 2열 + 작은 대표 이미지)
+    // 5. 과거 변동이력 차트 모달 로직 (일별 / 주별 / 월별)
+    // =========================================================================
+    function openHistoryModal(group, key) {
+      if (!briefingData) return;
+      let target = null;
+
+      if (group === 'index') {
+        const item = (briefingData.indices || [])[key];
+        if (!item) return;
+        target = {
+          title: item.name,
+          sub: `${item.sub} · 과거 ~ 현재 지수 추이`,
+          priceStr: item.price.toLocaleString(),
+          badgeHTML: fmtBadge(item.diff, item.pct, 'p'),
+          unitPrefix: '',
+          unitSuffix: '',
+          history: item.history || { daily: [], weekly: [], monthly: [] }
+        };
+      } else if (group === 'macro') {
+        const m = briefingData.macro || {};
+        const macroMeta = {
+          fearGreed: { title: 'CNN Fear & Greed Index', sub: '시장 심리 공포·탐욕 지수 추이', unitPrefix: '', unitSuffix: 'pt' },
+          vix: { title: 'VIX (변동성 지수)', sub: 'CBOE 변동성 지수 추이', unitPrefix: '', unitSuffix: '' },
+          us10y: { title: '미국 10년물 국채금리', sub: '미 국채 10년물 수익률 추이', unitPrefix: '', unitSuffix: '%' },
+          wti: { title: 'WTI (서부텍사스산원유)', sub: '원유 선물 가격 추이', unitPrefix: '$', unitSuffix: '' },
+          gold: { title: '금 (Gold · COMEX)', sub: '금 선물 온스당 가격 추이', unitPrefix: '$', unitSuffix: '' },
+          usdkrw: { title: '원/달러 환율 (USD/KRW)', sub: '달러 대비 원화 환율 추이', unitPrefix: '', unitSuffix: '원' }
+        };
+        const meta = macroMeta[key];
+        const raw = m[key];
+        if (!meta || !raw) return;
+
+        if (key === 'fearGreed') {
+          const sign = raw.diff >= 0 ? '+' : '';
+          target = {
+            title: meta.title,
+            sub: meta.sub,
+            priceStr: `${raw.score}`,
+            badgeHTML: `<span class="badge-fear">${raw.label} (${sign}${raw.diff}p)</span>`,
+            unitPrefix: '',
+            unitSuffix: '',
+            history: raw.history || { daily: [], weekly: [], monthly: [] }
+          };
+        } else {
+          target = {
+            title: meta.title,
+            sub: meta.sub,
+            priceStr: `${meta.unitPrefix}${raw.price.toLocaleString()}${meta.unitSuffix}`,
+            badgeHTML: fmtBadge(raw.diff, raw.pct, meta.unitSuffix || meta.unitPrefix),
+            unitPrefix: meta.unitPrefix,
+            unitSuffix: meta.unitSuffix,
+            history: raw.history || { daily: [], weekly: [], monthly: [] }
+          };
+        }
+      } else if (group === 'bigTech') {
+        const st = (briefingData.bigTech || [])[key];
+        if (!st) return;
+        target = {
+          title: `${st.ticker} 주가 추이`,
+          sub: `PER ${st.per ?? '-'} · PBR ${st.pbr ?? '-'} · ROE ${st.roe !== null ? st.roe + '%' : '-'}`,
+          priceStr: `$${st.price.toFixed(2)}`,
+          badgeHTML: fmtBadge(st.diff, st.pct, '$'),
+          unitPrefix: '$',
+          unitSuffix: '',
+          history: st.history || { daily: [], weekly: [], monthly: [] }
+        };
+      }
+
+      if (!target) return;
+      historyModalState.item = target;
+      historyModalState.timeframe = 'daily';
+
+      document.getElementById('histModalTitle').textContent = target.title;
+      document.getElementById('histModalSub').textContent = target.sub;
+      document.getElementById('histCurrentPrice').textContent = target.priceStr;
+      document.getElementById('histCurrentBadge').innerHTML = target.badgeHTML;
+
+      switchHistoryTimeframe('daily');
+      const modal = document.getElementById('historyModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function switchHistoryTimeframe(tf) {
+      historyModalState.timeframe = tf;
+      document.querySelectorAll('.tf-btn').forEach(btn => {
+        btn.className = btn.dataset.tf === tf
+          ? 'tf-btn px-3 py-1 rounded-lg text-xs font-extrabold bg-indigo-600 text-white transition'
+          : 'tf-btn px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 transition';
+      });
+
+      const target = historyModalState.item;
+      if (!target) return;
+      const pts = (target.history && target.history[tf]) || [];
+      const chartBox = document.getElementById('histChartContainer');
+      const statsRow = document.getElementById('histStatsRow');
+      const tbody = document.getElementById('histTableBody');
+
+      if (!pts.length) {
+        statsRow.innerHTML = '';
+        chartBox.innerHTML = `<div class="text-xs sm:text-sm text-slate-400 text-center">과거 변동 이력 데이터가 아직 수집되지 않았습니다.<br/>GitHub Actions에서 <strong class="text-indigo-500">Run workflow</strong>를 실행하면 자동으로 채워집니다.</div>`;
+        tbody.innerHTML = '';
+        return;
+      }
+
+      const values = pts.map(p => p.value);
+      const firstVal = values[0];
+      const lastVal = values[values.length - 1];
+      const maxVal = Math.max(...values);
+      const minVal = Math.min(...values);
+      const periodDiff = lastVal - firstVal;
+      const periodPct = firstVal !== 0 ? ((periodDiff / firstVal) * 100).toFixed(2) : '0.00';
+      const isUp = periodDiff >= 0;
+      const strokeColor = isUp ? '#10b981' : '#f43f5e';
+      const fillColor = isUp ? 'rgba(16, 185, 129, 0.16)' : 'rgba(244, 63, 94, 0.16)';
+
+      statsRow.innerHTML = `
+        <div class="p-2.5 rounded-2xl bg-indigo-50/70 dark:bg-slate-800/70 border border-indigo-100 dark:border-slate-700 text-center">
+          <div class="text-[10px] sm:text-[11px] font-bold text-slate-500">기간 변동률</div>
+          <div class="text-xs sm:text-sm font-black mt-0.5 ${isUp ? 'text-emerald-600' : 'text-rose-600'}">${isUp ? '+' : ''}${periodPct}%</div>
+        </div>
+        <div class="p-2.5 rounded-2xl bg-emerald-50/70 dark:bg-slate-800/70 border border-emerald-100 dark:border-slate-700 text-center">
+          <div class="text-[10px] sm:text-[11px] font-bold text-slate-500">기간 최고</div>
+          <div class="text-xs sm:text-sm font-black text-slate-800 dark:text-slate-100 mt-0.5">${target.unitPrefix}${maxVal.toLocaleString()}${target.unitSuffix}</div>
+        </div>
+        <div class="p-2.5 rounded-2xl bg-rose-50/70 dark:bg-slate-800/70 border border-rose-100 dark:border-slate-700 text-center">
+          <div class="text-[10px] sm:text-[11px] font-bold text-slate-500">기간 최저</div>
+          <div class="text-xs sm:text-sm font-black text-slate-800 dark:text-slate-100 mt-0.5">${target.unitPrefix}${minVal.toLocaleString()}${target.unitSuffix}</div>
+        </div>
+      `;
+
+      // SVG 라인 차트 그리기
+      const W = 560;
+      const H = 190;
+      const padX = 14;
+      const padY = 18;
+      const span = maxVal - minVal || 1;
+
+      const coords = pts.map((p, idx) => {
+        const x = padX + (idx / Math.max(1, pts.length - 1)) * (W - padX * 2);
+        const y = H - padY - ((p.value - minVal) / span) * (H - padY * 2);
+        return { x: x.toFixed(1), y: y.toFixed(1), date: p.date, val: p.value };
+      });
+
+      const linePath = coords.map((c, i) => `${i === 0 ? 'M' : 'L'} ${c.x} ${c.y}`).join(' ');
+      const areaPath = `${linePath} L ${coords[coords.length - 1].x} ${H - padY} L ${coords[0].x} ${H - padY} Z`;
+      const circles = coords.map(c => `<circle cx="${c.x}" cy="${c.y}" r="3" fill="${strokeColor}" />`).join('');
+
+      chartBox.innerHTML = `
+        <div class="w-full">
+          <svg viewBox="0 0 ${W} ${H}" class="w-full h-40 sm:h-48 overflow-visible">
+            <path d="${areaPath}" fill="${fillColor}" />
+            <path d="${linePath}" fill="none" stroke="${strokeColor}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            ${circles}
+          </svg>
+          <div class="flex justify-between text-[10px] font-semibold text-slate-400 px-1 mt-1">
+            <span>${pts[0].date}</span>
+            <span>${pts[Math.floor(pts.length / 2)].date}</span>
+            <span>${pts[pts.length - 1].date}</span>
+          </div>
+        </div>
+      `;
+
+      // 최신순 표 렌더링
+      const rev = [...pts].reverse();
+      tbody.innerHTML = rev.map((p, idx) => {
+        const prevItem = rev[idx + 1];
+        let diffStr = '-';
+        let diffCls = 'text-slate-400';
+        if (prevItem && prevItem.value !== 0) {
+          const dVal = p.value - prevItem.value;
+          const dPct = ((dVal / prevItem.value) * 100).toFixed(2);
+          diffCls = dVal >= 0 ? 'text-emerald-600 dark:text-emerald-400 font-bold' : 'text-rose-600 dark:text-rose-400 font-bold';
+          diffStr = `${dVal >= 0 ? '+' : ''}${dPct}%`;
+        }
+        return `
+          <tr>
+            <td class="py-2 px-3 text-left font-medium text-slate-600 dark:text-slate-300">${p.date}</td>
+            <td class="py-2 px-3 text-right font-extrabold text-slate-900 dark:text-white">${target.unitPrefix}${p.value.toLocaleString()}${target.unitSuffix}</td>
+            <td class="py-2 px-3 text-right ${diffCls}">${diffStr}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function closeHistoryModal() {
+      const modal = document.getElementById('historyModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 6. 모닝 경제 뉴스 (국내 탭 / 해외·빅테크 탭 분리 렌더링)
     // =========================================================================
     function matchNewsFilter(item) {
-      if (newsState.region === 'bookmarked' && !newsState.bookmarks.includes(item.id)) return false;
+      if (newsState.bookmarkOnly && !newsState.bookmarks.includes(item.id)) return false;
       if (newsState.category !== 'all' && item.category !== newsState.category) return false;
       if (newsState.search.trim() !== '') {
         const q = newsState.search.trim().toLowerCase();
@@ -833,13 +1210,13 @@
       return true;
     }
 
-    function createNewsCardHTML(item) {
+    function createNewsCardHTML(item, badgeOverrideClass = null) {
       const isBookmarked = newsState.bookmarks.includes(item.id);
       const isRead = newsState.readIds.includes(item.id);
       const catStyle = CATEGORY_COLORS[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
-      const numBadge = item.region === 'domestic'
+      const numBadge = badgeOverrideClass || (item.region === 'domestic'
         ? 'bg-gradient-to-br from-blue-500 to-indigo-600 text-white'
-        : 'bg-gradient-to-br from-violet-500 to-fuchsia-600 text-white';
+        : 'bg-gradient-to-br from-violet-500 to-fuchsia-600 text-white');
       const thumbHTML = item.image
         ? `<div class="mb-2.5 overflow-hidden rounded-xl border border-indigo-100/80 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
              <img src="${item.image}" alt="" loading="lazy" class="w-full h-24 sm:h-32 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.style.display='none'" />
@@ -886,48 +1263,59 @@
       `;
     }
 
+    function getSortedBigTechNews() {
+      const priorityRegex = /(msft|microsoft|마이크로소프트|googl|goog|google|alphabet|구글|알파벳|tsla|tesla|테슬라)/i;
+      const rawBtNews = [...(briefingData.bigTechNews || [])];
+      const priorityNews = rawBtNews.filter(n => priorityRegex.test(`${n.title} ${n.summary}`));
+      const otherNews = rawBtNews.filter(n => !priorityRegex.test(`${n.title} ${n.summary}`));
+      return [...priorityNews, ...otherNews];
+    }
+
     function renderNewsSection() {
-      const allNews = briefingData.economyNews || [];
-      const domesticItems = allNews.filter(n => n.region === 'domestic' && matchNewsFilter(n));
-      const globalItems = allNews.filter(n => n.region === 'global' && matchNewsFilter(n));
+      if (!briefingData) return;
+      const allEcon = briefingData.economyNews || [];
+      const domesticItems = allEcon.filter(n => n.region === 'domestic' && matchNewsFilter(n));
+      const globalItems = allEcon.filter(n => n.region === 'global' && matchNewsFilter(n));
+      const bigTechItems = getSortedBigTechNews().filter(n => matchNewsFilter(n));
 
       document.getElementById('bookmarkCountBadge').textContent = newsState.bookmarks.length;
       document.getElementById('readCount').textContent = newsState.readIds.length;
       document.getElementById('domesticBadgeCount').textContent = `${domesticItems.length}건`;
       document.getElementById('globalBadgeCount').textContent = `${globalItems.length}건`;
+      document.getElementById('bigTechBadgeCount').textContent = `${bigTechItems.length}건`;
 
-      const isFiltered = newsState.region !== 'all' || newsState.category !== 'all' || newsState.search.trim() !== '';
+      const isFiltered = newsState.bookmarkOnly || newsState.category !== 'all' || newsState.search.trim() !== '';
       document.getElementById('resetNewsFiltersBtn').classList.toggle('hidden', !isFiltered);
 
-      const domSec = document.getElementById('domesticSection');
-      const glSec = document.getElementById('globalSection');
       const emptyEl = document.getElementById('emptyNewsState');
+      const domSec = document.getElementById('domesticSection');
+      const globalWrapSec = document.getElementById('globalWrapperSection');
 
-      if (newsState.region === 'domestic') {
-        domSec.classList.remove('hidden');
-        glSec.classList.add('hidden');
+      if (currentMainTab === 'domestic') {
         document.getElementById('visibleCount').textContent = domesticItems.length;
-      } else if (newsState.region === 'global') {
-        domSec.classList.add('hidden');
-        glSec.classList.remove('hidden');
-        document.getElementById('visibleCount').textContent = globalItems.length;
-      } else {
-        domSec.classList.toggle('hidden', domesticItems.length === 0 && globalItems.length > 0);
-        glSec.classList.toggle('hidden', globalItems.length === 0 && domesticItems.length > 0);
-        document.getElementById('visibleCount').textContent = domesticItems.length + globalItems.length;
+        if (domesticItems.length === 0) {
+          domSec.classList.add('hidden');
+          emptyEl.classList.remove('hidden');
+        } else {
+          domSec.classList.remove('hidden');
+          emptyEl.classList.add('hidden');
+          document.getElementById('domesticList').innerHTML = domesticItems.map(n => createNewsCardHTML(n)).join('');
+        }
+      } else if (currentMainTab === 'global') {
+        const totalGlobal = bigTechItems.length + globalItems.length;
+        document.getElementById('visibleCount').textContent = totalGlobal;
+        if (totalGlobal === 0) {
+          globalWrapSec.classList.add('hidden');
+          emptyEl.classList.remove('hidden');
+        } else {
+          globalWrapSec.classList.remove('hidden');
+          emptyEl.classList.add('hidden');
+          document.getElementById('bigTechNewsSection').classList.toggle('hidden', bigTechItems.length === 0);
+          document.getElementById('globalSection').classList.toggle('hidden', globalItems.length === 0);
+          document.getElementById('bigTechNewsList').innerHTML = bigTechItems.map(n => createNewsCardHTML(n, 'bg-gradient-to-br from-violet-600 to-purple-600 text-white')).join('');
+          document.getElementById('globalList').innerHTML = globalItems.map(n => createNewsCardHTML(n)).join('');
+        }
       }
-
-      const totalVisible = newsState.region === 'domestic' ? domesticItems.length : newsState.region === 'global' ? globalItems.length : domesticItems.length + globalItems.length;
-      if (totalVisible === 0) {
-        domSec.classList.add('hidden');
-        glSec.classList.add('hidden');
-        emptyEl.classList.remove('hidden');
-        return;
-      }
-
-      emptyEl.classList.add('hidden');
-      document.getElementById('domesticList').innerHTML = domesticItems.map(createNewsCardHTML).join('');
-      document.getElementById('globalList').innerHTML = globalItems.map(createNewsCardHTML).join('');
     }
 
     function toggleBookmark(id, e) {
@@ -962,7 +1350,8 @@
     }
 
     function openDetailModal(id) {
-      const item = (briefingData.economyNews || []).find(n => n.id === id);
+      const allItems = [...(briefingData.economyNews || []), ...(briefingData.bigTechNews || [])];
+      const item = allItems.find(n => n.id === id);
       if (!item) return;
       newsState.activeModalItem = item;
       markAsReadSilent(id);
@@ -999,11 +1388,21 @@
     }
 
     function resetNewsFilters() {
-      newsState.region = 'all';
+      newsState.bookmarkOnly = false;
       newsState.category = 'all';
       newsState.search = '';
       document.getElementById('newsSearchInput').value = '';
       document.getElementById('clearNewsSearchBtn').classList.add('hidden');
+      document.querySelectorAll('.bm-tab').forEach(b => {
+        b.className = b.dataset.bookmarkFilter === 'all'
+          ? 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition flex items-center gap-1'
+          : 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition flex items-center gap-1';
+      });
+      document.querySelectorAll('.cat-pill').forEach(b => {
+        b.className = b.dataset.category === 'all'
+          ? 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 text-white transition'
+          : 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700 transition';
+      });
       renderNewsSection();
     }
 
@@ -1016,7 +1415,7 @@
     }
 
     // =========================================================================
-    // 6. 초기 실행 이벤트
+    // 7. 초기 실행 이벤트
     // =========================================================================
     document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('themeToggle').addEventListener('click', () => {
@@ -1028,13 +1427,13 @@
         searchWeatherByQuery(document.getElementById('weatherCityInput').value);
       });
 
-      document.querySelectorAll('.region-tab').forEach(btn => {
+      document.querySelectorAll('.bm-tab').forEach(btn => {
         btn.addEventListener('click', () => {
-          newsState.region = btn.dataset.region;
-          document.querySelectorAll('.region-tab').forEach(b => {
-            b.className = b.dataset.region === newsState.region
-              ? 'region-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition flex items-center gap-1'
-              : 'region-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition flex items-center gap-1';
+          newsState.bookmarkOnly = btn.dataset.bookmarkFilter === 'bookmarked';
+          document.querySelectorAll('.bm-tab').forEach(b => {
+            b.className = b.dataset.bookmarkFilter === btn.dataset.bookmarkFilter
+              ? 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition flex items-center gap-1'
+              : 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition flex items-center gap-1';
           });
           renderNewsSection();
         });
@@ -1067,10 +1466,13 @@
 
       document.getElementById('resetNewsFiltersBtn').addEventListener('click', resetNewsFilters);
 
-      document.getElementById('copyAllNewsBtn').addEventListener('click', () => {
-        const text = (briefingData.economyNews || []).map(n => `[${n.regionLabel} ${n.badgeNum}] ${n.title} (${n.source})\n- ${n.summary}`).join('\n\n');
+      document.getElementById('copyTabNewsBtn').addEventListener('click', () => {
+        const items = currentMainTab === 'domestic'
+          ? (briefingData.economyNews || []).filter(n => n.region === 'domestic')
+          : [...getSortedBigTechNews(), ...(briefingData.economyNews || []).filter(n => n.region === 'global')];
+        const text = items.map(n => `[${n.regionLabel} ${n.badgeNum}] ${n.title} (${n.source})\n- ${n.summary}`).join('\n\n');
         navigator.clipboard.writeText(text);
-        showToast('전체 경제 뉴스 20선이 복사되었습니다.');
+        showToast('현재 탭의 뉴스가 복사되었습니다.');
       });
 
       document.getElementById('modalCopyBtn').addEventListener('click', () => {
