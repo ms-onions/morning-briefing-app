@@ -23,7 +23,7 @@ def fmt_datetime_en_wd(dt):
 
 
 def build_history_series(ticker_symbol, decimals=2):
-    """일별(1M), 주별(6M), 월별(1Y) 과거 변동 이력 리스트 생성"""
+    """일별(1M), 주별(6M), 월별(2Y) 과거 변동 이력 리스트 생성"""
     series = {"daily": [], "weekly": [], "monthly": []}
     try:
         tk = yf.Ticker(ticker_symbol)
@@ -279,7 +279,7 @@ def fetch_og_image_for_item(item):
             "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
         }
         res = requests.get(target_url, headers=headers, timeout=6, allow_redirects=True)
-        html = res.text[:45000]
+        html = res.text[:55000]
 
         patterns = [
             r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
@@ -362,11 +362,11 @@ def fetch_rss_news(url, region, limit=10):
 
 
 def fetch_global_news_with_images(limit=10):
-    """해외 경제 뉴스: 이미지가 풍부한 글로벌 경제 RSS(CNBC/Yahoo Finance) + Google News 조합"""
+    """해외 경제 뉴스: 썸네일 이미지가 풍부한 글로벌 경제 RSS 우선 수집"""
     feeds = [
         ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
         ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
-        ("https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko", "Google News"),
+        ("https://feeds.marketwatch.com/marketwatch/topstories/", "MarketWatch"),
     ]
     collected = []
     seen_titles = set()
@@ -394,48 +394,49 @@ def fetch_global_news_with_images(limit=10):
 
 
 def fetch_priority_bigtech_news(limit=6):
-    """MSFT · GOOGL · TSLA 최우선 검색 후 나머지 빅테크 뉴스로 6건 채우기 + 대표 이미지 수집"""
-    priority_queries = [
-        ("MSFT", "MSFT OR Microsoft stock"),
-        ("GOOGL", "GOOGL OR Alphabet OR Google stock"),
-        ("TSLA", "TSLA OR Tesla stock"),
+    """MSFT · GOOGL · TSLA 최우선 + 나머지 빅테크 뉴스 6건 (Yahoo Finance 종목 공식 RSS 우선 사용으로 썸네일 이미지 확보)"""
+    priority_feeds = [
+        ("MSFT", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT&region=US&lang=en-US", "Yahoo Finance · MSFT"),
+        ("GOOGL", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US", "Yahoo Finance · GOOGL"),
+        ("TSLA", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSLA&region=US&lang=en-US", "Yahoo Finance · TSLA"),
     ]
     collected = []
-    seen_links = set()
+    seen_titles = set()
 
-    for ticker, query in priority_queries:
+    for ticker, feed_url, default_src in priority_feeds:
         if len(collected) >= limit:
             break
-        url = f"https://news.google.com/rss/search?q={requests.utils.quote(query)}&hl=en-US&gl=US&ceid=US:en"
-        feed = feedparser.parse(url)
+        feed = feedparser.parse(feed_url)
         items = parse_entries_to_items(
             feed.entries,
             region="global",
-            default_source="Google News",
+            default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=2,
+            limit=4,
             tag_prefix=ticker,
         )
+        added_for_ticker = 0
         for item in items:
-            if item["url"] not in seen_links and len(collected) < limit:
-                seen_links.add(item["url"])
+            if item["title"] not in seen_titles and added_for_ticker < 2 and len(collected) < limit:
+                seen_titles.add(item["title"])
                 item["id"] = f"bt-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
+                added_for_ticker += 1
 
     if len(collected) < limit:
-        fallback_url = "https://news.google.com/rss/search?q=NVDA+OR+AAPL+OR+AMZN+OR+META+stock&hl=en-US&gl=US&ceid=US:en"
-        fb_feed = feedparser.parse(fallback_url)
+        extra_url = "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,AAPL,AMZN,META,AVGO,AMD&region=US&lang=en-US"
+        fb_feed = feedparser.parse(extra_url)
         fb_items = parse_entries_to_items(
             fb_feed.entries,
             region="global",
-            default_source="Google News",
+            default_source="Yahoo Finance · BigTech",
             start_idx=len(collected) + 1,
-            limit=limit,
+            limit=limit * 2,
         )
         for item in fb_items:
-            if item["url"] not in seen_links and len(collected) < limit:
-                seen_links.add(item["url"])
+            if item["title"] not in seen_titles and len(collected) < limit:
+                seen_titles.add(item["title"])
                 item["id"] = f"bt-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
@@ -456,7 +457,6 @@ def build_schedule():
             "text": text,
         })
 
-    # 1) 2026년 하반기~2027년 상반기 주요 FOMC 및 거시경제 정례 이벤트
     macro_calendar = {
         "2026-12-08": ("연준·FOMC", "🇺🇸 미국 FOMC 정례회의 1일차 개막 (현지시간 12/8~9)"),
         "2026-12-09": ("연준·FOMC", "🇺🇸 미국 FOMC 정례회의 2일차 (한국시간 10일 새벽 결과 발표 대기)"),
@@ -475,7 +475,6 @@ def build_schedule():
     for d_str, (cat, desc) in macro_calendar.items():
         add_event(d_str, cat, desc)
 
-    # 2) 빅테크 10종목 향후 실적 발표 예정일 자동 조회 (yfinance calendar)
     tickers = ["MSFT", "GOOGL", "TSLA", "AAPL", "NVDA", "AMZN", "META", "AVGO", "MU", "AMD"]
     for sym in tickers:
         try:
@@ -489,7 +488,6 @@ def build_schedule():
         except Exception:
             pass
 
-    # 3) 향후 14일 날짜별 일정 조합 (이벤트가 없는 평일은 정규장 체크 안내)
     items = []
     for i in range(14):
         d = NOW_KST + timedelta(days=i)
