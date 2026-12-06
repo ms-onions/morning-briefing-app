@@ -172,7 +172,7 @@
         </div>
       </div>
 
-      <!-- 3단 세그먼트 필 메인 탭 (날씨·미국시장·일정 / 국내 뉴스 / 해외·빅테크 뉴스) -->
+      <!-- 3단 세그먼트 필 메인 탭 (날씨·시장·일정 / 국내 경제 / 해외·빅테크) -->
       <div class="grid grid-cols-3 sm:inline-flex items-center p-1 rounded-2xl bg-indigo-100/60 dark:bg-slate-800/80 border border-indigo-200/50 dark:border-slate-700/70 w-full sm:w-auto gap-1">
         <button id="tabMarketBtn" onclick="switchMainTab('market')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all truncate">
           🌤️ 날씨·시장·일정
@@ -266,7 +266,7 @@
       <div id="indicesGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 3. 시장 심리 및 위험 지표 (1행 2열 · 왼쪽 외곽 컬러 보더 + 클릭 시 과거 변동이력 차트) -->
+    <!-- 3. 시장 심리 및 위험 지표 (1행 2열 · 3번 배지 색상과 동일한 퓨시아 분홍색 좌측 보더 통일) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -393,7 +393,7 @@
 
     <!-- 해외 경제 + 주요 빅테크 뉴스 섹션 (해외 탭 활성 시 표시) -->
     <div id="globalWrapperSection" class="hidden space-y-9">
-      <!-- 주요 빅테크 뉴스 (해외 탭으로 이동) -->
+      <!-- 주요 빅테크 뉴스 (대표 썸네일 이미지 포함) -->
       <section id="bigTechNewsSection" class="space-y-3.5">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
@@ -901,7 +901,7 @@
         </div>
       `).join('');
 
-      // 3. 시장 심리 및 위험 지표 (1행 2열 · 2번 미국증시처럼 왼쪽 외곽 컬러 보더 적용 + 클릭 시 변동이력)
+      // 3. 시장 심리 및 위험 지표 (6개 타일 모두 3번 제목 배지와 같은 퓨시아 분홍색 좌측 보더로 통일)
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
       if (m.fearGreed) {
@@ -909,7 +909,7 @@
         const fgSign = fg.diff >= 0 ? '+' : '';
         const fgPct = Math.min(100, Math.max(0, Number(fg.score) || 0));
         macroEl.innerHTML = `
-          <div onclick="openHistoryModal('macro', 'fearGreed')" class="bento-card cursor-pointer border-l-4 border-l-amber-500">
+          <div onclick="openHistoryModal('macro', 'fearGreed')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
             <div class="text-xs font-extrabold text-amber-600 dark:text-amber-400">CNN Fear &amp; Greed</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${fg.score}</span>
@@ -930,7 +930,7 @@
             <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비 · 차트 보기</p>
           </div>
 
-          <div onclick="openHistoryModal('macro', 'us10y')" class="bento-card cursor-pointer border-l-4 border-l-blue-500">
+          <div onclick="openHistoryModal('macro', 'us10y')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
             <div class="text-xs font-extrabold text-blue-600 dark:text-blue-400">미국 10년물 국채금리</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${m.us10y.price}%</span>
@@ -939,7 +939,7 @@
             <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비 · 차트 보기</p>
           </div>
 
-          <div onclick="openHistoryModal('macro', 'wti')" class="bento-card cursor-pointer border-l-4 border-l-orange-500">
+          <div onclick="openHistoryModal('macro', 'wti')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
             <div class="text-xs font-extrabold text-orange-600 dark:text-orange-400">WTI (서부텍사스산원유)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">$${m.wti.price}</span>
@@ -948,7 +948,7 @@
             <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">배럴당 선물 · 차트 보기</p>
           </div>
 
-          <div onclick="openHistoryModal('macro', 'gold')" class="bento-card cursor-pointer border-l-4 border-l-yellow-500">
+          <div onclick="openHistoryModal('macro', 'gold')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
             <div class="text-xs font-extrabold text-yellow-600 dark:text-yellow-400">금 (Gold · COMEX)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">$${m.gold.price.toLocaleString()}</span>
@@ -957,7 +957,7 @@
             <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">온스당 선물 · 차트 보기</p>
           </div>
 
-          <div onclick="openHistoryModal('macro', 'usdkrw')" class="bento-card cursor-pointer border-l-4 border-l-emerald-500">
+          <div onclick="openHistoryModal('macro', 'usdkrw')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
             <div class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">원/달러 환율 (USD/KRW)</div>
             <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
               <span class="text-xl sm:text-2xl font-black tabular-nums">${m.usdkrw.price.toLocaleString()}원</span>
@@ -1136,7 +1136,6 @@
         </div>
       `;
 
-      // SVG 라인 차트 그리기
       const W = 560;
       const H = 190;
       const padX = 14;
@@ -1168,7 +1167,6 @@
         </div>
       `;
 
-      // 최신순 표 렌더링
       const rev = [...pts].reverse();
       tbody.innerHTML = rev.map((p, idx) => {
         const prevItem = rev[idx + 1];
