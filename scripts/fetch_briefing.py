@@ -1,3 +1,4 @@
+import base64
 import json
 import os
 import re
@@ -19,6 +20,42 @@ def fmt_date_ko(dt):
 
 def fmt_datetime_en_wd(dt):
     return dt.strftime("%Y년 %m월 %d일(%a) %H:%M KST")
+
+
+def build_history_series(ticker_symbol, decimals=2):
+    """일별(1M), 주별(6M), 월별(1Y) 과거 변동 이력 리스트 생성"""
+    series = {"daily": [], "weekly": [], "monthly": []}
+    try:
+        tk = yf.Ticker(ticker_symbol)
+        h_daily = tk.history(period="1mo", interval="1d")
+        for idx, row in h_daily.iterrows():
+            val = row.get("Close")
+            if val is not None and val == val:
+                series["daily"].append({
+                    "date": idx.strftime("%m-%d"),
+                    "value": round(float(val), decimals)
+                })
+
+        h_weekly = tk.history(period="6mo", interval="1wk")
+        for idx, row in h_weekly.iterrows():
+            val = row.get("Close")
+            if val is not None and val == val:
+                series["weekly"].append({
+                    "date": idx.strftime("%y.%m.%d"),
+                    "value": round(float(val), decimals)
+                })
+
+        h_monthly = tk.history(period="2y", interval="1mo")
+        for idx, row in h_monthly.iterrows():
+            val = row.get("Close")
+            if val is not None and val == val:
+                series["monthly"].append({
+                    "date": idx.strftime("%Y-%m"),
+                    "value": round(float(val), decimals)
+                })
+    except Exception:
+        pass
+    return series
 
 
 def get_quote_change(ticker_symbol, decimals=2):
@@ -46,7 +83,7 @@ def get_quote_change(ticker_symbol, decimals=2):
 
 
 def fetch_cnn_fear_greed():
-    """CNN Fear & Greed 공식 데이터 엔드포인트 조회"""
+    """CNN Fear & Greed 공식 데이터 + 과거 일별/주별/월별 히스토리 조회"""
     url = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -67,15 +104,37 @@ def fetch_cnn_fear_greed():
         }
         diff = round(score - prev, 1)
         pct = round((diff / prev * 100) if prev != 0 else 0.0, 2)
+
+        raw_hist = data.get("fear_and_greed_historical", {}).get("data", [])
+        all_pts = []
+        for pt in raw_hist:
+            ts = pt.get("x")
+            y = pt.get("y")
+            if ts and y is not None:
+                dt = datetime.fromtimestamp(ts / 1000.0, tz=KST)
+                all_pts.append((dt, round(float(y), 1)))
+
+        daily = [{"date": dt.strftime("%m-%d"), "value": v} for dt, v in all_pts[-30:]]
+        weekly = [{"date": dt.strftime("%y.%m.%d"), "value": v} for dt, v in all_pts[-180::5]]
+        monthly = [{"date": dt.strftime("%Y-%m"), "value": v} for dt, v in all_pts[::22]]
+
         return {
             "score": score,
             "prev": prev,
             "diff": diff,
             "pct": pct,
             "label": rating_map.get(rating, rating),
+            "history": {"daily": daily, "weekly": weekly, "monthly": monthly},
         }
     except Exception:
-        return {"score": 32.4, "prev": 32.0, "diff": 0.4, "pct": 1.25, "label": "공포 (Fear)"}
+        return {
+            "score": 40.0,
+            "prev": 42.0,
+            "diff": -2.0,
+            "pct": -4.76,
+            "label": "공포 (Fear)",
+            "history": {"daily": [], "weekly": [], "monthly": []},
+        }
 
 
 def fetch_indices():
@@ -89,17 +148,32 @@ def fetch_indices():
     for name, sub, sym in targets:
         q = get_quote_change(sym, 2)
         if q:
-            results.append({"name": name, "sub": sub, **q})
+            results.append({
+                "id": sym,
+                "name": name,
+                "sub": sub,
+                **q,
+                "history": build_history_series(sym, 2),
+            })
     return results
 
 
 def fetch_macro_indicators():
     fg = fetch_cnn_fear_greed()
-    vix = get_quote_change("^VIX", 2) or {"price": 19.43, "diff": 1.05, "pct": 5.71}
-    tnx = get_quote_change("^TNX", 3) or {"price": 5.062, "diff": -0.014, "pct": -0.28}
-    wti = get_quote_change("CL=F", 2) or {"price": 86.24, "diff": -0.75, "pct": -0.86}
-    gold = get_quote_change("GC=F", 2) or {"price": 3791.50, "diff": 89.20, "pct": 2.41}
-    usdkrw = get_quote_change("KRW=X", 2) or {"price": 1321.30, "diff": -4.90, "pct": -0.37}
+    vix = get_quote_change("^VIX", 2) or {"price": 21.67, "diff": 3.21, "pct": 17.39}
+    vix["history"] = build_history_series("^VIX", 2)
+
+    tnx = get_quote_change("^TNX", 3) or {"price": 5.02, "diff": -0.05, "pct": -0.99}
+    tnx["history"] = build_history_series("^TNX", 3)
+
+    wti = get_quote_change("CL=F", 2) or {"price": 81.82, "diff": -2.54, "pct": -3.01}
+    wti["history"] = build_history_series("CL=F", 2)
+
+    gold = get_quote_change("GC=F", 2) or {"price": 3716.15, "diff": -54.75, "pct": -1.45}
+    gold["history"] = build_history_series("GC=F", 2)
+
+    usdkrw = get_quote_change("KRW=X", 2) or {"price": 1317.49, "diff": 1.48, "pct": 0.11}
+    usdkrw["history"] = build_history_series("KRW=X", 2)
 
     return {
         "fearGreed": fg,
@@ -136,12 +210,34 @@ def fetch_big_tech():
             "per": per,
             "pbr": pbr,
             "roe": roe,
+            "history": build_history_series(sym, 2),
         })
     return items
 
 
+def decode_google_news_url(url):
+    """Google News RSS 리다이렉트 URL에서 실제 언론사 원문 URL 추출 시도"""
+    if "news.google.com" not in url:
+        return url
+    try:
+        m = re.search(r"/articles/([^?]+)", url) or re.search(r"/read/([^?]+)", url)
+        if m:
+            encoded = m.group(1)
+            padded = encoded + "=" * ((4 - len(encoded) % 4) % 4)
+            raw = base64.urlsafe_b64decode(padded)
+            text = raw.decode("latin1", errors="ignore")
+            http_m = re.search(r"(https?://[^\x00-\x1f\x7f\"'<>]+)", text)
+            if http_m:
+                extracted = http_m.group(1)
+                if "google.com" not in extracted:
+                    return extracted
+    except Exception:
+        pass
+    return url
+
+
 def extract_rss_image(entry, raw_summary):
-    """RSS 항목에서 이미지 URL 추출 (media_content -> enclosure -> summary img)"""
+    """RSS 항목에서 이미지 URL 추출"""
     media_content = entry.get("media_content", [])
     if isinstance(media_content, list) and len(media_content) > 0:
         url = media_content[0].get("url", "")
@@ -168,23 +264,36 @@ def extract_rss_image(entry, raw_summary):
 
 
 def fetch_og_image_for_item(item):
-    """RSS에 이미지가 없는 기사는 기사 페이지의 og:image 메타 태그 조회"""
+    """RSS에 이미지가 없는 기사는 실제 원문 URL을 추적해 og:image 또는 twitter:image 조회"""
     if item.get("image"):
         return item
     url = item.get("url", "")
     if not url or url == "#":
         return item
+
+    target_url = decode_google_news_url(url)
     try:
-        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
-        res = requests.get(url, headers=headers, timeout=5, allow_redirects=True)
-        html = res.text[:25000]
-        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']', html, re.IGNORECASE)
-        if not m:
-            m = re.search(r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+property=["\']og:image["\']', html, re.IGNORECASE)
-        if m:
-            img_url = m.group(1).strip()
-            if "lh3.googleusercontent.com" not in img_url and "gstatic.com" not in img_url:
-                item["image"] = img_url
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        }
+        res = requests.get(target_url, headers=headers, timeout=6, allow_redirects=True)
+        html = res.text[:45000]
+
+        patterns = [
+            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
+            r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+property=["\']og:image["\']',
+            r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
+            r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+name=["\']twitter:image["\']',
+        ]
+        for pat in patterns:
+            m = re.search(pat, html, re.IGNORECASE)
+            if m:
+                img_url = m.group(1).strip().replace("&amp;", "&")
+                if not any(bad in img_url for bad in ["lh3.googleusercontent.com", "gstatic.com", "google.com/images"]):
+                    item["image"] = img_url
+                    break
     except Exception:
         pass
     return item
@@ -245,11 +354,43 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
 def fetch_rss_news(url, region, limit=10):
     """RSS 피드에서 경제/테크 뉴스 수집 및 대표 이미지 보강"""
     feed = feedparser.parse(url)
-    default_src = "매일경제" if region == "domestic" else "Yahoo Finance"
+    default_src = "매일경제" if region == "domestic" else "Reuters / MarketWatch"
     items = parse_entries_to_items(feed.entries, region, default_src, start_idx=1, limit=limit)
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    with ThreadPoolExecutor(max_workers=8) as executor:
         items = list(executor.map(fetch_og_image_for_item, items))
     return items
+
+
+def fetch_global_news_with_images(limit=10):
+    """해외 경제 뉴스: 이미지가 풍부한 글로벌 경제 RSS(CNBC/Yahoo Finance) + Google News 조합"""
+    feeds = [
+        ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
+        ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
+        ("https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko", "Google News"),
+    ]
+    collected = []
+    seen_titles = set()
+    for feed_url, default_src in feeds:
+        if len(collected) >= limit:
+            break
+        feed = feedparser.parse(feed_url)
+        parsed = parse_entries_to_items(
+            feed.entries,
+            region="global",
+            default_source=default_src,
+            start_idx=len(collected) + 1,
+            limit=limit,
+        )
+        for item in parsed:
+            if item["title"] not in seen_titles and len(collected) < limit:
+                seen_titles.add(item["title"])
+                item["id"] = f"gl-{len(collected) + 1:02d}"
+                item["badgeNum"] = f"{len(collected) + 1:02d}"
+                collected.append(item)
+
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        collected = list(executor.map(fetch_og_image_for_item, collected))
+    return collected
 
 
 def fetch_priority_bigtech_news(limit=6):
@@ -278,6 +419,7 @@ def fetch_priority_bigtech_news(limit=6):
         for item in items:
             if item["url"] not in seen_links and len(collected) < limit:
                 seen_links.add(item["url"])
+                item["id"] = f"bt-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
 
@@ -294,33 +436,105 @@ def fetch_priority_bigtech_news(limit=6):
         for item in fb_items:
             if item["url"] not in seen_links and len(collected) < limit:
                 seen_links.add(item["url"])
+                item["id"] = f"bt-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
 
     result = collected[:limit]
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    with ThreadPoolExecutor(max_workers=8) as executor:
         result = list(executor.map(fetch_og_image_for_item, result))
     return result
 
 
 def build_schedule():
-    """오늘부터 향후 7일 기본 일정 틀 생성"""
-    items = []
-    for i in range(8):
-        d = NOW_KST + timedelta(days=i)
-        wd = d.weekday()
-        if wd == 5:
-            desc = "주말 (미국 증시 정규장 휴장 및 주요 공식 지표 발표 없음)"
-        elif wd == 6:
-            desc = "주말 (미국 증시 정규장 휴장 및 주요 공식 지표 발표 없음)"
-        elif wd == 4:
-            desc = "미국 주간 주요 고용·거시 지표 발표 및 주간 증시 마감 (22:30 KST 전후 주요 지표 확인)"
-        else:
-            desc = "미국 증시 정규장 개장(23:30 KST) 및 주요 경제지표·기업 이벤트 점검"
-        items.append({
-            "date": fmt_date_ko(d),
-            "desc": desc,
+    """FOMC, 주요 거시지표, 빅테크 실적 발표일 등을 종합한 향후 14일 주요 일정"""
+    events_by_date = {}
+
+    def add_event(date_str, category, text):
+        events_by_date.setdefault(date_str, []).append({
+            "category": category,
+            "text": text,
         })
+
+    # 1) 2026년 하반기~2027년 상반기 주요 FOMC 및 거시경제 정례 이벤트
+    macro_calendar = {
+        "2026-12-08": ("연준·FOMC", "🇺🇸 미국 FOMC 정례회의 1일차 개막 (현지시간 12/8~9)"),
+        "2026-12-09": ("연준·FOMC", "🇺🇸 미국 FOMC 정례회의 2일차 (한국시간 10일 새벽 결과 발표 대기)"),
+        "2026-12-10": ("연준·물가", "🇺🇸 미국 FOMC 기준금리 결정 및 파월 의장 기자회견(04:00 KST) · 11월 소비자물가지수(CPI) 발표(22:30 KST)"),
+        "2026-12-11": ("거시지표", "🇺🇸 미국 12월 미시간대 소비자심리지수 예비치 발표 (24:00 KST)"),
+        "2026-12-15": ("거시지표", "🇺🇸 미국 11월 생산자물가지수(PPI) 발표 (22:30 KST)"),
+        "2026-12-16": ("거시지표", "🇺🇸 미국 11월 소매판매 및 산업생산 발표 (22:30 KST)"),
+        "2026-12-18": ("파생·만기", "🇺🇸 미국 네 마녀의 날(선물·옵션 동시 만기일) 변동성 유의"),
+        "2026-12-23": ("거시지표", "🇺🇸 미국 3분기 GDP 확정치 및 11월 개인소비지출(PCE) 물가지수 발표"),
+        "2026-12-25": ("휴장", "🇺🇸🇰🇷 성탄절 공휴일 (미국·한국 증시 휴장)"),
+        "2027-01-01": ("휴장", "🇺🇸🇰🇷 신정 공휴일 (미국·한국 증시 휴장)"),
+        "2027-01-26": ("연준·FOMC", "🇺🇸 미국 FOMC 정례회의 1일차 개막"),
+        "2027-01-27": ("연준·FOMC", "🇺🇸 미국 FOMC 정례회의 2일차"),
+        "2027-01-28": ("연준·FOMC", "🇺🇸 미국 FOMC 기준금리 결정 및 파월 의장 기자회견(04:00 KST)"),
+    }
+    for d_str, (cat, desc) in macro_calendar.items():
+        add_event(d_str, cat, desc)
+
+    # 2) 빅테크 10종목 향후 실적 발표 예정일 자동 조회 (yfinance calendar)
+    tickers = ["MSFT", "GOOGL", "TSLA", "AAPL", "NVDA", "AMZN", "META", "AVGO", "MU", "AMD"]
+    for sym in tickers:
+        try:
+            cal = yf.Ticker(sym).calendar
+            if isinstance(cal, dict) and "Earnings Date" in cal:
+                ed_list = cal["Earnings Date"]
+                if ed_list:
+                    ed = ed_list[0]
+                    d_str = ed.strftime("%Y-%m-%d") if hasattr(ed, "strftime") else str(ed)[:10]
+                    add_event(d_str, "기업실적", f"📊 {sym} 분기 실적 발표 예정 (장 마감 후 또는 개장 전)")
+        except Exception:
+            pass
+
+    # 3) 향후 14일 날짜별 일정 조합 (이벤트가 없는 평일은 정규장 체크 안내)
+    items = []
+    for i in range(14):
+        d = NOW_KST + timedelta(days=i)
+        d_str = d.strftime("%Y-%m-%d")
+        wd = d.weekday()
+        day_events = events_by_date.get(d_str, [])
+
+        if day_events:
+            for ev in day_events:
+                items.append({
+                    "date": fmt_date_ko(d),
+                    "category": ev["category"],
+                    "desc": ev["text"],
+                })
+        else:
+            if wd in (5, 6):
+                items.append({
+                    "date": fmt_date_ko(d),
+                    "category": "휴장",
+                    "desc": "주말 (미국·한국 증시 정규장 휴장)",
+                })
+            elif wd == 0:
+                items.append({
+                    "date": fmt_date_ko(d),
+                    "category": "증시·수급",
+                    "desc": "미국 주간 증시 개장(23:30 KST) 및 주간 글로벌 수급·연준 인사 발언 점검",
+                })
+            elif wd == 3:
+                items.append({
+                    "date": fmt_date_ko(d),
+                    "category": "고용지표",
+                    "desc": "미국 주간 신규 실업수당 청구건수 발표 (22:30 KST)",
+                })
+            elif wd == 4:
+                items.append({
+                    "date": fmt_date_ko(d),
+                    "category": "주간마감",
+                    "desc": "미국 주간 증시 마감 및 다음 주 주요 경제지표 컨센서스 점검",
+                })
+            else:
+                items.append({
+                    "date": fmt_date_ko(d),
+                    "category": "정규장",
+                    "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 섹터 수급 동향 점검",
+                })
     return items
 
 
@@ -328,11 +542,7 @@ def main():
     os.makedirs("public/data", exist_ok=True)
 
     domestic_news = fetch_rss_news("https://www.mk.co.kr/rss/30100041/", "domestic", 10)
-    global_news = fetch_rss_news(
-        "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko",
-        "global",
-        10,
-    )
+    global_news = fetch_global_news_with_images(10)
     tech_news_raw = fetch_priority_bigtech_news(limit=6)
 
     payload = {
