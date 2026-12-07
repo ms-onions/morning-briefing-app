@@ -13,7 +13,6 @@ import requests
 import yfinance as yf
 import feedparser
 
-# 필수 라이브러리 자동 점검 및 설치 (GitHub Actions 환경 대응)
 for pkg, mod in [
     ("deep-translator", "deep_translator"),
     ("trafilatura", "trafilatura"),
@@ -339,22 +338,24 @@ NOISE_PATTERNS = [
     r"마켓인", r"프리미엄\s*콘텐츠", r"유료\s*회원", r"이벤트\s*안내", r"당첨자\s*발표",
     r"SBS\s*뉴스", r"제보하기", r"영상\s*편집", r"사진\s*제공", r"본문\s*내용\s*듣기",
     r"글자\s*크기", r"인쇄하기", r"북마크", r"공유하기", r"We use cookies",
-    r"Manage preferences", r"Accept all", r"Skip to main content"
+    r"Manage preferences", r"Accept all", r"Skip to main content",
+    r"Thank you for your patience", r"Oops, something went wrong", r"Please try again later",
+    r"Title:", r"URL Source:", r"Markdown Content:", r"Published Time:"
 ]
 
 
 def is_natural_human_text(s):
-    if not s or len(s) < 16 or len(s) > 300:
+    if not s or len(s) < 18 or len(s) > 320:
         return False
     code_chars = re.findall(r'[{}\[\]();=<>~|\\^$#`]', s)
     if len(code_chars) / len(s) > 0.06:
         return False
     space_count = s.count(" ")
-    if space_count / len(s) < 0.06:
+    if space_count / len(s) < 0.05:
         return False
     if re.search(r'[A-Za-z0-9_~!=+]{22,}', s):
         return False
-    if not re.search(r'[.!?다요죠음함됨"\'”’]$', s):
+    if s.startswith(("http", "![", "[", "* [", "- [", "#", "|")):
         return False
     for pat in NOISE_PATTERNS:
         if re.search(pat, s, re.IGNORECASE):
@@ -418,60 +419,68 @@ def extract_body_with_trafilatura_and_bs4(raw_html):
     return blocks
 
 
-def fetch_naver_news_fallback(title):
-    clean_title = re.sub(r"\[[^\]]+\]|\([^\)]+\)", " ", title).strip()
-    query = " ".join(clean_title.split()[:6])
-    if not query:
+def fetch_via_jina_reader(target_url):
+    """JS 렌더링이나 봇 차단으로 본문이 안 잡히는 페이지를 r.jina.ai 리더 프록시로 추출"""
+    if not target_url or not target_url.startswith("http"):
         return []
     try:
-        search_url = f"https://search.naver.com/search.naver?where=news&query={quote(query)}"
-        res = requests.get(search_url, headers=HEADERS, timeout=7)
-        naver_links = re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+', res.text)
-        for n_url in naver_links[:2]:
-            art_res = requests.get(n_url, headers=HEADERS, timeout=7)
-            if art_res.ok:
-                blocks = extract_body_with_trafilatura_and_bs4(art_res.text)
-                if len(blocks) >= 3:
-                    return blocks
+        jina_url = f"https://r.jina.ai/{target_url}"
+        res = requests.get(
+            jina_url,
+            headers={"User-Agent": HEADERS["User-Agent"], "X-Return-Format": "text"},
+            timeout=12,
+        )
+        if not res.ok:
+            return []
+        lines = []
+        for raw_line in res.text.split("\n"):
+            line = raw_line.strip()
+            # 마크다운 링크·이미지·헤더 제거
+            if not line or line.startswith(("#", "!", "[", "*", "-", ">", "http", "Title:", "URL Source:", "Published Time:", "Markdown Content:")):
+                continue
+            line = re.sub(r"\[([^\]]+)\]\([^\)]+\)", r"\1", line)
+            line = re.sub(r"\s+", " ", line).strip()
+            if len(line) >= 25:
+                lines.append(line)
+        return lines
     except Exception:
-        pass
-    return []
+        return []
 
 
-def fetch_global_news_fallback(title):
-    """CNBC/Yahoo 원문이 봇 차단된 경우 Bing News RSS로 동일 이슈의 타 매체 본문 4~5줄 확보"""
-    clean_title = re.sub(r"[^A-Za-z0-9\s'-]", " ", title).strip()
-    query = " ".join(clean_title.split()[:8])
+def fetch_google_news_cluster_lines(title, lang="ko"):
+    """Google News RSS 클러스터에서 동일 사건을 다룬 복수 언론사의 핵심 요약 문단 확보"""
+    clean_title = re.sub(r"\[[^\]]+\]|\([^\)]+\)", " ", title).strip()
+    query = " ".join(clean_title.split()[:7])
     if not query:
         return []
     try:
-        bing_rss_url = f"https://www.bing.com/news/search?q={quote(query)}&format=rss"
-        feed = feedparser.parse(bing_rss_url)
-        collected_blocks = []
+        if lang == "ko":
+            g_url = f"https://news.google.com/rss/search?q={quote(query)}&hl=ko&gl=KR&ceid=KR:ko"
+        else:
+            g_url = f"https://news.google.com/rss/search?q={quote(query)}&hl=en-US&gl=US&ceid=US:en"
+
+        feed = feedparser.parse(g_url)
+        cluster_lines = []
         for entry in feed.entries[:4]:
-            desc = clean_html_text(entry.get("summary", entry.get("description", "")))
-            if len(desc) >= 30:
-                collected_blocks.append(desc)
-            link = entry.get("link", "")
-            # Bing 리다이렉트 URL에서 실제 언론사 주소 추출 시도
-            m = re.search(r"url=(https?%3a%2f%2f[^&]+)", link, re.IGNORECASE)
-            real_url = requests.utils.unquote(m.group(1)) if m else link
-            if real_url and not any(b in real_url for b in ["bing.com", "msn.com", "cnbc.com", "yahoo.com"]):
-                try:
-                    art_res = requests.get(real_url, headers=HEADERS, timeout=6, allow_redirects=True)
-                    if art_res.ok:
-                        blocks = extract_body_with_trafilatura_and_bs4(art_res.text)
-                        if len(blocks) >= 3:
-                            return blocks + collected_blocks
-                except Exception:
-                    pass
-        return collected_blocks
+            raw_desc = entry.get("summary", entry.get("description", ""))
+            # Google News 클러스터의 <li> 항목들 각각 추출
+            li_items = re.findall(r"<li[^>]*>(.*?)</li>", raw_desc, flags=re.DOTALL | re.IGNORECASE)
+            if li_items:
+                for li in li_items:
+                    txt = clean_html_text(li)
+                    if len(txt) >= 22:
+                        cluster_lines.append(txt)
+            else:
+                txt = clean_html_text(raw_desc)
+                if len(txt) >= 22:
+                    cluster_lines.append(txt)
+        return cluster_lines
     except Exception:
         return []
 
 
 def build_detail_lines(candidate_texts, title, fallback_rss):
-    """기사 본문에서 자연스러운 핵심 문장 4~5개를 순서대로 추출"""
+    """기사 본문 및 연관 요약에서 자연스러운 핵심 문장 4~5개를 순서대로 추출"""
     sentences = []
     seen = set()
 
@@ -504,13 +513,11 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
         rss_parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+', clean_rss)
         for p in rss_parts:
             s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', p.strip()).strip()
-            if len(s) >= 14:
-                s_end = s if re.search(r'[.!?다요]$', s) else s + '.'
-                if is_natural_human_text(s_end):
-                    norm_key = re.sub(r'\W+', '', s_end)[:24]
-                    if norm_key and norm_key not in seen:
-                        seen.add(norm_key)
-                        sentences.append(s_end)
+            if len(s) >= 16 and is_natural_human_text(s):
+                norm_key = re.sub(r'\W+', '', s)[:24]
+                if norm_key and norm_key not in seen:
+                    seen.add(norm_key)
+                    sentences.append(s)
             if len(sentences) >= 5:
                 break
 
@@ -522,16 +529,18 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
 
 
 def enrich_article_details(item):
-    """원문 URL 접속 -> 본문·이미지 추출 -> 부족 시 국내(네이버)/해외(Bing) 본문 보충 -> 해외 뉴스 한국어 번역"""
+    """1차 직접 크롤링 -> 2차 r.jina.ai 본문 추출 -> 3차 Google News 클러스터 보충 -> 해외 뉴스 한국어 번역"""
     url = item.get("url", "")
     raw_rss = item.get("rawSummary", "")
     orig_title = item["title"]
+    region = item.get("region", "domestic")
     target_url = decode_google_news_url(url) if (url and url != "#") else ""
     candidate_blocks = []
 
+    # 1차: 직접 HTML 요청 및 trafilatura / BS4 추출
     if target_url:
         try:
-            res = requests.get(target_url, headers=HEADERS, timeout=9, allow_redirects=True)
+            res = requests.get(target_url, headers=HEADERS, timeout=8, allow_redirects=True)
             res.encoding = res.apparent_encoding or res.encoding
             raw_html = res.text[:350000]
 
@@ -553,30 +562,27 @@ def enrich_article_details(item):
             extracted_blocks = extract_body_with_trafilatura_and_bs4(raw_html)
             if extracted_blocks:
                 candidate_blocks.extend(extracted_blocks)
-
-            og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
-            if og_desc_m:
-                og_txt = clean_html_text(og_desc_m.group(1))
-                if og_txt:
-                    candidate_blocks.append(og_txt)
         except Exception:
             pass
 
     lines = build_detail_lines(candidate_blocks, orig_title, raw_rss)
 
-    # 3줄 미만일 경우 국내는 네이버 뉴스, 해외는 Bing 뉴스 백업으로 4~5줄 확보
+    # 2차: 봇 차단(Yahoo Finance, CNBC, 매경 등)으로 4줄 미만일 때 r.jina.ai 리더 프록시로 본문 추출
+    if len(lines) < 4 and target_url:
+        jina_blocks = fetch_via_jina_reader(target_url)
+        if jina_blocks:
+            candidate_blocks.extend(jina_blocks)
+            lines = build_detail_lines(candidate_blocks, orig_title, raw_rss)
+
+    # 3차: 그래도 4줄 미만이면 Google News 클러스터(동일 사건 다수 언론사 요약)에서 4~5줄 완성
     if len(lines) < 4:
-        if item.get("region") == "domestic":
-            naver_blocks = fetch_naver_news_fallback(orig_title)
-            if naver_blocks:
-                lines = build_detail_lines(candidate_blocks + naver_blocks, orig_title, raw_rss)
-        else:
-            global_blocks = fetch_global_news_fallback(orig_title)
-            if global_blocks:
-                lines = build_detail_lines(candidate_blocks + global_blocks, orig_title, raw_rss)
+        cluster_blocks = fetch_google_news_cluster_lines(orig_title, lang="ko" if region == "domestic" else "en")
+        if cluster_blocks:
+            candidate_blocks.extend(cluster_blocks)
+            lines = build_detail_lines(candidate_blocks, orig_title, raw_rss)
 
     # 해외 뉴스 및 빅테크 뉴스는 제목과 세부내용을 한국어로 번역
-    if item.get("region") == "global":
+    if region == "global":
         item["title"] = translate_to_ko(orig_title)
         translated_lines = []
         for line in lines[:5]:
@@ -732,7 +738,6 @@ def fetch_domestic_news(limit=10):
 
 
 def fetch_global_news_with_images(limit=10):
-    """해외 경제 뉴스: 본문 개방성이 높은 BBC Business · Guardian Business · CNBC · Investing 조합"""
     feeds = [
         ("https://feeds.bbci.co.uk/news/business/rss.xml", "BBC Business", 3),
         ("https://www.theguardian.com/uk/business/rss", "The Guardian", 3),
