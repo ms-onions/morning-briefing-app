@@ -1438,7 +1438,18 @@
         .replace(/>/g, '&gt;');
     }
 
+    
+
+
+
     function getCleanDetailLines(item) {
+      const bannedPhrases = [
+        'K-드라마 인기 요인과',
+        'Google 검색에서 매일경제',
+        '전체 기사 전문과 상세 도표는',
+        '부문 주요 뉴스로, 시장 수급'
+      ];
+
       let candidates = [];
       if (Array.isArray(item.keyPoints) && item.keyPoints.length > 0) {
         candidates = item.keyPoints;
@@ -1449,18 +1460,9 @@
 
       const cleaned = candidates
         .map(s => String(s || '').trim())
-        .filter(isCleanLineForDisplay);
+        .filter(s => isCleanLineForDisplay(s) && !bannedPhrases.some(bp => s.includes(bp)));
 
-      if (cleaned.length >= 2) {
-        return cleaned.slice(0, 5);
-      }
-
-      const fallback = [
-        `${item.title} (${item.source})`,
-        `${item.category} 부문 주요 뉴스로, 시장 수급 및 관련 업종 동향에 영향을 줄 수 있는 현안입니다.`,
-        `전체 기사 전문과 상세 도표는 하단 '원문 보기 ↗' 버튼을 눌러 확인하실 수 있습니다.`
-      ];
-      return [...cleaned, ...fallback].slice(0, 4);
+      return (cleaned.length > 0 ? cleaned : [item.title]).slice(0, 5);
     }
 
     function openDetailModal(id) {
