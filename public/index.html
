@@ -380,7 +380,7 @@
       <button id="resetNewsFiltersBtn" class="hidden text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">필터 초기화</button>
     </div>
 
-    <!-- 국내 경제 뉴스 섹션 (국내 탭 활성 시 표시) -->
+    <!-- 국내 경제 뉴스 섹션 -->
     <section id="domesticSection" class="space-y-3.5">
       <div class="flex items-center justify-between">
         <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2">
@@ -391,7 +391,7 @@
       <div id="domesticList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 해외 경제 + 주요 빅테크 뉴스 섹션 (해외 탭 활성 시 표시) -->
+    <!-- 해외 경제 + 주요 빅테크 뉴스 섹션 -->
     <div id="globalWrapperSection" class="hidden space-y-9">
       <!-- 주요 빅테크 뉴스 -->
       <section id="bigTechNewsSection" class="space-y-3.5">
@@ -425,7 +425,7 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 1: 뉴스 세부내용 모달 (간결한 핵심 요약 + 10줄 이내 줄바꿈 원문 요약) -->
+  <!-- MODAL 1: 뉴스 세부내용 모달 (핵심 내용 5줄 요약 단일 타일만 표시) -->
   <!-- ===================================================================== -->
   <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
@@ -441,14 +441,11 @@
           <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold leading-snug"></h3>
           <div class="mt-2 text-xs text-slate-500">언론사 · <strong id="modalSource" class="text-indigo-600 dark:text-indigo-400"></strong></div>
         </div>
-        <div class="p-4 rounded-2xl bg-gradient-to-br from-indigo-50/70 to-sky-50/70 dark:from-indigo-950/30 dark:to-slate-900 border border-indigo-100 dark:border-indigo-900/50">
-          <div class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400 mb-1.5">핵심 요약</div>
-          <p id="modalSummary" class="text-sm leading-relaxed"></p>
-        </div>
-        <div id="modalDeepDive" class="text-sm leading-relaxed"></div>
+        <!-- 핵심 내용 5줄 요약 단일 타일 -->
+        <div id="modalDeepDive"></div>
       </div>
       <div class="px-6 py-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 flex items-center justify-between">
-        <button id="modalCopyBtn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition">내용 복사</button>
+        <button id="modalCopyBtn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition">5줄 요약 복사</button>
         <div class="flex items-center gap-2">
           <button onclick="closeDetailModal()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400">닫기</button>
           <a id="modalOriginalLink" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-sm shadow-indigo-500/20 transition">원문 보기 ↗</a>
@@ -1282,7 +1279,7 @@
         const q = newsState.search.trim().toLowerCase();
         const hit = item.title.toLowerCase().includes(q)
           || item.summary.toLowerCase().includes(q)
-          || (item.fullContent || '').toLowerCase().includes(q)
+          || (item.keyPoints || []).join(' ').toLowerCase().includes(q)
           || item.source.toLowerCase().includes(q);
         if (!hit) return false;
       }
@@ -1332,7 +1329,7 @@
 
           <div class="mt-3.5 pt-2.5 border-t border-indigo-50 dark:border-slate-800/80 flex items-center justify-between gap-1.5">
             <button onclick="openDetailModal('${item.id}')" class="flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold bg-indigo-50/80 hover:bg-indigo-100 text-indigo-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 transition text-center">
-              세부내용
+              5줄 요약
             </button>
             <a href="${item.url}" target="_blank" rel="noopener noreferrer" onclick="markAsReadSilent('${item.id}')" class="flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white transition text-center shadow-2xs">
               원문 ↗
@@ -1435,28 +1432,16 @@
         .replace(/>/g, '&gt;');
     }
 
-    function buildFormattedLines(rawText) {
-      const cleaned = String(rawText || '').trim();
-      if (!cleaned) return [];
-
-      // 기존 줄바꿈이 있으면 우선 분리하고, 한 줄이 너무 길면 문장 단위로 추가 분할해 최대 8줄 이내로 정리
-      const rawBlocks = cleaned.split(/\n+/).map(s => s.trim()).filter(Boolean);
-      const lines = [];
-
-      for (const blk of rawBlocks) {
-        const subSentences = blk.split(/(?<=[.!?다])\s+/).map(s => s.trim()).filter(s => s.length >= 15);
-        if (subSentences.length > 1) {
-          for (const s of subSentences) {
-            lines.push(s);
-            if (lines.length >= 8) break;
-          }
-        } else {
-          lines.push(blk);
-        }
-        if (lines.length >= 8) break;
+    function extractFiveLines(item) {
+      if (Array.isArray(item.keyPoints) && item.keyPoints.length > 0) {
+        return item.keyPoints.slice(0, 5);
       }
-
-      return lines.slice(0, 8);
+      const raw = (item.fullContent || item.summary || '').trim();
+      const parts = raw
+        .split(/\n+|(?<=[.!?])\s+|(?<=다\.)\s+/)
+        .map(s => s.trim())
+        .filter(s => s.length >= 18);
+      return (parts.length ? parts : [raw]).slice(0, 5);
     }
 
     function openDetailModal(id) {
@@ -1478,26 +1463,24 @@
       document.getElementById('modalBadges').innerHTML = `<span class="px-2.5 py-0.5 rounded-lg text-xs font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 text-white">${item.regionLabel} #${item.badgeNum}</span><span class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-800 border border-indigo-100 dark:border-slate-700">${item.category}</span>`;
       document.getElementById('modalTitle').textContent = item.title;
       document.getElementById('modalSource').textContent = item.source;
-      document.getElementById('modalSummary').textContent = item.summary;
 
-      const rawBody = (item.fullContent && item.fullContent.trim()) ? item.fullContent.trim() : item.summary;
-      const lines = buildFormattedLines(rawBody);
-      const formattedBodyHTML = lines
-        .map(line => `
-          <div class="flex items-start gap-2.5">
-            <span class="text-indigo-500 dark:text-indigo-400 font-black mt-0.5 shrink-0">•</span>
-            <p class="flex-1 text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHTML(line)}</p>
+      const lines = extractFiveLines(item);
+      const listHTML = lines
+        .map((line, i) => `
+          <div class="flex items-start gap-3">
+            <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-indigo-100 dark:bg-indigo-950/90 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold shrink-0 mt-0.5">${i + 1}</span>
+            <p class="flex-1 text-slate-800 dark:text-slate-200 leading-relaxed">${escapeHTML(line)}</p>
           </div>
         `)
         .join('');
 
       document.getElementById('modalDeepDive').innerHTML = `
-        <div class="p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-800/40">
-          <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-            <span class="text-xs font-extrabold text-slate-800 dark:text-slate-100">원문 주요 내용 (핵심 ${lines.length}줄 정리)</span>
-            <span class="text-[11px] text-slate-400">전체 기사는 '원문 보기 ↗' 확인</span>
+        <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-indigo-50/75 to-sky-50/75 dark:from-indigo-950/30 dark:to-slate-900 border border-indigo-100 dark:border-indigo-900/50">
+          <div class="flex items-center justify-between mb-3.5 pb-2 border-b border-indigo-100/80 dark:border-slate-800">
+            <span class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400">핵심 내용 요약 (5줄 정리)</span>
+            <span class="text-[11px] text-slate-400">기사 본문 기준</span>
           </div>
-          <div class="space-y-2.5 text-sm">${formattedBodyHTML}</div>
+          <div class="space-y-3 text-sm">${listHTML}</div>
         </div>
       `;
       document.getElementById('modalOriginalLink').href = item.url;
@@ -1604,10 +1587,10 @@
       document.getElementById('modalCopyBtn').addEventListener('click', () => {
         const item = newsState.activeModalItem;
         if (!item) return;
-        const lines = buildFormattedLines(item.fullContent || item.summary);
-        const formattedCopy = lines.map(l => `• ${l}`).join('\n');
+        const lines = extractFiveLines(item);
+        const formattedCopy = lines.map((l, idx) => `${idx + 1}. ${l}`).join('\n');
         navigator.clipboard.writeText(`[${item.regionLabel} ${item.badgeNum}] ${item.title}\n\n${formattedCopy}\n\n원문: ${item.url}`);
-        showToast('선택한 기사 내용이 복사되었습니다.');
+        showToast('5줄 요약 내용이 복사되었습니다.');
       });
 
       const savedRegion = JSON.parse(localStorage.getItem('mb_weather_region') || 'null');
