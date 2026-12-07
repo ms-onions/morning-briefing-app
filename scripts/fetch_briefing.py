@@ -267,70 +267,82 @@ def extract_rss_image(entry, raw_summary):
 def clean_html_text(raw_html):
     text = re.sub(r"<script[^>]*>.*?</script>", " ", raw_html, flags=re.DOTALL | re.IGNORECASE)
     text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<nav[^>]*>.*?</nav>", " ", text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<header[^>]*>.*?</header>", " ", text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<footer[^>]*>.*?</footer>", " ", text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r"<aside[^>]*>.*?</aside>", " ", text, flags=re.DOTALL | re.IGNORECASE)
     text = re.sub(r"<[^>]+>", " ", text)
     text = html_lib.unescape(text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
 
-def make_concise_summary(long_text, fallback_title):
-    """원문 본문에서 핵심 1~2문장(약 130자 내외)만 추출해 '핵심 요약'으로 생성"""
-    clean = re.sub(r"\s+", " ", (long_text or "")).strip()
-    if not clean:
-        return f"{fallback_title} 관련 주요 시장 동향 요약입니다."
-
-    sentences = re.split(r'(?<=[.!?다])\s+', clean)
-    picked = []
-    total_len = 0
-    for s in sentences:
-        s = s.strip()
-        if len(s) < 15:
-            continue
-        picked.append(s)
-        total_len += len(s)
-        if total_len >= 120 or len(picked) >= 2:
-            break
-
-    summary = " ".join(picked) if picked else clean
-    if len(summary) > 160:
-        summary = summary[:157] + "..."
-    return summary
+NOISE_PATTERNS = [
+    r"무단\s*전재", r"재배포\s*금지", r"저작권자", r"ⓒ", r"Copyright",
+    r"Sign up", r"Subscribe", r"All rights reserved", r"Cookie", r"Privacy Policy",
+    r"Terms of Service", r"로그인", r"회원가입", r"구독하기", r"기사제보",
+    r"관련\s*기사", r"많이\s*본\s*뉴스", r"추천\s*기사", r"이메일", r"@",
+    r"입력\s*20\d\d", r"수정\s*20\d\d", r"기자\s*=", r"특파원\s*=",
+    r"Read more", r"Click here", r"Follow us", r"Watch now", r"Advertisement",
+    r"JavaScript", r"browser", r"enable cookies"
+]
 
 
-def format_structured_digest(raw_body, max_lines=8, max_chars=750):
-    """원문 본문에서 핵심 문장들을 추출해 줄바꿈이 적용된 10줄 이내 요약 본문으로 정리"""
-    if not raw_body:
-        return ""
-    blocks = [b.strip() for b in re.split(r"\n+", raw_body) if b.strip()]
+def is_clean_article_sentence(s):
+    if not s or len(s) < 24 or len(s) > 260:
+        return False
+    # 문장 끝이 자연스러운 종결 부호로 끝나는지 확인
+    if not re.search(r'[.!?다요죠음함됨]$', s):
+        return False
+    for pat in NOISE_PATTERNS:
+        if re.search(pat, s, re.IGNORECASE):
+            return False
+    return True
+
+
+def build_five_line_summary(candidate_texts, title, fallback_rss):
+    """기사 본문 후보군에서 잡음을 제거한 핵심 5줄 문장 리스트 추출"""
     sentences = []
     seen = set()
 
-    for blk in blocks:
-        parts = re.split(r'(?<=[.!?다])\s+', blk)
+    for block in candidate_texts:
+        if not block:
+            continue
+        clean_blk = re.sub(r"\s+", " ", block).strip()
+        # 한국어('다.', '요.') 및 영어('.', '!', '?') 문장 단위 분리
+        parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+|(?<=요\.)\s+', clean_blk)
         for p in parts:
-            s = re.sub(r"\s+", " ", p).strip()
-            if len(s) < 20:
+            s = p.strip()
+            # 앞머리에 붙은 [서울=뉴시스], (서울=연합뉴스) 등 언론사 바이라인 태그 제거
+            s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', s).strip()
+            if not is_clean_article_sentence(s):
                 continue
-            if s not in seen:
-                seen.add(s)
+            norm_key = re.sub(r'\W+', '', s)[:30]
+            if norm_key and norm_key not in seen:
+                seen.add(norm_key)
                 sentences.append(s)
-            if len(sentences) >= max_lines:
+            if len(sentences) >= 5:
                 break
-        if len(sentences) >= max_lines:
+        if len(sentences) >= 5:
             break
+
+    # 본문에서 5줄이 다 안 채워지면 RSS 요약문에서 보충
+    if len(sentences) < 5 and fallback_rss:
+        rss_parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+', clean_html_text(fallback_rss))
+        for p in rss_parts:
+            s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', p.strip()).strip()
+            if len(s) >= 18 and not any(re.search(pat, s, re.IGNORECASE) for pat in NOISE_PATTERNS):
+                norm_key = re.sub(r'\W+', '', s)[:30]
+                if norm_key and norm_key not in seen:
+                    seen.add(norm_key)
+                    sentences.append(s)
+            if len(sentences) >= 5:
+                break
 
     if not sentences:
-        return raw_body[:max_chars]
+        sentences = [f"{title} 관련 주요 보도 내용입니다. 자세한 전문은 하단 원문 보기에서 확인하실 수 있습니다."]
 
-    picked = []
-    total = 0
-    for s in sentences[:max_lines]:
-        if total + len(s) > max_chars and len(picked) >= 4:
-            break
-        picked.append(s)
-        total += len(s)
-
-    return "\n\n".join(picked)
+    return sentences[:5]
 
 
 def extract_jsonld_article_body(raw_html):
@@ -354,7 +366,7 @@ def extract_jsonld_article_body(raw_html):
 
 
 def enrich_article_details(item):
-    """원문 URL에 접속해 대표 이미지(og:image)와 10줄 이내 줄바꿈 요약 본문을 추출"""
+    """원문 URL에 접속해 대표 이미지와 본문 기반 '핵심 내용 5줄 요약' 생성"""
     url = item.get("url", "")
     if not url or url == "#":
         return item
@@ -386,53 +398,39 @@ def enrich_article_details(item):
                         item["image"] = img_url
                         break
 
-        # 2) 본문 추출
-        noise_keywords = [
-            "무단전재", "재배포 금지", "저작권자", "ⓒ", "Copyright",
-            "Sign up", "Subscribe", "All rights reserved", "Cookie", "Privacy Policy",
-            "Terms of Service", "로그인", "회원가입", "구독하기", "기사제보", "관련기사"
-        ]
+        # 2) 본문 후보 추출 (JSON-LD -> og:description -> <article>/<p> 문단)
+        candidate_blocks = []
 
         jsonld_body = extract_jsonld_article_body(raw_html)
-        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", raw_html, flags=re.DOTALL | re.IGNORECASE)
-
-        if len(paragraphs) < 4:
-            article_blocks = re.findall(r"<(?:article|div)[^>]*(?:article|news|content|body|view|text)[^>]*>(.*?)</(?:article|div)>", raw_html, flags=re.DOTALL | re.IGNORECASE)
-            for blk in article_blocks[:4]:
-                split_br = re.split(r"<br\s*/?>\s*<br\s*/?>", blk, flags=re.IGNORECASE)
-                if len(split_br) > len(paragraphs):
-                    paragraphs.extend(split_br)
-
-        cleaned_paras = []
-        seen_p = set()
-        for p_html in paragraphs:
-            p_txt = clean_html_text(p_html)
-            if len(p_txt) < 25:
-                continue
-            if any(nk in p_txt for nk in noise_keywords):
-                continue
-            if p_txt not in seen_p:
-                seen_p.add(p_txt)
-                cleaned_paras.append(p_txt)
-            if sum(len(x) for x in cleaned_paras) >= 1600:
-                break
-
-        para_body = "\n\n".join(cleaned_paras)
-        best_body = para_body if len(para_body) >= len(jsonld_body) else jsonld_body
+        if jsonld_body:
+            candidate_blocks.append(jsonld_body)
 
         og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
-        og_desc = clean_html_text(og_desc_m.group(1)) if og_desc_m else ""
+        if og_desc_m:
+            candidate_blocks.append(clean_html_text(og_desc_m.group(1)))
 
-        if len(best_body) < 250 and og_desc:
-            best_body = f"{og_desc}\n\n{best_body}".strip() if best_body and og_desc not in best_body else og_desc
+        # <article> 영역 내부의 <p> 또는 <br> 문단 우선 수집
+        article_match = re.search(r"<article[^>]*>(.*?)</article>", raw_html, flags=re.DOTALL | re.IGNORECASE)
+        scope_html = article_match.group(1) if article_match else raw_html
 
-        if best_body:
-            structured_body = format_structured_digest(best_body, max_lines=8, max_chars=750)
-            if len(structured_body) >= len(item.get("fullContent", "")):
-                item["fullContent"] = structured_body
-                item["summary"] = make_concise_summary(best_body, item["title"])
+        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", scope_html, flags=re.DOTALL | re.IGNORECASE)
+        if len(paragraphs) < 4:
+            br_splits = re.split(r"<br\s*/?>\s*<br\s*/?>", scope_html, flags=re.IGNORECASE)
+            paragraphs.extend(br_splits)
+
+        for p_html in paragraphs[:35]:
+            txt = clean_html_text(p_html)
+            if len(txt) >= 25:
+                candidate_blocks.append(txt)
+
+        five_lines = build_five_line_summary(candidate_blocks, item["title"], item.get("rawSummary", ""))
+        item["keyPoints"] = five_lines
+        item["fullContent"] = "\n".join(five_lines)
+        item["summary"] = five_lines[0] if five_lines else item["summary"]
     except Exception:
         pass
+    finally:
+        item.pop("rawSummary", None)
     return item
 
 
@@ -446,9 +444,11 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         raw_summary = entry.get("summary", entry.get("description", "")).strip()
         img_url = extract_rss_image(entry, raw_summary)
 
-        full_rss_text = clean_html_text(raw_summary)
-        summary = make_concise_summary(full_rss_text, title)
-        structured_rss = format_structured_digest(full_rss_text, max_lines=8, max_chars=750)
+        clean_rss = clean_html_text(raw_summary)
+        initial_points = build_five_line_summary([clean_rss], title, clean_rss)
+        card_summary = initial_points[0] if initial_points else title
+        if len(card_summary) > 150:
+            card_summary = card_summary[:147] + "..."
 
         source = entry.get("source", {}).get("title") if isinstance(entry.get("source"), dict) else None
         if not source:
@@ -474,8 +474,10 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
             "badgeNum": f"{idx:02d}",
             "category": cat,
             "title": title,
-            "summary": summary,
-            "fullContent": structured_rss if len(structured_rss) >= len(summary) else summary,
+            "summary": card_summary,
+            "keyPoints": initial_points,
+            "fullContent": "\n".join(initial_points),
+            "rawSummary": clean_rss,
             "image": img_url,
             "keywords": [k for k in kw_list if k],
             "source": source,
@@ -485,7 +487,7 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
 
 
 def fetch_rss_news(url, region, limit=10):
-    """RSS 피드에서 경제/테크 뉴스 수집 및 원문 본문·이미지 보강"""
+    """RSS 피드에서 경제/테크 뉴스 수집 및 5줄 요약 보강"""
     feed = feedparser.parse(url)
     default_src = "매일경제" if region == "domestic" else "Reuters / MarketWatch"
     items = parse_entries_to_items(feed.entries, region, default_src, start_idx=1, limit=limit)
@@ -495,7 +497,7 @@ def fetch_rss_news(url, region, limit=10):
 
 
 def fetch_global_news_with_images(limit=10):
-    """해외 경제 뉴스: 이미지 및 원문 본문 접근성이 좋은 글로벌 경제 RSS 수집"""
+    """해외 경제 뉴스 수집"""
     feeds = [
         ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
         ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
