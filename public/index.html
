@@ -425,7 +425,7 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 1: 뉴스 세부내용 모달 (핵심 요약 + 원문 주요 내용 단일 통합 타일) -->
+  <!-- MODAL 1: 뉴스 세부내용 모달 (간결한 핵심 요약 + 풍부한 원문 주요 내용 단일 타일) -->
   <!-- ===================================================================== -->
   <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
@@ -445,7 +445,6 @@
           <div class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400 mb-1.5">핵심 요약</div>
           <p id="modalSummary" class="text-sm leading-relaxed"></p>
         </div>
-        <!-- 기존 1~3번 3개 타일을 1개 통합 원문 타일로 변경 -->
         <div id="modalDeepDive" class="text-sm leading-relaxed"></div>
       </div>
       <div class="px-6 py-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-800/50 flex items-center justify-between">
@@ -1457,18 +1456,17 @@
       document.getElementById('modalSource').textContent = item.source;
       document.getElementById('modalSummary').textContent = item.summary;
 
-      // 원문 본문을 최대 분량으로 단일 통합 타일에 렌더링
       const rawBody = (item.fullContent && item.fullContent.trim()) ? item.fullContent.trim() : item.summary;
       const formattedBodyHTML = escapeHTML(rawBody)
         .split(/\n{2,}/)
-        .map(p => `<p class="mb-3 last:mb-0">${p}</p>`)
+        .map(p => `<p class="mb-3.5 last:mb-0">${p}</p>`)
         .join('');
 
       document.getElementById('modalDeepDive').innerHTML = `
         <div class="p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/80 dark:bg-slate-800/40">
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">원문 주요 내용</span>
-            <span class="text-[11px] text-slate-400">전체 기사는 하단 '원문 보기 ↗' 확인</span>
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">원문 주요 내용 (${rawBody.length.toLocaleString()}자)</span>
+            <span class="text-[11px] text-slate-400">하단 '원문 보기 ↗'로 원문 이동</span>
           </div>
           <div class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${formattedBodyHTML}</div>
         </div>
