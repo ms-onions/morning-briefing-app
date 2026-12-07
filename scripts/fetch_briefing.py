@@ -273,8 +273,52 @@ def clean_html_text(raw_html):
     return text
 
 
+def make_concise_summary(long_text, fallback_title):
+    """원문 본문에서 핵심 1~2문장(약 150자 내외)만 추출해 '핵심 요약'으로 생성"""
+    clean = re.sub(r"\s+", " ", (long_text or "")).strip()
+    if not clean:
+        return f"{fallback_title} 관련 주요 시장 동향 요약입니다."
+
+    sentences = re.split(r'(?<=[.!?다])\s+', clean)
+    picked = []
+    total_len = 0
+    for s in sentences:
+        s = s.strip()
+        if len(s) < 15:
+            continue
+        picked.append(s)
+        total_len += len(s)
+        if total_len >= 130 or len(picked) >= 2:
+            break
+
+    summary = " ".join(picked) if picked else clean
+    if len(summary) > 180:
+        summary = summary[:177] + "..."
+    return summary
+
+
+def extract_jsonld_article_body(raw_html):
+    """페이지 내 JSON-LD 구조화 데이터에서 articleBody 추출"""
+    scripts = re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', raw_html, flags=re.DOTALL | re.IGNORECASE)
+    for sc in scripts:
+        try:
+            data = json.loads(sc.strip())
+            candidates = data if isinstance(data, list) else [data]
+            for obj in candidates:
+                if isinstance(obj, dict):
+                    if obj.get("articleBody"):
+                        return clean_html_text(str(obj["articleBody"]))
+                    if isinstance(obj.get("@graph"), list):
+                        for node in obj["@graph"]:
+                            if isinstance(node, dict) and node.get("articleBody"):
+                                return clean_html_text(str(node["articleBody"]))
+        except Exception:
+            continue
+    return ""
+
+
 def enrich_article_details(item):
-    """원문 URL에 접속해 대표 이미지(og:image)와 원문 본문 내용을 최대한 추출"""
+    """원문 URL에 접속해 대표 이미지(og:image)와 원문 본문 내용을 최대한 길게 추출"""
     url = item.get("url", "")
     if not url or url == "#":
         return item
@@ -286,10 +330,11 @@ def enrich_article_details(item):
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
         }
-        res = requests.get(target_url, headers=headers, timeout=7, allow_redirects=True)
-        raw_html = res.text[:140000]
+        res = requests.get(target_url, headers=headers, timeout=8, allow_redirects=True)
+        res.encoding = res.apparent_encoding or res.encoding
+        raw_html = res.text[:250000]
 
-        # 1) 대표 이미지 추출 (아직 없는 경우)
+        # 1) 대표 이미지 추출
         if not item.get("image"):
             img_patterns = [
                 r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
@@ -305,39 +350,54 @@ def enrich_article_details(item):
                         item["image"] = img_url
                         break
 
-        # 2) 본문 문단(<p>) 추출해 원문 내용 최대한 확보
-        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", raw_html, flags=re.DOTALL | re.IGNORECASE)
+        # 2) 본문 추출 (1순위: JSON-LD articleBody / 2순위: 본문 <p> 및 <br> 문단 결합)
         noise_keywords = [
-            "무단전재", "재배포 금지", "저작권자", "기자 =", "특파원 =",
+            "무단전재", "재배포 금지", "저작권자", "ⓒ", "Copyright",
             "Sign up", "Subscribe", "All rights reserved", "Cookie", "Privacy Policy",
-            "Terms of Service", "로그인", "회원가입", "구독하기"
+            "Terms of Service", "로그인", "회원가입", "구독하기", "기사제보", "관련기사"
         ]
+
+        jsonld_body = extract_jsonld_article_body(raw_html)
+        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", raw_html, flags=re.DOTALL | re.IGNORECASE)
+
+        # <p> 태그가 적은 언론사(매일경제 등 <br><br> 구조)를 위해 article/body 내 텍스트 블록도 보조 추출
+        if len(paragraphs) < 4:
+            article_blocks = re.findall(r"<(?:article|div)[^>]*(?:article|news|content|body|view|text)[^>]*>(.*?)</(?:article|div)>", raw_html, flags=re.DOTALL | re.IGNORECASE)
+            for blk in article_blocks[:4]:
+                split_br = re.split(r"<br\s*/?>\s*<br\s*/?>", blk, flags=re.IGNORECASE)
+                if len(split_br) > len(paragraphs):
+                    paragraphs.extend(split_br)
+
         cleaned_paras = []
         seen_p = set()
         for p_html in paragraphs:
             p_txt = clean_html_text(p_html)
-            if len(p_txt) < 35:
+            if len(p_txt) < 25:
                 continue
             if any(nk in p_txt for nk in noise_keywords):
                 continue
             if p_txt not in seen_p:
                 seen_p.add(p_txt)
                 cleaned_paras.append(p_txt)
-            if sum(len(x) for x in cleaned_paras) >= 1450:
+            if sum(len(x) for x in cleaned_paras) >= 2100:
                 break
 
-        if cleaned_paras:
-            full_body = "\n\n".join(cleaned_paras)
-            if len(full_body) > 1500:
-                full_body = full_body[:1497] + "..."
-            item["fullContent"] = full_body
-        else:
-            # 본문 파싱 불가 시 og:description + 기존 요약 결합
-            og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
-            if og_desc_m:
-                og_desc = clean_html_text(og_desc_m.group(1))
-                if len(og_desc) > len(item.get("fullContent", "")):
-                    item["fullContent"] = og_desc
+        para_body = "\n\n".join(cleaned_paras)
+        best_body = para_body if len(para_body) >= len(jsonld_body) else jsonld_body
+
+        # og:description 보조 결합
+        og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
+        og_desc = clean_html_text(og_desc_m.group(1)) if og_desc_m else ""
+
+        if len(best_body) < 250 and og_desc:
+            best_body = f"{og_desc}\n\n{best_body}".strip() if best_body and og_desc not in best_body else og_desc
+
+        if len(best_body) > len(item.get("fullContent", "")):
+            if len(best_body) > 2200:
+                best_body = best_body[:2197] + "..."
+            item["fullContent"] = best_body
+            # 핵심 요약은 원문 주요 내용보다 훨씬 짧은 1~2문장으로 압축해 길이 대비 극대화
+            item["summary"] = make_concise_summary(best_body, item["title"])
     except Exception:
         pass
     return item
@@ -354,11 +414,7 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         img_url = extract_rss_image(entry, raw_summary)
 
         full_rss_text = clean_html_text(raw_summary)
-        summary = full_rss_text
-        if len(summary) > 220:
-            summary = summary[:217] + "..."
-        if not summary:
-            summary = f"{title} 관련 최신 시장 동향 및 주요 내용 요약입니다."
+        summary = make_concise_summary(full_rss_text, title)
 
         source = entry.get("source", {}).get("title") if isinstance(entry.get("source"), dict) else None
         if not source:
@@ -405,7 +461,7 @@ def fetch_rss_news(url, region, limit=10):
 
 
 def fetch_global_news_with_images(limit=10):
-    """해외 경제 뉴스: 이미지 및 원문 접근성이 좋은 글로벌 경제 RSS 수집"""
+    """해외 경제 뉴스: 이미지 및 원문 본문 접근성이 좋은 글로벌 경제 RSS 수집"""
     feeds = [
         ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
         ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
