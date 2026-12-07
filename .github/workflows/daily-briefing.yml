@@ -1,8 +1,9 @@
 name: Daily Morning Briefing Update
 
+
 on:
   schedule:
-    - cron: "0 */2 * * *" # 매 짝수 시간 정시(00, 02, 04, ..., 22시)마다 실행
+    - cron: "0 21,22,23,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 * * *" # KST 06시~24시 매시간 정시 실행
   workflow_dispatch: # GitHub Actions 탭에서 수동 즉시 실행 가능
 
 permissions:
