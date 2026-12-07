@@ -5,6 +5,8 @@ import os
 import re
 import subprocess
 import sys
+import threading
+import time
 from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
 import pytz
@@ -39,6 +41,7 @@ except Exception:
 KST = pytz.timezone("Asia/Seoul")
 NOW_KST = datetime.now(KST)
 WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
+TRANSLATE_LOCK = threading.Lock()
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
@@ -57,42 +60,106 @@ NOISE_PATTERNS = [
 ]
 
 
-def translate_to_ko(text):
+def _needs_translation(text):
     if not text:
-        return text
+        return False
     clean = str(text).strip()
     if not clean:
-        return clean
-
+        return False
     ko_chars = len(re.findall(r"[가-힣]", clean))
     en_chars = len(re.findall(r"[A-Za-z]", clean))
-    if en_chars == 0 or ko_chars >= en_chars * 0.5:
-        return clean
+    return en_chars > 0 and ko_chars < en_chars * 0.4
 
-    if HAS_TRANSLATOR:
+
+def translate_to_ko(text):
+    """영문 텍스트를 한국어로 안정적으로 번역 (속도 제한 회피 + 4중 백업)"""
+    if not _needs_translation(text):
+        return str(text).strip() if text else ""
+
+    clean = str(text).strip()[:3800]
+
+    with TRANSLATE_LOCK:
+        time.sleep(0.35)
+
+        # 1차: Google Translate gtx 엔드포인트
         try:
-            translated = GoogleTranslator(source="auto", target="ko").translate(clean[:4500])
-            if translated and len(re.findall(r"[가-힣]", translated)) > 0:
-                return translated.strip()
+            resp = requests.get(
+                "https://translate.googleapis.com/translate_a/single",
+                params={"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": clean},
+                headers={"User-Agent": HEADERS["User-Agent"]},
+                timeout=12,
+            )
+            if resp.ok:
+                data = resp.json()
+                joined = "".join(seg[0] for seg in data[0] if seg and seg[0])
+                if joined and len(re.findall(r"[가-힣]", joined)) > 0:
+                    return joined.strip()
         except Exception:
             pass
 
-    try:
-        resp = requests.get(
-            "https://translate.googleapis.com/translate_a/single",
-            params={"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": clean[:4000]},
-            headers={"User-Agent": "Mozilla/5.0"},
-            timeout=10,
-        )
-        if resp.ok:
-            data = resp.json()
-            joined = "".join(seg[0] for seg in data[0] if seg and seg[0])
-            if joined and len(re.findall(r"[가-힣]", joined)) > 0:
-                return joined.strip()
-    except Exception:
-        pass
+        # 2차: Google clients5 엔드포인트
+        try:
+            resp = requests.get(
+                "https://clients5.google.com/translate_a/t",
+                params={"client": "dict-chrome-ex", "sl": "en", "tl": "ko", "q": clean},
+                headers={"User-Agent": HEADERS["User-Agent"]},
+                timeout=12,
+            )
+            if resp.ok:
+                data = resp.json()
+                if isinstance(data, list) and data:
+                    first = data[0]
+                    joined = first[0] if isinstance(first, list) else str(first)
+                    if joined and len(re.findall(r"[가-힣]", joined)) > 0:
+                        return joined.strip()
+        except Exception:
+            pass
+
+        # 3차: deep-translator
+        if HAS_TRANSLATOR:
+            try:
+                translated = GoogleTranslator(source="en", target="ko").translate(clean)
+                if translated and len(re.findall(r"[가-힣]", translated)) > 0:
+                    return translated.strip()
+            except Exception:
+                pass
+
+        # 4차: MyMemory 무료 번역 API (500자 이내 문장 백업)
+        if len(clean) <= 480:
+            try:
+                resp = requests.get(
+                    "https://api.mymemory.translated.net/get",
+                    params={"q": clean, "langpair": "en|ko"},
+                    timeout=10,
+                )
+                if resp.ok:
+                    translated = resp.json().get("responseData", {}).get("translatedText", "")
+                    if translated and len(re.findall(r"[가-힣]", translated)) > 0:
+                        return translated.strip()
+            except Exception:
+                pass
 
     return clean
+
+
+def translate_lines_batch(lines):
+    """여러 문장을 한 번에 묶어 번역해 API 호출 횟수를 줄이고 누락 방지"""
+    if not lines:
+        return lines
+
+    sep = "\n@@\n"
+    joined = sep.join(lines)
+    translated_joined = translate_to_ko(joined)
+
+    if "@@" in translated_joined:
+        parts = [p.strip() for p in translated_joined.split("@@")]
+        if len(parts) == len(lines) and all(len(re.findall(r"[가-힣]", p)) > 0 for p in parts):
+            return parts
+
+    result = []
+    for line in lines:
+        result.append(translate_to_ko(line))
+    return result
 
 
 def fmt_date_ko(dt):
@@ -100,7 +167,7 @@ def fmt_date_ko(dt):
 
 
 def fmt_datetime_en_wd(dt):
-    return dt.strftime("%Y년 %m월 %d일(%a) %H:%M KST")
+    return dt.strftime("%Y년 %m월 %d일(%a) %H:00 KST")
 
 
 def build_history_series(ticker_symbol, decimals=2):
@@ -333,7 +400,6 @@ def is_clean_sentence(s):
 
 
 def extract_page_paragraphs(target_url):
-    """단순 HTML/BS4로 본문 문단만 빠르게 추출"""
     if not target_url or not target_url.startswith("http") or not HAS_BS4:
         return []
     try:
@@ -361,7 +427,6 @@ def extract_page_paragraphs(target_url):
 
 
 def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, region):
-    """소스가 짧거나 차단되어도 반드시 4~5줄의 깔끔한 문단으로 구성"""
     lines = []
     seen = set()
 
@@ -375,14 +440,12 @@ def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, reg
             seen.add(key)
             lines.append(cleaned)
 
-    # 1) RSS 본문/요약 문장 분리
     if raw_rss:
         for part in re.split(r"(?<=[.!?])\s+|(?<=다\.)\s+|(?<=요\.)\s+", raw_rss):
             push(part)
             if len(lines) >= 5:
                 break
 
-    # 2) 원문 페이지에서 뽑은 문단 추가
     if len(lines) < 5:
         for p in page_lines:
             for part in re.split(r"(?<=[.!?])\s+|(?<=다\.)\s+|(?<=요\.)\s+", p):
@@ -392,7 +455,6 @@ def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, reg
             if len(lines) >= 5:
                 break
 
-    # 3) 부족한 줄은 기사 제목·출처·분야 정보를 바탕으로 자연스러운 4~5줄로 채움
     if region == "domestic":
         extra_pool = [
             f"보도 출처는 {source}이며 주요 분류는 {category}입니다.",
@@ -404,8 +466,8 @@ def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, reg
         extra_pool = [
             f"Source: {source} ({category}).",
             f"Topic: {title}.",
-            f"Market implications for global equities, rates, and sector sentiment are in focus.",
-            f"Full article details are available via the '원문 보기 ↗' button below.",
+            f"Market implications for global equities, interest rates, and sector sentiment are in focus.",
+            f"Full article details are available via the original source link below.",
         ]
 
     for extra in extra_pool:
@@ -435,11 +497,7 @@ def enrich_article_details(item):
 
     if region == "global":
         item["title"] = translate_to_ko(orig_title)
-        ko_lines = []
-        for l in lines[:5]:
-            t = translate_to_ko(l)
-            if t:
-                ko_lines.append(t)
+        ko_lines = translate_lines_batch(lines[:5])
         if ko_lines:
             lines = ko_lines
 
@@ -476,7 +534,7 @@ def deduplicate_shared_boilerplate(items):
     return items
 
 
-def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=10, tag_prefix=None):
+def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=20, tag_prefix=None):
     news_list = []
     categories = ["증시·금융", "거시·정책", "반도체·AI", "환율·채권", "글로벌·산업"]
     for offset, entry in enumerate(entries[:limit]):
@@ -531,13 +589,19 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
     return news_list
 
 
-def fetch_domestic_news(limit=10):
-    """국내 경제 뉴스: 정책브리핑(경제) · 한국경제 · SBS 경제 · 연합뉴스 조합"""
+def fetch_domestic_news(limit=20):
+    """국내 경제 뉴스 20건: 한국경제 · 조선비즈 · SBS 경제 · 연합뉴스 · 이데일리 · 매일경제 · 조세일보 총집결"""
     feeds = [
-        ("https://www.korea.kr/rss/economy.xml", "정책브리핑", 3),
-        ("https://www.hankyung.com/feed/economy", "한국경제", 3),
+        ("https://www.hankyung.com/feed/economy", "한국경제", 2),
+        ("https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml", "조선비즈", 2),
         ("https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER", "SBS 경제", 2),
         ("https://www.yna.co.kr/rss/economy.xml", "연합뉴스", 2),
+        ("https://rss.edaily.co.kr/economy_news.xml", "이데일리", 2),
+        ("https://www.mk.co.kr/rss/30100041/", "매일경제", 2),
+        ("https://www.yna.co.kr/rss/market.xml", "연합뉴스 마켓+", 2),
+        ("https://www.hankyung.com/feed/stock", "한국경제 증권", 2),
+        ("https://www.mk.co.kr/rss/50200011/", "매일경제 증권", 2),
+        ("https://www.joseilbo.com/Contents/rss/rss_total.php", "조세일보", 2),
     ]
     collected = []
     seen_titles = set()
@@ -562,6 +626,7 @@ def fetch_domestic_news(limit=10):
                 collected.append(item)
                 added += 1
 
+    # 특정 피드 일시 장애 시 나머지 피드에서 추가 수집해 20건 채우기
     if len(collected) < limit:
         for feed_url, default_src, _ in feeds:
             if len(collected) >= limit:
@@ -615,7 +680,7 @@ def fetch_global_news_with_images(limit=10):
                 collected.append(item)
                 added += 1
 
-    with ThreadPoolExecutor(max_workers=5) as executor:
+    with ThreadPoolExecutor(max_workers=3) as executor:
         collected = list(executor.map(enrich_article_details, collected))
     return deduplicate_shared_boilerplate(collected)
 
@@ -668,7 +733,7 @@ def fetch_priority_bigtech_news(limit=6):
                 collected.append(item)
 
     result = collected[:limit]
-    with ThreadPoolExecutor(max_workers=5) as executor:
+    with ThreadPoolExecutor(max_workers=3) as executor:
         result = list(executor.map(enrich_article_details, result))
     return deduplicate_shared_boilerplate(result)
 
@@ -737,7 +802,7 @@ def build_schedule():
 def main():
     os.makedirs("public/data", exist_ok=True)
 
-    domestic_news = fetch_domestic_news(10)
+    domestic_news = fetch_domestic_news(20)
     global_news = fetch_global_news_with_images(10)
     tech_news_raw = fetch_priority_bigtech_news(limit=6)
 
