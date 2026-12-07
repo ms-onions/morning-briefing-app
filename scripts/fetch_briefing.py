@@ -7,25 +7,53 @@ import subprocess
 import sys
 from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote
 import pytz
 import requests
 import yfinance as yf
 import feedparser
 
+# 필수 라이브러리 자동 점검 및 설치 (GitHub Actions 환경 대응)
+for pkg, mod in [
+    ("deep-translator", "deep_translator"),
+    ("trafilatura", "trafilatura"),
+    ("beautifulsoup4", "bs4"),
+]:
+    try:
+        __import__(mod)
+    except Exception:
+        try:
+            subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", pkg])
+        except Exception:
+            pass
+
 try:
     from deep_translator import GoogleTranslator
     HAS_TRANSLATOR = True
 except Exception:
-    try:
-        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "deep-translator"])
-        from deep_translator import GoogleTranslator
-        HAS_TRANSLATOR = True
-    except Exception:
-        HAS_TRANSLATOR = False
+    HAS_TRANSLATOR = False
+
+try:
+    import trafilatura
+    HAS_TRAFILATURA = True
+except Exception:
+    HAS_TRAFILATURA = False
+
+try:
+    from bs4 import BeautifulSoup
+    HAS_BS4 = True
+except Exception:
+    HAS_BS4 = False
 
 KST = pytz.timezone("Asia/Seoul")
 NOW_KST = datetime.now(KST)
 WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+}
 
 
 def translate_to_ko(text):
@@ -122,9 +150,8 @@ def get_quote_change(ticker_symbol, decimals=2):
 
 def fetch_cnn_fear_greed():
     url = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     try:
-        res = requests.get(url, headers=headers, timeout=10)
+        res = requests.get(url, headers=HEADERS, timeout=10)
         data = res.json()
         fg = data.get("fear_and_greed", {})
         score = round(float(fg.get("score", 0)), 1)
@@ -310,12 +337,13 @@ NOISE_PATTERNS = [
     r"한경닷컴", r"한국경제\s*TV", r"연예\s*스포츠", r"포토\s*슬라이드",
     r"연합뉴스\s*홈", r"송고시간", r"제보는\s*카카오톡", r"이데일리\s*홈",
     r"마켓인", r"프리미엄\s*콘텐츠", r"유료\s*회원", r"이벤트\s*안내", r"당첨자\s*발표",
-    r"SBS\s*뉴스", r"제보하기", r"영상\s*편집", r"사진\s*제공"
+    r"SBS\s*뉴스", r"제보하기", r"영상\s*편집", r"사진\s*제공", r"본문\s*내용\s*듣기",
+    r"글자\s*크기", r"인쇄하기", r"북마크", r"공유하기"
 ]
 
 
 def is_natural_human_text(s):
-    if not s or len(s) < 18 or len(s) > 280:
+    if not s or len(s) < 16 or len(s) > 280:
         return False
     code_chars = re.findall(r'[{}\[\]();=<>~|\\^$#`]', s)
     if len(code_chars) / len(s) > 0.06:
@@ -333,53 +361,87 @@ def is_natural_human_text(s):
     return True
 
 
-def extract_jsonld_article_body(raw_html):
-    scripts = re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', raw_html, flags=re.DOTALL | re.IGNORECASE)
-    for sc in scripts:
+def extract_body_with_trafilatura_and_bs4(raw_html):
+    """trafilatura + BeautifulSoup을 결합해 어떤 언론사 사이트든 본문 문단을 정확히 추출"""
+    blocks = []
+
+    # 1) trafilatura 전용 기사 본문 추출기
+    if HAS_TRAFILATURA and raw_html:
         try:
-            data = json.loads(sc.strip())
-            candidates = data if isinstance(data, list) else [data]
-            for obj in candidates:
-                if isinstance(obj, dict):
-                    if obj.get("articleBody"):
-                        return clean_html_text(str(obj["articleBody"]))
-                    if isinstance(obj.get("@graph"), list):
-                        for node in obj["@graph"]:
-                            if isinstance(node, dict) and node.get("articleBody"):
-                                return clean_html_text(str(node["articleBody"]))
+            extracted = trafilatura.extract(
+                raw_html,
+                include_comments=False,
+                include_tables=False,
+                no_fallback=False,
+            )
+            if extracted:
+                for line in extracted.split("\n"):
+                    line = line.strip()
+                    if len(line) >= 20:
+                        blocks.append(line)
         except Exception:
-            continue
-    return ""
+            pass
+
+    # 2) BeautifulSoup으로 언론사 본문 영역(<article>, #dic_area, #articletxt 등) 직접 탐색
+    if len(blocks) < 4 and HAS_BS4 and raw_html:
+        try:
+            soup = BeautifulSoup(raw_html, "html.parser")
+            for tag in soup(["script", "style", "nav", "header", "footer", "aside", "figure", "button"]):
+                tag.decompose()
+
+            selectors = [
+                "#dic_area",            # 네이버 뉴스 본문
+                "#articletxt",          # 한국경제 본문
+                ".story-news",          # 연합뉴스 본문
+                ".news_body",           # 이데일리 본문
+                ".news_cnt_detail_wrap",# 매일경제 본문
+                ".text_area",           # SBS 본문
+                "[itemprop='articleBody']",
+                "article",
+            ]
+            target_node = None
+            for sel in selectors:
+                found = soup.select_one(sel)
+                if found and len(found.get_text(strip=True)) >= 80:
+                    target_node = found
+                    break
+
+            if target_node:
+                raw_text = target_node.get_text("\n", strip=True)
+                for line in raw_text.split("\n"):
+                    line = re.sub(r"\s+", " ", line).strip()
+                    if len(line) >= 20:
+                        blocks.append(line)
+        except Exception:
+            pass
+
+    return blocks
 
 
-def extract_domain_specific_paragraphs(raw_html):
-    """언론사 본문 컨테이너 내부에서 <p> 및 <br> 문단을 모두 분리해 리스트로 반환"""
-    domain_patterns = [
-        r'<div[^>]+id=["\']articletxt["\'][^>]*>(.*?)</div>',                             # 한국경제
-        r'<article[^>]+class=["\'][^"\']*story-news[^"\']*["\'][^>]*>(.*?)</article>',   # 연합뉴스
-        r'<div[^>]+class=["\'][^"\']*news_body[^"\']*["\'][^>]*>(.*?)</div>',            # 이데일리
-        r'<div[^>]+class=["\'][^"\']*news_cnt_detail_wrap[^"\']*["\'][^>]*>(.*?)</div>', # 매일경제
-        r'<div[^>]+class=["\'][^"\']*text_area[^"\']*["\'][^>]*>(.*?)</div>',            # SBS
-        r'<div[^>]+itemprop=["\']articleBody["\'][^>]*>(.*?)</div>',
-    ]
-    extracted = []
-    for pat in domain_patterns:
-        m = re.search(pat, raw_html, flags=re.DOTALL | re.IGNORECASE)
-        if m:
-            inner_html = m.group(1)
-            # <p> 단락과 <br> 줄바꿈을 모두 문단 단위로 분할
-            chunks = re.split(r"</p>|<br\s*/?>", inner_html, flags=re.IGNORECASE)
-            for ch in chunks:
-                txt = clean_html_text(ch)
-                if len(txt) >= 20:
-                    extracted.append(txt)
-            if len(extracted) >= 3:
-                return extracted
-    return extracted
+def fetch_naver_news_fallback(title):
+    """언론사 원문 크롤링이 차단된 국내 뉴스는 네이버 뉴스 검색으로 동일 기사 본문 4~5줄 확보"""
+    clean_title = re.sub(r"\[[^\]]+\]|\([^\)]+\)", " ", title).strip()
+    query = " ".join(clean_title.split()[:6])
+    if not query:
+        return []
+    try:
+        search_url = f"https://search.naver.com/search.naver?where=news&query={quote(query)}"
+        res = requests.get(search_url, headers=HEADERS, timeout=7)
+        # 네이버 뉴스 인링크(n.news.naver.com/mnews/article/...) 추출
+        naver_links = re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+', res.text)
+        for n_url in naver_links[:2]:
+            art_res = requests.get(n_url, headers=HEADERS, timeout=7)
+            if art_res.ok:
+                blocks = extract_body_with_trafilatura_and_bs4(art_res.text)
+                if len(blocks) >= 3:
+                    return blocks
+    except Exception:
+        pass
+    return []
 
 
 def build_detail_lines(candidate_texts, title, fallback_rss):
-    """RSS 요약 + 실제 기사 본문 앞부분 핵심 문장 4~5개를 순서대로 추출"""
+    """기사 본문에서 자연스러운 핵심 문장 4~5개를 순서대로 추출"""
     sentences = []
     seen = set()
 
@@ -392,22 +454,21 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
             s = p.strip()
             s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', s).strip()
             s = re.sub(r'^[가-힣]{2,4}\s*기자\s*=\s*', '', s).strip()
+            s = re.sub(r'^[가-힣]{2,4}\s*특파원\s*=\s*', '', s).strip()
             if not is_natural_human_text(s):
                 continue
-            norm_key = re.sub(r'\W+', '', s)[:26]
+            norm_key = re.sub(r'\W+', '', s)[:24]
             if norm_key and norm_key not in seen:
                 seen.add(norm_key)
                 sentences.append(s)
             if len(sentences) >= 5:
                 return
 
-    # 1) 실제 본문 블록에서 추출한 문단 우선 반영 (풍부한 4~5줄 확보)
     for block in candidate_texts:
         add_sentences_from_text(block)
         if len(sentences) >= 5:
             break
 
-    # 2) 5줄 미만일 경우 RSS 요약문에서 추가 문장 보충
     if len(sentences) < 5 and fallback_rss:
         clean_rss = clean_html_text(fallback_rss)
         rss_parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+', clean_rss)
@@ -416,7 +477,7 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
             if len(s) >= 14:
                 s_end = s if re.search(r'[.!?다요]$', s) else s + '.'
                 if is_natural_human_text(s_end):
-                    norm_key = re.sub(r'\W+', '', s_end)[:26]
+                    norm_key = re.sub(r'\W+', '', s_end)[:24]
                     if norm_key and norm_key not in seen:
                         seen.add(norm_key)
                         sentences.append(s_end)
@@ -431,7 +492,7 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
 
 
 def enrich_article_details(item):
-    """원문 URL 접속 -> 본문·이미지 추출 -> 해외 뉴스 한국어 번역"""
+    """원문 URL 접속 -> trafilatura/BS4 본문 추출 -> 부족 시 네이버 뉴스 본문 보충 -> 해외 뉴스 한국어 번역"""
     url = item.get("url", "")
     raw_rss = item.get("rawSummary", "")
     target_url = decode_google_news_url(url) if (url and url != "#") else ""
@@ -439,14 +500,9 @@ def enrich_article_details(item):
 
     if target_url:
         try:
-            headers = {
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
-            }
-            res = requests.get(target_url, headers=headers, timeout=9, allow_redirects=True)
+            res = requests.get(target_url, headers=HEADERS, timeout=9, allow_redirects=True)
             res.encoding = res.apparent_encoding or res.encoding
-            raw_html = res.text[:280000]
+            raw_html = res.text[:350000]
 
             # 1) 대표 이미지 추출
             if not item.get("image"):
@@ -464,23 +520,12 @@ def enrich_article_details(item):
                             item["image"] = img_url
                             break
 
-            # 2) 본문 추출: 언론사 전용 본문 블록 -> JSON-LD -> <article> 내부 <p> -> og:description
-            domain_paras = extract_domain_specific_paragraphs(raw_html)
-            if domain_paras:
-                candidate_blocks.extend(domain_paras)
+            # 2) trafilatura + BeautifulSoup 본문 추출
+            extracted_blocks = extract_body_with_trafilatura_and_bs4(raw_html)
+            if extracted_blocks:
+                candidate_blocks.extend(extracted_blocks)
 
-            jsonld_body = extract_jsonld_article_body(raw_html)
-            if jsonld_body:
-                candidate_blocks.append(jsonld_body)
-
-            article_match = re.search(r"<article[^>]*>(.*?)</article>", raw_html, flags=re.DOTALL | re.IGNORECASE)
-            if article_match:
-                paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", article_match.group(1), flags=re.DOTALL | re.IGNORECASE)
-                for p_html in paragraphs[:25]:
-                    txt = clean_html_text(p_html)
-                    if len(txt) >= 22:
-                        candidate_blocks.append(txt)
-
+            # 3) og:description 보조 추가
             og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
             if og_desc_m:
                 og_txt = clean_html_text(og_desc_m.group(1))
@@ -491,6 +536,13 @@ def enrich_article_details(item):
 
     lines = build_detail_lines(candidate_blocks, item["title"], raw_rss)
 
+    # 국내 뉴스가 여전히 3줄 미만이면 네이버 뉴스 본문으로 4~5줄 보충
+    if item.get("region") == "domestic" and len(lines) < 4:
+        naver_blocks = fetch_naver_news_fallback(item["title"])
+        if naver_blocks:
+            lines = build_detail_lines(candidate_blocks + naver_blocks, item["title"], raw_rss)
+
+    # 해외 뉴스 및 빅테크 뉴스는 제목과 세부내용을 한국어로 번역
     if item.get("region") == "global":
         item["title"] = translate_to_ko(item["title"])
         translated_lines = []
@@ -512,7 +564,6 @@ def enrich_article_details(item):
 
 
 def deduplicate_shared_boilerplate(items):
-    """여러 기사에 동시에 등장하는 사이트 고정 문구 제거"""
     if len(items) < 2:
         return items
 
@@ -544,7 +595,11 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         idx = start_idx + offset
         title = entry.get("title", "").strip()
         link = entry.get("link", "#").strip()
-        raw_summary = entry.get("summary", entry.get("description", "")).strip()
+        # content:encoded가 있으면 summary보다 훨씬 풍부한 본문을 우선 사용
+        content_list = entry.get("content", [])
+        raw_content = content_list[0].get("value", "") if (isinstance(content_list, list) and content_list) else ""
+        raw_summary = raw_content or entry.get("summary", entry.get("description", "")).strip()
+
         img_url = extract_rss_image(entry, raw_summary)
         clean_rss = clean_html_text(raw_summary)
 
@@ -646,7 +701,6 @@ def fetch_domestic_news(limit=10):
 
 
 def fetch_global_news_with_images(limit=10):
-    """해외 경제 뉴스 수집 및 한국어 번역"""
     feeds = [
         ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
         ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
@@ -678,7 +732,6 @@ def fetch_global_news_with_images(limit=10):
 
 
 def fetch_priority_bigtech_news(limit=6):
-    """MSFT · GOOGL · TSLA 최우선 + 나머지 빅테크 뉴스 6건 및 한국어 번역"""
     priority_feeds = [
         ("MSFT", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT&region=US&lang=en-US", "Yahoo Finance · MSFT"),
         ("GOOGL", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US", "Yahoo Finance · GOOGL"),
