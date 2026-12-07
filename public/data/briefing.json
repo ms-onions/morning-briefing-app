@@ -1,24 +1,16 @@
 {
-  "updatedAt": "2026년 12월 07일(Mon) 22:14 KST",
-  "dateStr": "2026-12-07",
+  "updatedAt": "2026년 12월 08일(Tue) 00:00 KST",
+  "dateStr": "2026-12-08",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7297.07,
-      "diff": -108.91,
-      "pct": -1.47,
+      "price": 7250.76,
+      "diff": -46.31,
+      "pct": -0.63,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 7353.73
-          },
-          {
-            "date": "11-06",
-            "value": 7376.86
-          },
           {
             "date": "11-09",
             "value": 7549.94
@@ -94,13 +86,13 @@
           {
             "date": "12-04",
             "value": 7297.07
+          },
+          {
+            "date": "12-07",
+            "value": 7250.96
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 7383.74
-          },
           {
             "date": "26.06.08",
             "value": 7431.46
@@ -204,6 +196,10 @@
           {
             "date": "26.11.30",
             "value": 7297.07
+          },
+          {
+            "date": "26.12.07",
+            "value": 7250.96
           }
         ],
         "monthly": [
@@ -301,7 +297,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7297.07
+            "value": 7250.96
           }
         ]
       }
@@ -310,19 +306,11 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24186.78,
-      "diff": -586.24,
-      "pct": -2.37,
+      "price": 23906.26,
+      "diff": -280.52,
+      "pct": -1.16,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 24315.0
-          },
-          {
-            "date": "11-06",
-            "value": 24579.43
-          },
           {
             "date": "11-09",
             "value": 25253.14
@@ -398,13 +386,13 @@
           {
             "date": "12-04",
             "value": 24186.78
+          },
+          {
+            "date": "12-07",
+            "value": 23906.26
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 25709.43
-          },
           {
             "date": "26.06.08",
             "value": 25888.84
@@ -508,6 +496,10 @@
           {
             "date": "26.11.30",
             "value": 24186.78
+          },
+          {
+            "date": "26.12.07",
+            "value": 23906.26
           }
         ],
         "monthly": [
@@ -605,7 +597,7 @@
           },
           {
             "date": "2026-12",
-            "value": 24186.78
+            "value": 23906.26
           }
         ]
       }
@@ -614,19 +606,11 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 50760.79,
-      "diff": -396.08,
-      "pct": -0.77,
+      "price": 50780.75,
+      "diff": 19.96,
+      "pct": 0.04,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 51523.06
-          },
-          {
-            "date": "11-06",
-            "value": 51285.73
-          },
           {
             "date": "11-09",
             "value": 52389.75
@@ -702,13 +686,13 @@
           {
             "date": "12-04",
             "value": 50760.79
+          },
+          {
+            "date": "12-07",
+            "value": 50781.62
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 50866.78
-          },
           {
             "date": "26.06.08",
             "value": 51202.26
@@ -812,6 +796,10 @@
           {
             "date": "26.11.30",
             "value": 50760.79
+          },
+          {
+            "date": "26.12.07",
+            "value": 50780.75
           }
         ],
         "monthly": [
@@ -909,7 +897,7 @@
           },
           {
             "date": "2026-12",
-            "value": 50760.79
+            "value": 50780.75
           }
         ]
       }
@@ -918,19 +906,11 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2772.91,
-      "diff": -5.79,
-      "pct": -0.21,
+      "price": 2762.24,
+      "diff": -10.67,
+      "pct": -0.38,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 2729.89
-          },
-          {
-            "date": "11-06",
-            "value": 2754.11
-          },
           {
             "date": "11-09",
             "value": 2840.81
@@ -1006,13 +986,13 @@
           {
             "date": "12-04",
             "value": 2772.91
+          },
+          {
+            "date": "12-07",
+            "value": 2762.24
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 2833.5
-          },
           {
             "date": "26.06.08",
             "value": 2943.99
@@ -1115,7 +1095,11 @@
           },
           {
             "date": "26.11.30",
-            "value": 2772.9
+            "value": 2772.91
+          },
+          {
+            "date": "26.12.07",
+            "value": 2762.24
           }
         ],
         "monthly": [
@@ -1213,7 +1197,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2772.9
+            "value": 2762.24
           }
         ]
       }
@@ -1221,10 +1205,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 40.5,
+      "score": 34.3,
       "prev": 39.8,
-      "diff": 0.7,
-      "pct": 1.76,
+      "diff": -5.5,
+      "pct": -13.82,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
@@ -1338,15 +1322,15 @@
           },
           {
             "date": "12-04",
-            "value": 40.5
+            "value": 33.7
           },
           {
             "date": "12-07",
-            "value": 40.5
+            "value": 34.1
           },
           {
             "date": "12-07",
-            "value": 40.5
+            "value": 34.3
           }
         ],
         "weekly": [
@@ -1548,9 +1532,9 @@
       }
     },
     "vix": {
-      "price": 22.8,
-      "diff": 1.13,
-      "pct": 5.21,
+      "price": 22.53,
+      "diff": 0.86,
+      "pct": 3.97,
       "history": {
         "daily": [
           {
@@ -1635,7 +1619,7 @@
           },
           {
             "date": "12-07",
-            "value": 22.8
+            "value": 22.53
           }
         ],
         "weekly": [
@@ -1745,7 +1729,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 22.8
+            "value": 22.53
           }
         ],
         "monthly": [
@@ -1843,29 +1827,17 @@
           },
           {
             "date": "2026-12",
-            "value": 22.75
+            "value": 22.53
           }
         ]
       }
     },
     "us10y": {
-      "price": 5.022,
-      "diff": -0.054,
-      "pct": -1.06,
+      "price": 5.028,
+      "diff": 0.006,
+      "pct": 0.12,
       "history": {
         "daily": [
-          {
-            "date": "11-04",
-            "value": 4.894
-          },
-          {
-            "date": "11-05",
-            "value": 4.837
-          },
-          {
-            "date": "11-06",
-            "value": 4.859
-          },
           {
             "date": "11-09",
             "value": 4.864
@@ -1941,13 +1913,13 @@
           {
             "date": "12-04",
             "value": 5.022
+          },
+          {
+            "date": "12-07",
+            "value": 5.028
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 4.536
-          },
           {
             "date": "26.06.08",
             "value": 4.487
@@ -2051,6 +2023,10 @@
           {
             "date": "26.11.30",
             "value": 5.022
+          },
+          {
+            "date": "26.12.07",
+            "value": 5.028
           }
         ],
         "monthly": [
@@ -2148,15 +2124,15 @@
           },
           {
             "date": "2026-12",
-            "value": 5.022
+            "value": 5.028
           }
         ]
       }
     },
     "wti": {
-      "price": 82.99,
-      "diff": -0.16,
-      "pct": -0.19,
+      "price": 83.37,
+      "diff": 0.22,
+      "pct": 0.26,
       "history": {
         "daily": [
           {
@@ -2237,7 +2213,7 @@
           },
           {
             "date": "12-07",
-            "value": 82.99
+            "value": 83.38
           }
         ],
         "weekly": [
@@ -2347,7 +2323,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 82.99
+            "value": 83.38
           }
         ],
         "monthly": [
@@ -2429,15 +2405,15 @@
           },
           {
             "date": "2026-12",
-            "value": 82.99
+            "value": 83.37
           }
         ]
       }
     },
     "gold": {
-      "price": 3782.3,
-      "diff": -1.0,
-      "pct": -0.03,
+      "price": 3800.8,
+      "diff": 17.5,
+      "pct": 0.46,
       "history": {
         "daily": [
           {
@@ -2518,7 +2494,7 @@
           },
           {
             "date": "12-07",
-            "value": 3782.3
+            "value": 3800.8
           }
         ],
         "weekly": [
@@ -2628,7 +2604,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 3782.5
+            "value": 3800.8
           }
         ],
         "monthly": [
@@ -2710,15 +2686,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3782.5
+            "value": 3800.8
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1312.82,
-      "diff": -3.57,
-      "pct": -0.27,
+      "price": 1313.36,
+      "diff": -3.03,
+      "pct": -0.23,
       "history": {
         "daily": [
           {
@@ -2803,7 +2779,7 @@
           },
           {
             "date": "12-07",
-            "value": 1312.82
+            "value": 1313.36
           }
         ],
         "weekly": [
@@ -2917,7 +2893,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 1312.82
+            "value": 1313.36
           }
         ],
         "monthly": [
@@ -3015,7 +2991,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1312.82
+            "value": 1313.36
           }
         ]
       }
@@ -3024,22 +3000,14 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 450.0,
-      "diff": -17.11,
-      "pct": -3.66,
-      "per": 23.49,
-      "pbr": 7.1,
+      "price": 457.08,
+      "diff": 7.08,
+      "pct": 1.57,
+      "per": 23.86,
+      "pbr": 7.22,
       "roe": 34.22,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 534.9
-          },
-          {
-            "date": "11-06",
-            "value": 529.59
-          },
           {
             "date": "11-09",
             "value": 544.13
@@ -3115,13 +3083,13 @@
           {
             "date": "12-04",
             "value": 450.0
+          },
+          {
+            "date": "12-07",
+            "value": 457.21
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 415.09
-          },
           {
             "date": "26.06.08",
             "value": 389.25
@@ -3225,6 +3193,10 @@
           {
             "date": "26.11.30",
             "value": 450.0
+          },
+          {
+            "date": "26.12.07",
+            "value": 457.21
           }
         ],
         "monthly": [
@@ -3322,29 +3294,21 @@
           },
           {
             "date": "2026-12",
-            "value": 450.0
+            "value": 457.21
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 285.39,
-      "diff": -6.32,
-      "pct": -2.17,
-      "per": 14.8,
-      "pbr": 5.32,
+      "price": 289.28,
+      "diff": 3.89,
+      "pct": 1.36,
+      "per": 15.11,
+      "pbr": 5.39,
       "roe": 44.29,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 282.57
-          },
-          {
-            "date": "11-06",
-            "value": 284.78
-          },
           {
             "date": "11-09",
             "value": 288.15
@@ -3420,13 +3384,13 @@
           {
             "date": "12-04",
             "value": 285.39
+          },
+          {
+            "date": "12-07",
+            "value": 289.37
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 368.07
-          },
           {
             "date": "26.06.08",
             "value": 359.45
@@ -3530,6 +3494,10 @@
           {
             "date": "26.11.30",
             "value": 285.39
+          },
+          {
+            "date": "26.12.07",
+            "value": 289.37
           }
         ],
         "monthly": [
@@ -3627,29 +3595,21 @@
           },
           {
             "date": "2026-12",
-            "value": 285.39
+            "value": 289.4
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 410.65,
-      "diff": -14.11,
-      "pct": -3.32,
-      "per": 451.26,
-      "pbr": 18.18,
+      "price": 360.85,
+      "diff": -49.8,
+      "pct": -12.13,
+      "per": 396.47,
+      "pbr": 15.97,
       "roe": 3.84,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 343.69
-          },
-          {
-            "date": "11-06",
-            "value": 358.22
-          },
           {
             "date": "11-09",
             "value": 378.05
@@ -3725,13 +3685,13 @@
           {
             "date": "12-04",
             "value": 410.65
+          },
+          {
+            "date": "12-07",
+            "value": 360.85
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 391.0
-          },
           {
             "date": "26.06.08",
             "value": 406.43
@@ -3835,6 +3795,10 @@
           {
             "date": "26.11.30",
             "value": 410.65
+          },
+          {
+            "date": "26.12.07",
+            "value": 360.79
           }
         ],
         "monthly": [
@@ -3932,29 +3896,21 @@
           },
           {
             "date": "2026-12",
-            "value": 410.65
+            "value": 360.79
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 345.87,
-      "diff": -0.98,
-      "pct": -0.28,
-      "per": 38.52,
-      "pbr": 44.84,
+      "price": 350.51,
+      "diff": 4.64,
+      "pct": 1.34,
+      "per": 39.03,
+      "pbr": 45.44,
       "roe": 142.26,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 343.91
-          },
-          {
-            "date": "11-06",
-            "value": 342.11
-          },
           {
             "date": "11-09",
             "value": 350.42
@@ -4030,13 +3986,13 @@
           {
             "date": "12-04",
             "value": 345.87
+          },
+          {
+            "date": "12-07",
+            "value": 350.46
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 306.84
-          },
           {
             "date": "26.06.08",
             "value": 290.66
@@ -4140,6 +4096,10 @@
           {
             "date": "26.11.30",
             "value": 345.87
+          },
+          {
+            "date": "26.12.07",
+            "value": 350.46
           }
         ],
         "monthly": [
@@ -4237,29 +4197,21 @@
           },
           {
             "date": "2026-12",
-            "value": 345.87
+            "value": 350.46
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 138.81,
-      "diff": -11.76,
-      "pct": -7.81,
-      "per": 14.91,
-      "pbr": 12.55,
+      "price": 129.76,
+      "diff": -9.05,
+      "pct": -6.52,
+      "per": 13.94,
+      "pbr": 11.73,
       "roe": 117.36,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 181.31
-          },
-          {
-            "date": "11-06",
-            "value": 186.34
-          },
           {
             "date": "11-09",
             "value": 178.38
@@ -4335,13 +4287,13 @@
           {
             "date": "12-04",
             "value": 138.81
+          },
+          {
+            "date": "12-07",
+            "value": 129.76
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 204.54
-          },
           {
             "date": "26.06.08",
             "value": 204.63
@@ -4445,6 +4397,10 @@
           {
             "date": "26.11.30",
             "value": 138.81
+          },
+          {
+            "date": "26.12.07",
+            "value": 129.78
           }
         ],
         "monthly": [
@@ -4466,7 +4422,7 @@
           },
           {
             "date": "2025-05",
-            "value": 134.58
+            "value": 134.57
           },
           {
             "date": "2025-06",
@@ -4542,29 +4498,21 @@
           },
           {
             "date": "2026-12",
-            "value": 138.81
+            "value": 129.78
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 254.52,
-      "diff": -4.26,
-      "pct": -1.65,
-      "per": 20.58,
-      "pbr": 4.48,
+      "price": 255.43,
+      "diff": 0.91,
+      "pct": 0.36,
+      "per": 20.65,
+      "pbr": 4.5,
       "roe": 27.42,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 260.21
-          },
-          {
-            "date": "11-06",
-            "value": 259.3
-          },
           {
             "date": "11-09",
             "value": 266.93
@@ -4640,13 +4588,13 @@
           {
             "date": "12-04",
             "value": 254.52
+          },
+          {
+            "date": "12-07",
+            "value": 255.39
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 246.03
-          },
           {
             "date": "26.06.08",
             "value": 238.55
@@ -4750,6 +4698,10 @@
           {
             "date": "26.11.30",
             "value": 254.52
+          },
+          {
+            "date": "26.12.07",
+            "value": 255.43
           }
         ],
         "monthly": [
@@ -4847,29 +4799,21 @@
           },
           {
             "date": "2026-12",
-            "value": 254.52
+            "value": 255.39
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 625.7,
-      "diff": -1.81,
-      "pct": -0.29,
-      "per": 21.35,
-      "pbr": 5.87,
+      "price": 648.93,
+      "diff": 23.23,
+      "pct": 3.71,
+      "per": 21.41,
+      "pbr": 6.09,
       "roe": 32.26,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 605.08
-          },
-          {
-            "date": "11-06",
-            "value": 610.15
-          },
           {
             "date": "11-09",
             "value": 641.37
@@ -4945,13 +4889,13 @@
           {
             "date": "12-04",
             "value": 625.7
+          },
+          {
+            "date": "12-07",
+            "value": 648.93
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 591.98
-          },
           {
             "date": "26.06.08",
             "value": 566.01
@@ -5055,6 +4999,10 @@
           {
             "date": "26.11.30",
             "value": 625.7
+          },
+          {
+            "date": "26.12.07",
+            "value": 648.84
           }
         ],
         "monthly": [
@@ -5152,29 +5100,21 @@
           },
           {
             "date": "2026-12",
-            "value": 625.7
+            "value": 648.84
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 317.18,
-      "diff": -26.9,
-      "pct": -7.82,
-      "per": 40.51,
-      "pbr": 15.19,
+      "price": 307.4,
+      "diff": -9.78,
+      "pct": -3.08,
+      "per": 37.26,
+      "pbr": 14.72,
       "roe": 44.25,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 291.53
-          },
-          {
-            "date": "11-06",
-            "value": 293.69
-          },
           {
             "date": "11-09",
             "value": 319.48
@@ -5250,13 +5190,13 @@
           {
             "date": "12-04",
             "value": 317.18
+          },
+          {
+            "date": "12-07",
+            "value": 307.4
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 384.42
-          },
           {
             "date": "26.06.08",
             "value": 380.77
@@ -5360,6 +5300,10 @@
           {
             "date": "26.11.30",
             "value": 317.18
+          },
+          {
+            "date": "26.12.07",
+            "value": 307.4
           }
         ],
         "monthly": [
@@ -5457,29 +5401,21 @@
           },
           {
             "date": "2026-12",
-            "value": 317.18
+            "value": 307.4
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 727.08,
-      "diff": -34.02,
-      "pct": -4.47,
-      "per": 9.78,
-      "pbr": 5.94,
+      "price": 663.36,
+      "diff": -63.72,
+      "pct": -8.76,
+      "per": 8.92,
+      "pbr": 5.42,
       "roe": 88.26,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 656.39
-          },
-          {
-            "date": "11-06",
-            "value": 690.0
-          },
           {
             "date": "11-09",
             "value": 733.15
@@ -5555,13 +5491,13 @@
           {
             "date": "12-04",
             "value": 727.08
+          },
+          {
+            "date": "12-07",
+            "value": 663.47
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 863.74
-          },
           {
             "date": "26.06.08",
             "value": 981.3
@@ -5665,6 +5601,10 @@
           {
             "date": "26.11.30",
             "value": 727.08
+          },
+          {
+            "date": "26.12.07",
+            "value": 663.47
           }
         ],
         "monthly": [
@@ -5762,29 +5702,21 @@
           },
           {
             "date": "2026-12",
-            "value": 727.08
+            "value": 663.36
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 451.14,
-      "diff": -39.29,
-      "pct": -8.01,
-      "per": 96.4,
-      "pbr": 10.82,
+      "price": 424.3,
+      "diff": -26.85,
+      "pct": -5.95,
+      "per": 90.62,
+      "pbr": 10.17,
       "roe": 11.96,
       "history": {
         "daily": [
-          {
-            "date": "11-05",
-            "value": 404.4
-          },
-          {
-            "date": "11-06",
-            "value": 449.04
-          },
           {
             "date": "11-09",
             "value": 508.58
@@ -5860,13 +5792,13 @@
           {
             "date": "12-04",
             "value": 451.14
+          },
+          {
+            "date": "12-07",
+            "value": 424.1
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.01",
-            "value": 466.38
-          },
           {
             "date": "26.06.08",
             "value": 511.57
@@ -5970,6 +5902,10 @@
           {
             "date": "26.11.30",
             "value": 451.14
+          },
+          {
+            "date": "26.12.07",
+            "value": 424.1
           }
         ],
         "monthly": [
@@ -6067,7 +6003,7 @@
           },
           {
             "date": "2026-12",
-            "value": 451.14
+            "value": 424.19
           }
         ]
       }
@@ -6079,23 +6015,23 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "01",
-      "category": "반도체·AI",
-      "title": "마이크로소프트 주식이 무너지고 있다. OpenAI의 속도 저하가 원인일 수 있음",
-      "summary": "OpenAI로 인해 MSFT 주가가 크게 약세를 보였습니다.",
+      "category": "거시·정책",
+      "title": "2주간의 중단과 침해 이후 CISO는 가장 신뢰하는 100명의 동료를 선정했습니다.",
+      "summary": "월요일, 최고 정보 보안 책임자(CIO)는 그러한 시기에 조직을 운영하는 데 가장 적합하다고 생각하는 동료 100명을 지명했습니다.",
       "keyPoints": [
-        "OpenAI로 인해 MSFT 주가가 크게 약세를 보였습니다.",
-        "출처: 야후파이낸스·MSFT(반도체·AI).",
-        "주제: Microsoft 주식이 무너지고 있습니다. OpenAI의 속도 저하가 원인일 수 있습니다."
+        "월요일, 최고 정보 보안 책임자(CIO)는 그러한 시기에 조직을 운영하는 데 가장 적합하다고 생각하는 동료 100명을 지명했습니다.",
+        "출처 : 야후파이낸스·MSFT(거시·정책).",
+        "주제: 2주간의 가동 중단 및 침해 이후 CISO는 가장 신뢰하는 100명의 동료를 선정했습니다."
       ],
-      "fullContent": "OpenAI로 인해 MSFT 주가가 크게 약세를 보였습니다.\n출처: 야후파이낸스·MSFT(반도체·AI).\n주제: Microsoft 주식이 무너지고 있습니다. OpenAI의 속도 저하가 원인일 수 있습니다.",
+      "fullContent": "월요일, 최고 정보 보안 책임자(CIO)는 그러한 시기에 조직을 운영하는 데 가장 적합하다고 생각하는 동료 100명을 지명했습니다.\n출처 : 야후파이낸스·MSFT(거시·정책).\n주제: 2주간의 가동 중단 및 침해 이후 CISO는 가장 신뢰하는 100명의 동료를 선정했습니다.",
       "image": "",
       "keywords": [
         "MSFT",
-        "반도체·AI",
+        "거시·정책",
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/two-weeks-outages-breaches-cisos-140600749.html?.tsrc=rss"
     },
     {
       "id": "bt-02",
@@ -6103,16 +6039,14 @@
       "regionLabel": "해외",
       "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "Nadella가 AI 에세이를 게시하면서 Microsoft 주식은 2020년 이후 최악의 한 주를 보냈습니다.",
-      "summary": "Satya Nadella는 더 저렴한 지능이 더 많이 사용될 것이지만 동일한 아이디어가 모든 AI 작업에서 Microsoft가 얻는 수익을 압박할 수 있다고 말했습니다.",
+      "title": "Jump는 기업이 워크플로에 적합하고 보안 및 규정 준수 요구 사항을 충족하는 AI를 추구함에 따라 55,000명의 금융 전문가를 능가했습니다.",
+      "summary": "출처: 야후파이낸스·MSFT(반도체·AI).",
       "keyPoints": [
-        "Satya Nadella는 더 저렴한 지능이 더 많이 사용될 것이지만 동일한 아이디어가 모든 AI 작업에서 Microsoft가 얻는 수익을 압박할 수 있다고 말했습니다.",
-        "Copilot의 숫자를 보면 어느 쪽이 승리하고 있는지 알 수 있습니다.",
-        "작성자: Omor Ibne Ehsan 2026년 12월 7일, 오전 7:22(ET) 게시 · 4분 분량 𝕏 f",
-        "게시일: 2026년 12월 7일, 오전 7:22(ET) · 4분 분량",
-        "Google 검색에서 우리를 선호 소스로 추가하세요"
+        "출처: 야후파이낸스·MSFT(반도체·AI).",
+        "주제: 기업이 워크플로에 적합하고 보안 및 규정 준수 요구 사항을 충족하는 AI를 추구함에 따라 Jump는 55,000명의 금융 전문가를 능가합니다.",
+        "전체 기사 내용은 아래 '원문 보기 ↗' 버튼을 통해 확인하실 수 있습니다."
       ],
-      "fullContent": "Satya Nadella는 더 저렴한 지능이 더 많이 사용될 것이지만 동일한 아이디어가 모든 AI 작업에서 Microsoft가 얻는 수익을 압박할 수 있다고 말했습니다.\nCopilot의 숫자를 보면 어느 쪽이 승리하고 있는지 알 수 있습니다.\n작성자: Omor Ibne Ehsan 2026년 12월 7일, 오전 7:22(ET) 게시 · 4분 분량 𝕏 f\n게시일: 2026년 12월 7일, 오전 7:22(ET) · 4분 분량\nGoogle 검색에서 우리를 선호 소스로 추가하세요",
+      "fullContent": "출처: 야후파이낸스·MSFT(반도체·AI).\n주제: 기업이 워크플로에 적합하고 보안 및 규정 준수 요구 사항을 충족하는 AI를 추구함에 따라 Jump는 55,000명의 금융 전문가를 능가합니다.\n전체 기사 내용은 아래 '원문 보기 ↗' 버튼을 통해 확인하실 수 있습니다.",
       "image": "",
       "keywords": [
         "MSFT",
@@ -6120,30 +6054,31 @@
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://247wallst.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-as-nadella-posts-ai-essay/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/jump-surpasses-55-000-financial-140000037.html?.tsrc=rss"
     },
     {
       "id": "bt-03",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "03",
-      "category": "환율·채권",
-      "title": "23/5 거래 첫날 밤: Nvidia의 하룻밤 거래자들은 거의 800억 달러를 돌려받았습니다.",
-      "summary": "월스트리트의 새로운 야간 세션은 Nvidia의 늦게 제출된 뉴스에서 실제적인 효과를 얻었습니다.",
+      "category": "반도체·AI",
+      "title": "Apple은 AI 에이전트를 위한 App Store를 고려하고 있습니다.",
+      "summary": "Apple(AAPL)은 AI 분야를 주도하지 않고도 AI로부터 이익을 얻을 수 있는 또 다른 방법을 고민하고 있습니다.",
       "keyPoints": [
-        "월스트리트의 새로운 야간 세션은 Nvidia의 늦게 제출된 뉴스에서 실제적인 효과를 얻었습니다.",
-        "출처 : 야후파이낸스·GOOGL(환율·채권).",
-        "주제: 23/5 거래 첫날 밤: Nvidia의 하룻밤 거래자들은 거의 800억 달러를 돌려받았습니다."
+        "Apple(AAPL)은 AI 분야를 주도하지 않고도 AI로부터 이익을 얻을 수 있는 또 다른 방법을 고민하고 있습니다.",
+        "블룸버그의 마크 거먼(Mark Gurman)은 회사가 AI 에이전트를 위한 앱 스토어를 만드는 것에 대해 내부 논의를 가졌다고 일요일 보도했습니다.",
+        "한 가지 아이디어에 따르면 iPhone 앱을 다운로드하면 사용자를 대신하여 작업을 처리할 수 있는 AI 에이전트가 자동으로 설치됩니다.",
+        "출처: 야후파이낸스·GOOGL(반도체·AI)."
       ],
-      "fullContent": "월스트리트의 새로운 야간 세션은 Nvidia의 늦게 제출된 뉴스에서 실제적인 효과를 얻었습니다.\n출처 : 야후파이낸스·GOOGL(환율·채권).\n주제: 23/5 거래 첫날 밤: Nvidia의 하룻밤 거래자들은 거의 800억 달러를 돌려받았습니다.",
+      "fullContent": "Apple(AAPL)은 AI 분야를 주도하지 않고도 AI로부터 이익을 얻을 수 있는 또 다른 방법을 고민하고 있습니다.\n블룸버그의 마크 거먼(Mark Gurman)은 회사가 AI 에이전트를 위한 앱 스토어를 만드는 것에 대해 내부 논의를 가졌다고 일요일 보도했습니다.\n한 가지 아이디어에 따르면 iPhone 앱을 다운로드하면 사용자를 대신하여 작업을 처리할 수 있는 AI 에이전트가 자동으로 설치됩니다.\n출처: 야후파이낸스·GOOGL(반도체·AI).",
       "image": "",
       "keywords": [
         "GOOGL",
-        "환율·채권",
+        "반도체·AI",
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/article/apple-is-considering-an-app-store-for-ai-agents-report-144629154.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
@@ -6151,14 +6086,14 @@
       "regionLabel": "해외",
       "badgeNum": "04",
       "category": "글로벌·산업",
-      "title": "시장 잡담: Alphabet의 Wing과 DoorDash, 드론 배송 파트너십을 더 많은 미국 도시로 확장",
-      "summary": "알파벳(GOOG, GOOGL)의 드론 배송 사업인 윙(Wing)이 도어대시(DoorDash)와 파트너십을 확대한다.",
+      "title": "소매 투자자들은 Nvidia 구매를 절반으로 줄였고 Anthropic은 70% 줄였습니다.",
+      "summary": "소매 거래자들은 마침내 Nvidia와 Anthropic보다 더 많은 것을 구매하고 있으며 SanDisk와 SpaceX가 선두를 달리고 있습니다.",
       "keyPoints": [
-        "알파벳(GOOG, GOOGL)의 드론 배송 사업인 윙(Wing)이 도어대시(DoorDash)와 파트너십을 확대한다.",
+        "소매 거래자들은 마침내 Nvidia와 Anthropic보다 더 많은 것을 구매하고 있으며 SanDisk와 SpaceX가 선두를 달리고 있습니다.",
         "출처 : Yahoo Finance · GOOGL (글로벌·산업).",
-        "주제: 시장 대화: Alphabet의 Wing과 DoorDash가 더 많은 미국 도시로 드론 배송 파트너십을 확장합니다."
+        "주제: 소매 투자자들은 Nvidia 구매를 절반으로 줄이고 Anthropic 구매를 70% 줄였습니다."
       ],
-      "fullContent": "알파벳(GOOG, GOOGL)의 드론 배송 사업인 윙(Wing)이 도어대시(DoorDash)와 파트너십을 확대한다.\n출처 : Yahoo Finance · GOOGL (글로벌·산업).\n주제: 시장 대화: Alphabet의 Wing과 DoorDash가 더 많은 미국 도시로 드론 배송 파트너십을 확장합니다.",
+      "fullContent": "소매 거래자들은 마침내 Nvidia와 Anthropic보다 더 많은 것을 구매하고 있으며 SanDisk와 SpaceX가 선두를 달리고 있습니다.\n출처 : Yahoo Finance · GOOGL (글로벌·산업).\n주제: 소매 투자자들은 Nvidia 구매를 절반으로 줄이고 Anthropic 구매를 70% 줄였습니다.",
       "image": "",
       "keywords": [
         "GOOGL",
@@ -6166,29 +6101,30 @@
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-wing-115640455.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/article/retail-investors-just-cut-their-nvidia-buying-in-half-anthropic-by-70-142704613.html?.tsrc=rss"
     },
     {
       "id": "bt-05",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "05",
-      "category": "반도체·AI",
-      "title": "Tesla와 SpaceX가 합병 협상을 취소했습니다.",
-      "summary": "테슬라와 스페이스X가 합병 협상을 취소했다고 테슬라가 월요일 밝혔다.",
+      "category": "증시·금융",
+      "title": "Elon Musk와 Jensen Huang은 기업 지배구조 규칙 위에 있지 않습니다. 투자자들은 이를 기억해야 합니다.",
+      "summary": "기업 거버넌스의 기본에 주목하세요.",
       "keyPoints": [
-        "테슬라와 스페이스X가 합병 협상을 취소했다고 테슬라가 월요일 밝혔다.",
-        "주제: Tesla와 SpaceX가 합병 협상을 취소했습니다."
+        "기업 거버넌스의 기본에 주목하세요.",
+        "출처: 야후파이낸스·TSLA(증시·금융).",
+        "주제: Elon Musk와 Jensen Huang은 기업 지배구조 규칙 위에 있지 않습니다. 투자자분들은 꼭 기억하셔야 할 것 같습니다.."
       ],
-      "fullContent": "테슬라와 스페이스X가 합병 협상을 취소했다고 테슬라가 월요일 밝혔다.\n주제: Tesla와 SpaceX가 합병 협상을 취소했습니다.",
+      "fullContent": "기업 거버넌스의 기본에 주목하세요.\n출처: 야후파이낸스·TSLA(증시·금융).\n주제: Elon Musk와 Jensen Huang은 기업 지배구조 규칙 위에 있지 않습니다. 투자자분들은 꼭 기억하셔야 할 것 같습니다..",
       "image": "",
       "keywords": [
         "TSLA",
-        "반도체·AI",
+        "증시·금융",
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/article/elon-musk-and-jensen-huang-are-not-above-corporate-governance-rules-investors-need-to-remember-that-143254991.html?.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6196,14 +6132,15 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "반도체·AI",
-      "title": "시판 전 움직임: Tesla 하락; 엔비디아, 앤트로픽 슬라이드",
-      "summary": "Investing.com - 미국",
+      "title": "머스크의 SpaceX와 Tesla의 합병 협상 종료",
+      "summary": "월요일 제출된 서류에 따르면 엘론 머스크의 가장 유명한 회사인 스페이스X와 테슬라는 합병에 합의하지 못하고 회담을 종료해 사상 최대 규모의 기업 제휴를 취소했다고 합니다.",
       "keyPoints": [
-        "Investing.com - 미국",
-        "인공지능 개발에 대한 더 엄격한 통제에 대한 요구가 다시 제기되면서 기술주에 부담을 주고 해당 부문의 사이버보안 위험에 대한 우려가 가중되면서 월요일 주가지수 선물은 손실을 확대했습니다.",
-        "투자자들은 또한 면밀히 관찰되는 연방준비제도(Fed)의 금리 결정을 앞두고 포지션을 취하고 있었고, Nvidia를 둘러싼 새로운 법적 조사는 칩 제조업체에 압력을 가했습니다."
+        "월요일 제출된 서류에 따르면 엘론 머스크의 가장 유명한 회사인 스페이스X와 테슬라는 합병에 합의하지 못하고 회담을 종료해 사상 최대 규모의 기업 제휴를 취소했다고 합니다.",
+        "테슬라 주가는 월요일 오전 12% 이상 하락했고, 비슷한 증권 서류를 제출한 스페이스X 주가는 2.9% 하락했다.",
+        "출처: 야후파이낸스·TSLA(반도체·AI).",
+        "주제: 머스크의 SpaceX와 Tesla 합병 협상 종료."
       ],
-      "fullContent": "Investing.com - 미국\n인공지능 개발에 대한 더 엄격한 통제에 대한 요구가 다시 제기되면서 기술주에 부담을 주고 해당 부문의 사이버보안 위험에 대한 우려가 가중되면서 월요일 주가지수 선물은 손실을 확대했습니다.\n투자자들은 또한 면밀히 관찰되는 연방준비제도(Fed)의 금리 결정을 앞두고 포지션을 취하고 있었고, Nvidia를 둘러싼 새로운 법적 조사는 칩 제조업체에 압력을 가했습니다.",
+      "fullContent": "월요일 제출된 서류에 따르면 엘론 머스크의 가장 유명한 회사인 스페이스X와 테슬라는 합병에 합의하지 못하고 회담을 종료해 사상 최대 규모의 기업 제휴를 취소했다고 합니다.\n테슬라 주가는 월요일 오전 12% 이상 하락했고, 비슷한 증권 서류를 제출한 스페이스X 주가는 2.9% 하락했다.\n출처: 야후파이낸스·TSLA(반도체·AI).\n주제: 머스크의 SpaceX와 Tesla 합병 협상 종료.",
       "image": "",
       "keywords": [
         "TSLA",
@@ -6211,7 +6148,7 @@
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/articles/spacex-tesla-end-merger-talks-134330303.html?.tsrc=rss"
     }
   ],
   "economyNews": [
@@ -6344,6 +6281,31 @@
       "regionLabel": "국내",
       "badgeNum": "06",
       "category": "거시·정책",
+      "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+      "summary": "조성흠 기자 박초롱 기자 송정은 기자 김민지 기자",
+      "keyPoints": [
+        "조성흠 기자 박초롱 기자 송정은 기자 김민지 기자",
+        "악성코드 활성화 전 시스템 차단…\"현재까지 기술·정보 탈취 없어\" 공격후 이틀 내 15곳 중 10곳 정상화…\"일주일내 정상화 땐 실적영향 제한적\" LG 계열사·주요 제조기업 보안 비상",
+        "국내 대기업이 외부 사이버 공격에 대응해 전 세계 생산 시설을 한꺼번에 멈춰 세운 것은 전례를 찾기 힘든 사례다.",
+        "회사의 자체 조사 결과 현재까지 기술·정보 탈취나 공장 제어권 상실 등 직접적인 해킹 피해는 없는 것으로 파악됐다.",
+        "다만 생산 차질에 따른 실적 영향은 전체 생산시설의 정상화 시점에 따라 달라질 전망이다."
+      ],
+      "fullContent": "조성흠 기자 박초롱 기자 송정은 기자 김민지 기자\n악성코드 활성화 전 시스템 차단…\"현재까지 기술·정보 탈취 없어\" 공격후 이틀 내 15곳 중 10곳 정상화…\"일주일내 정상화 땐 실적영향 제한적\" LG 계열사·주요 제조기업 보안 비상\n국내 대기업이 외부 사이버 공격에 대응해 전 세계 생산 시설을 한꺼번에 멈춰 세운 것은 전례를 찾기 힘든 사례다.\n회사의 자체 조사 결과 현재까지 기술·정보 탈취나 공장 제어권 상실 등 직접적인 해킹 피해는 없는 것으로 파악됐다.\n다만 생산 차질에 따른 실적 영향은 전체 생산시설의 정상화 시점에 따라 달라질 전망이다.",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120712630006400_P2.jpg",
+      "keywords": [
+        "거시·정책",
+        "연합뉴스",
+        "모닝브리핑"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207138751003"
+    },
+    {
+      "id": "kr-07",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "07",
+      "category": "반도체·AI",
       "title": "한준호, 공개 사과에도 잇단 새 의혹…청문회 앞두고 논란 확산(종합)",
       "summary": "과거 조종사 시험 합격 발언 엇갈려…후보자 측 \"조종훈련생 필기시험 합격 의미\" 고액 후원자 자녀 보좌진 채용 의혹도…후보자 측 \"대가성 전혀 없어\" 야당 \"얄팍한 사과쇼\" 사퇴 압박…10일 인사청문회",
       "keyPoints": [
@@ -6356,37 +6318,12 @@
       "fullContent": "과거 조종사 시험 합격 발언 엇갈려…후보자 측 \"조종훈련생 필기시험 합격 의미\" 고액 후원자 자녀 보좌진 채용 의혹도…후보자 측 \"대가성 전혀 없어\" 야당 \"얄팍한 사과쇼\" 사퇴 압박…10일 인사청문회\n그러나 과거 조종사 시험 합격 여부를 놓고 엇갈린 발언을 한 사실이 새로 드러나고 고액 후원자 자녀의 보좌진 채용 의혹까지 제기되면서 청문회를 앞두고 논란이 오히려 확산하고 있다.\n한 후보자는 자신을 둘러싼 학력 누락·이력 부풀리기 의혹이 연일 제기되자 7일 공개 석상에서 국민 앞에 허리를 숙였다.\n굳은 표정으로 입장문을 펼쳐 든 한 후보자는 \"국민께 보다 정확하고 충실히 말씀드리지 못해 큰 실망감을 안겨드려 진심으로 송구하다\"고 사과했다.\n국회에 처음 제출한 인사청문요청안에 연세대 편입 전 원광보건대 졸업 이력을 빠뜨린 데 대해서는 \"걸어온 길을 있는 그대로 당당히 말씀드려야 했다\"며 \"저 역시 학벌로 사람을 평가하는 우리 사회 시선에서 자유롭지 못했던 것 같다\"고 해명했다.",
       "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120706470001301_P2.jpg",
       "keywords": [
-        "거시·정책",
-        "연합뉴스",
-        "모닝브리핑"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207135451530"
-    },
-    {
-      "id": "kr-07",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "07",
-      "category": "반도체·AI",
-      "title": "근로복지공단, 파업 직전 임협 잠정합의…총인건비 4.0% 내 인상",
-      "summary": "근로복지공단 노사가 노조의 무기한 전면 파업을 하루 앞둔 7일 2026년도 임금 협약에 잠정 합의했다.",
-      "keyPoints": [
-        "근로복지공단 노사가 노조의 무기한 전면 파업을 하루 앞둔 7일 2026년도 임금 협약에 잠정 합의했다.",
-        "임금 정상화 로드맵 위한 노사정 TF 구성키로",
-        "근로복지공단은 이날 노사가 세종지사에서 본교섭을 열고 잠정 합의에 도달했다고 밝혔다.",
-        "노사는 2026년도 임금을 총인건비 인상률 4.0%(호봉승급분 포함) 범위에서 인상하기로 합의했다.",
-        "노사는 아울러 올해 임금 인상뿐 아니라 공단의 구조적인 임금·재정 문제를 해결하기 위해 함께 노력하기로 했다."
-      ],
-      "fullContent": "근로복지공단 노사가 노조의 무기한 전면 파업을 하루 앞둔 7일 2026년도 임금 협약에 잠정 합의했다.\n임금 정상화 로드맵 위한 노사정 TF 구성키로\n근로복지공단은 이날 노사가 세종지사에서 본교섭을 열고 잠정 합의에 도달했다고 밝혔다.\n노사는 2026년도 임금을 총인건비 인상률 4.0%(호봉승급분 포함) 범위에서 인상하기로 합의했다.\n노사는 아울러 올해 임금 인상뿐 아니라 공단의 구조적인 임금·재정 문제를 해결하기 위해 함께 노력하기로 했다.",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207157600530_01_i_P2.jpg",
-      "keywords": [
         "반도체·AI",
         "연합뉴스",
         "모닝브리핑"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261207157600530"
+      "url": "https://www.yna.co.kr/view/AKR20261207135451530"
     },
     {
       "id": "kr-08",
@@ -6474,11 +6411,11 @@
       "keyPoints": [
         "두 회사의 결합은 역사상 가장 큰 합병 중 하나가 될 것입니다.",
         "작성자: Dearbail Jordan Business 기자",
-        "게시일 2026년 12월 7일, 12:11 GMT 6분 전에 업데이트됨",
+        "게시일: 2026년 12월 7일, 12:11 GMT 10분 전에 업데이트됨",
         "주제: Elon Musk의 Tesla와 SpaceX는 대규모 합병에 대한 협상을 취소했습니다."
       ],
-      "fullContent": "두 회사의 결합은 역사상 가장 큰 합병 중 하나가 될 것입니다.\n작성자: Dearbail Jordan Business 기자\n게시일 2026년 12월 7일, 12:11 GMT 6분 전에 업데이트됨\n주제: Elon Musk의 Tesla와 SpaceX는 대규모 합병에 대한 협상을 취소했습니다.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a51/live/e18a2cb0-f23a-11f1-9612-abaec9679cc0.jpg",
+      "fullContent": "두 회사의 결합은 역사상 가장 큰 합병 중 하나가 될 것입니다.\n작성자: Dearbail Jordan Business 기자\n게시일: 2026년 12월 7일, 12:11 GMT 10분 전에 업데이트됨\n주제: Elon Musk의 Tesla와 SpaceX는 대규모 합병에 대한 협상을 취소했습니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
       "keywords": [
         "반도체·AI",
         "BBC Business",
@@ -6493,15 +6430,15 @@
       "regionLabel": "해외",
       "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "더 많은 저예산 항공사가 무너지면 경고 항공권 가격이 상승합니다",
+      "title": "더 많은 저가 항공사가 무너지면 경고 항공권 가격이 상승합니다",
       "summary": "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.",
       "keyPoints": [
         "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.",
         "테오 레게트(Theo Leggett) 국제 비즈니스 특파원",
         "국제 비즈니스 특파원",
-        "게시일: 2026년 12월 7일, 00:05 GMT 3시간 전에 업데이트됨"
+        "게시일: 2026년 12월 7일, 00:05 GMT 5시간 전에 업데이트됨"
       ],
-      "fullContent": "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.\n테오 레게트(Theo Leggett) 국제 비즈니스 특파원\n국제 비즈니스 특파원\n게시일: 2026년 12월 7일, 00:05 GMT 3시간 전에 업데이트됨",
+      "fullContent": "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.\n테오 레게트(Theo Leggett) 국제 비즈니스 특파원\n국제 비즈니스 특파원\n게시일: 2026년 12월 7일, 00:05 GMT 5시간 전에 업데이트됨",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
       "keywords": [
         "반도체·AI",
@@ -6522,10 +6459,10 @@
       "keyPoints": [
         "주요 아시아 금융 허브의 투자자들은 이제 업무 시간 중에 미국 주식을 보다 쉽게 ​​거래할 수 있습니다.",
         "피터 호스킨스(Peter Hoskins) 비즈니스 리포터",
-        "게시일: 2026년 12월 7일, 02:50 GMT 1시간 전에 업데이트됨",
+        "게시일 2026년 12월 7일, 02:50 GMT 3시간 전에 업데이트됨",
         "주제: 새로운 23시간 월스트리트 거래가 시작됩니다."
       ],
-      "fullContent": "주요 아시아 금융 허브의 투자자들은 이제 업무 시간 중에 미국 주식을 보다 쉽게 ​​거래할 수 있습니다.\n피터 호스킨스(Peter Hoskins) 비즈니스 리포터\n게시일: 2026년 12월 7일, 02:50 GMT 1시간 전에 업데이트됨\n주제: 새로운 23시간 월스트리트 거래가 시작됩니다.",
+      "fullContent": "주요 아시아 금융 허브의 투자자들은 이제 업무 시간 중에 미국 주식을 보다 쉽게 ​​거래할 수 있습니다.\n피터 호스킨스(Peter Hoskins) 비즈니스 리포터\n게시일 2026년 12월 7일, 02:50 GMT 3시간 전에 업데이트됨\n주제: 새로운 23시간 월스트리트 거래가 시작됩니다.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
       "keywords": [
         "환율·채권",
@@ -6541,14 +6478,14 @@
       "regionLabel": "해외",
       "badgeNum": "04",
       "category": "반도체·AI",
-      "title": "Tesla와 SpaceX는 가치 평가에 동의하지 않은 후 합병 협상을 포기합니다 – 비즈니스 라이브",
+      "title": "Elon Musk의 계획된 대규모 합병이 무너진 후 Tesla와 SpaceX의 주가는 모두 하락 – 비즈니스 라이브",
       "summary": "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.",
       "keyPoints": [
         "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.",
         "또한 영향을 받은 고객에게 데이터 노출에 대해 별도로 통보하고 있습니다.” 계속 읽으세요...",
-        "주제: Tesla와 SpaceX는 가치 평가에 동의하지 않은 후 합병 협상을 포기합니다 – 비즈니스 라이브."
+        "주제: Elon Musk의 계획된 대규모 합병이 무너진 후 Tesla와 SpaceX의 주가가 모두 하락했습니다."
       ],
-      "fullContent": "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.\n또한 영향을 받은 고객에게 데이터 노출에 대해 별도로 통보하고 있습니다.” 계속 읽으세요...\n주제: Tesla와 SpaceX는 가치 평가에 동의하지 않은 후 합병 협상을 포기합니다 – 비즈니스 라이브.",
+      "fullContent": "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.\n또한 영향을 받은 고객에게 데이터 노출에 대해 별도로 통보하고 있습니다.” 계속 읽으세요...\n주제: Elon Musk의 계획된 대규모 합병이 무너진 후 Tesla와 SpaceX의 주가가 모두 하락했습니다.",
       "image": "https://i.guim.co.uk/img/media/e9c02169a1ac6ded1781aeb02630bddf4b2699e7/178_0_4215_3372/master/4215.jpg?width=140&quality=85&auto=format&fit=max&s=6fbd5af2b7f8e527a4d7f5bf0d3642ff",
       "keywords": [
         "반도체·AI",
@@ -6564,21 +6501,22 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "증시·금융",
-      "title": "위기에 처한 전력망 운영업체 Neso, 영국 전역에 새로운 전력 공급 경고 발령",
-      "summary": "국가 에너지 시스템 운영자(Neso)는 월요일 오전 7시부터 정오까지 전력 공급 마진이 770MW에 달하는 '부족'에 직면했다고 밝혔으며, 발전기에 피크 수요를 충족하기 위해 더 많은 전력을 공급할 것을 촉구했습니다.",
+      "title": "영국 재무부, 100만명 투자자 보유 종이주식 폐기 예정",
+      "summary": "금융 시장 현대화를 위한 움직임의 일환으로 2027년 12월부터 인증서의 법정 입찰이 중단됩니다. 비즈니스 라이브 – 최신 업데이트 영국 정부가 영국 금융 시장을 현대화하려는 노력을 기울이는 가운데 종이 주식은 내년에 공식적으로 폐기될 예정입니다.",
       "keyPoints": [
-        "국가 에너지 시스템 운영자(Neso)는 월요일 오전 7시부터 정오까지 전력 공급 마진이 770MW에 달하는 '부족'에 직면했다고 밝혔으며, 발전기에 피크 수요를 충족하기 위해 더 많은 전력을 공급할 것을 촉구했습니다.",
-        "주제: 위기에 처한 전력망 운영업체 Neso가 영국 전역에 새로운 전력 공급 경보를 발령했습니다."
+        "금융 시장 현대화를 위한 움직임의 일환으로 2027년 12월부터 인증서의 법정 입찰이 중단됩니다. 비즈니스 라이브 – 최신 업데이트 영국 정부가 영국 금융 시장을 현대화하려는 노력을 기울이는 가운데 종이 주식은 내년에 공식적으로 폐기될 예정입니다.",
+        "1856년부터 사용되어 온 실물 주권은 2027년 12월부터 법적 통화가 중단됩니다.",
+        "주제: 영국 재무부는 100만 명의 투자자가 보유한 종이 주식을 폐기합니다."
       ],
-      "fullContent": "국가 에너지 시스템 운영자(Neso)는 월요일 오전 7시부터 정오까지 전력 공급 마진이 770MW에 달하는 '부족'에 직면했다고 밝혔으며, 발전기에 피크 수요를 충족하기 위해 더 많은 전력을 공급할 것을 촉구했습니다.\n주제: 위기에 처한 전력망 운영업체 Neso가 영국 전역에 새로운 전력 공급 경보를 발령했습니다.",
-      "image": "https://i.guim.co.uk/img/media/fa878f4b14cf2ca5a2b059e21fb5229b350024e7/112_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac1e92459859e3fa0c997d13d70e2b1c",
+      "fullContent": "금융 시장 현대화를 위한 움직임의 일환으로 2027년 12월부터 인증서의 법정 입찰이 중단됩니다. 비즈니스 라이브 – 최신 업데이트 영국 정부가 영국 금융 시장을 현대화하려는 노력을 기울이는 가운데 종이 주식은 내년에 공식적으로 폐기될 예정입니다.\n1856년부터 사용되어 온 실물 주권은 2027년 12월부터 법적 통화가 중단됩니다.\n주제: 영국 재무부는 100만 명의 투자자가 보유한 종이 주식을 폐기합니다.",
+      "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/995_0_4490_3592/master/4490.jpg?width=140&quality=85&auto=format&fit=max&s=b17b6945e14528b19ed5b76a663a504d",
       "keywords": [
         "증시·금융",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain"
+      "url": "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets"
     },
     {
       "id": "gl-06",
@@ -6586,22 +6524,22 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "거시·정책",
-      "title": "영국 최대 고용주, ​​경제 우려 속에 고용시장 둔화 경고",
-      "summary": "임시 채용은 지난 달 1년여 만에 가장 가파른 비율로 감소했으며 영구 채용도 소폭 감소했습니다. 영국의 최대 고용주들은 경제에 대한 우려가 커지는 가운데 고용 시장의 둔화를 경고하고 있습니다.",
+      "title": "주문 부진으로 독일 자동차 산업의 우울감 심화",
+      "summary": "10월에는 전월 대비 거의 8% 하락했으며, 메르세데스는 주 35시간 근무를 중단하기로 합의했습니다. 유럽의 자동차 제조업체들이 서둘러 운영을 축소하는 이유는 무엇입니까?",
       "keyPoints": [
-        "임시 채용은 지난 달 1년여 만에 가장 가파른 비율로 감소했으며 영구 채용도 소폭 감소했습니다. 영국의 최대 고용주들은 경제에 대한 우려가 커지는 가운데 고용 시장의 둔화를 경고하고 있습니다.",
-        "AI와 이란 전쟁에 대한 우려로 인해 불안한 상황 속에서 채용고용연맹(REC)과 회계법인 KPMG는 11월 고용 활동이 감소하고 임금 상승도 둔화됐다고 밝혔다.",
-        "주제: 영국의 최대 고용주들은 경제에 대한 우려로 인해 고용 시장 둔화를 경고합니다."
+        "10월에는 전월 대비 거의 8% 하락했으며, 메르세데스는 주 35시간 근무를 중단하기로 합의했습니다. 유럽의 자동차 제조업체들이 서둘러 운영을 축소하는 이유는 무엇입니까?",
+        "비즈니스 라이브 – 최신 업데이트 독일의 자동차 제조업체는 오랫동안 국가 경제의 근간으로 여겨졌던 부문의 최근 암울한 조짐으로 인해 10월 주문이 급격히 부진했습니다.",
+        "공식 자료에 따르면 10월 자동차 산업 주문은 전월 대비 7.9% 감소했으며, 같은 기간 동안 더 넓은 공장 부문도 3.1% 감소했다."
       ],
-      "fullContent": "임시 채용은 지난 달 1년여 만에 가장 가파른 비율로 감소했으며 영구 채용도 소폭 감소했습니다. 영국의 최대 고용주들은 경제에 대한 우려가 커지는 가운데 고용 시장의 둔화를 경고하고 있습니다.\nAI와 이란 전쟁에 대한 우려로 인해 불안한 상황 속에서 채용고용연맹(REC)과 회계법인 KPMG는 11월 고용 활동이 감소하고 임금 상승도 둔화됐다고 밝혔다.\n주제: 영국의 최대 고용주들은 경제에 대한 우려로 인해 고용 시장 둔화를 경고합니다.",
-      "image": "https://i.guim.co.uk/img/media/eb571e383876b53e363c61d32126c18ee01617f1/1046_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=d87a43e4adc94184c40d8aac6036151a",
+      "fullContent": "10월에는 전월 대비 거의 8% 하락했으며, 메르세데스는 주 35시간 근무를 중단하기로 합의했습니다. 유럽의 자동차 제조업체들이 서둘러 운영을 축소하는 이유는 무엇입니까?\n비즈니스 라이브 – 최신 업데이트 독일의 자동차 제조업체는 오랫동안 국가 경제의 근간으로 여겨졌던 부문의 최근 암울한 조짐으로 인해 10월 주문이 급격히 부진했습니다.\n공식 자료에 따르면 10월 자동차 산업 주문은 전월 대비 7.9% 감소했으며, 같은 기간 동안 더 넓은 공장 부문도 3.1% 감소했다.",
+      "image": "https://i.guim.co.uk/img/media/4d2553f2b92aae86c9ecd4884f384655968aef78/209_0_1862_1490/master/1862.jpg?width=140&quality=85&auto=format&fit=max&s=7e6e041796e00659d72fc95a09ffb6ca",
       "keywords": [
         "거시·정책",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy"
+      "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week"
     },
     {
       "id": "gl-07",
@@ -6651,11 +6589,6 @@
     }
   ],
   "schedule": [
-    {
-      "date": "2026-12-07 (월)",
-      "category": "증시·수급",
-      "desc": "미국 주간 증시 개장(23:30 KST) 및 주간 글로벌 수급·연준 인사 발언 점검"
-    },
     {
       "date": "2026-12-08 (화)",
       "category": "연준·FOMC",
@@ -6725,6 +6658,11 @@
       "date": "2026-12-20 (일)",
       "category": "휴장",
       "desc": "주말 (미국·한국 증시 정규장 휴장)"
+    },
+    {
+      "date": "2026-12-21 (월)",
+      "category": "증시·수급",
+      "desc": "미국 주간 증시 개장(23:30 KST) 및 주간 글로벌 수급·연준 인사 발언 점검"
     }
   ]
 }
