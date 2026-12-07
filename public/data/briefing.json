@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 07일(Mon) 20:56 KST",
+  "updatedAt": "2026년 12월 07일(Mon) 22:14 KST",
   "dateStr": "2026-12-07",
   "indices": [
     {
@@ -1221,10 +1221,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 39.8,
+      "score": 40.5,
       "prev": 39.8,
-      "diff": 0.0,
-      "pct": 0.0,
+      "diff": 0.7,
+      "pct": 1.76,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
@@ -1338,15 +1338,15 @@
           },
           {
             "date": "12-04",
-            "value": 39.8
+            "value": 40.5
           },
           {
             "date": "12-07",
-            "value": 39.8
+            "value": 40.5
           },
           {
             "date": "12-07",
-            "value": 39.8
+            "value": 40.5
           }
         ],
         "weekly": [
@@ -1548,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 21.62,
-      "diff": -0.05,
-      "pct": -0.23,
+      "price": 22.8,
+      "diff": 1.13,
+      "pct": 5.21,
       "history": {
         "daily": [
           {
@@ -1635,7 +1635,7 @@
           },
           {
             "date": "12-07",
-            "value": 21.62
+            "value": 22.8
           }
         ],
         "weekly": [
@@ -1745,7 +1745,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 21.62
+            "value": 22.8
           }
         ],
         "monthly": [
@@ -1843,7 +1843,7 @@
           },
           {
             "date": "2026-12",
-            "value": 21.63
+            "value": 22.75
           }
         ]
       }
@@ -2154,9 +2154,9 @@
       }
     },
     "wti": {
-      "price": 83.14,
-      "diff": -0.01,
-      "pct": -0.01,
+      "price": 82.99,
+      "diff": -0.16,
+      "pct": -0.19,
       "history": {
         "daily": [
           {
@@ -2237,7 +2237,7 @@
           },
           {
             "date": "12-07",
-            "value": 83.14
+            "value": 82.99
           }
         ],
         "weekly": [
@@ -2347,7 +2347,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 83.14
+            "value": 82.99
           }
         ],
         "monthly": [
@@ -2429,15 +2429,15 @@
           },
           {
             "date": "2026-12",
-            "value": 83.14
+            "value": 82.99
           }
         ]
       }
     },
     "gold": {
-      "price": 3793.3,
-      "diff": 10.0,
-      "pct": 0.26,
+      "price": 3782.3,
+      "diff": -1.0,
+      "pct": -0.03,
       "history": {
         "daily": [
           {
@@ -2518,7 +2518,7 @@
           },
           {
             "date": "12-07",
-            "value": 3793.3
+            "value": 3782.3
           }
         ],
         "weekly": [
@@ -2628,7 +2628,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 3793.0
+            "value": 3782.5
           }
         ],
         "monthly": [
@@ -2710,15 +2710,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3793.3
+            "value": 3782.5
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1312.18,
-      "diff": -4.21,
-      "pct": -0.32,
+      "price": 1312.82,
+      "diff": -3.57,
+      "pct": -0.27,
       "history": {
         "daily": [
           {
@@ -2803,7 +2803,7 @@
           },
           {
             "date": "12-07",
-            "value": 1312.18
+            "value": 1312.82
           }
         ],
         "weekly": [
@@ -2917,7 +2917,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 1312.18
+            "value": 1312.82
           }
         ],
         "monthly": [
@@ -3015,7 +3015,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1312.18
+            "value": 1312.82
           }
         ]
       }
@@ -3332,7 +3332,7 @@
       "price": 285.39,
       "diff": -6.32,
       "pct": -2.17,
-      "per": 14.9,
+      "per": 14.8,
       "pbr": 5.32,
       "roe": 44.29,
       "history": {
@@ -4466,7 +4466,7 @@
           },
           {
             "date": "2025-05",
-            "value": 134.57
+            "value": 134.58
           },
           {
             "date": "2025-06",
@@ -4857,7 +4857,7 @@
       "price": 625.7,
       "diff": -1.81,
       "pct": -0.29,
-      "per": 20.64,
+      "per": 21.35,
       "pbr": 5.87,
       "roe": 32.26,
       "history": {
@@ -5162,7 +5162,7 @@
       "price": 317.18,
       "diff": -26.9,
       "pct": -7.82,
-      "per": 38.45,
+      "per": 40.51,
       "pbr": 15.19,
       "roe": 44.25,
       "history": {
@@ -6080,13 +6080,14 @@
       "regionLabel": "해외",
       "badgeNum": "01",
       "category": "반도체·AI",
-      "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
-      "summary": "MSFT shares weaken in large because of OpenAI.",
+      "title": "마이크로소프트 주식이 무너지고 있다. OpenAI의 속도 저하가 원인일 수 있음",
+      "summary": "OpenAI로 인해 MSFT 주가가 크게 약세를 보였습니다.",
       "keyPoints": [
-        "MSFT shares weaken in large because of OpenAI.",
-        "Topic: Microsoft stock is getting crushed. OpenAI's slowdown may be to blame."
+        "OpenAI로 인해 MSFT 주가가 크게 약세를 보였습니다.",
+        "출처: 야후파이낸스·MSFT(반도체·AI).",
+        "주제: Microsoft 주식이 무너지고 있습니다. OpenAI의 속도 저하가 원인일 수 있습니다."
       ],
-      "fullContent": "MSFT shares weaken in large because of OpenAI.\nTopic: Microsoft stock is getting crushed. OpenAI's slowdown may be to blame.",
+      "fullContent": "OpenAI로 인해 MSFT 주가가 크게 약세를 보였습니다.\n출처: 야후파이낸스·MSFT(반도체·AI).\n주제: Microsoft 주식이 무너지고 있습니다. OpenAI의 속도 저하가 원인일 수 있습니다.",
       "image": "",
       "keywords": [
         "MSFT",
@@ -6102,13 +6103,16 @@
       "regionLabel": "해외",
       "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus",
-      "summary": "Oil prices rose as concerns over tightening supply and tanker attacks in the Middle East supported crude prices.",
+      "title": "Nadella가 AI 에세이를 게시하면서 Microsoft 주식은 2020년 이후 최악의 한 주를 보냈습니다.",
+      "summary": "Satya Nadella는 더 저렴한 지능이 더 많이 사용될 것이지만 동일한 아이디어가 모든 AI 작업에서 Microsoft가 얻는 수익을 압박할 수 있다고 말했습니다.",
       "keyPoints": [
-        "Oil prices rose as concerns over tightening supply and tanker attacks in the Middle East supported crude prices.",
-        "Topic: Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus."
+        "Satya Nadella는 더 저렴한 지능이 더 많이 사용될 것이지만 동일한 아이디어가 모든 AI 작업에서 Microsoft가 얻는 수익을 압박할 수 있다고 말했습니다.",
+        "Copilot의 숫자를 보면 어느 쪽이 승리하고 있는지 알 수 있습니다.",
+        "작성자: Omor Ibne Ehsan 2026년 12월 7일, 오전 7:22(ET) 게시 · 4분 분량 𝕏 f",
+        "게시일: 2026년 12월 7일, 오전 7:22(ET) · 4분 분량",
+        "Google 검색에서 우리를 선호 소스로 추가하세요"
       ],
-      "fullContent": "Oil prices rose as concerns over tightening supply and tanker attacks in the Middle East supported crude prices.\nTopic: Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus.",
+      "fullContent": "Satya Nadella는 더 저렴한 지능이 더 많이 사용될 것이지만 동일한 아이디어가 모든 AI 작업에서 Microsoft가 얻는 수익을 압박할 수 있다고 말했습니다.\nCopilot의 숫자를 보면 어느 쪽이 승리하고 있는지 알 수 있습니다.\n작성자: Omor Ibne Ehsan 2026년 12월 7일, 오전 7:22(ET) 게시 · 4분 분량 𝕏 f\n게시일: 2026년 12월 7일, 오전 7:22(ET) · 4분 분량\nGoogle 검색에서 우리를 선호 소스로 추가하세요",
       "image": "",
       "keywords": [
         "MSFT",
@@ -6116,7 +6120,7 @@
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss"
+      "url": "https://247wallst.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-as-nadella-posts-ai-essay/?.tsrc=rss"
     },
     {
       "id": "bt-03",
@@ -6124,16 +6128,14 @@
       "regionLabel": "해외",
       "badgeNum": "03",
       "category": "환율·채권",
-      "title": "Is CEG Stock's Drop A Chance To Buy?",
-      "summary": "Constellation Energy has sold a large share of its nuclear power to customers such as Alphabet's Google and Amazon under contracts that run into th...",
+      "title": "23/5 거래 첫날 밤: Nvidia의 하룻밤 거래자들은 거의 800억 달러를 돌려받았습니다.",
+      "summary": "월스트리트의 새로운 야간 세션은 Nvidia의 늦게 제출된 뉴스에서 실제적인 효과를 얻었습니다.",
       "keyPoints": [
-        "Constellation Energy has sold a large share of its nuclear power to customers such as Alphabet's Google and Amazon under contracts that run into the 2040s.",
-        "On its November 9 earnings call, management said that by 2032 about 45% of its carbon-free plants that run around the clock will be covered by long-term deals priced above the floor a federal nuclear tax credit provides.",
-        "You may still think of Constellation as a power seller riding the AI trade.",
-        "Yet the stock has lost about 31% over the past",
-        "CEG YTD -29.4% SPY YTD +7.6% XLU YTD +6.2% Analyze CEG →"
+        "월스트리트의 새로운 야간 세션은 Nvidia의 늦게 제출된 뉴스에서 실제적인 효과를 얻었습니다.",
+        "출처 : 야후파이낸스·GOOGL(환율·채권).",
+        "주제: 23/5 거래 첫날 밤: Nvidia의 하룻밤 거래자들은 거의 800억 달러를 돌려받았습니다."
       ],
-      "fullContent": "Constellation Energy has sold a large share of its nuclear power to customers such as Alphabet's Google and Amazon under contracts that run into the 2040s.\nOn its November 9 earnings call, management said that by 2032 about 45% of its carbon-free plants that run around the clock will be covered by long-term deals priced above the floor a federal nuclear tax credit provides.\nYou may still think of Constellation as a power seller riding the AI trade.\nYet the stock has lost about 31% over the past\nCEG YTD -29.4% SPY YTD +7.6% XLU YTD +6.2% Analyze CEG →",
+      "fullContent": "월스트리트의 새로운 야간 세션은 Nvidia의 늦게 제출된 뉴스에서 실제적인 효과를 얻었습니다.\n출처 : 야후파이낸스·GOOGL(환율·채권).\n주제: 23/5 거래 첫날 밤: Nvidia의 하룻밤 거래자들은 거의 800억 달러를 돌려받았습니다.",
       "image": "",
       "keywords": [
         "GOOGL",
@@ -6141,7 +6143,7 @@
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://www.trefis.com/stock/ceg/articles/631792/is-ceg-stock-s-drop-a-chance-to-buy/2026-12-07?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
@@ -6149,15 +6151,14 @@
       "regionLabel": "해외",
       "badgeNum": "04",
       "category": "글로벌·산업",
-      "title": "Why John Morgan spends $700M a year on advertising his law firm",
-      "summary": "He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys.",
+      "title": "시장 잡담: Alphabet의 Wing과 DoorDash, 드론 배송 파트너십을 더 많은 미국 도시로 확장",
+      "summary": "알파벳(GOOG, GOOGL)의 드론 배송 사업인 윙(Wing)이 도어대시(DoorDash)와 파트너십을 확대한다.",
       "keyPoints": [
-        "He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys.",
-        "Morgan & Morgan founder John Morgan sits down with Yahoo Finance Executive Editor Brian Sozzi to tell the story of how a $100,000 bank loan and a brother's injury turned into 7,000 employees, 1,200 lawyers, and $40 billion in recoveries.",
-        "Source: Yahoo Finance · GOOGL (글로벌·산업).",
-        "Topic: Why John Morgan spends $700M a year on advertising his law firm."
+        "알파벳(GOOG, GOOGL)의 드론 배송 사업인 윙(Wing)이 도어대시(DoorDash)와 파트너십을 확대한다.",
+        "출처 : Yahoo Finance · GOOGL (글로벌·산업).",
+        "주제: 시장 대화: Alphabet의 Wing과 DoorDash가 더 많은 미국 도시로 드론 배송 파트너십을 확장합니다."
       ],
-      "fullContent": "He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys.\nMorgan & Morgan founder John Morgan sits down with Yahoo Finance Executive Editor Brian Sozzi to tell the story of how a $100,000 bank loan and a brother's injury turned into 7,000 employees, 1,200 lawyers, and $40 billion in recoveries.\nSource: Yahoo Finance · GOOGL (글로벌·산업).\nTopic: Why John Morgan spends $700M a year on advertising his law firm.",
+      "fullContent": "알파벳(GOOG, GOOGL)의 드론 배송 사업인 윙(Wing)이 도어대시(DoorDash)와 파트너십을 확대한다.\n출처 : Yahoo Finance · GOOGL (글로벌·산업).\n주제: 시장 대화: Alphabet의 Wing과 DoorDash가 더 많은 미국 도시로 드론 배송 파트너십을 확장합니다.",
       "image": "",
       "keywords": [
         "GOOGL",
@@ -6165,7 +6166,7 @@
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-wing-115640455.html?.tsrc=rss"
     },
     {
       "id": "bt-05",
@@ -6173,14 +6174,13 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "반도체·AI",
-      "title": "Key Tesla and GM supplier makes a major comeback after cyberattack",
-      "summary": "LG Energy Solution's partial production recovery eases battery supply concerns.",
+      "title": "Tesla와 SpaceX가 합병 협상을 취소했습니다.",
+      "summary": "테슬라와 스페이스X가 합병 협상을 취소했다고 테슬라가 월요일 밝혔다.",
       "keyPoints": [
-        "LG Energy Solution's partial production recovery eases battery supply concerns.",
-        "Source: Yahoo Finance · TSLA (반도체·AI).",
-        "Topic: Key Tesla and GM supplier makes a major comeback after cyberattack."
+        "테슬라와 스페이스X가 합병 협상을 취소했다고 테슬라가 월요일 밝혔다.",
+        "주제: Tesla와 SpaceX가 합병 협상을 취소했습니다."
       ],
-      "fullContent": "LG Energy Solution's partial production recovery eases battery supply concerns.\nSource: Yahoo Finance · TSLA (반도체·AI).\nTopic: Key Tesla and GM supplier makes a major comeback after cyberattack.",
+      "fullContent": "테슬라와 스페이스X가 합병 협상을 취소했다고 테슬라가 월요일 밝혔다.\n주제: Tesla와 SpaceX가 합병 협상을 취소했습니다.",
       "image": "",
       "keywords": [
         "TSLA",
@@ -6188,7 +6188,7 @@
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/technology/articles/key-tesla-gm-supplier-makes-112252540.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html?.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6196,16 +6196,14 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "반도체·AI",
-      "title": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
-      "summary": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know.",
+      "title": "시판 전 움직임: Tesla 하락; 엔비디아, 앤트로픽 슬라이드",
+      "summary": "Investing.com - 미국",
       "keyPoints": [
-        "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know.",
-        "Free Article Explore Premium Services",
-        "By Stefon Walters – Dec 7, 2026 at 3:50AM EST",
-        "SpaceX and Tesla are negotiating an all-stock merger that could value the combined company at more than $3 trillion.",
-        "Winning over Tesla shareholders will likely require a 20% or higher premium on their current shares."
+        "Investing.com - 미국",
+        "인공지능 개발에 대한 더 엄격한 통제에 대한 요구가 다시 제기되면서 기술주에 부담을 주고 해당 부문의 사이버보안 위험에 대한 우려가 가중되면서 월요일 주가지수 선물은 손실을 확대했습니다.",
+        "투자자들은 또한 면밀히 관찰되는 연방준비제도(Fed)의 금리 결정을 앞두고 포지션을 취하고 있었고, Nvidia를 둘러싼 새로운 법적 조사는 칩 제조업체에 압력을 가했습니다."
       ],
-      "fullContent": "A premium on current shares sounds great, but an all-stock deal comes with a catch every Tesla investor needs to know.\nFree Article Explore Premium Services\nBy Stefon Walters – Dec 7, 2026 at 3:50AM EST\nSpaceX and Tesla are negotiating an all-stock merger that could value the combined company at more than $3 trillion.\nWinning over Tesla shareholders will likely require a 20% or higher premium on their current shares.",
+      "fullContent": "Investing.com - 미국\n인공지능 개발에 대한 더 엄격한 통제에 대한 요구가 다시 제기되면서 기술주에 부담을 주고 해당 부문의 사이버보안 위험에 대한 우려가 가중되면서 월요일 주가지수 선물은 손실을 확대했습니다.\n투자자들은 또한 면밀히 관찰되는 연방준비제도(Fed)의 금리 결정을 앞두고 포지션을 취하고 있었고, Nvidia를 둘러싼 새로운 법적 조사는 칩 제조업체에 압력을 가했습니다.",
       "image": "",
       "keywords": [
         "TSLA",
@@ -6213,7 +6211,7 @@
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html?.tsrc=rss"
     }
   ],
   "economyNews": [
@@ -6470,24 +6468,24 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "01",
-      "category": "거시·정책",
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "category": "반도체·AI",
+      "title": "엘론 머스크의 테슬라와 스페이스X, 대규모 합병 논의 취소",
+      "summary": "두 회사의 결합은 역사상 가장 큰 합병 중 하나가 될 것입니다.",
       "keyPoints": [
-        "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-        "By Theo Leggett International Business Correspondent",
-        "International Business Correspondent",
-        "Published 7 December 2026, 00:05 GMT Updated 2 hours ago"
+        "두 회사의 결합은 역사상 가장 큰 합병 중 하나가 될 것입니다.",
+        "작성자: Dearbail Jordan Business 기자",
+        "게시일 2026년 12월 7일, 12:11 GMT 6분 전에 업데이트됨",
+        "주제: Elon Musk의 Tesla와 SpaceX는 대규모 합병에 대한 협상을 취소했습니다."
       ],
-      "fullContent": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.\nBy Theo Leggett International Business Correspondent\nInternational Business Correspondent\nPublished 7 December 2026, 00:05 GMT Updated 2 hours ago",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
+      "fullContent": "두 회사의 결합은 역사상 가장 큰 합병 중 하나가 될 것입니다.\n작성자: Dearbail Jordan Business 기자\n게시일 2026년 12월 7일, 12:11 GMT 6분 전에 업데이트됨\n주제: Elon Musk의 Tesla와 SpaceX는 대규모 합병에 대한 협상을 취소했습니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a51/live/e18a2cb0-f23a-11f1-9612-abaec9679cc0.jpg",
       "keywords": [
-        "거시·정책",
+        "반도체·AI",
         "BBC Business",
         "모닝브리핑"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-02",
@@ -6495,18 +6493,42 @@
       "regionLabel": "해외",
       "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "title": "더 많은 저예산 항공사가 무너지면 경고 항공권 가격이 상승합니다",
+      "summary": "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.",
       "keyPoints": [
-        "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-        "By Peter Hoskins Business reporter",
-        "Published 7 December 2026, 02:50 GMT Updated 18 minutes ago",
-        "Topic: New 23-hour-a-day Wall Street trading kicks off."
+        "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.",
+        "테오 레게트(Theo Leggett) 국제 비즈니스 특파원",
+        "국제 비즈니스 특파원",
+        "게시일: 2026년 12월 7일, 00:05 GMT 3시간 전에 업데이트됨"
       ],
-      "fullContent": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.\nBy Peter Hoskins Business reporter\nPublished 7 December 2026, 02:50 GMT Updated 18 minutes ago\nTopic: New 23-hour-a-day Wall Street trading kicks off.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "fullContent": "항공사들은 중동 분쟁으로 인해 촉발된 연료비의 심각하고 지속적인 상승으로 인해 어려움을 겪고 있습니다.\n테오 레게트(Theo Leggett) 국제 비즈니스 특파원\n국제 비즈니스 특파원\n게시일: 2026년 12월 7일, 00:05 GMT 3시간 전에 업데이트됨",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
       "keywords": [
         "반도체·AI",
+        "BBC Business",
+        "모닝브리핑"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-03",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "03",
+      "category": "환율·채권",
+      "title": "새로운 하루 23시간 월스트리트 거래가 시작됩니다",
+      "summary": "주요 아시아 금융 허브의 투자자들은 이제 업무 시간 중에 미국 주식을 보다 쉽게 ​​거래할 수 있습니다.",
+      "keyPoints": [
+        "주요 아시아 금융 허브의 투자자들은 이제 업무 시간 중에 미국 주식을 보다 쉽게 ​​거래할 수 있습니다.",
+        "피터 호스킨스(Peter Hoskins) 비즈니스 리포터",
+        "게시일: 2026년 12월 7일, 02:50 GMT 1시간 전에 업데이트됨",
+        "주제: 새로운 23시간 월스트리트 거래가 시작됩니다."
+      ],
+      "fullContent": "주요 아시아 금융 허브의 투자자들은 이제 업무 시간 중에 미국 주식을 보다 쉽게 ​​거래할 수 있습니다.\n피터 호스킨스(Peter Hoskins) 비즈니스 리포터\n게시일: 2026년 12월 7일, 02:50 GMT 1시간 전에 업데이트됨\n주제: 새로운 23시간 월스트리트 거래가 시작됩니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "keywords": [
+        "환율·채권",
         "BBC Business",
         "모닝브리핑"
       ],
@@ -6514,46 +6536,22 @@
       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gl-03",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "03",
-      "category": "반도체·AI",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "keyPoints": [
-        "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-        "By Laura Cress Technology reporter",
-        "Published 1 hour ago",
-        "Topic: OpenAI boss says US government wants closer ties with AI firms over security risks."
-      ],
-      "fullContent": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.\nBy Laura Cress Technology reporter\nPublished 1 hour ago\nTopic: OpenAI boss says US government wants closer ties with AI firms over security risks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
-      "keywords": [
-        "반도체·AI",
-        "BBC Business",
-        "모닝브리핑"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "id": "gl-04",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "04",
-      "category": "글로벌·산업",
-      "title": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
-      "summary": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month The new 23-hour trading wi...",
+      "category": "반도체·AI",
+      "title": "Tesla와 SpaceX는 가치 평가에 동의하지 않은 후 합병 협상을 포기합니다 – 비즈니스 라이브",
+      "summary": "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.",
       "keyPoints": [
-        "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month The new 23-hour trading window for US stocks is proving painful for Nvidia.",
-        "We are also separately notifying affected customers of the data exposure.” Continue reading...",
-        "Topic: UK housing market ‘subdued’ despite first monthly rise since June – business live."
+        "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.",
+        "또한 영향을 받은 고객에게 데이터 노출에 대해 별도로 통보하고 있습니다.” 계속 읽으세요...",
+        "주제: Tesla와 SpaceX는 가치 평가에 동의하지 않은 후 합병 협상을 포기합니다 – 비즈니스 라이브."
       ],
-      "fullContent": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month The new 23-hour trading window for US stocks is proving painful for Nvidia.\nWe are also separately notifying affected customers of the data exposure.” Continue reading...\nTopic: UK housing market ‘subdued’ despite first monthly rise since June – business live.",
-      "image": "https://i.guim.co.uk/img/media/8a9358be59a2f7ecb8b5aab243a58dd46b435088/387_0_4678_3744/master/4678.jpg?width=140&quality=85&auto=format&fit=max&s=c78cc1f304cf131a93ca227b0dd5ad18",
+      "fullContent": "자동차 제조업체와 Space/AI 회사가 사업 결합에 관해 이야기하면서 최신 경제 및 금융 뉴스가 보도되면서 미국 주식에 대한 새로운 23시간 거래 창은 Nvidia에게 고통스러운 것으로 입증되었습니다.\n또한 영향을 받은 고객에게 데이터 노출에 대해 별도로 통보하고 있습니다.” 계속 읽으세요...\n주제: Tesla와 SpaceX는 가치 평가에 동의하지 않은 후 합병 협상을 포기합니다 – 비즈니스 라이브.",
+      "image": "https://i.guim.co.uk/img/media/e9c02169a1ac6ded1781aeb02630bddf4b2699e7/178_0_4215_3372/master/4215.jpg?width=140&quality=85&auto=format&fit=max&s=6fbd5af2b7f8e527a4d7f5bf0d3642ff",
       "keywords": [
-        "글로벌·산업",
+        "반도체·AI",
         "The Guardian",
         "모닝브리핑"
       ],
@@ -6566,13 +6564,13 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "증시·금융",
-      "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
-      "summary": "The National Energy System Operator (Neso) said that it faced a “shortfall” of 770MW in its electricity supply margins from 7am until noon on Monda...",
+      "title": "위기에 처한 전력망 운영업체 Neso, 영국 전역에 새로운 전력 공급 경고 발령",
+      "summary": "국가 에너지 시스템 운영자(Neso)는 월요일 오전 7시부터 정오까지 전력 공급 마진이 770MW에 달하는 '부족'에 직면했다고 밝혔으며, 발전기에 피크 수요를 충족하기 위해 더 많은 전력을 공급할 것을 촉구했습니다.",
       "keyPoints": [
-        "The National Energy System Operator (Neso) said that it faced a “shortfall” of 770MW in its electricity supply margins from 7am until noon on Monday, calling on generators to provide more electricity to meet peak demand.",
-        "Topic: Crisis-hit grid operator Neso issues new power supply alert across Great Britain."
+        "국가 에너지 시스템 운영자(Neso)는 월요일 오전 7시부터 정오까지 전력 공급 마진이 770MW에 달하는 '부족'에 직면했다고 밝혔으며, 발전기에 피크 수요를 충족하기 위해 더 많은 전력을 공급할 것을 촉구했습니다.",
+        "주제: 위기에 처한 전력망 운영업체 Neso가 영국 전역에 새로운 전력 공급 경보를 발령했습니다."
       ],
-      "fullContent": "The National Energy System Operator (Neso) said that it faced a “shortfall” of 770MW in its electricity supply margins from 7am until noon on Monday, calling on generators to provide more electricity to meet peak demand.\nTopic: Crisis-hit grid operator Neso issues new power supply alert across Great Britain.",
+      "fullContent": "국가 에너지 시스템 운영자(Neso)는 월요일 오전 7시부터 정오까지 전력 공급 마진이 770MW에 달하는 '부족'에 직면했다고 밝혔으며, 발전기에 피크 수요를 충족하기 위해 더 많은 전력을 공급할 것을 촉구했습니다.\n주제: 위기에 처한 전력망 운영업체 Neso가 영국 전역에 새로운 전력 공급 경보를 발령했습니다.",
       "image": "https://i.guim.co.uk/img/media/fa878f4b14cf2ca5a2b059e21fb5229b350024e7/112_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac1e92459859e3fa0c997d13d70e2b1c",
       "keywords": [
         "증시·금융",
@@ -6588,14 +6586,14 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "거시·정책",
-      "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
-      "summary": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are ...",
+      "title": "영국 최대 고용주, ​​경제 우려 속에 고용시장 둔화 경고",
+      "summary": "임시 채용은 지난 달 1년여 만에 가장 가파른 비율로 감소했으며 영구 채용도 소폭 감소했습니다. 영국의 최대 고용주들은 경제에 대한 우려가 커지는 가운데 고용 시장의 둔화를 경고하고 있습니다.",
       "keyPoints": [
-        "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy.",
-        "Against a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accountancy firm KPMG said hiring activity fell in November and wage growth slowed.",
-        "Topic: Biggest UK employers warn of jobs market slowdown amid concerns over economy."
+        "임시 채용은 지난 달 1년여 만에 가장 가파른 비율로 감소했으며 영구 채용도 소폭 감소했습니다. 영국의 최대 고용주들은 경제에 대한 우려가 커지는 가운데 고용 시장의 둔화를 경고하고 있습니다.",
+        "AI와 이란 전쟁에 대한 우려로 인해 불안한 상황 속에서 채용고용연맹(REC)과 회계법인 KPMG는 11월 고용 활동이 감소하고 임금 상승도 둔화됐다고 밝혔다.",
+        "주제: 영국의 최대 고용주들은 경제에 대한 우려로 인해 고용 시장 둔화를 경고합니다."
       ],
-      "fullContent": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy.\nAgainst a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accountancy firm KPMG said hiring activity fell in November and wage growth slowed.\nTopic: Biggest UK employers warn of jobs market slowdown amid concerns over economy.",
+      "fullContent": "임시 채용은 지난 달 1년여 만에 가장 가파른 비율로 감소했으며 영구 채용도 소폭 감소했습니다. 영국의 최대 고용주들은 경제에 대한 우려가 커지는 가운데 고용 시장의 둔화를 경고하고 있습니다.\nAI와 이란 전쟁에 대한 우려로 인해 불안한 상황 속에서 채용고용연맹(REC)과 회계법인 KPMG는 11월 고용 활동이 감소하고 임금 상승도 둔화됐다고 밝혔다.\n주제: 영국의 최대 고용주들은 경제에 대한 우려로 인해 고용 시장 둔화를 경고합니다.",
       "image": "https://i.guim.co.uk/img/media/eb571e383876b53e363c61d32126c18ee01617f1/1046_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=d87a43e4adc94184c40d8aac6036151a",
       "keywords": [
         "거시·정책",
@@ -6611,14 +6609,14 @@
       "regionLabel": "해외",
       "badgeNum": "07",
       "category": "반도체·AI",
-      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "title": "중국의 '공동번영'을 위한 중국의 3조 달러 규모 후계자 계획 시험",
+      "summary": "현대 중국의 1세대 기업가들은 비즈니스 전환 시험에 직면해 있습니다.",
       "keyPoints": [
-        "Modern China's first generation of entrepreneurs face a business transition test.",
-        "Topic: China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’.",
-        "Full article details are available via the '원문 보기 ↗' button below."
+        "현대 중국의 1세대 기업가들은 비즈니스 전환 시험에 직면해 있습니다.",
+        "주제: 중국의 '공동번영'을 위한 중국의 3조 달러 규모 후계자 계획 테스트.",
+        "전체 기사 내용은 아래 '원문 보기 ↗' 버튼을 통해 확인하실 수 있습니다."
       ],
-      "fullContent": "Modern China's first generation of entrepreneurs face a business transition test.\nTopic: China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’.\nFull article details are available via the '원문 보기 ↗' button below.",
+      "fullContent": "현대 중국의 1세대 기업가들은 비즈니스 전환 시험에 직면해 있습니다.\n주제: 중국의 '공동번영'을 위한 중국의 3조 달러 규모 후계자 계획 테스트.\n전체 기사 내용은 아래 '원문 보기 ↗' 버튼을 통해 확인하실 수 있습니다.",
       "image": "",
       "keywords": [
         "반도체·AI",
@@ -6634,14 +6632,14 @@
       "regionLabel": "해외",
       "badgeNum": "08",
       "category": "환율·채권",
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline.",
+      "title": "트럼프는 방금 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향",
+      "summary": "도널드 트럼프 대통령이 서명한 새로운 법안은 연방 허가 일정을 앞당길 수 있습니다.",
       "keyPoints": [
-        "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline.",
-        "These groups are likely to benefit from it.",
-        "Topic: Trump just signed a law to speed up energy projects. What it means for consumers and businesses."
+        "도널드 트럼프 대통령이 서명한 새로운 법안은 연방 허가 일정을 앞당길 수 있습니다.",
+        "이들 그룹은 그로부터 이익을 얻을 가능성이 높습니다.",
+        "주제: 트럼프는 에너지 프로젝트를 가속화하기 위한 법안에 방금 서명했습니다. 소비자와 기업에게 이것이 의미하는 바."
       ],
-      "fullContent": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline.\nThese groups are likely to benefit from it.\nTopic: Trump just signed a law to speed up energy projects. What it means for consumers and businesses.",
+      "fullContent": "도널드 트럼프 대통령이 서명한 새로운 법안은 연방 허가 일정을 앞당길 수 있습니다.\n이들 그룹은 그로부터 이익을 얻을 가능성이 높습니다.\n주제: 트럼프는 에너지 프로젝트를 가속화하기 위한 법안에 방금 서명했습니다. 소비자와 기업에게 이것이 의미하는 바.",
       "image": "",
       "keywords": [
         "환율·채권",
