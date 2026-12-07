@@ -338,12 +338,13 @@ NOISE_PATTERNS = [
     r"연합뉴스\s*홈", r"송고시간", r"제보는\s*카카오톡", r"이데일리\s*홈",
     r"마켓인", r"프리미엄\s*콘텐츠", r"유료\s*회원", r"이벤트\s*안내", r"당첨자\s*발표",
     r"SBS\s*뉴스", r"제보하기", r"영상\s*편집", r"사진\s*제공", r"본문\s*내용\s*듣기",
-    r"글자\s*크기", r"인쇄하기", r"북마크", r"공유하기"
+    r"글자\s*크기", r"인쇄하기", r"북마크", r"공유하기", r"We use cookies",
+    r"Manage preferences", r"Accept all", r"Skip to main content"
 ]
 
 
 def is_natural_human_text(s):
-    if not s or len(s) < 16 or len(s) > 280:
+    if not s or len(s) < 16 or len(s) > 300:
         return False
     code_chars = re.findall(r'[{}\[\]();=<>~|\\^$#`]', s)
     if len(code_chars) / len(s) > 0.06:
@@ -353,7 +354,7 @@ def is_natural_human_text(s):
         return False
     if re.search(r'[A-Za-z0-9_~!=+]{22,}', s):
         return False
-    if not re.search(r'[.!?다요죠음함됨]$', s):
+    if not re.search(r'[.!?다요죠음함됨"\'”’]$', s):
         return False
     for pat in NOISE_PATTERNS:
         if re.search(pat, s, re.IGNORECASE):
@@ -362,10 +363,8 @@ def is_natural_human_text(s):
 
 
 def extract_body_with_trafilatura_and_bs4(raw_html):
-    """trafilatura + BeautifulSoup을 결합해 어떤 언론사 사이트든 본문 문단을 정확히 추출"""
     blocks = []
 
-    # 1) trafilatura 전용 기사 본문 추출기
     if HAS_TRAFILATURA and raw_html:
         try:
             extracted = trafilatura.extract(
@@ -382,7 +381,6 @@ def extract_body_with_trafilatura_and_bs4(raw_html):
         except Exception:
             pass
 
-    # 2) BeautifulSoup으로 언론사 본문 영역(<article>, #dic_area, #articletxt 등) 직접 탐색
     if len(blocks) < 4 and HAS_BS4 and raw_html:
         try:
             soup = BeautifulSoup(raw_html, "html.parser")
@@ -390,12 +388,14 @@ def extract_body_with_trafilatura_and_bs4(raw_html):
                 tag.decompose()
 
             selectors = [
-                "#dic_area",            # 네이버 뉴스 본문
-                "#articletxt",          # 한국경제 본문
-                ".story-news",          # 연합뉴스 본문
-                ".news_body",           # 이데일리 본문
-                ".news_cnt_detail_wrap",# 매일경제 본문
-                ".text_area",           # SBS 본문
+                "#dic_area",
+                "#articletxt",
+                ".story-news",
+                ".news_body",
+                ".news_cnt_detail_wrap",
+                ".text_area",
+                ".ArticleBody-articleBody",
+                ".caas-body",
                 "[itemprop='articleBody']",
                 "article",
             ]
@@ -419,7 +419,6 @@ def extract_body_with_trafilatura_and_bs4(raw_html):
 
 
 def fetch_naver_news_fallback(title):
-    """언론사 원문 크롤링이 차단된 국내 뉴스는 네이버 뉴스 검색으로 동일 기사 본문 4~5줄 확보"""
     clean_title = re.sub(r"\[[^\]]+\]|\([^\)]+\)", " ", title).strip()
     query = " ".join(clean_title.split()[:6])
     if not query:
@@ -427,7 +426,6 @@ def fetch_naver_news_fallback(title):
     try:
         search_url = f"https://search.naver.com/search.naver?where=news&query={quote(query)}"
         res = requests.get(search_url, headers=HEADERS, timeout=7)
-        # 네이버 뉴스 인링크(n.news.naver.com/mnews/article/...) 추출
         naver_links = re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+', res.text)
         for n_url in naver_links[:2]:
             art_res = requests.get(n_url, headers=HEADERS, timeout=7)
@@ -438,6 +436,38 @@ def fetch_naver_news_fallback(title):
     except Exception:
         pass
     return []
+
+
+def fetch_global_news_fallback(title):
+    """CNBC/Yahoo 원문이 봇 차단된 경우 Bing News RSS로 동일 이슈의 타 매체 본문 4~5줄 확보"""
+    clean_title = re.sub(r"[^A-Za-z0-9\s'-]", " ", title).strip()
+    query = " ".join(clean_title.split()[:8])
+    if not query:
+        return []
+    try:
+        bing_rss_url = f"https://www.bing.com/news/search?q={quote(query)}&format=rss"
+        feed = feedparser.parse(bing_rss_url)
+        collected_blocks = []
+        for entry in feed.entries[:4]:
+            desc = clean_html_text(entry.get("summary", entry.get("description", "")))
+            if len(desc) >= 30:
+                collected_blocks.append(desc)
+            link = entry.get("link", "")
+            # Bing 리다이렉트 URL에서 실제 언론사 주소 추출 시도
+            m = re.search(r"url=(https?%3a%2f%2f[^&]+)", link, re.IGNORECASE)
+            real_url = requests.utils.unquote(m.group(1)) if m else link
+            if real_url and not any(b in real_url for b in ["bing.com", "msn.com", "cnbc.com", "yahoo.com"]):
+                try:
+                    art_res = requests.get(real_url, headers=HEADERS, timeout=6, allow_redirects=True)
+                    if art_res.ok:
+                        blocks = extract_body_with_trafilatura_and_bs4(art_res.text)
+                        if len(blocks) >= 3:
+                            return blocks + collected_blocks
+                except Exception:
+                    pass
+        return collected_blocks
+    except Exception:
+        return []
 
 
 def build_detail_lines(candidate_texts, title, fallback_rss):
@@ -492,9 +522,10 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
 
 
 def enrich_article_details(item):
-    """원문 URL 접속 -> trafilatura/BS4 본문 추출 -> 부족 시 네이버 뉴스 본문 보충 -> 해외 뉴스 한국어 번역"""
+    """원문 URL 접속 -> 본문·이미지 추출 -> 부족 시 국내(네이버)/해외(Bing) 본문 보충 -> 해외 뉴스 한국어 번역"""
     url = item.get("url", "")
     raw_rss = item.get("rawSummary", "")
+    orig_title = item["title"]
     target_url = decode_google_news_url(url) if (url and url != "#") else ""
     candidate_blocks = []
 
@@ -504,7 +535,6 @@ def enrich_article_details(item):
             res.encoding = res.apparent_encoding or res.encoding
             raw_html = res.text[:350000]
 
-            # 1) 대표 이미지 추출
             if not item.get("image"):
                 img_patterns = [
                     r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']',
@@ -520,12 +550,10 @@ def enrich_article_details(item):
                             item["image"] = img_url
                             break
 
-            # 2) trafilatura + BeautifulSoup 본문 추출
             extracted_blocks = extract_body_with_trafilatura_and_bs4(raw_html)
             if extracted_blocks:
                 candidate_blocks.extend(extracted_blocks)
 
-            # 3) og:description 보조 추가
             og_desc_m = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw_html, re.IGNORECASE)
             if og_desc_m:
                 og_txt = clean_html_text(og_desc_m.group(1))
@@ -534,17 +562,22 @@ def enrich_article_details(item):
         except Exception:
             pass
 
-    lines = build_detail_lines(candidate_blocks, item["title"], raw_rss)
+    lines = build_detail_lines(candidate_blocks, orig_title, raw_rss)
 
-    # 국내 뉴스가 여전히 3줄 미만이면 네이버 뉴스 본문으로 4~5줄 보충
-    if item.get("region") == "domestic" and len(lines) < 4:
-        naver_blocks = fetch_naver_news_fallback(item["title"])
-        if naver_blocks:
-            lines = build_detail_lines(candidate_blocks + naver_blocks, item["title"], raw_rss)
+    # 3줄 미만일 경우 국내는 네이버 뉴스, 해외는 Bing 뉴스 백업으로 4~5줄 확보
+    if len(lines) < 4:
+        if item.get("region") == "domestic":
+            naver_blocks = fetch_naver_news_fallback(orig_title)
+            if naver_blocks:
+                lines = build_detail_lines(candidate_blocks + naver_blocks, orig_title, raw_rss)
+        else:
+            global_blocks = fetch_global_news_fallback(orig_title)
+            if global_blocks:
+                lines = build_detail_lines(candidate_blocks + global_blocks, orig_title, raw_rss)
 
     # 해외 뉴스 및 빅테크 뉴스는 제목과 세부내용을 한국어로 번역
     if item.get("region") == "global":
-        item["title"] = translate_to_ko(item["title"])
+        item["title"] = translate_to_ko(orig_title)
         translated_lines = []
         for line in lines[:5]:
             ko_line = translate_to_ko(line)
@@ -595,7 +628,6 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         idx = start_idx + offset
         title = entry.get("title", "").strip()
         link = entry.get("link", "#").strip()
-        # content:encoded가 있으면 summary보다 훨씬 풍부한 본문을 우선 사용
         content_list = entry.get("content", [])
         raw_content = content_list[0].get("value", "") if (isinstance(content_list, list) and content_list) else ""
         raw_summary = raw_content or entry.get("summary", entry.get("description", "")).strip()
@@ -645,7 +677,6 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
 
 
 def fetch_domestic_news(limit=10):
-    """국내 경제 뉴스: 한국경제 · 연합뉴스 · SBS 경제 · 이데일리 · 매일경제 균형 수집"""
     feeds = [
         ("https://www.hankyung.com/feed/economy", "한국경제", 3),
         ("https://www.yna.co.kr/rss/economy.xml", "연합뉴스", 3),
@@ -701,14 +732,16 @@ def fetch_domestic_news(limit=10):
 
 
 def fetch_global_news_with_images(limit=10):
+    """해외 경제 뉴스: 본문 개방성이 높은 BBC Business · Guardian Business · CNBC · Investing 조합"""
     feeds = [
-        ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance"),
-        ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance"),
-        ("https://feeds.marketwatch.com/marketwatch/topstories/", "MarketWatch"),
+        ("https://feeds.bbci.co.uk/news/business/rss.xml", "BBC Business", 3),
+        ("https://www.theguardian.com/uk/business/rss", "The Guardian", 3),
+        ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance", 2),
+        ("https://www.investing.com/rss/news_25.rss", "Investing.com", 2),
     ]
     collected = []
     seen_titles = set()
-    for feed_url, default_src in feeds:
+    for feed_url, default_src, quota in feeds:
         if len(collected) >= limit:
             break
         feed = feedparser.parse(feed_url)
@@ -717,14 +750,35 @@ def fetch_global_news_with_images(limit=10):
             region="global",
             default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=limit,
+            limit=quota + 3,
         )
+        added = 0
         for item in parsed:
-            if item["title"] not in seen_titles and len(collected) < limit:
+            if item["title"] not in seen_titles and added < quota and len(collected) < limit:
                 seen_titles.add(item["title"])
                 item["id"] = f"gl-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
+                added += 1
+
+    if len(collected) < limit:
+        for feed_url, default_src, _ in feeds:
+            if len(collected) >= limit:
+                break
+            feed = feedparser.parse(feed_url)
+            parsed = parse_entries_to_items(
+                feed.entries,
+                region="global",
+                default_source=default_src,
+                start_idx=len(collected) + 1,
+                limit=limit,
+            )
+            for item in parsed:
+                if item["title"] not in seen_titles and len(collected) < limit:
+                    seen_titles.add(item["title"])
+                    item["id"] = f"gl-{len(collected) + 1:02d}"
+                    item["badgeNum"] = f"{len(collected) + 1:02d}"
+                    collected.append(item)
 
     with ThreadPoolExecutor(max_workers=5) as executor:
         collected = list(executor.map(enrich_article_details, collected))
