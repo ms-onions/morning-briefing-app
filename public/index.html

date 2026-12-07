@@ -425,7 +425,7 @@
   </section>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 1: 뉴스 세부내용 모달 (간결한 핵심 요약 + 풍부한 원문 주요 내용 단일 타일) -->
+  <!-- MODAL 1: 뉴스 세부내용 모달 (간결한 핵심 요약 + 10줄 이내 줄바꿈 원문 요약) -->
   <!-- ===================================================================== -->
   <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
@@ -1435,6 +1435,30 @@
         .replace(/>/g, '&gt;');
     }
 
+    function buildFormattedLines(rawText) {
+      const cleaned = String(rawText || '').trim();
+      if (!cleaned) return [];
+
+      // 기존 줄바꿈이 있으면 우선 분리하고, 한 줄이 너무 길면 문장 단위로 추가 분할해 최대 8줄 이내로 정리
+      const rawBlocks = cleaned.split(/\n+/).map(s => s.trim()).filter(Boolean);
+      const lines = [];
+
+      for (const blk of rawBlocks) {
+        const subSentences = blk.split(/(?<=[.!?다])\s+/).map(s => s.trim()).filter(s => s.length >= 15);
+        if (subSentences.length > 1) {
+          for (const s of subSentences) {
+            lines.push(s);
+            if (lines.length >= 8) break;
+          }
+        } else {
+          lines.push(blk);
+        }
+        if (lines.length >= 8) break;
+      }
+
+      return lines.slice(0, 8);
+    }
+
     function openDetailModal(id) {
       const allItems = [...(briefingData.economyNews || []), ...(briefingData.bigTechNews || [])];
       const item = allItems.find(n => n.id === id);
@@ -1457,18 +1481,23 @@
       document.getElementById('modalSummary').textContent = item.summary;
 
       const rawBody = (item.fullContent && item.fullContent.trim()) ? item.fullContent.trim() : item.summary;
-      const formattedBodyHTML = escapeHTML(rawBody)
-        .split(/\n{2,}/)
-        .map(p => `<p class="mb-3.5 last:mb-0">${p}</p>`)
+      const lines = buildFormattedLines(rawBody);
+      const formattedBodyHTML = lines
+        .map(line => `
+          <div class="flex items-start gap-2.5">
+            <span class="text-indigo-500 dark:text-indigo-400 font-black mt-0.5 shrink-0">•</span>
+            <p class="flex-1 text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHTML(line)}</p>
+          </div>
+        `)
         .join('');
 
       document.getElementById('modalDeepDive').innerHTML = `
-        <div class="p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/80 dark:bg-slate-800/40">
-          <div class="flex items-center justify-between mb-2.5">
-            <span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">원문 주요 내용 (${rawBody.length.toLocaleString()}자)</span>
-            <span class="text-[11px] text-slate-400">하단 '원문 보기 ↗'로 원문 이동</span>
+        <div class="p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white/85 dark:bg-slate-800/40">
+          <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
+            <span class="text-xs font-extrabold text-slate-800 dark:text-slate-100">원문 주요 내용 (핵심 ${lines.length}줄 정리)</span>
+            <span class="text-[11px] text-slate-400">전체 기사는 '원문 보기 ↗' 확인</span>
           </div>
-          <div class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${formattedBodyHTML}</div>
+          <div class="space-y-2.5 text-sm">${formattedBodyHTML}</div>
         </div>
       `;
       document.getElementById('modalOriginalLink').href = item.url;
@@ -1575,8 +1604,9 @@
       document.getElementById('modalCopyBtn').addEventListener('click', () => {
         const item = newsState.activeModalItem;
         if (!item) return;
-        const bodyText = item.fullContent || item.summary;
-        navigator.clipboard.writeText(`[${item.regionLabel} ${item.badgeNum}] ${item.title}\n\n${bodyText}\n\n원문: ${item.url}`);
+        const lines = buildFormattedLines(item.fullContent || item.summary);
+        const formattedCopy = lines.map(l => `• ${l}`).join('\n');
+        navigator.clipboard.writeText(`[${item.regionLabel} ${item.badgeNum}] ${item.title}\n\n${formattedCopy}\n\n원문: ${item.url}`);
         showToast('선택한 기사 내용이 복사되었습니다.');
       });
 
