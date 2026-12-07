@@ -3,6 +3,8 @@ import html as html_lib
 import json
 import os
 import re
+import subprocess
+import sys
 from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
 import pytz
@@ -10,11 +12,17 @@ import requests
 import yfinance as yf
 import feedparser
 
+# deep-translator가 설치되어 있지 않으면 자동 설치 시도
 try:
     from deep_translator import GoogleTranslator
     HAS_TRANSLATOR = True
 except Exception:
-    HAS_TRANSLATOR = False
+    try:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "deep-translator"])
+        from deep_translator import GoogleTranslator
+        HAS_TRANSLATOR = True
+    except Exception:
+        HAS_TRANSLATOR = False
 
 KST = pytz.timezone("Asia/Seoul")
 NOW_KST = datetime.now(KST)
@@ -22,19 +30,45 @@ WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
 
 
 def translate_to_ko(text):
-    """영문 텍스트를 자연스러운 한국어로 번역"""
-    if not text or not HAS_TRANSLATOR:
+    """영문 텍스트를 한국어로 번역 (deep-translator + Google Translate API 이중 백업)"""
+    if not text:
         return text
-    # 이미 한글이 주를 이루면 번역하지 않음
-    ko_chars = len(re.findall(r"[가-힣]", text))
-    en_chars = len(re.findall(r"[A-Za-z]", text))
-    if ko_chars >= en_chars * 0.4:
-        return text
+    clean = str(text).strip()
+    if not clean:
+        return clean
+
+    ko_chars = len(re.findall(r"[가-힣]", clean))
+    en_chars = len(re.findall(r"[A-Za-z]", clean))
+    # 이미 한글이 충분히 많으면 번역 생략
+    if en_chars == 0 or ko_chars >= en_chars * 0.5:
+        return clean
+
+    # 1차: deep-translator 사용
+    if HAS_TRANSLATOR:
+        try:
+            translated = GoogleTranslator(source="auto", target="ko").translate(clean[:4500])
+            if translated and len(re.findall(r"[가-힣]", translated)) > 0:
+                return translated.strip()
+        except Exception:
+            pass
+
+    # 2차 백업: Google Translate 공개 엔드포인트 직접 호출
     try:
-        translated = GoogleTranslator(source="auto", target="ko").translate(text[:4500])
-        return translated.strip() if translated else text
+        resp = requests.get(
+            "https://translate.googleapis.com/translate_a/single",
+            params={"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": clean[:4000]},
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=10,
+        )
+        if resp.ok:
+            data = resp.json()
+            joined = "".join(seg[0] for seg in data[0] if seg and seg[0])
+            if joined and len(re.findall(r"[가-힣]", joined)) > 0:
+                return joined.strip()
     except Exception:
-        return text
+        pass
+
+    return clean
 
 
 def fmt_date_ko(dt):
@@ -276,7 +310,9 @@ NOISE_PATTERNS = [
     r"개인정보\s*처리방침", r"청소년\s*보호정책", r"매경닷컴", r"지면보기",
     r"Google\s*검색에서\s*매일경제", r"더\s*자주\s*볼\s*수\s*있습니다",
     r"K-드라마\s*인기\s*요인과\s*경제적\s*파급", r"이\s*기사를\s*공유", r"기사\s*원문",
-    r"한경닷컴", r"한국경제\s*TV", r"연예\s*스포츠", r"포토\s*슬라이드"
+    r"한경닷컴", r"한국경제\s*TV", r"연예\s*스포츠", r"포토\s*슬라이드",
+    r"연합뉴스\s*홈", r"송고시간", r"제보는\s*카카오톡", r"이데일리\s*홈",
+    r"마켓인", r"프리미엄\s*콘텐츠", r"유료\s*회원", r"이벤트\s*안내", r"당첨자\s*발표"
 ]
 
 
@@ -299,6 +335,20 @@ def is_natural_human_text(s):
     return True
 
 
+def is_relevant_to_article(sentence, title, raw_rss):
+    """원문 기사 주제와 무관한 사이트 홍보·다른 기사 문구 필터링"""
+    ref_text = f"{title} {raw_rss}"
+    # 제목+RSS 요약에서 2글자 이상 핵심 단어 추출
+    tokens = set(re.findall(r"[가-힣A-Za-z0-9]{2,}", ref_text))
+    stopwords = {"것으로", "있다", "했다", "위해", "대한", "통해", "따르면", "이날", "오전", "오후", "기자", "뉴스", "경제", "시장", "한국", "미국"}
+    keywords = {t.lower() for t in tokens if t not in stopwords}
+    if not keywords:
+        return True
+    s_lower = sentence.lower()
+    # 핵심 키워드 중 하나라도 포함되면 기사 본문으로 인정
+    return any(kw in s_lower for kw in keywords)
+
+
 def extract_jsonld_article_body(raw_html):
     scripts = re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', raw_html, flags=re.DOTALL | re.IGNORECASE)
     for sc in scripts:
@@ -319,11 +369,12 @@ def extract_jsonld_article_body(raw_html):
 
 
 def extract_domain_specific_body(raw_html):
-    """국내 주요 언론사(매일경제, 한국경제 등)의 실제 기사 본문 영역만 정확히 추출"""
+    """국내 주요 경제지(한국경제, 연합뉴스, 이데일리, 매일경제) 전용 본문 컨테이너 추출"""
     domain_patterns = [
-        r'<div[^>]+class=["\'][^"\']*news_cnt_detail_wrap[^"\']*["\'][^>]*>(.*?)</div>\s*<!--',
-        r'<div[^>]+id=["\']articletxt["\'][^>]*>(.*?)</div>',
-        r'<div[^>]+class=["\'][^"\']*article-body[^"\']*["\'][^>]*>(.*?)</div>',
+        r'<div[^>]+id=["\']articletxt["\'][^>]*>(.*?)</div>',                             # 한국경제
+        r'<article[^>]+class=["\'][^"\']*story-news[^"\']*["\'][^>]*>(.*?)</article>',   # 연합뉴스
+        r'<div[^>]+class=["\'][^"\']*news_body[^"\']*["\'][^>]*>(.*?)</div>',            # 이데일리
+        r'<div[^>]+class=["\'][^"\']*news_cnt_detail_wrap[^"\']*["\'][^>]*>(.*?)</div>', # 매일경제
         r'<div[^>]+itemprop=["\']articleBody["\'][^>]*>(.*?)</div>',
     ]
     for pat in domain_patterns:
@@ -336,32 +387,14 @@ def extract_domain_specific_body(raw_html):
 
 
 def build_detail_lines(candidate_texts, title, fallback_rss):
-    """실제 기사 본문 및 RSS 요약에서 자연스러운 문장 4~5개 추출 (기계적 템플릿 문구 없음)"""
+    """RSS 요약문(1순위) + 실제 본문 관련 문장(2순위)을 조합해 정확한 4~5줄 세부내용 구성"""
     sentences = []
     seen = set()
 
-    for block in candidate_texts:
-        if not block:
-            continue
-        clean_blk = re.sub(r"\s+", " ", block).strip()
-        parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+|(?<=요\.)\s+', clean_blk)
-        for p in parts:
-            s = p.strip()
-            s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', s).strip()
-            if not is_natural_human_text(s):
-                continue
-            norm_key = re.sub(r'\W+', '', s)[:28]
-            if norm_key and norm_key not in seen:
-                seen.add(norm_key)
-                sentences.append(s)
-            if len(sentences) >= 5:
-                break
-        if len(sentences) >= 5:
-            break
-
-    if len(sentences) < 5 and fallback_rss:
+    # 1순위: RSS 피드 자체에 포함된 언론사 공식 요약문(가장 정확하고 원문에서 벗어나지 않음)
+    if fallback_rss:
         clean_rss = clean_html_text(fallback_rss)
-        rss_parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+', clean_rss)
+        rss_parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+|(?<=요\.)\s+', clean_rss)
         for p in rss_parts:
             s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', p.strip()).strip()
             if len(s) >= 14:
@@ -371,6 +404,29 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
                     if norm_key and norm_key not in seen:
                         seen.add(norm_key)
                         sentences.append(s_end)
+            if len(sentences) >= 5:
+                break
+
+    # 2순위: 원문 HTML 본문에서 추출한 문장 중 기사 주제와 일치하는 문장만 보충
+    if len(sentences) < 5:
+        for block in candidate_texts:
+            if not block:
+                continue
+            clean_blk = re.sub(r"\s+", " ", block).strip()
+            parts = re.split(r'(?<=[.!?])\s+|(?<=다\.)\s+|(?<=요\.)\s+', clean_blk)
+            for p in parts:
+                s = p.strip()
+                s = re.sub(r'^[\[【\(][^\]】\)]{2,25}[\]】\)]\s*', '', s).strip()
+                if not is_natural_human_text(s):
+                    continue
+                if not is_relevant_to_article(s, title, fallback_rss):
+                    continue
+                norm_key = re.sub(r'\W+', '', s)[:28]
+                if norm_key and norm_key not in seen:
+                    seen.add(norm_key)
+                    sentences.append(s)
+                if len(sentences) >= 5:
+                    break
             if len(sentences) >= 5:
                 break
 
@@ -385,7 +441,7 @@ def build_detail_lines(candidate_texts, title, fallback_rss):
 
 
 def enrich_article_details(item):
-    """원문 URL 접속 -> 실제 본문/이미지 추출 -> 해외 뉴스는 한국어 번역 적용"""
+    """원문 URL 접속 -> 본문·이미지 추출 -> 해외 뉴스는 한국어 번역 강제 적용"""
     url = item.get("url", "")
     raw_rss = item.get("rawSummary", "")
     target_url = decode_google_news_url(url) if (url and url != "#") else ""
@@ -418,7 +474,7 @@ def enrich_article_details(item):
                             item["image"] = img_url
                             break
 
-            # 2) 본문 추출 (JSON-LD -> 언론사 전용 본문 박스 -> og:description -> <article>/<p>)
+            # 2) 본문 후보 추출
             jsonld_body = extract_jsonld_article_body(raw_html)
             if jsonld_body:
                 candidate_blocks.append(jsonld_body)
@@ -445,14 +501,16 @@ def enrich_article_details(item):
 
     lines = build_detail_lines(candidate_blocks, item["title"], raw_rss)
 
-    # 해외 뉴스인 경우 제목과 세부내용 문장을 한국어로 번역
+    # 해외 뉴스 및 빅테크 뉴스는 제목과 세부내용 문장을 한 줄씩 개별 번역해 누락 방지
     if item.get("region") == "global":
         item["title"] = translate_to_ko(item["title"])
-        joined_en = "\n".join(lines)
-        translated_joined = translate_to_ko(joined_en)
-        translated_lines = [l.strip() for l in translated_joined.split("\n") if l.strip()]
+        translated_lines = []
+        for line in lines[:5]:
+            ko_line = translate_to_ko(line)
+            if ko_line:
+                translated_lines.append(ko_line)
         if translated_lines:
-            lines = translated_lines[:5]
+            lines = translated_lines
 
     item["keyPoints"] = lines
     item["fullContent"] = "\n".join(lines)
@@ -515,7 +573,7 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
         elif any(k in title for k in ["예산", "정부", "정책", "관세", "성장률", "물가", "고용"]):
             cat = "거시·정책"
 
-        initial_points = build_detail_lines([clean_rss], title, clean_rss)
+        initial_points = build_detail_lines([], title, clean_rss)
         card_summary = initial_points[0] if initial_points else title
         if len(card_summary) > 150:
             card_summary = card_summary[:147] + "..."
@@ -543,14 +601,17 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=1
 
 
 def fetch_domestic_news(limit=10):
-    """국내 경제 뉴스: 매일경제 + 한국경제 경제 RSS 조합"""
+    """국내 경제 뉴스: 한국경제 · 연합뉴스 · 이데일리 · 매일경제 4개 언론사 균형 수집"""
     feeds = [
-        ("https://www.mk.co.kr/rss/30100041/", "매일경제"),
-        ("https://www.hankyung.com/feed/economy", "한국경제"),
+        ("https://www.hankyung.com/feed/economy", "한국경제", 3),
+        ("https://www.yna.co.kr/rss/economy.xml", "연합뉴스", 3),
+        ("https://rss.edaily.co.kr/economy_news.xml", "이데일리", 2),
+        ("https://www.mk.co.kr/rss/30100041/", "매일경제", 2),
     ]
     collected = []
     seen_titles = set()
-    for feed_url, default_src in feeds:
+
+    for feed_url, default_src, quota in feeds:
         if len(collected) >= limit:
             break
         feed = feedparser.parse(feed_url)
@@ -559,16 +620,38 @@ def fetch_domestic_news(limit=10):
             region="domestic",
             default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=limit,
+            limit=quota + 3,
         )
+        added = 0
         for item in parsed:
-            if item["title"] not in seen_titles and len(collected) < limit:
+            if item["title"] not in seen_titles and added < quota and len(collected) < limit:
                 seen_titles.add(item["title"])
                 item["id"] = f"kr-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
+                added += 1
 
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    # 부족분이 있으면 한국경제/연합뉴스에서 추가 채우기
+    if len(collected) < limit:
+        for feed_url, default_src, _ in feeds:
+            if len(collected) >= limit:
+                break
+            feed = feedparser.parse(feed_url)
+            parsed = parse_entries_to_items(
+                feed.entries,
+                region="domestic",
+                default_source=default_src,
+                start_idx=len(collected) + 1,
+                limit=limit,
+            )
+            for item in parsed:
+                if item["title"] not in seen_titles and len(collected) < limit:
+                    seen_titles.add(item["title"])
+                    item["id"] = f"kr-{len(collected) + 1:02d}"
+                    item["badgeNum"] = f"{len(collected) + 1:02d}"
+                    collected.append(item)
+
+    with ThreadPoolExecutor(max_workers=5) as executor:
         collected = list(executor.map(enrich_article_details, collected))
     return deduplicate_shared_boilerplate(collected)
 
@@ -600,7 +683,7 @@ def fetch_global_news_with_images(limit=10):
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
 
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    with ThreadPoolExecutor(max_workers=5) as executor:
         collected = list(executor.map(enrich_article_details, collected))
     return deduplicate_shared_boilerplate(collected)
 
@@ -654,7 +737,7 @@ def fetch_priority_bigtech_news(limit=6):
                 collected.append(item)
 
     result = collected[:limit]
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    with ThreadPoolExecutor(max_workers=5) as executor:
         result = list(executor.map(enrich_article_details, result))
     return deduplicate_shared_boilerplate(result)
 
