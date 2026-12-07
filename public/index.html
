@@ -178,10 +178,10 @@
           🌤️ 날씨·시장·일정
         </button>
         <button id="tabDomesticBtn" onclick="switchMainTab('domestic')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all truncate">
-          🇰🇷 국내 경제 (10)
+          🇰🇷 국내 경제 뉴스
         </button>
         <button id="tabGlobalBtn" onclick="switchMainTab('global')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-white transition-all truncate">
-          🌍 해외·빅테크
+          🌍 빅테크·해외 뉴스
         </button>
       </div>
     </div>
