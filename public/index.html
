@@ -134,7 +134,6 @@
 </head>
 <body class="aurora-bg text-slate-900 dark:text-slate-100 transition-colors duration-200 antialiased min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white">
 
-  <!-- 상단 컬러풀 글래스모피즘 헤더 -->
   <header class="sticky top-0 z-30 bg-white/75 dark:bg-[#0B1120]/80 backdrop-blur-xl border-b border-indigo-100/80 dark:border-slate-800/80 shadow-xs">
     <div class="h-1 w-full bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-cyan-400"></div>
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 sm:py-4 space-y-3">
@@ -172,7 +171,6 @@
         </div>
       </div>
 
-      <!-- 3단 세그먼트 필 메인 탭 -->
       <div class="grid grid-cols-3 sm:inline-flex items-center p-1 rounded-2xl bg-indigo-100/60 dark:bg-slate-800/80 border border-indigo-200/50 dark:border-slate-700/70 w-full sm:w-auto gap-1">
         <button id="tabMarketBtn" onclick="switchMainTab('market')" class="px-2.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all truncate">
           🌤️ 날씨·시장·일정
@@ -187,12 +185,7 @@
     </div>
   </header>
 
-  <!-- ===================================================================== -->
-  <!-- VIEW 1: 한국 지역별 날씨 · 미국시장 · 빅테크 · 주요 일정 -->
-  <!-- ===================================================================== -->
   <main id="marketView" class="flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8 space-y-8 sm:space-y-10">
-
-    <!-- 1. 한국 지역별 날씨 -->
     <section class="space-y-3.5">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5">
         <div class="flex items-center gap-2.5">
@@ -205,16 +198,9 @@
 
         <form id="weatherSearchForm" class="flex items-center gap-1.5">
           <div class="relative flex-1 sm:w-60">
-            <input
-              type="text"
-              id="weatherCityInput"
-              placeholder="지역 검색 (동탄, 서울, 판교, 전주...)"
-              class="w-full pl-3.5 pr-3 py-2 rounded-xl text-xs sm:text-sm bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-700/80 focus:outline-none focus:ring-2 focus:ring-sky-500/50 focus:border-sky-500 transition shadow-2xs"
-            />
+            <input type="text" id="weatherCityInput" placeholder="지역 검색 (동탄, 서울, 판교, 전주...)" class="w-full pl-3.5 pr-3 py-2 rounded-xl text-xs sm:text-sm bg-white/90 dark:bg-slate-900 border border-sky-200/80 dark:border-slate-700/80 focus:outline-none focus:ring-2 focus:ring-sky-500/50 focus:border-sky-500 transition shadow-2xs" />
           </div>
-          <button type="submit" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white transition shrink-0 shadow-xs">
-            조회
-          </button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white transition shrink-0 shadow-xs">조회</button>
         </form>
       </div>
 
@@ -252,7 +238,6 @@
       </div>
     </section>
 
-    <!-- 2. 미국 증시 -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -264,7 +249,6 @@
       <div id="indicesGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 3. 시장 심리 및 위험 지표 -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -276,7 +260,6 @@
       <div id="macroGrid" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 4. 미국 주요 빅테크 주가 (10종목) -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -301,7 +284,6 @@
       </div>
     </section>
 
-    <!-- 5. 주요 일정 -->
     <section class="space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -316,18 +298,11 @@
     </section>
   </main>
 
-  <!-- ===================================================================== -->
-  <!-- VIEW 2: 모닝 경제 뉴스 (국내 / 해외·빅테크 분리 탭) -->
-  <!-- ===================================================================== -->
   <section id="newsView" class="hidden flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-5 sm:py-8 space-y-6">
-
-    <!-- 뉴스 필터 컨트롤 바 -->
     <div class="bg-white/90 dark:bg-slate-900/85 backdrop-blur-md p-3.5 sm:p-4 rounded-2xl border border-white/90 dark:border-slate-800 shadow-sm space-y-3">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-1 bg-indigo-50/90 dark:bg-slate-800/90 p-1 rounded-xl w-fit">
-          <button data-bookmark-filter="all" class="bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition">
-            전체 기사
-          </button>
+          <button data-bookmark-filter="all" class="bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition">전체 기사</button>
           <button data-bookmark-filter="bookmarked" class="bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-indigo-700 dark:hover:text-white transition flex items-center gap-1">
             <span>★ 북마크만</span>
             <span id="bookmarkCountBadge" class="text-xs font-extrabold text-amber-500">0</span>
@@ -336,12 +311,7 @@
 
         <div class="flex items-center gap-2">
           <div class="relative flex-1 md:w-64">
-            <input
-              type="text"
-              id="newsSearchInput"
-              placeholder="키워드, 언론사 검색..."
-              class="w-full pl-9 pr-8 py-2 rounded-xl text-xs sm:text-sm bg-white dark:bg-slate-800/80 border border-indigo-100 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition"
-            />
+            <input type="text" id="newsSearchInput" placeholder="키워드, 언론사 검색..." class="w-full pl-9 pr-8 py-2 rounded-xl text-xs sm:text-sm bg-white dark:bg-slate-800/80 border border-indigo-100 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 transition" />
             <svg class="w-4 h-4 text-indigo-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
             </svg>
@@ -365,7 +335,6 @@
       </div>
     </div>
 
-    <!-- 상태 요약 바 -->
     <div class="flex items-center justify-between px-1">
       <div class="flex items-center gap-3 text-xs text-slate-600 dark:text-slate-400">
         <span>표시 <strong id="visibleCount" class="text-indigo-600 dark:text-indigo-400 font-extrabold">10</strong>건</span>
@@ -375,20 +344,15 @@
       <button id="resetNewsFiltersBtn" class="hidden text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">필터 초기화</button>
     </div>
 
-    <!-- 국내 경제 뉴스 섹션 -->
     <section id="domesticSection" class="space-y-3.5">
       <div class="flex items-center justify-between">
-        <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2">
-          <span>🇰🇷 국내 경제 주요 뉴스</span>
-        </h2>
+        <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2"><span>🇰🇷 국내 경제 주요 뉴스</span></h2>
         <span id="domesticBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-2xs">10건</span>
       </div>
       <div id="domesticList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 해외 경제 + 주요 빅테크 뉴스 섹션 -->
     <div id="globalWrapperSection" class="hidden space-y-9">
-      <!-- 주요 빅테크 뉴스 -->
       <section id="bigTechNewsSection" class="space-y-3.5">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
@@ -400,12 +364,9 @@
         <div id="bigTechNewsList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
       </section>
 
-      <!-- 해외 경제 주요 뉴스 -->
       <section id="globalSection" class="space-y-3.5">
         <div class="flex items-center justify-between">
-          <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2">
-            <span>🌍 해외 경제 주요 뉴스</span>
-          </h2>
+          <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2"><span>🌍 해외 경제 주요 뉴스</span></h2>
           <span id="globalBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-fuchsia-500 to-rose-500 text-white shadow-2xs">10건</span>
         </div>
         <div id="globalList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
@@ -419,9 +380,6 @@
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- MODAL 1: 뉴스 세부내용 모달 (번호 없이 깔끔한 줄바꿈 문단) -->
-  <!-- ===================================================================== -->
   <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
       <div class="px-6 py-4 border-b border-indigo-100/80 dark:border-slate-800 flex items-center justify-between gap-3 bg-gradient-to-r from-indigo-50/80 to-sky-50/80 dark:from-slate-800/60 dark:to-slate-800/60">
@@ -448,9 +406,6 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- MODAL 2: 날씨 날짜별 시간대 상세 모달 -->
-  <!-- ===================================================================== -->
   <div id="weatherDetailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-sky-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
       <div class="px-6 py-4 border-b border-sky-100/80 dark:border-slate-800 flex items-center justify-between gap-3 bg-gradient-to-r from-sky-50/90 to-indigo-50/90 dark:from-slate-800/60 dark:to-slate-800/60">
@@ -484,9 +439,6 @@
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- MODAL 3: 증시 · 지표 · 빅테크 과거 변동이력 차트 모달 -->
-  <!-- ===================================================================== -->
   <div id="historyModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl border border-indigo-100 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
       <div class="px-6 py-4 border-b border-indigo-100/80 dark:border-slate-800 flex items-center justify-between gap-3 bg-gradient-to-r from-indigo-50/90 to-violet-50/90 dark:from-slate-800/60 dark:to-slate-800/60">
@@ -536,29 +488,22 @@
     </div>
   </div>
 
-  <!-- 토스트 알림 -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-2xl bg-slate-900/95 dark:bg-slate-800/95 backdrop-blur-md text-white text-xs sm:text-sm font-semibold shadow-xl border border-indigo-500/40">
     <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs font-bold">✓</span>
     <span id="toastMessage">완료되었습니다.</span>
   </div>
 
   <script>
-    // =========================================================================
-    // 0. GitHub Actions 원격 실행 설정 (새로고침 클릭 시 전체 데이터 재수집)
-    // =========================================================================
-    const GH_OWNER = '본인_깃허브_아이디';      // 예: 'honggildong'
-    const GH_REPO = 'morning-briefing-app';   // 저장소 이름
-    const WORKFLOW_FILE = 'briefing.yml';     // .github/workflows/ 안의 파일 이름
-    const GH_TOKEN = '';                      // 발급받은 Fine-grained token ('github_pat_...') 입력
+    const GH_OWNER = '본인_깃허브_아이디';
+    const GH_REPO = 'morning-briefing-app';
+    const WORKFLOW_FILE = 'briefing.yml';
+    const GH_TOKEN = '';
 
-    // =========================================================================
-    // 1. 상태 관리 및 초기 데이터
-    // =========================================================================
     let briefingData = null;
     let currentMainTab = 'market';
     let currentWeatherRegion = { shortName: '동탄', lat: 37.2006, lon: 127.0736, displayLabel: '경기도 화성시 동탄' };
     let cachedWeatherFullData = null;
-    let isRemoteSyncing = false;
+    let spinAngle = 0;
 
     let newsState = {
       bookmarkOnly: false,
@@ -595,9 +540,6 @@
       '정규장': 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
     };
 
-    // =========================================================================
-    // 2. 메인 탭 전환
-    // =========================================================================
     function switchMainTab(tab) {
       currentMainTab = tab;
       const marketView = document.getElementById('marketView');
@@ -642,9 +584,6 @@
       window.scrollTo(0, 0);
     }
 
-    // =========================================================================
-    // 3. 한국 지역별 실시간 날씨 조회 + 날짜별 상세 날씨 모달
-    // =========================================================================
     const WMO_DESC = {
       0: '☀️ 맑음', 1: '🌤️ 대체로 맑음', 2: '⛅ 구름 조금', 3: '☁️ 흐림',
       45: '🌫️ 안개', 48: '🌫️ 안개',
@@ -832,24 +771,9 @@
       modal.classList.remove('flex');
     }
 
-    // =========================================================================
-    // 4. 전체 항목 실시간 수집(GitHub Actions 원격 실행 + 자동 감지) 및 렌더링
-    // =========================================================================
-    let spinAngle = 0;
-
-    async function triggerWorkflowDispatch() {
-      if (!GH_TOKEN || GH_OWNER.startsWith('본인_')) return false;
-      const endpoint = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${WORKFLOW_FILE}/dispatches`;
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${GH_TOKEN}`,
-          'Accept': 'application/vnd.github+json',
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({ ref: 'main' })
-      });
-      return res.ok;
+    function formatOnTheHourText(rawText) {
+      if (!rawText) return '';
+      return String(rawText).replace(/(\d{2}):\d{2}(\s*KST)/, '$1:00$2');
     }
 
     async function fetchLatestBriefingJson() {
@@ -860,71 +784,34 @@
 
     function applyBriefingData(data) {
       briefingData = data;
-      document.getElementById('headerSubtitle').textContent = `기준 시각: ${briefingData.updatedAt}`;
+      const onTheHourLabel = formatOnTheHourText(briefingData.updatedAt);
+      document.getElementById('headerSubtitle').textContent = `기준 시각: ${onTheHourLabel}`;
       renderMarketSection();
       renderNewsSection();
     }
 
-    async function pollUntilBriefingUpdated(previousUpdatedAt) {
-      isRemoteSyncing = true;
-      const subtitleEl = document.getElementById('headerSubtitle');
-      const maxAttempts = 10;
-
-      for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-        subtitleEl.textContent = `실시간 데이터 수집 및 배포 반영 대기 중... (${attempt * 15}초)`;
-        await new Promise(resolve => setTimeout(resolve, 15000));
-
-        try {
-          const freshData = await fetchLatestBriefingJson();
-          if (freshData && freshData.updatedAt && freshData.updatedAt !== previousUpdatedAt) {
-            applyBriefingData(freshData);
-            isRemoteSyncing = false;
-            showToast('전체 항목이 현재 시각 기준으로 업데이트되었습니다!');
-            return;
-          }
-        } catch (e) {
-          // 배포 진행 중 일시 오류 무시
-        }
-      }
-
-      isRemoteSyncing = false;
-      if (briefingData) {
-        subtitleEl.textContent = `기준 시각: ${briefingData.updatedAt}`;
-      }
-      showToast('데이터 수집이 지연되고 있습니다. 잠시 후 한 번 더 눌러 주세요.');
-    }
-
     async function refreshAllData() {
-      if (isRemoteSyncing) {
-        showToast('이미 전체 데이터 수집이 진행 중입니다. 잠시만 기다려 주세요.');
-        return;
-      }
-
       const icon = document.getElementById('refreshIcon');
       const btn = document.getElementById('refreshBtn');
       spinAngle += 360;
       if (icon) icon.style.transform = `rotate(${spinAngle}deg)`;
       if (btn) btn.disabled = true;
 
-      const prevUpdatedAt = briefingData ? briefingData.updatedAt : '';
-
       await Promise.all([
         loadBriefingData(),
-        searchWeatherRegion(currentWeatherRegion.shortName, currentWeatherRegion.lat, currentWeatherRegion.lon, currentWeatherRegion.displayLabel)
+        searchWeatherRegion(
+          currentWeatherRegion.shortName,
+          currentWeatherRegion.lat,
+          currentWeatherRegion.lon,
+          currentWeatherRegion.displayLabel
+        )
       ]);
-
-      let dispatched = false;
-      try {
-        dispatched = await triggerWorkflowDispatch();
-      } catch (e) {
-        console.warn('원격 수집 요청 실패:', e);
-      }
 
       if (btn) btn.disabled = false;
 
-      if (dispatched) {
-        showToast('날씨 갱신 완료! 증시·뉴스 전체 수집을 시작합니다 (약 1분 소요)...');
-        pollUntilBriefingUpdated(prevUpdatedAt);
+      const latestHourLabel = briefingData ? formatOnTheHourText(briefingData.updatedAt) : '';
+      if (latestHourLabel) {
+        showToast(`가장 최근 정시(${latestHourLabel}) 기준으로 업데이트되었습니다.`);
       } else {
         showToast('최신 데이터로 새로고침되었습니다.');
       }
@@ -955,7 +842,6 @@
     }
 
     function renderMarketSection() {
-      // 2. 미국 4대 지수
       const idxEl = document.getElementById('indicesGrid');
       idxEl.innerHTML = (briefingData.indices || []).map((item, idx) => `
         <div onclick="openHistoryModal('index', ${idx})" class="bento-card cursor-pointer border-l-4 border-l-indigo-500 hover:border-indigo-400" title="클릭하여 과거 변동이력 차트 보기">
@@ -970,7 +856,6 @@
         </div>
       `).join('');
 
-      // 3. 시장 심리 및 위험 지표
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
       if (m.fearGreed) {
@@ -1037,7 +922,6 @@
         `;
       }
 
-      // 4. 빅테크 10종목 표
       const btBody = document.getElementById('bigTechTableBody');
       btBody.innerHTML = (briefingData.bigTech || []).map((st, idx) => {
         const sign = st.pct >= 0 ? '+' : '';
@@ -1056,7 +940,6 @@
         `;
       }).join('');
 
-      // 5. 주요 일정
       const schEl = document.getElementById('scheduleList');
       schEl.innerHTML = (briefingData.schedule || []).map(s => {
         const cat = s.category || '일정';
@@ -1073,9 +956,6 @@
       }).join('');
     }
 
-    // =========================================================================
-    // 5. 과거 변동이력 차트 모달 로직
-    // =========================================================================
     function openHistoryModal(group, key) {
       if (!briefingData) return;
       let target = null;
@@ -1263,9 +1143,6 @@
       modal.classList.remove('flex');
     }
 
-    // =========================================================================
-    // 6. 모닝 경제 뉴스 (국내 탭 / 해외·빅테크 탭 분리 렌더링)
-    // =========================================================================
     function isCleanLineForDisplay(s) {
       if (!s || s.length < 15 || s.length > 280) return false;
       const codeChars = (s.match(/[{}\[\]();=<>~|\\^$#`]/g) || []).length;
@@ -1314,12 +1191,8 @@
                 <span class="px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold border ${catStyle}">${item.category}</span>
               </div>
               <div class="flex items-center gap-0.5 shrink-0">
-                <button onclick="toggleRead('${item.id}', event)" title="읽음 표시" class="px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-lg text-[10px] sm:text-xs font-bold ${isRead ? 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/70 dark:text-emerald-300' : 'text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'} transition">
-                  ✓
-                </button>
-                <button onclick="toggleBookmark('${item.id}', event)" title="북마크" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-sm sm:text-base leading-none transition">
-                  ${isBookmarked ? '<span class="text-amber-400">★</span>' : '<span class="text-slate-300 dark:text-slate-600">☆</span>'}
-                </button>
+                <button onclick="toggleRead('${item.id}', event)" title="읽음 표시" class="px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-lg text-[10px] sm:text-xs font-bold ${isRead ? 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/70 dark:text-emerald-300' : 'text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'} transition">✓</button>
+                <button onclick="toggleBookmark('${item.id}', event)" title="북마크" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-sm sm:text-base leading-none transition">${isBookmarked ? '<span class="text-amber-400">★</span>' : '<span class="text-slate-300 dark:text-slate-600">☆</span>'}</button>
               </div>
             </div>
 
@@ -1327,19 +1200,13 @@
 
             <div class="text-[10px] sm:text-xs font-bold text-indigo-500/80 dark:text-indigo-400 mb-1 truncate">${item.source}</div>
 
-            <h3 onclick="openDetailModal('${item.id}')" class="text-xs sm:text-base font-extrabold leading-snug cursor-pointer group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition line-clamp-3">
-              ${item.title}
-            </h3>
+            <h3 onclick="openDetailModal('${item.id}')" class="text-xs sm:text-base font-extrabold leading-snug cursor-pointer group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition line-clamp-3">${item.title}</h3>
             <p class="mt-1.5 sm:mt-2 text-[11px] sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-3">${safeSummary}</p>
           </div>
 
           <div class="mt-3.5 pt-2.5 border-t border-indigo-50 dark:border-slate-800/80 flex items-center justify-between gap-1.5">
-            <button onclick="openDetailModal('${item.id}')" class="flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold bg-indigo-50/80 hover:bg-indigo-100 text-indigo-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 transition text-center">
-              세부내용
-            </button>
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer" onclick="markAsReadSilent('${item.id}')" class="flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white transition text-center shadow-2xs">
-              원문 ↗
-            </a>
+            <button onclick="openDetailModal('${item.id}')" class="flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold bg-indigo-50/80 hover:bg-indigo-100 text-indigo-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 transition text-center">세부내용</button>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" onclick="markAsReadSilent('${item.id}')" class="flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white transition text-center shadow-2xs">원문 ↗</a>
           </div>
         </article>
       `;
@@ -1535,9 +1402,6 @@
       setTimeout(() => { t.classList.add('hidden'); t.classList.remove('flex'); }, 3200);
     }
 
-    // =========================================================================
-    // 7. 초기 실행 이벤트
-    // =========================================================================
     document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('themeToggle').addEventListener('click', () => {
         document.documentElement.classList.toggle('dark');
