@@ -337,7 +337,7 @@
 
     <div class="flex items-center justify-between px-1">
       <div class="flex items-center gap-3 text-xs text-slate-600 dark:text-slate-400">
-        <span>표시 <strong id="visibleCount" class="text-indigo-600 dark:text-indigo-400 font-extrabold">10</strong>건</span>
+        <span>표시 <strong id="visibleCount" class="text-indigo-600 dark:text-indigo-400 font-extrabold">20</strong>건</span>
         <span class="text-slate-300 dark:text-slate-700">|</span>
         <span>읽음 <strong id="readCount" class="text-emerald-600 dark:text-emerald-400 font-extrabold">0</strong>건</span>
       </div>
@@ -347,7 +347,7 @@
     <section id="domesticSection" class="space-y-3.5">
       <div class="flex items-center justify-between">
         <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2"><span>🇰🇷 국내 경제 주요 뉴스</span></h2>
-        <span id="domesticBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-2xs">10건</span>
+        <span id="domesticBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-2xs">20건</span>
       </div>
       <div id="domesticList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
@@ -494,11 +494,6 @@
   </div>
 
   <script>
-    const GH_OWNER = '본인_깃허브_아이디';
-    const GH_REPO = 'morning-briefing-app';
-    const WORKFLOW_FILE = 'briefing.yml';
-    const GH_TOKEN = '';
-
     let briefingData = null;
     let currentMainTab = 'market';
     let currentWeatherRegion = { shortName: '동탄', lat: 37.2006, lon: 127.0736, displayLabel: '경기도 화성시 동탄' };
@@ -778,13 +773,18 @@
 
     async function fetchLatestBriefingJson() {
       const res = await fetch(`./data/briefing.json?t=${Date.now()}`, { cache: 'no-store' });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      return await res.json();
+      if (!res.ok) throw new Error(`HTTP ${res.status} (${res.url})`);
+      const text = await res.text();
+      try {
+        return JSON.parse(text);
+      } catch (parseErr) {
+        throw new Error(`JSON 파싱 실패: ${parseErr.message}`);
+      }
     }
 
     function applyBriefingData(data) {
       briefingData = data;
-      const onTheHourLabel = formatOnTheHourText(briefingData.updatedAt);
+      const onTheHourLabel = formatOnTheHourText(data.updatedAt);
       document.getElementById('headerSubtitle').textContent = `기준 시각: ${onTheHourLabel}`;
       renderMarketSection();
       renderNewsSection();
@@ -822,23 +822,60 @@
         const data = await fetchLatestBriefingJson();
         applyBriefingData(data);
       } catch (e) {
-        console.warn('briefing.json 로드 실패, 기본 샘플 표시');
-        applyBriefingData({
-          updatedAt: '자동 수집 대기 중 (Actions 실행 후 자동 반영)',
-          indices: [],
-          macro: {},
-          bigTech: [],
-          bigTechNews: [],
-          economyNews: [],
-          schedule: []
-        });
+        console.error('briefing.json 로드/렌더 오류:', e);
+        document.getElementById('headerSubtitle').textContent = `데이터 표시 오류: ${e.message || e}`;
       }
     }
 
     function fmtBadge(diff, pct, unit = '') {
-      const sign = diff > 0 ? '+' : '';
-      const cls = diff >= 0 ? 'badge-up' : 'badge-down';
-      return `<span class="${cls}">${sign}${diff}${unit} (${sign}${pct}%)</span>`;
+      const d = Number(diff) || 0;
+      const p = Number(pct) || 0;
+      const sign = d > 0 ? '+' : '';
+      const cls = d >= 0 ? 'badge-up' : 'badge-down';
+      return `<span class="${cls}">${sign}${d}${unit} (${sign}${p}%)</span>`;
+    }
+
+    function renderMacroCardHTML(key, title, titleColorClass, raw, unitPrefix = '', unitSuffix = '', subNote = '직전 거래일 대비 · 차트 보기') {
+      if (!raw) {
+        return `
+          <div class="bento-card border-l-4 border-l-slate-300">
+            <div class="text-xs font-extrabold ${titleColorClass}">${title}</div>
+            <div class="text-base font-bold text-slate-400 mt-2.5">데이터 없음</div>
+          </div>
+        `;
+      }
+      if (key === 'fearGreed') {
+        const score = Number(raw.score) || 0;
+        const prev = Number(raw.prev) || 0;
+        const diff = Number(raw.diff) || 0;
+        const pct = Number(raw.pct) || 0;
+        const fgSign = diff >= 0 ? '+' : '';
+        const fgPct = Math.min(100, Math.max(0, score));
+        return `
+          <div onclick="openHistoryModal('macro', 'fearGreed')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
+            <div class="text-xs font-extrabold text-amber-600 dark:text-amber-400">CNN Fear &amp; Greed</div>
+            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
+              <span class="text-xl sm:text-2xl font-black tabular-nums">${score}</span>
+              <span class="badge-fear">${raw.label || '-'}</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden mt-2.5">
+              <div class="h-full rounded-full bg-gradient-to-r from-rose-500 via-amber-400 to-emerald-500" style="width: ${fgPct}%"></div>
+            </div>
+            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">직전(${prev}) 대비 ${fgSign}${diff}p (${fgSign}${pct}%)</p>
+          </div>
+        `;
+      }
+      const priceNum = Number(raw.price) || 0;
+      return `
+        <div onclick="openHistoryModal('macro', '${key}')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
+          <div class="text-xs font-extrabold ${titleColorClass}">${title}</div>
+          <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
+            <span class="text-xl sm:text-2xl font-black tabular-nums">${unitPrefix}${priceNum.toLocaleString()}${unitSuffix}</span>
+            ${fmtBadge(raw.diff, raw.pct, unitSuffix || unitPrefix)}
+          </div>
+          <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">${subNote}</p>
+        </div>
+      `;
     }
 
     function renderMarketSection() {
@@ -850,7 +887,7 @@
             <span class="text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-300 shrink-0">${item.sub}</span>
           </div>
           <div class="flex flex-wrap items-baseline justify-between gap-1.5 mt-3">
-            <span class="text-lg sm:text-2xl font-black tracking-tight tabular-nums">${item.price.toLocaleString()}</span>
+            <span class="text-lg sm:text-2xl font-black tracking-tight tabular-nums">${(Number(item.price) || 0).toLocaleString()}</span>
             ${fmtBadge(item.diff, item.pct, 'p')}
           </div>
         </div>
@@ -858,81 +895,28 @@
 
       const m = briefingData.macro || {};
       const macroEl = document.getElementById('macroGrid');
-      if (m.fearGreed) {
-        const fg = m.fearGreed;
-        const fgSign = fg.diff >= 0 ? '+' : '';
-        const fgPct = Math.min(100, Math.max(0, Number(fg.score) || 0));
-        macroEl.innerHTML = `
-          <div onclick="openHistoryModal('macro', 'fearGreed')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
-            <div class="text-xs font-extrabold text-amber-600 dark:text-amber-400">CNN Fear &amp; Greed</div>
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
-              <span class="text-xl sm:text-2xl font-black tabular-nums">${fg.score}</span>
-              <span class="badge-fear">${fg.label}</span>
-            </div>
-            <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden mt-2.5">
-              <div class="h-full rounded-full bg-gradient-to-r from-rose-500 via-amber-400 to-emerald-500" style="width: ${fgPct}%"></div>
-            </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1.5">직전(${fg.prev}) 대비 ${fgSign}${fg.diff}p (${fgSign}${fg.pct}%)</p>
-          </div>
-
-          <div onclick="openHistoryModal('macro', 'vix')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
-            <div class="text-xs font-extrabold text-fuchsia-600 dark:text-fuchsia-400">VIX (변동성 지수)</div>
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
-              <span class="text-xl sm:text-2xl font-black tabular-nums">${m.vix.price}</span>
-              ${fmtBadge(m.vix.diff, m.vix.pct, 'p')}
-            </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비 · 차트 보기</p>
-          </div>
-
-          <div onclick="openHistoryModal('macro', 'us10y')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
-            <div class="text-xs font-extrabold text-blue-600 dark:text-blue-400">미국 10년물 국채금리</div>
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
-              <span class="text-xl sm:text-2xl font-black tabular-nums">${m.us10y.price}%</span>
-              ${fmtBadge(m.us10y.diff, m.us10y.pct, '%p')}
-            </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">직전 거래일 대비 · 차트 보기</p>
-          </div>
-
-          <div onclick="openHistoryModal('macro', 'wti')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
-            <div class="text-xs font-extrabold text-orange-600 dark:text-orange-400">WTI (서부텍사스산원유)</div>
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
-              <span class="text-xl sm:text-2xl font-black tabular-nums">$${m.wti.price}</span>
-              ${fmtBadge(m.wti.diff, m.wti.pct, '$')}
-            </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">배럴당 선물 · 차트 보기</p>
-          </div>
-
-          <div onclick="openHistoryModal('macro', 'gold')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
-            <div class="text-xs font-extrabold text-yellow-600 dark:text-yellow-400">금 (Gold · COMEX)</div>
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
-              <span class="text-xl sm:text-2xl font-black tabular-nums">$${m.gold.price.toLocaleString()}</span>
-              ${fmtBadge(m.gold.diff, m.gold.pct, '$')}
-            </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">온스당 선물 · 차트 보기</p>
-          </div>
-
-          <div onclick="openHistoryModal('macro', 'usdkrw')" class="bento-card cursor-pointer border-l-4 border-l-fuchsia-500">
-            <div class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">원/달러 환율 (USD/KRW)</div>
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mt-2.5">
-              <span class="text-xl sm:text-2xl font-black tabular-nums">${m.usdkrw.price.toLocaleString()}원</span>
-              ${fmtBadge(m.usdkrw.diff, m.usdkrw.pct, '원')}
-            </div>
-            <p class="text-[10px] sm:text-[11px] text-slate-500 mt-2">시장 환율 · 차트 보기</p>
-          </div>
-        `;
-      }
+      macroEl.innerHTML = [
+        renderMacroCardHTML('fearGreed', 'CNN Fear & Greed', 'text-amber-600 dark:text-amber-400', m.fearGreed),
+        renderMacroCardHTML('vix', 'VIX (변동성 지수)', 'text-fuchsia-600 dark:text-fuchsia-400', m.vix, '', ''),
+        renderMacroCardHTML('us10y', '미국 10년물 국채금리', 'text-blue-600 dark:text-blue-400', m.us10y, '', '%'),
+        renderMacroCardHTML('wti', 'WTI (서부텍사스산원유)', 'text-orange-600 dark:text-orange-400', m.wti, '$', '', '배럴당 선물 · 차트 보기'),
+        renderMacroCardHTML('gold', '금 (Gold · COMEX)', 'text-yellow-600 dark:text-yellow-400', m.gold, '$', '', '온스당 선물 · 차트 보기'),
+        renderMacroCardHTML('usdkrw', '원/달러 환율 (USD/KRW)', 'text-emerald-600 dark:text-emerald-400', m.usdkrw, '', '원', '시장 환율 · 차트 보기')
+      ].join('');
 
       const btBody = document.getElementById('bigTechTableBody');
       btBody.innerHTML = (briefingData.bigTech || []).map((st, idx) => {
-        const sign = st.pct >= 0 ? '+' : '';
-        const color = st.pct >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
-        const perTxt = st.per !== null ? `${st.per}` : '-';
-        const pbrTxt = st.pbr !== null ? `${st.pbr}` : '-';
-        const roeTxt = st.roe !== null ? `${st.roe}%` : '-';
+        const pctNum = Number(st.pct) || 0;
+        const priceNum = Number(st.price) || 0;
+        const sign = pctNum >= 0 ? '+' : '';
+        const color = pctNum >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
+        const perTxt = st.per !== null && st.per !== undefined ? `${st.per}` : '-';
+        const pbrTxt = st.pbr !== null && st.pbr !== undefined ? `${st.pbr}` : '-';
+        const roeTxt = st.roe !== null && st.roe !== undefined ? `${st.roe}%` : '-';
         return `
           <tr onclick="openHistoryModal('bigTech', ${idx})" class="cursor-pointer hover:bg-emerald-50/60 dark:hover:bg-slate-800/60 transition-colors" title="클릭하여 ${st.ticker} 과거 변동이력 보기">
             <td class="py-3 px-2.5 sm:px-4 font-extrabold text-indigo-700 dark:text-indigo-300 underline decoration-indigo-300/60 underline-offset-4">${st.ticker}</td>
-            <td class="py-3 px-2 sm:px-4 font-bold">$${st.price.toFixed(2)} <span class="${color} font-extrabold ml-0.5">${sign}${st.pct}%</span></td>
+            <td class="py-3 px-2 sm:px-4 font-bold">$${priceNum.toFixed(2)} <span class="${color} font-extrabold ml-0.5">${sign}${pctNum}%</span></td>
             <td class="py-3 px-1.5 sm:px-4 text-right font-medium text-slate-600 dark:text-slate-300">${perTxt}</td>
             <td class="py-3 px-1.5 sm:px-4 text-right font-medium text-slate-600 dark:text-slate-300">${pbrTxt}</td>
             <td class="py-3 px-2.5 sm:px-4 text-right font-medium text-slate-600 dark:text-slate-300">${roeTxt}</td>
@@ -966,7 +950,7 @@
         target = {
           title: item.name,
           sub: `${item.sub} · 과거 ~ 현재 지수 추이`,
-          priceStr: item.price.toLocaleString(),
+          priceStr: (Number(item.price) || 0).toLocaleString(),
           badgeHTML: fmtBadge(item.diff, item.pct, 'p'),
           unitPrefix: '',
           unitSuffix: '',
@@ -987,21 +971,23 @@
         if (!meta || !raw) return;
 
         if (key === 'fearGreed') {
-          const sign = raw.diff >= 0 ? '+' : '';
+          const diffNum = Number(raw.diff) || 0;
+          const sign = diffNum >= 0 ? '+' : '';
           target = {
             title: meta.title,
             sub: meta.sub,
-            priceStr: `${raw.score}`,
-            badgeHTML: `<span class="badge-fear">${raw.label} (${sign}${raw.diff}p)</span>`,
+            priceStr: `${Number(raw.score) || 0}`,
+            badgeHTML: `<span class="badge-fear">${raw.label || '-'} (${sign}${diffNum}p)</span>`,
             unitPrefix: '',
             unitSuffix: '',
             history: raw.history || { daily: [], weekly: [], monthly: [] }
           };
         } else {
+          const priceNum = Number(raw.price) || 0;
           target = {
             title: meta.title,
             sub: meta.sub,
-            priceStr: `${meta.unitPrefix}${raw.price.toLocaleString()}${meta.unitSuffix}`,
+            priceStr: `${meta.unitPrefix}${priceNum.toLocaleString()}${meta.unitSuffix}`,
             badgeHTML: fmtBadge(raw.diff, raw.pct, meta.unitSuffix || meta.unitPrefix),
             unitPrefix: meta.unitPrefix,
             unitSuffix: meta.unitSuffix,
@@ -1011,10 +997,12 @@
       } else if (group === 'bigTech') {
         const st = (briefingData.bigTech || [])[key];
         if (!st) return;
+        const priceNum = Number(st.price) || 0;
+        const roeTxt = st.roe !== null && st.roe !== undefined ? `${st.roe}%` : '-';
         target = {
           title: `${st.ticker} 주가 추이`,
-          sub: `PER ${st.per ?? '-'} · PBR ${st.pbr ?? '-'} · ROE ${st.roe !== null ? st.roe + '%' : '-'}`,
-          priceStr: `$${st.price.toFixed(2)}`,
+          sub: `PER ${st.per ?? '-'} · PBR ${st.pbr ?? '-'} · ROE ${roeTxt}`,
+          priceStr: `$${priceNum.toFixed(2)}`,
           badgeHTML: fmtBadge(st.diff, st.pct, '$'),
           unitPrefix: '$',
           unitSuffix: '',
@@ -1059,7 +1047,7 @@
         return;
       }
 
-      const values = pts.map(p => p.value);
+      const values = pts.map(p => Number(p.value) || 0);
       const firstVal = values[0];
       const lastVal = values[values.length - 1];
       const maxVal = Math.max(...values);
@@ -1093,8 +1081,8 @@
 
       const coords = pts.map((p, idx) => {
         const x = padX + (idx / Math.max(1, pts.length - 1)) * (W - padX * 2);
-        const y = H - padY - ((p.value - minVal) / span) * (H - padY * 2);
-        return { x: x.toFixed(1), y: y.toFixed(1), date: p.date, val: p.value };
+        const y = H - padY - (((Number(p.value) || 0) - minVal) / span) * (H - padY * 2);
+        return { x: x.toFixed(1), y: y.toFixed(1), date: p.date, val: Number(p.value) || 0 };
       });
 
       const linePath = coords.map((c, i) => `${i === 0 ? 'M' : 'L'} ${c.x} ${c.y}`).join(' ');
@@ -1119,18 +1107,20 @@
       const rev = [...pts].reverse();
       tbody.innerHTML = rev.map((p, idx) => {
         const prevItem = rev[idx + 1];
+        const curV = Number(p.value) || 0;
         let diffStr = '-';
         let diffCls = 'text-slate-400';
-        if (prevItem && prevItem.value !== 0) {
-          const dVal = p.value - prevItem.value;
-          const dPct = ((dVal / prevItem.value) * 100).toFixed(2);
+        if (prevItem && (Number(prevItem.value) || 0) !== 0) {
+          const prevV = Number(prevItem.value);
+          const dVal = curV - prevV;
+          const dPct = ((dVal / prevV) * 100).toFixed(2);
           diffCls = dVal >= 0 ? 'text-emerald-600 dark:text-emerald-400 font-bold' : 'text-rose-600 dark:text-rose-400 font-bold';
           diffStr = `${dVal >= 0 ? '+' : ''}${dPct}%`;
         }
         return `
           <tr>
             <td class="py-2 px-3 text-left font-medium text-slate-600 dark:text-slate-300">${p.date}</td>
-            <td class="py-2 px-3 text-right font-extrabold text-slate-900 dark:text-white">${target.unitPrefix}${p.value.toLocaleString()}${target.unitSuffix}</td>
+            <td class="py-2 px-3 text-right font-extrabold text-slate-900 dark:text-white">${target.unitPrefix}${curV.toLocaleString()}${target.unitSuffix}</td>
             <td class="py-2 px-3 text-right ${diffCls}">${diffStr}</td>
           </tr>
         `;
@@ -1158,10 +1148,10 @@
       if (newsState.category !== 'all' && item.category !== newsState.category) return false;
       if (newsState.search.trim() !== '') {
         const q = newsState.search.trim().toLowerCase();
-        const hit = item.title.toLowerCase().includes(q)
-          || item.summary.toLowerCase().includes(q)
+        const hit = (item.title || '').toLowerCase().includes(q)
+          || (item.summary || '').toLowerCase().includes(q)
           || (item.keyPoints || []).join(' ').toLowerCase().includes(q)
-          || item.source.toLowerCase().includes(q);
+          || (item.source || '').toLowerCase().includes(q);
         if (!hit) return false;
       }
       return true;
