@@ -1,10 +1,13 @@
-name: Daily Morning Briefing Update
-
+name: Update Morning Briefing
 
 on:
   schedule:
     - cron: "0 21,22,23,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 * * *" # KST 06시~24시 매시간 정시 실행
-  workflow_dispatch: # GitHub Actions 탭에서 수동 즉시 실행 가능
+  workflow_dispatch:
+
+concurrency:
+  group: briefing-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,20 +22,22 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
       - name: Install dependencies
         run: |
-          pip install yfinance requests feedparser beautifulsoup4 pytz
+          pip install -q yfinance feedparser requests pytz deep-translator beautifulsoup4
 
-      - name: Fetch latest market and news data
-        run: |
-          python scripts/fetch_briefing.py
+      - name: Run briefing collector
+        run: python scripts/fetch_briefing.py
 
       - name: Commit and push updated JSON
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          git pull --no-rebase --no-edit origin main || true
           git add public/data/briefing.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update daily morning briefing data" && git pull --rebase --autostash origin main && git push)
-
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update daily morning briefing data"
+            git push origin main
+          fi
