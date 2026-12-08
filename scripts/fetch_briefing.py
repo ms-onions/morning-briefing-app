@@ -1,6 +1,7 @@
 import base64
 import html as html_lib
 import json
+import math
 import os
 import re
 import subprocess
@@ -60,6 +61,30 @@ NOISE_PATTERNS = [
 ]
 
 
+def safe_num(val, decimals=2, default=0.0):
+    try:
+        if val is None:
+            return default
+        num = float(val)
+        if not math.isfinite(num):
+            return default
+        return round(num, decimals)
+    except Exception:
+        return default
+
+
+def safe_opt_num(val, decimals=2):
+    try:
+        if val is None:
+            return None
+        num = float(val)
+        if not math.isfinite(num):
+            return None
+        return round(num, decimals)
+    except Exception:
+        return None
+
+
 def _needs_translation(text):
     if not text:
         return False
@@ -72,7 +97,6 @@ def _needs_translation(text):
 
 
 def translate_to_ko(text):
-    """영문 텍스트를 한국어로 안정적으로 번역 (속도 제한 회피 + 4중 백업)"""
     if not _needs_translation(text):
         return str(text).strip() if text else ""
 
@@ -81,7 +105,6 @@ def translate_to_ko(text):
     with TRANSLATE_LOCK:
         time.sleep(0.35)
 
-        # 1차: Google Translate gtx 엔드포인트
         try:
             resp = requests.get(
                 "https://translate.googleapis.com/translate_a/single",
@@ -97,7 +120,6 @@ def translate_to_ko(text):
         except Exception:
             pass
 
-        # 2차: Google clients5 엔드포인트
         try:
             resp = requests.get(
                 "https://clients5.google.com/translate_a/t",
@@ -115,7 +137,6 @@ def translate_to_ko(text):
         except Exception:
             pass
 
-        # 3차: deep-translator
         if HAS_TRANSLATOR:
             try:
                 translated = GoogleTranslator(source="en", target="ko").translate(clean)
@@ -124,7 +145,6 @@ def translate_to_ko(text):
             except Exception:
                 pass
 
-        # 4차: MyMemory 무료 번역 API (500자 이내 문장 백업)
         if len(clean) <= 480:
             try:
                 resp = requests.get(
@@ -143,7 +163,6 @@ def translate_to_ko(text):
 
 
 def translate_lines_batch(lines):
-    """여러 문장을 한 번에 묶어 번역해 API 호출 횟수를 줄이고 누락 방지"""
     if not lines:
         return lines
 
@@ -176,21 +195,21 @@ def build_history_series(ticker_symbol, decimals=2):
         tk = yf.Ticker(ticker_symbol)
         h_daily = tk.history(period="1mo", interval="1d")
         for idx, row in h_daily.iterrows():
-            val = row.get("Close")
-            if val is not None and val == val:
-                series["daily"].append({"date": idx.strftime("%m-%d"), "value": round(float(val), decimals)})
+            v = safe_opt_num(row.get("Close"), decimals)
+            if v is not None:
+                series["daily"].append({"date": idx.strftime("%m-%d"), "value": v})
 
         h_weekly = tk.history(period="6mo", interval="1wk")
         for idx, row in h_weekly.iterrows():
-            val = row.get("Close")
-            if val is not None and val == val:
-                series["weekly"].append({"date": idx.strftime("%y.%m.%d"), "value": round(float(val), decimals)})
+            v = safe_opt_num(row.get("Close"), decimals)
+            if v is not None:
+                series["weekly"].append({"date": idx.strftime("%y.%m.%d"), "value": v})
 
         h_monthly = tk.history(period="2y", interval="1mo")
         for idx, row in h_monthly.iterrows():
-            val = row.get("Close")
-            if val is not None and val == val:
-                series["monthly"].append({"date": idx.strftime("%Y-%m"), "value": round(float(val), decimals)})
+            v = safe_opt_num(row.get("Close"), decimals)
+            if v is not None:
+                series["monthly"].append({"date": idx.strftime("%Y-%m"), "value": v})
     except Exception:
         pass
     return series
@@ -200,17 +219,23 @@ def get_quote_change(ticker_symbol, decimals=2):
     try:
         tk = yf.Ticker(ticker_symbol)
         hist = tk.history(period="5d")
-        if len(hist) >= 2:
-            prev_close = float(hist["Close"].iloc[-2])
-            last_close = float(hist["Close"].iloc[-1])
-        elif len(hist) == 1:
-            last_close = float(hist["Close"].iloc[-1])
+        closes = [safe_opt_num(x, 6) for x in hist["Close"].tolist()] if len(hist) > 0 else []
+        closes = [x for x in closes if x is not None]
+        if len(closes) >= 2:
+            prev_close = closes[-2]
+            last_close = closes[-1]
+        elif len(closes) == 1:
+            last_close = closes[-1]
             prev_close = last_close
         else:
             return None
         diff = last_close - prev_close
         pct = (diff / prev_close * 100) if prev_close != 0 else 0.0
-        return {"price": round(last_close, decimals), "diff": round(diff, decimals), "pct": round(pct, 2)}
+        return {
+            "price": safe_num(last_close, decimals, 0.0),
+            "diff": safe_num(diff, decimals, 0.0),
+            "pct": safe_num(pct, 2, 0.0),
+        }
     except Exception:
         return None
 
@@ -221,9 +246,9 @@ def fetch_cnn_fear_greed():
         res = requests.get(url, headers=HEADERS, timeout=10)
         data = res.json()
         fg = data.get("fear_and_greed", {})
-        score = round(float(fg.get("score", 0)), 1)
-        prev = round(float(fg.get("previous_close", score)), 1)
-        rating = fg.get("rating", "neutral").lower()
+        score = safe_num(fg.get("score"), 1, 40.0)
+        prev = safe_num(fg.get("previous_close"), 1, score)
+        rating = str(fg.get("rating", "neutral")).lower()
         rating_map = {
             "extreme fear": "극단적 공포 (Extreme Fear)",
             "fear": "공포 (Fear)",
@@ -231,17 +256,17 @@ def fetch_cnn_fear_greed():
             "greed": "탐욕 (Greed)",
             "extreme greed": "극단적 탐욕 (Extreme Greed)",
         }
-        diff = round(score - prev, 1)
-        pct = round((diff / prev * 100) if prev != 0 else 0.0, 2)
+        diff = safe_num(score - prev, 1, 0.0)
+        pct = safe_num((diff / prev * 100) if prev != 0 else 0.0, 2, 0.0)
 
         raw_hist = data.get("fear_and_greed_historical", {}).get("data", [])
         all_pts = []
         for pt in raw_hist:
             ts = pt.get("x")
-            y = pt.get("y")
+            y = safe_opt_num(pt.get("y"), 1)
             if ts and y is not None:
-                dt = datetime.fromtimestamp(ts / 1000.0, tz=KST)
-                all_pts.append((dt, round(float(y), 1)))
+                dt = datetime.fromtimestamp(float(ts) / 1000.0, tz=KST)
+                all_pts.append((dt, y))
 
         daily = [{"date": dt.strftime("%m-%d"), "value": v} for dt, v in all_pts[-30:]]
         weekly = [{"date": dt.strftime("%y.%m.%d"), "value": v} for dt, v in all_pts[-180::5]]
@@ -308,20 +333,19 @@ def fetch_big_tech():
         q = get_quote_change(sym, 2) or {"price": 0.0, "diff": 0.0, "pct": 0.0}
         per, pbr, roe = None, None, None
         try:
-            info = yf.Ticker(sym).info
-            if info.get("trailingPE") is not None:
-                per = round(float(info["trailingPE"]), 2)
-            if info.get("priceToBook") is not None:
-                pbr = round(float(info["priceToBook"]), 2)
-            if info.get("returnOnEquity") is not None:
-                roe = round(float(info["returnOnEquity"]) * 100, 2)
+            info = yf.Ticker(sym).info or {}
+            per = safe_opt_num(info.get("trailingPE"), 2)
+            pbr = safe_opt_num(info.get("priceToBook"), 2)
+            raw_roe = safe_opt_num(info.get("returnOnEquity"), 6)
+            if raw_roe is not None:
+                roe = safe_num(raw_roe * 100, 2, None)
         except Exception:
             pass
         items.append({
             "ticker": sym,
-            "price": q["price"],
-            "diff": q["diff"],
-            "pct": q["pct"],
+            "price": safe_num(q.get("price"), 2, 0.0),
+            "diff": safe_num(q.get("diff"), 2, 0.0),
+            "pct": safe_num(q.get("pct"), 2, 0.0),
             "per": per,
             "pbr": pbr,
             "roe": roe,
@@ -590,7 +614,6 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
 
 
 def fetch_domestic_news(limit=20):
-    """국내 경제 뉴스 20건: 한국경제 · 조선비즈 · SBS 경제 · 연합뉴스 · 이데일리 · 매일경제 · 조세일보 총집결"""
     feeds = [
         ("https://www.hankyung.com/feed/economy", "한국경제", 2),
         ("https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml", "조선비즈", 2),
@@ -626,7 +649,6 @@ def fetch_domestic_news(limit=20):
                 collected.append(item)
                 added += 1
 
-    # 특정 피드 일시 장애 시 나머지 피드에서 추가 수집해 20건 채우기
     if len(collected) < limit:
         for feed_url, default_src, _ in feeds:
             if len(collected) >= limit:
@@ -818,7 +840,7 @@ def main():
     }
 
     with open("public/data/briefing.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+        json.dump(payload, f, ensure_ascii=False, indent=2, allow_nan=False)
 
     print("Successfully generated public/data/briefing.json")
 
