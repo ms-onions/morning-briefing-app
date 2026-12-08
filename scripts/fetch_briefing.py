@@ -85,6 +85,31 @@ def safe_opt_num(val, decimals=2):
         return None
 
 
+def is_korean_domestic_article(title, summary=""):
+    """국내 뉴스용 한국어 기사 판별 (일본어 가나 및 외국어 전용 기사 제외)"""
+    t = str(title or "").strip()
+    if not t:
+        return False
+    # 히라가나 또는 가타카나가 포함되어 있으면 일본어 기사로 간주하여 제외
+    if re.search(r"[ぁ-んァ-ン]", t) or re.search(r"[ぁ-んァ-ン]", str(summary or "")):
+        return False
+    ko_chars = len(re.findall(r"[가-힣]", t))
+    en_chars = len(re.findall(r"[A-Za-z]", t))
+    # 제목에 한글이 최소 2글자 이상 있고, 영문보다 한글 비중이 충분해야 통과
+    if ko_chars < 2:
+        return False
+    if en_chars > ko_chars * 1.5:
+        return False
+    return True
+
+
+def normalize_title_key(title):
+    s = str(title or "").strip()
+    s = re.sub(r"^[\[\(【][^\]\)】]{1,12}[\]\)】]\s*", "", s)
+    s = re.sub(r"[^\w가-힣]", "", s).lower()
+    return s[:28]
+
+
 def _needs_translation(text):
     if not text:
         return False
@@ -97,6 +122,7 @@ def _needs_translation(text):
 
 
 def translate_to_ko(text):
+    """영문 텍스트를 한국어로 안정적으로 번역 (속도 제한 회피 + 4중 백업)"""
     if not _needs_translation(text):
         return str(text).strip() if text else ""
 
@@ -163,6 +189,7 @@ def translate_to_ko(text):
 
 
 def translate_lines_batch(lines):
+    """여러 문장을 한 번에 묶어 번역해 API 호출 횟수를 줄이고 누락 방지"""
     if not lines:
         return lines
 
@@ -572,6 +599,9 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
         img_url = extract_rss_image(entry, raw_summary)
         clean_rss = clean_html_text(raw_summary)
 
+        if region == "domestic" and not is_korean_domestic_article(title, clean_rss):
+            continue
+
         source = entry.get("source", {}).get("title") if isinstance(entry.get("source"), dict) else None
         if not source:
             source = default_source
@@ -614,6 +644,7 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
 
 
 def fetch_domestic_news(limit=20):
+    """국내 경제 뉴스 20건 (한국어 기사 전용): 한국경제 · 조선비즈 · SBS 경제 · 연합뉴스 · 이데일리 · 매일경제 · 조세일보"""
     feeds = [
         ("https://www.hankyung.com/feed/economy", "한국경제", 2),
         ("https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml", "조선비즈", 2),
@@ -627,7 +658,7 @@ def fetch_domestic_news(limit=20):
         ("https://www.joseilbo.com/Contents/rss/rss_total.php", "조세일보", 2),
     ]
     collected = []
-    seen_titles = set()
+    seen_keys = set()
 
     for feed_url, default_src, quota in feeds:
         if len(collected) >= limit:
@@ -638,12 +669,13 @@ def fetch_domestic_news(limit=20):
             region="domestic",
             default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=quota + 3,
+            limit=quota + 10,
         )
         added = 0
         for item in parsed:
-            if item["title"] not in seen_titles and added < quota and len(collected) < limit:
-                seen_titles.add(item["title"])
+            key = normalize_title_key(item["title"])
+            if key and key not in seen_keys and added < quota and len(collected) < limit:
+                seen_keys.add(key)
                 item["id"] = f"kr-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
@@ -659,11 +691,12 @@ def fetch_domestic_news(limit=20):
                 region="domestic",
                 default_source=default_src,
                 start_idx=len(collected) + 1,
-                limit=limit,
+                limit=limit * 2,
             )
             for item in parsed:
-                if item["title"] not in seen_titles and len(collected) < limit:
-                    seen_titles.add(item["title"])
+                key = normalize_title_key(item["title"])
+                if key and key not in seen_keys and len(collected) < limit:
+                    seen_keys.add(key)
                     item["id"] = f"kr-{len(collected) + 1:02d}"
                     item["badgeNum"] = f"{len(collected) + 1:02d}"
                     collected.append(item)
