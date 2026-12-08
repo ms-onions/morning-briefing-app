@@ -34,5 +34,5 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add public/data/briefing.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update daily morning briefing data"
-          git push
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update daily morning briefing data" && git pull --rebase --autostash origin main && git push)
+
