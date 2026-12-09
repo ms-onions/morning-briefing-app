@@ -1,20 +1,16 @@
 {
-  "updatedAt": "2026년 12월 10일(Thu) 00:00 KST",
+  "updatedAt": "2026년 12월 10일(Thu) 07:00 KST",
   "dateStr": "2026-12-10",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7256.89,
-      "diff": -0.19,
-      "pct": -0.0,
+      "price": 7258.07,
+      "diff": 0.99,
+      "pct": 0.01,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 7549.94
-          },
           {
             "date": "11-10",
             "value": 7520.93
@@ -97,7 +93,7 @@
           },
           {
             "date": "12-09",
-            "value": 7256.89
+            "value": 7258.07
           }
         ],
         "weekly": [
@@ -207,7 +203,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 7256.89
+            "value": 7258.07
           }
         ],
         "monthly": [
@@ -305,7 +301,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7256.89
+            "value": 7258.07
           }
         ]
       }
@@ -314,15 +310,11 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24051.12,
-      "diff": 25.01,
-      "pct": 0.1,
+      "price": 24063.38,
+      "diff": 37.27,
+      "pct": 0.16,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 25253.14
-          },
           {
             "date": "11-10",
             "value": 25065.87
@@ -405,7 +397,7 @@
           },
           {
             "date": "12-09",
-            "value": 24051.12
+            "value": 24063.38
           }
         ],
         "weekly": [
@@ -515,7 +507,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 24051.12
+            "value": 24063.38
           }
         ],
         "monthly": [
@@ -613,7 +605,7 @@
           },
           {
             "date": "2026-12",
-            "value": 24051.12
+            "value": 24063.38
           }
         ]
       }
@@ -622,15 +614,11 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 50734.92,
-      "diff": -3.88,
+      "price": 50735.17,
+      "diff": -3.63,
       "pct": -0.01,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 52389.75
-          },
           {
             "date": "11-10",
             "value": 52231.89
@@ -713,7 +701,7 @@
           },
           {
             "date": "12-09",
-            "value": 50735.8
+            "value": 50735.17
           }
         ],
         "weekly": [
@@ -823,7 +811,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 50735.8
+            "value": 50735.17
           }
         ],
         "monthly": [
@@ -921,7 +909,7 @@
           },
           {
             "date": "2026-12",
-            "value": 50734.92
+            "value": 50735.17
           }
         ]
       }
@@ -930,15 +918,11 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2740.45,
-      "diff": 23.96,
-      "pct": 0.88,
+      "price": 2734.85,
+      "diff": 18.36,
+      "pct": 0.68,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 2840.81
-          },
           {
             "date": "11-10",
             "value": 2821.38
@@ -1021,7 +1005,7 @@
           },
           {
             "date": "12-09",
-            "value": 2740.39
+            "value": 2734.85
           }
         ],
         "weekly": [
@@ -1131,7 +1115,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 2740.39
+            "value": 2734.85
           }
         ],
         "monthly": [
@@ -1229,7 +1213,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2740.45
+            "value": 2734.85
           }
         ]
       }
@@ -1237,10 +1221,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 30.7,
+      "score": 28.8,
       "prev": 30.7,
-      "diff": 0.0,
-      "pct": 0.0,
+      "diff": -1.9,
+      "pct": -6.19,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
@@ -1358,11 +1342,11 @@
           },
           {
             "date": "12-09",
-            "value": 30.7
+            "value": 28.8
           },
           {
             "date": "12-10",
-            "value": 30.7
+            "value": 28.8
           }
         ],
         "weekly": [
@@ -1564,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 21.2,
-      "diff": -0.63,
-      "pct": -2.89,
+      "price": 20.73,
+      "diff": -1.1,
+      "pct": -5.04,
       "history": {
         "daily": [
           {
@@ -1659,7 +1643,7 @@
           },
           {
             "date": "12-09",
-            "value": 21.2
+            "value": 20.73
           }
         ],
         "weekly": [
@@ -1769,7 +1753,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 21.2
+            "value": 20.73
           }
         ],
         "monthly": [
@@ -1867,15 +1851,15 @@
           },
           {
             "date": "2026-12",
-            "value": 21.2
+            "value": 20.73
           }
         ]
       }
     },
     "us10y": {
-      "price": 4.967,
-      "diff": -0.037,
-      "pct": -0.74,
+      "price": 4.937,
+      "diff": -0.067,
+      "pct": -1.34,
       "history": {
         "daily": [
           {
@@ -1964,7 +1948,7 @@
           },
           {
             "date": "12-09",
-            "value": 4.967
+            "value": 4.937
           }
         ],
         "weekly": [
@@ -2074,7 +2058,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 4.967
+            "value": 4.937
           }
         ],
         "monthly": [
@@ -2172,15 +2156,15 @@
           },
           {
             "date": "2026-12",
-            "value": 4.967
+            "value": 4.937
           }
         ]
       }
     },
     "wti": {
-      "price": 83.0,
-      "diff": 0.71,
-      "pct": 0.86,
+      "price": 82.34,
+      "diff": 0.05,
+      "pct": 0.06,
       "history": {
         "daily": [
           {
@@ -2269,7 +2253,7 @@
           },
           {
             "date": "12-09",
-            "value": 83.0
+            "value": 82.34
           }
         ],
         "weekly": [
@@ -2379,7 +2363,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 83.0
+            "value": 82.34
           }
         ],
         "monthly": [
@@ -2461,15 +2445,15 @@
           },
           {
             "date": "2026-12",
-            "value": 83.0
+            "value": 82.34
           }
         ]
       }
     },
     "gold": {
-      "price": 3828.1,
-      "diff": 31.0,
-      "pct": 0.82,
+      "price": 3859.4,
+      "diff": 62.3,
+      "pct": 1.64,
       "history": {
         "daily": [
           {
@@ -2558,7 +2542,7 @@
           },
           {
             "date": "12-09",
-            "value": 3827.8
+            "value": 3859.4
           }
         ],
         "weekly": [
@@ -2668,7 +2652,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 3828.1
+            "value": 3859.4
           }
         ],
         "monthly": [
@@ -2750,15 +2734,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3827.8
+            "value": 3859.5
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1318.88,
-      "diff": 7.17,
-      "pct": 0.55,
+      "price": 1317.58,
+      "diff": 5.87,
+      "pct": 0.45,
       "history": {
         "daily": [
           {
@@ -2851,7 +2835,7 @@
           },
           {
             "date": "12-09",
-            "value": 1318.88
+            "value": 1317.58
           }
         ],
         "weekly": [
@@ -2961,7 +2945,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 1318.88
+            "value": 1317.58
           }
         ],
         "monthly": [
@@ -3059,7 +3043,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1318.88
+            "value": 1317.58
           }
         ]
       }
@@ -3068,18 +3052,14 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 460.42,
-      "diff": -16.46,
-      "pct": -3.45,
-      "per": 24.03,
-      "pbr": 7.27,
+      "price": 457.89,
+      "diff": -18.99,
+      "pct": -3.98,
+      "per": 23.9,
+      "pbr": 7.23,
       "roe": 34.22,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 544.13
-          },
           {
             "date": "11-10",
             "value": 532.13
@@ -3162,7 +3142,7 @@
           },
           {
             "date": "12-09",
-            "value": 460.42
+            "value": 457.89
           }
         ],
         "weekly": [
@@ -3272,7 +3252,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 460.41
+            "value": 457.89
           }
         ],
         "monthly": [
@@ -3370,25 +3350,21 @@
           },
           {
             "date": "2026-12",
-            "value": 460.41
+            "value": 457.89
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 282.21,
-      "diff": -2.33,
-      "pct": -0.82,
-      "per": 14.9,
-      "pbr": 5.26,
+      "price": 282.54,
+      "diff": -2.01,
+      "pct": -0.71,
+      "per": 14.92,
+      "pbr": 5.27,
       "roe": 44.29,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 287.93
-          },
           {
             "date": "11-10",
             "value": 287.16
@@ -3471,7 +3447,7 @@
           },
           {
             "date": "12-09",
-            "value": 282.23
+            "value": 282.54
           }
         ],
         "weekly": [
@@ -3581,7 +3557,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 282.21
+            "value": 282.54
           }
         ],
         "monthly": [
@@ -3679,25 +3655,21 @@
           },
           {
             "date": "2026-12",
-            "value": 282.21
+            "value": 282.54
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 357.83,
-      "diff": -6.87,
-      "pct": -1.88,
-      "per": 397.59,
-      "pbr": 15.84,
+      "price": 349.02,
+      "diff": -15.68,
+      "pct": -4.3,
+      "per": 387.8,
+      "pbr": 15.45,
       "roe": 3.84,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 378.05
-          },
           {
             "date": "11-10",
             "value": 379.78
@@ -3780,7 +3752,7 @@
           },
           {
             "date": "12-09",
-            "value": 357.75
+            "value": 349.02
           }
         ],
         "weekly": [
@@ -3890,7 +3862,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 357.83
+            "value": 349.02
           }
         ],
         "monthly": [
@@ -3988,7 +3960,7 @@
           },
           {
             "date": "2026-12",
-            "value": 357.83
+            "value": 349.02
           }
         ]
       }
@@ -4003,10 +3975,6 @@
       "roe": 142.26,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 350.42
-          },
           {
             "date": "11-10",
             "value": 348.25
@@ -4304,18 +4272,14 @@
     },
     {
       "ticker": "NVDA",
-      "price": 132.41,
-      "diff": 2.55,
-      "pct": 1.97,
-      "per": 14.33,
-      "pbr": 11.97,
+      "price": 132.82,
+      "diff": 2.96,
+      "pct": 2.28,
+      "per": 14.37,
+      "pbr": 12.01,
       "roe": 117.36,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 178.38
-          },
           {
             "date": "11-10",
             "value": 168.62
@@ -4398,7 +4362,7 @@
           },
           {
             "date": "12-09",
-            "value": 132.42
+            "value": 132.82
           }
         ],
         "weekly": [
@@ -4508,7 +4472,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 132.42
+            "value": 132.82
           }
         ],
         "monthly": [
@@ -4530,7 +4494,7 @@
           },
           {
             "date": "2025-05",
-            "value": 134.57
+            "value": 134.58
           },
           {
             "date": "2025-06",
@@ -4606,25 +4570,21 @@
           },
           {
             "date": "2026-12",
-            "value": 132.41
+            "value": 132.82
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 258.42,
-      "diff": -1.01,
-      "pct": -0.39,
-      "per": 20.56,
-      "pbr": 4.55,
+      "price": 257.55,
+      "diff": -1.88,
+      "pct": -0.72,
+      "per": 20.49,
+      "pbr": 4.54,
       "roe": 27.42,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 266.93
-          },
           {
             "date": "11-10",
             "value": 270.87
@@ -4707,7 +4667,7 @@
           },
           {
             "date": "12-09",
-            "value": 258.47
+            "value": 257.55
           }
         ],
         "weekly": [
@@ -4817,7 +4777,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 258.47
+            "value": 257.55
           }
         ],
         "monthly": [
@@ -4915,25 +4875,21 @@
           },
           {
             "date": "2026-12",
-            "value": 258.47
+            "value": 257.55
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 655.53,
-      "diff": -5.09,
-      "pct": -0.77,
-      "per": 21.63,
-      "pbr": 6.15,
+      "price": 651.17,
+      "diff": -9.45,
+      "pct": -1.43,
+      "per": 21.48,
+      "pbr": 6.11,
       "roe": 32.26,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 641.37
-          },
           {
             "date": "11-10",
             "value": 641.39
@@ -5016,7 +4972,7 @@
           },
           {
             "date": "12-09",
-            "value": 655.71
+            "value": 651.17
           }
         ],
         "weekly": [
@@ -5126,7 +5082,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 655.71
+            "value": 651.17
           }
         ],
         "monthly": [
@@ -5224,25 +5180,21 @@
           },
           {
             "date": "2026-12",
-            "value": 655.71
+            "value": 651.17
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 313.82,
-      "diff": 1.78,
-      "pct": 0.57,
-      "per": 39.82,
-      "pbr": 15.03,
+      "price": 316.37,
+      "diff": 4.33,
+      "pct": 1.39,
+      "per": 40.15,
+      "pbr": 15.15,
       "roe": 44.25,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 319.48
-          },
           {
             "date": "11-10",
             "value": 331.98
@@ -5325,7 +5277,7 @@
           },
           {
             "date": "12-09",
-            "value": 313.82
+            "value": 316.37
           }
         ],
         "weekly": [
@@ -5435,7 +5387,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 313.82
+            "value": 316.37
           }
         ],
         "monthly": [
@@ -5533,25 +5485,21 @@
           },
           {
             "date": "2026-12",
-            "value": 313.82
+            "value": 316.37
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 728.42,
-      "diff": 63.27,
-      "pct": 9.51,
-      "per": 9.99,
-      "pbr": 5.95,
+      "price": 739.08,
+      "diff": 73.93,
+      "pct": 11.11,
+      "per": 10.14,
+      "pbr": 6.04,
       "roe": 88.26,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 733.15
-          },
           {
             "date": "11-10",
             "value": 725.11
@@ -5634,7 +5582,7 @@
           },
           {
             "date": "12-09",
-            "value": 728.42
+            "value": 739.08
           }
         ],
         "weekly": [
@@ -5744,7 +5692,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 728.42
+            "value": 739.08
           }
         ],
         "monthly": [
@@ -5842,25 +5790,21 @@
           },
           {
             "date": "2026-12",
-            "value": 728.37
+            "value": 739.08
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 431.81,
-      "diff": 12.85,
-      "pct": 3.07,
-      "per": 92.28,
-      "pbr": 10.36,
+      "price": 437.85,
+      "diff": 18.89,
+      "pct": 4.51,
+      "per": 93.56,
+      "pbr": 10.5,
       "roe": 11.96,
       "history": {
         "daily": [
-          {
-            "date": "11-09",
-            "value": 508.58
-          },
           {
             "date": "11-10",
             "value": 515.21
@@ -5943,7 +5887,7 @@
           },
           {
             "date": "12-09",
-            "value": 431.87
+            "value": 437.85
           }
         ],
         "weekly": [
@@ -6053,7 +5997,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 431.87
+            "value": 437.85
           }
         ],
         "monthly": [
@@ -6151,7 +6095,7 @@
           },
           {
             "date": "2026-12",
-            "value": 431.87
+            "value": 437.85
           }
         ]
       }
@@ -6164,14 +6108,15 @@
       "regionLabel": "해외",
       "badgeNum": "01",
       "category": "반도체·AI",
-      "title": "Inspired Capital, AI의 '치명적인 손실' 경고",
-      "summary": "Inspired Capital의 창립자이자 경영 파트너인 Alexa von Tobel은 인공 지능 분야에서 \"정말로 치명적인\" 손실이 있을 것이라고 말했습니다.",
+      "title": "수정: 제조업체를 위한 Power Apps: Microsoft 365 내부에 구축된 맞춤형 매장 앱",
+      "summary": "뉴욕, 뉴욕, 12월",
       "keyPoints": [
-        "Inspired Capital의 창립자이자 경영 파트너인 Alexa von Tobel은 인공 지능 분야에서 \"정말로 치명적인\" 손실이 있을 것이라고 말했습니다.",
-        "폰 토벨은 런던에서 열린 블룸버그의 연례 여성, 돈, 권력 행사에서 \"우리는 달로 날아간다고 생각하는 일부 기업이 갑자기 완전히 중단되는 것을 보게 될 것이라고 생각한다\"고 말했다.",
-        "주제: Inspired Capital은 AI의 '치명적인 손실'을 경고합니다."
+        "뉴욕, 뉴욕, 12월",
+        "2026년 9월 9일(GLOBE NEWSWIRE) -- Zylo의 2026년 SaaS 관리 지수에 따르면 조직은 평균 305개의 SaaS 애플리케이션을 관리하고 있으며 IT 리더의 61%가 이를 관리하고 있습니다.",
+        "출처: 야후파이낸스·MSFT(반도체·AI).",
+        "주제: 수정 사항: 제조업체를 위한 Power Apps: Microsoft 365 내에 구축된 맞춤형 매장 앱."
       ],
-      "fullContent": "Inspired Capital의 창립자이자 경영 파트너인 Alexa von Tobel은 인공 지능 분야에서 \"정말로 치명적인\" 손실이 있을 것이라고 말했습니다.\n폰 토벨은 런던에서 열린 블룸버그의 연례 여성, 돈, 권력 행사에서 \"우리는 달로 날아간다고 생각하는 일부 기업이 갑자기 완전히 중단되는 것을 보게 될 것이라고 생각한다\"고 말했다.\n주제: Inspired Capital은 AI의 '치명적인 손실'을 경고합니다.",
+      "fullContent": "뉴욕, 뉴욕, 12월\n2026년 9월 9일(GLOBE NEWSWIRE) -- Zylo의 2026년 SaaS 관리 지수에 따르면 조직은 평균 305개의 SaaS 애플리케이션을 관리하고 있으며 IT 리더의 61%가 이를 관리하고 있습니다.\n출처: 야후파이낸스·MSFT(반도체·AI).\n주제: 수정 사항: 제조업체를 위한 Power Apps: Microsoft 365 내에 구축된 맞춤형 매장 앱.",
       "image": "",
       "keywords": [
         "MSFT",
@@ -6179,7 +6124,7 @@
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://finance.yahoo.com/video/inspired-capital-warns-catastrophic-losses-144601157.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss"
     },
     {
       "id": "bt-02",
@@ -6187,14 +6132,16 @@
       "regionLabel": "해외",
       "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "관광 분야 AI - 글로벌 전략 비즈니스 보고서 2026: Amazon Web Services, Microsoft, NVIDIA 및 IBM이 공유 경쟁을 통해 2032년까지 5.5배 급증하여 미화 197억 달러에 도달",
-      "summary": "2026년 9월 9일 (GLOBE NEWSWIRE) -- \"관광 분야 AI - 2026년 글로벌 전략 비즈니스 보고서\"가 ResearchAndMarkets.com의 제품에 추가되었습니다.",
+      "title": "Microsoft, Alphabet 또는 Amazon: 2027년까지 내가 소유할 유일한 클라우드 주식",
+      "summary": "주요 시사점Microsoft는 한 달 만에 18% 하락했으며, 알파벳의 경우 20배, Amazon의 경우 25배에 비해 23배의 순익으로 거래됩니다.",
       "keyPoints": [
-        "2026년 9월 9일 (GLOBE NEWSWIRE) -- \"관광 분야 AI - 2026년 글로벌 전략 비즈니스 보고서\"가 ResearchAndMarkets.com의 제품에 추가되었습니다.",
-        "전 세계 관광 시장 인공지능(AI) 규모는 2025년 36억 달러로 평가됐으며, 2032년에는 197억 달러에 달해 연평균 복합 성장률(CAGR) 27.2%로 성장할 것으로 예상된다.",
-        "개인화된 여행 경험, 지능형 자동화, 예측 계획, 동적 가격 책정에 대한 수요 확대로 성장이 뒷받침되고 있습니다."
+        "주요 시사점Microsoft는 한 달 만에 18% 하락했으며, 알파벳의 경우 20배, Amazon의 경우 25배에 비해 23배의 순익으로 거래됩니다.",
+        "6,770억 달러 규모의 상업 백로그와 새로운 데이터 센터에 의존하지 않는 Office 비즈니스를 뒷받침하는 Microsoft를 2027년까지 제가 선택했습니다.",
+        "Microsoft( MSFT )는 OpenAI에 대한 우려로 한 달 만에 18% 하락했으며 이번 주 Apollo의 Torsten Slok은 AI 지출이 2027년에 연장될 6가지 이유를 나열했습니다.",
+        "그렇다면 내년까지 3개의 클라우드 거대 기업(Microsoft, Alphabet(GOOG) 또는 Amazon(AMZN)) 중 하나만 소유할 수 있다면 어느 기업을 소유하시겠습니까?",
+        "12월에 세 가지를 비교하는 방법은 다음과 같습니다."
       ],
-      "fullContent": "2026년 9월 9일 (GLOBE NEWSWIRE) -- \"관광 분야 AI - 2026년 글로벌 전략 비즈니스 보고서\"가 ResearchAndMarkets.com의 제품에 추가되었습니다.\n전 세계 관광 시장 인공지능(AI) 규모는 2025년 36억 달러로 평가됐으며, 2032년에는 197억 달러에 달해 연평균 복합 성장률(CAGR) 27.2%로 성장할 것으로 예상된다.\n개인화된 여행 경험, 지능형 자동화, 예측 계획, 동적 가격 책정에 대한 수요 확대로 성장이 뒷받침되고 있습니다.",
+      "fullContent": "주요 시사점Microsoft는 한 달 만에 18% 하락했으며, 알파벳의 경우 20배, Amazon의 경우 25배에 비해 23배의 순익으로 거래됩니다.\n6,770억 달러 규모의 상업 백로그와 새로운 데이터 센터에 의존하지 않는 Office 비즈니스를 뒷받침하는 Microsoft를 2027년까지 제가 선택했습니다.\nMicrosoft( MSFT )는 OpenAI에 대한 우려로 한 달 만에 18% 하락했으며 이번 주 Apollo의 Torsten Slok은 AI 지출이 2027년에 연장될 6가지 이유를 나열했습니다.\n그렇다면 내년까지 3개의 클라우드 거대 기업(Microsoft, Alphabet(GOOG) 또는 Amazon(AMZN)) 중 하나만 소유할 수 있다면 어느 기업을 소유하시겠습니까?\n12월에 세 가지를 비교하는 방법은 다음과 같습니다.",
       "image": "",
       "keywords": [
         "MSFT",
@@ -6202,30 +6149,31 @@
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-tourism-global-strategic-business-144400855.html?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss"
     },
     {
       "id": "bt-03",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "03",
-      "category": "반도체·AI",
-      "title": "HigherVisibility, 업데이트된 AI 콘텐츠 지침에 대한 가이드 게시",
-      "summary": "출처: 야후파이낸스·GOOGL(반도체·AI).",
+      "category": "환율·채권",
+      "title": "Broadcom은 낙관적인 전망을 제시하고 매출 및 수익 추정치를 상회합니다.",
+      "summary": "Broadcom의 결과는 AI 업계에 긍정적인 영향을 미칩니다.",
       "keyPoints": [
-        "출처: 야후파이낸스·GOOGL(반도체·AI).",
-        "주제: HigherVisibility는 업데이트된 AI 콘텐츠 지침에 대한 가이드를 게시합니다.",
-        "전체 기사 세부정보는 아래 원본 소스 링크를 통해 확인할 수 있습니다."
+        "Broadcom의 결과는 AI 업계에 긍정적인 영향을 미칩니다.",
+        "출처 : 야후파이낸스·GOOGL(환율·채권).",
+        "주제: Broadcom은 낙관적인 전망을 제시하고 수익 및 수익 추정치를 상회합니다.",
+        "글로벌 주식, 금리, 부문 정서에 대한 시장 영향에 초점이 맞춰져 있습니다."
       ],
-      "fullContent": "출처: 야후파이낸스·GOOGL(반도체·AI).\n주제: HigherVisibility는 업데이트된 AI 콘텐츠 지침에 대한 가이드를 게시합니다.\n전체 기사 세부정보는 아래 원본 소스 링크를 통해 확인할 수 있습니다.",
+      "fullContent": "Broadcom의 결과는 AI 업계에 긍정적인 영향을 미칩니다.\n출처 : 야후파이낸스·GOOGL(환율·채권).\n주제: Broadcom은 낙관적인 전망을 제시하고 수익 및 수익 추정치를 상회합니다.\n글로벌 주식, 금리, 부문 정서에 대한 시장 영향에 초점이 맞춰져 있습니다.",
       "image": "",
       "keywords": [
         "GOOGL",
-        "반도체·AI",
+        "환율·채권",
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://finance.yahoo.com/technology/ai/articles/highervisibility-publishes-guide-updated-ai-150000175.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
@@ -6233,15 +6181,15 @@
       "regionLabel": "해외",
       "badgeNum": "04",
       "category": "반도체·AI",
-      "title": "Supermetrics는 Google Cloud의 Gemini 에이전트와 연결됩니다.",
-      "summary": "헬싱키, 12월",
+      "title": "Google의 새로운 양자 연구는 비트코인에 매우 좋지 않은 것으로 보입니다. 이유는 다음과 같습니다.",
+      "summary": "Google(GOOG, GOOGL)의 양자 컴퓨팅 연구원들은 이제 2035년까지 13개의 양자 컴퓨터 그룹이 함께 작동하면 21초 안에 비트코인 ​​보안 키를 해독할 수 있을 것으로 추정합니다.",
       "keyPoints": [
-        "헬싱키, 12월",
-        "2026년 9월 9일(GLOBE NEWSWIRE) -- Supermetrics는 오늘 Supermetrics Marketing Intelligence Platform을 직원의 일일 워크플로에 직접 연결하는 Google Cloud Gemini 에이전트의 새로운 통합을 발표했습니다.",
-        "AI는 실시간 비즈니스 컨텍스트 없이 정지하기 때문에 통합을 통해 Gemini 에이전트는 기존 권한 및 관리 거버넌스를 존중하면서 Supermetrics 데이터를 읽고 조치를 취하고 앱 간에 데이터를 복사하지 않고도 다단계 작업을 실행할 수 있습니다.",
-        "Supermetrics의 새로운 기능으로"
+        "Google(GOOG, GOOGL)의 양자 컴퓨팅 연구원들은 이제 2035년까지 13개의 양자 컴퓨터 그룹이 함께 작동하면 21초 안에 비트코인 ​​보안 키를 해독할 수 있을 것으로 추정합니다.",
+        "Yahoo Finance Markets 및 데이터 편집자 Jared Blikre가 Deirdre Bosa Live에 합류하여 Google의 새로운 결과를 설명하는 두 차트를 자세히 살펴봅니다.",
+        "출처: 야후파이낸스·GOOGL(반도체·AI).",
+        "주제: Google의 새로운 양자 연구는 비트코인에 매우 좋지 않은 것으로 보입니다. 이유는 다음과 같습니다.."
       ],
-      "fullContent": "헬싱키, 12월\n2026년 9월 9일(GLOBE NEWSWIRE) -- Supermetrics는 오늘 Supermetrics Marketing Intelligence Platform을 직원의 일일 워크플로에 직접 연결하는 Google Cloud Gemini 에이전트의 새로운 통합을 발표했습니다.\nAI는 실시간 비즈니스 컨텍스트 없이 정지하기 때문에 통합을 통해 Gemini 에이전트는 기존 권한 및 관리 거버넌스를 존중하면서 Supermetrics 데이터를 읽고 조치를 취하고 앱 간에 데이터를 복사하지 않고도 다단계 작업을 실행할 수 있습니다.\nSupermetrics의 새로운 기능으로",
+      "fullContent": "Google(GOOG, GOOGL)의 양자 컴퓨팅 연구원들은 이제 2035년까지 13개의 양자 컴퓨터 그룹이 함께 작동하면 21초 안에 비트코인 ​​보안 키를 해독할 수 있을 것으로 추정합니다.\nYahoo Finance Markets 및 데이터 편집자 Jared Blikre가 Deirdre Bosa Live에 합류하여 Google의 새로운 결과를 설명하는 두 차트를 자세히 살펴봅니다.\n출처: 야후파이낸스·GOOGL(반도체·AI).\n주제: Google의 새로운 양자 연구는 비트코인에 매우 좋지 않은 것으로 보입니다. 이유는 다음과 같습니다..",
       "image": "",
       "keywords": [
         "GOOGL",
@@ -6249,7 +6197,7 @@
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://finance.yahoo.com/technology/ai/articles/supermetrics-connects-google-clouds-gemini-150000990.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss"
     },
     {
       "id": "bt-05",
@@ -6257,15 +6205,16 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "반도체·AI",
-      "title": "테슬라(TSLA)는 메가팩 수요 급증과 배터리 책임자 퇴사에 대해 어떤 신호를 보내고 있는가?",
-      "summary": "Tesla(NasdaqGS:TSLA)는 2026년 12월 초를 기준으로 2027년 Megapack 그리드 배터리 주문이 거의 매진되었다고 보고했습니다.",
+      "title": "Tesla 주식(TSLA)은 Elon Musk에게도 너무 비싸졌을 수 있습니다.",
+      "summary": "Tesla(TSLA)는 Elon Musk 자신에게도 너무 비싸졌을 수 있습니다.",
       "keyPoints": [
-        "Tesla(NasdaqGS:TSLA)는 2026년 12월 초를 기준으로 2027년 Megapack 그리드 배터리 주문이 거의 매진되었다고 보고했습니다.",
-        "회사는 과도한 AI 데이터 센터 수요에 대응하여 메가팩 생산량을 늘리기 위해 텍사스 메가팩토리의 생산 능력을 확장하고 있습니다.",
-        "오랫동안 배터리 생산 책임자였던 Bonne Eggleston은 Elon Musk가 더 많은 셀 제조량을 추진함에 따라 Tesla를 떠났습니다.",
-        "Megapack 2027 백로그와 텍사스 확장은 Tesla의 에너지 전반에 걸쳐 우리 연구에서 밝혀낸 다른 변화와 함께 있습니다."
+        "Tesla(TSLA)는 Elon Musk 자신에게도 너무 비싸졌을 수 있습니다.",
+        "지난 12월 7일 발표된 스페이스X(SPCX)와의 합병 협상 결렬은 투자자들에게 큰 타격이다.",
+        "많은 사람들은 이번 거래를 전기차(EV) 회사의 가치 평가를 정당화하기 위한 방법으로 보았습니다.",
+        "아이러니하게도 해당 주식의 높은 가치평가가 거래 성사를 가로막는 주요 장애물 중 하나였던 것으로 보입니다.",
+        "TSLA의 최근 매각은 가치 평가를 보다 합리적으로 만드는 데 거의 도움이 되지 않았습니다."
       ],
-      "fullContent": "Tesla(NasdaqGS:TSLA)는 2026년 12월 초를 기준으로 2027년 Megapack 그리드 배터리 주문이 거의 매진되었다고 보고했습니다.\n회사는 과도한 AI 데이터 센터 수요에 대응하여 메가팩 생산량을 늘리기 위해 텍사스 메가팩토리의 생산 능력을 확장하고 있습니다.\n오랫동안 배터리 생산 책임자였던 Bonne Eggleston은 Elon Musk가 더 많은 셀 제조량을 추진함에 따라 Tesla를 떠났습니다.\nMegapack 2027 백로그와 텍사스 확장은 Tesla의 에너지 전반에 걸쳐 우리 연구에서 밝혀낸 다른 변화와 함께 있습니다.",
+      "fullContent": "Tesla(TSLA)는 Elon Musk 자신에게도 너무 비싸졌을 수 있습니다.\n지난 12월 7일 발표된 스페이스X(SPCX)와의 합병 협상 결렬은 투자자들에게 큰 타격이다.\n많은 사람들은 이번 거래를 전기차(EV) 회사의 가치 평가를 정당화하기 위한 방법으로 보았습니다.\n아이러니하게도 해당 주식의 높은 가치평가가 거래 성사를 가로막는 주요 장애물 중 하나였던 것으로 보입니다.\nTSLA의 최근 매각은 가치 평가를 보다 합리적으로 만드는 데 거의 도움이 되지 않았습니다.",
       "image": "",
       "keywords": [
         "TSLA",
@@ -6273,7 +6222,7 @@
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-megapack-demand-150930911.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6281,14 +6230,16 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "반도체·AI",
-      "title": "합병 없음, 문제 없음: SpaceX는 '팔길이'에서도 Tesla와 협력할 것이라고 CFO는 말합니다.",
-      "summary": "SpaceX의 CFO인 Bret Johnsen은 \"팔길이\"라도 Tesla와 계속 협력할 것이라고 말했습니다. 월스트리트는 합병 협상이 이르면 내년에 재개될 수 있다고 믿고 있다.",
+      "title": "머스크는 중국 자동차 제조사들을 “매우 좋음”이라고 불렀습니다. BYD는 Tesla 자체 시장의 증거입니다",
+      "summary": "주요 시사점Elon Musk는 11월에 중국 자동차 제조업체를 \"매우 훌륭하다\"고 평가했습니다.",
       "keyPoints": [
-        "SpaceX의 CFO인 Bret Johnsen은 \"팔길이\"라도 Tesla와 계속 협력할 것이라고 말했습니다. 월스트리트는 합병 협상이 이르면 내년에 재개될 수 있다고 믿고 있다.",
-        "출처: 야후파이낸스·TSLA(반도체·AI).",
-        "주제: 합병 없이 문제 없음: SpaceX는 '팔길이'에서도 Tesla와 협력할 것이라고 CFO는 말합니다."
+        "주요 시사점Elon Musk는 11월에 중국 자동차 제조업체를 \"매우 훌륭하다\"고 평가했습니다.",
+        "Tesla의 10월 중국 소매 판매가 며칠 전인 6일에는 66% 감소했습니다.",
+        "Elon Musk는 11월 Ron Baron의 투자 컨퍼런스에서 자신의 경쟁을 칭찬했습니다.",
+        "테슬라(TSLA) CEO는 “중국 자동차 회사들은 정말 훌륭하다”고 말했다.",
+        "3일 후 중국 승용차 협회(China Passenger Car Association) 데이터에 따르면 Tesla는 10월 중국 소매점에서 자동차 8,817대만 판매했습니다."
       ],
-      "fullContent": "SpaceX의 CFO인 Bret Johnsen은 \"팔길이\"라도 Tesla와 계속 협력할 것이라고 말했습니다. 월스트리트는 합병 협상이 이르면 내년에 재개될 수 있다고 믿고 있다.\n출처: 야후파이낸스·TSLA(반도체·AI).\n주제: 합병 없이 문제 없음: SpaceX는 '팔길이'에서도 Tesla와 협력할 것이라고 CFO는 말합니다.",
+      "fullContent": "주요 시사점Elon Musk는 11월에 중국 자동차 제조업체를 \"매우 훌륭하다\"고 평가했습니다.\nTesla의 10월 중국 소매 판매가 며칠 전인 6일에는 66% 감소했습니다.\nElon Musk는 11월 Ron Baron의 투자 컨퍼런스에서 자신의 경쟁을 칭찬했습니다.\n테슬라(TSLA) CEO는 “중국 자동차 회사들은 정말 훌륭하다”고 말했다.\n3일 후 중국 승용차 협회(China Passenger Car Association) 데이터에 따르면 Tesla는 10월 중국 소매점에서 자동차 8,817대만 판매했습니다.",
       "image": "",
       "keywords": [
         "TSLA",
@@ -6296,7 +6247,7 @@
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/m/8c52b46f-3d0d-33f1-a4f3-72eba95462b1/no-merger%2C-no-problem%3A-spacex.html?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq&.tsrc=rss"
     }
   ],
   "economyNews": [
@@ -6306,48 +6257,49 @@
       "regionLabel": "국내",
       "badgeNum": "01",
       "category": "거시·정책",
-      "title": "코오롱티슈진, 인보사 2전 3기",
-      "summary": "코오롱티슈진이 이 회사가 개발해 온 골관절염 세포유전자치료제 ‘TG-C’(국내 제품명 인보사)의 미국 임상 3상 재도전을 추진한다.",
+      "title": "‘IPO 추진’ 무신사, 오프라인 영토 확장… 해외·뷰티는 여전히 숙제",
+      "summary": "기업공개(IPO)를 추진하는 무신사가 국내외 오프라인 매장 출점에 속도를 내며 외형을 키우고 있다.",
       "keyPoints": [
-        "코오롱티슈진이 이 회사가 개발해 온 골관절염 세포유전자치료제 ‘TG-C’(국내 제품명 인보사)의 미국 임상 3상 재도전을 추진한다.",
-        "지난 두 차례 미국 3상 임상에서 목표를 달성하지 못했지만, 기존 결과를 토대로 다시 새 임상에 나서겠다는 것이다.",
-        "전승호 코오롱티슈진 대표는 9일 서울 강서구 코오롱 원앤온리타워에서 열린 기자간담회에서 “앞으로 미 식품의약국(FDA)과의 긴밀한 협의를 거쳐 구체적 개발 계획을 세워 나가겠다”고 말했다.",
-        "앞서 코오롱티슈진은 지난 7월과 이달 7일 발표한 두 차례의 미국 임상 3상에서 모두 공동 1차 평가지표를 충족하지 못했다.다만 회사는 무릎 염증 수치가 높은 환자군에서 치료 효과를 시사하는 신호가 일관되게 나타나 이들을 대상으로 후속 임상을 진행할 계획이다.",
-        "전 대표는 이날 간담회에서 “두 번의 임상을 통해 TG-C의 효과 가능성을 보여주는 단서를 찾았다”고 했다."
+        "기업공개(IPO)를 추진하는 무신사가 국내외 오프라인 매장 출점에 속도를 내며 외형을 키우고 있다.",
+        "연중 최대 할인 행사 판매액이 처음으로 4000억원을 돌파하는 등 국내 패션 사업은 순항하고 있지만, 사업 다각화 차원에서 키우는 해외와 뷰티 사업 실적 기여도는 여전히 미미하다.",
+        "10일 업계에 따르면 무신사는 최근 종료한 ‘무진장 겨울 블랙프라이데이’에서 온·오프라인 누적 판매액 4132억원을 기록했다.",
+        "행사 기간 13일간 전국 오프라인 매장에는 약 300만명이 방문했다.",
+        "올해 3분기 무신사가 직영하는 오프라인 편집숍 17곳의 합산 거래액은 전년 동기 대비 203%, 무신사 스탠다드의 오프라인 거래액은 63.4% 증가했다."
       ],
-      "fullContent": "코오롱티슈진이 이 회사가 개발해 온 골관절염 세포유전자치료제 ‘TG-C’(국내 제품명 인보사)의 미국 임상 3상 재도전을 추진한다.\n지난 두 차례 미국 3상 임상에서 목표를 달성하지 못했지만, 기존 결과를 토대로 다시 새 임상에 나서겠다는 것이다.\n전승호 코오롱티슈진 대표는 9일 서울 강서구 코오롱 원앤온리타워에서 열린 기자간담회에서 “앞으로 미 식품의약국(FDA)과의 긴밀한 협의를 거쳐 구체적 개발 계획을 세워 나가겠다”고 말했다.\n앞서 코오롱티슈진은 지난 7월과 이달 7일 발표한 두 차례의 미국 임상 3상에서 모두 공동 1차 평가지표를 충족하지 못했다.다만 회사는 무릎 염증 수치가 높은 환자군에서 치료 효과를 시사하는 신호가 일관되게 나타나 이들을 대상으로 후속 임상을 진행할 계획이다.\n전 대표는 이날 간담회에서 “두 번의 임상을 통해 TG-C의 효과 가능성을 보여주는 단서를 찾았다”고 했다.",
-      "image": "https://biz.chosun.com/resizer/v2/GQ2DOYJRMVRWCMDEMQ3GCNLCMM.jpg?auth=8d55a82cb7477d8a727a15be4394391a51ee8d5f8292e23ec7a7b7c6e5c1fc9b&smart=true&width=3024&height=4032",
+      "fullContent": "기업공개(IPO)를 추진하는 무신사가 국내외 오프라인 매장 출점에 속도를 내며 외형을 키우고 있다.\n연중 최대 할인 행사 판매액이 처음으로 4000억원을 돌파하는 등 국내 패션 사업은 순항하고 있지만, 사업 다각화 차원에서 키우는 해외와 뷰티 사업 실적 기여도는 여전히 미미하다.\n10일 업계에 따르면 무신사는 최근 종료한 ‘무진장 겨울 블랙프라이데이’에서 온·오프라인 누적 판매액 4132억원을 기록했다.\n행사 기간 13일간 전국 오프라인 매장에는 약 300만명이 방문했다.\n올해 3분기 무신사가 직영하는 오프라인 편집숍 17곳의 합산 거래액은 전년 동기 대비 203%, 무신사 스탠다드의 오프라인 거래액은 63.4% 증가했다.",
+      "image": "https://biz.chosun.com/resizer/v2/HAYTQYZVMYYGGYRVHBSGEYRRHE.jpg?auth=b6bdf8dc210f2aa819587c999a42ed93820c36f27b6494ff8d2b1439c631c618&amp;smart=true&amp;width=1056&amp;height=720",
       "keywords": [
         "거시·정책",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/science-chosun/science/2026/12/10/MJTDSYTBGE3WGOBTMJTGIY3DME/"
+      "url": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/10/ERK2R34ILNAY7MR4DGNVAAJASM/"
     },
     {
       "id": "kr-02",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "02",
-      "category": "반도체·AI",
-      "title": "[주요경제지표] 2026년 12월 9일자",
-      "summary": "오늘의 핫뉴스 한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차 단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시 수십년 공든 탑이 '와르르'… 유럽서 자존심 구긴 일본車 \"HBM, 이제 주인공 아니야\" 삼전닉스가 뛰어든 새 ...",
+      "category": "환율·채권",
+      "title": "\"김민재 2실점에 직접적인 역할…나쁜 볼 처리 실수 많았다\" 뮌헨 전문 매체 혹평 세례, 평점 3점 굴욕",
+      "summary": "\"2실점에 직접적인 역할을 했다!\" 김민재(바이에른 뮌헨)가 슬라비아 프라하전에서 부진한 경기력으로 독일 현지 매체의 혹평을 받았다.",
       "keyPoints": [
-        "오늘의 핫뉴스 한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차 단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시 수십년 공든 탑이 '와르르'… 유럽서 자존심 구긴 일본車 \"HBM, 이제 주인공 아니야\" 삼전닉스가 뛰어든 새 격전지 \"일본산보다 비싸도 먹겠다\" 해외서 잘 먹히는 뜻밖의 한식",
-        "한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차 단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시 수십년 공든 탑이 '와르르'… 유럽서 자존심 구긴 일본車 \"HBM, 이제 주인공 아니야\" 삼전닉스가 뛰어든 새 격전지 \"일본산보다 비싸도 먹겠다\" 해외서 잘 먹히는 뜻밖의 한식",
-        "한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차",
-        "단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시"
+        "\"2실점에 직접적인 역할을 했다!\" 김민재(바이에른 뮌헨)가 슬라비아 프라하전에서 부진한 경기력으로 독일 현지 매체의 혹평을 받았다.",
+        "팀이 안방에서 5골을 내주며 충격적인 패배를 당한 가운데, 김민재 역시 두 차례 실점에 직접 관여했다는 지적과 함께 최하위권 평점을 기록했다.",
+        "바이에른 뮌헨 소식을 전문적으로 다루는 매체 '바바리안 풋볼 워크스'는 9일(한국시간) 바이에른 뮌헨과 슬라비아 프라하의 2026-2027시즌 유럽축구연맹(UEFA) 챔피언스리그 경기 이후 선수단 평점을 공개했다.",
+        "바이에른 뮌헨은 독일 뮌헨의 알리안츠 아레나에서 열린 경기에서 슬라비아 프라하에 3-5로 패했다.",
+        "홈에서 5골이나 내준 바이에른은 수비 조직력에 심각한 문제를 드러냈다."
       ],
-      "fullContent": "오늘의 핫뉴스 한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차 단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시 수십년 공든 탑이 '와르르'… 유럽서 자존심 구긴 일본車 \"HBM, 이제 주인공 아니야\" 삼전닉스가 뛰어든 새 격전지 \"일본산보다 비싸도 먹겠다\" 해외서 잘 먹히는 뜻밖의 한식\n한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차 단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시 수십년 공든 탑이 '와르르'… 유럽서 자존심 구긴 일본車 \"HBM, 이제 주인공 아니야\" 삼전닉스가 뛰어든 새 격전지 \"일본산보다 비싸도 먹겠다\" 해외서 잘 먹히는 뜻밖의 한식\n한국 아빠들만 찾는 줄 알았는데… 미국서 더 많이 팔린 차\n단독 'AI 안경' 적발 뒤 넉 달 방치… 금융투자 시험 2만7000여명 응시",
-      "image": "https://biz.chosun.com/resizer/v2/GAYDINRVGFRTKNBRHBSTKZLBGM.jpg?auth=233c9bdc0f9dce93a28421007fcb93dd458c2aa7d6acdabbaf329546d4cb6cb5&smart=true&width=500&height=875",
+      "fullContent": "\"2실점에 직접적인 역할을 했다!\" 김민재(바이에른 뮌헨)가 슬라비아 프라하전에서 부진한 경기력으로 독일 현지 매체의 혹평을 받았다.\n팀이 안방에서 5골을 내주며 충격적인 패배를 당한 가운데, 김민재 역시 두 차례 실점에 직접 관여했다는 지적과 함께 최하위권 평점을 기록했다.\n바이에른 뮌헨 소식을 전문적으로 다루는 매체 '바바리안 풋볼 워크스'는 9일(한국시간) 바이에른 뮌헨과 슬라비아 프라하의 2026-2027시즌 유럽축구연맹(UEFA) 챔피언스리그 경기 이후 선수단 평점을 공개했다.\n바이에른 뮌헨은 독일 뮌헨의 알리안츠 아레나에서 열린 경기에서 슬라비아 프라하에 3-5로 패했다.\n홈에서 5골이나 내준 바이에른은 수비 조직력에 심각한 문제를 드러냈다.",
+      "image": "https://biz.chosun.com/resizer/v2/HBSGMNLBGA2DCZJWMY4DGMBSMM.jpg?auth=436eb3c2d301f488748f112d0cddd07bcc7089e87c2c1b7ac31cf6ad868e927b&smart=true&width=594&height=396",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/10/MQZWINZVGIZTKNJXHBTDEYLCGY/"
+      "url": "https://biz.chosun.com/sports/football/2026/12/10/G44GEZJUGNTDOZRZMM2TCMZTHA/"
     },
     {
       "id": "kr-03",
@@ -6355,15 +6307,37 @@
       "regionLabel": "국내",
       "badgeNum": "03",
       "category": "반도체·AI",
+      "title": "시중에 풀리는 AI안경…부정행위·사생활 대책은",
+      "summary": "첨단기술이 들어간 다양한 AI기능이 있는 만큼, 최근 논란이 되고 있는 시험 부정행위 문제와 사생활 침해에 대한 우려의 목소리가 나오고 있습니다.홍영재 테크전문기자가 구글 개발 담당자를 만나서 이런 걱정들에 대한 대책들을 물었습니다.",
+      "keyPoints": [
+        "첨단기술이 들어간 다양한 AI기능이 있는 만큼, 최근 논란이 되고 있는 시험 부정행위 문제와 사생활 침해에 대한 우려의 목소리가 나오고 있습니다.홍영재 테크전문기자가 구글 개발 담당자를 만나서 이런 걱정들에 대한 대책들을 물었습니다.",
+        "▶ 영상 시청 <앵커> 구글과 삼성전자가 함께 AI안경 신제품을 내놨습니다.",
+        "홍영재 테크전문기자가 구글 개발 담당자를 만나서 이런 걱정들에 대한 대책들을 물었습니다."
+      ],
+      "fullContent": "첨단기술이 들어간 다양한 AI기능이 있는 만큼, 최근 논란이 되고 있는 시험 부정행위 문제와 사생활 침해에 대한 우려의 목소리가 나오고 있습니다.홍영재 테크전문기자가 구글 개발 담당자를 만나서 이런 걱정들에 대한 대책들을 물었습니다.\n▶ 영상 시청 <앵커> 구글과 삼성전자가 함께 AI안경 신제품을 내놨습니다.\n홍영재 테크전문기자가 구글 개발 담당자를 만나서 이런 걱정들에 대한 대책들을 물었습니다.",
+      "image": "https://img.sbs.co.kr/newimg/news/20261210/202248742.jpg",
+      "keywords": [
+        "반도체·AI",
+        "SBS 경제",
+        "모닝브리핑"
+      ],
+      "source": "SBS 경제",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885894&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+      "id": "kr-04",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "04",
+      "category": "반도체·AI",
       "title": "거리에 풀리는 AI안경…부정행위·사생활 대책은?",
       "summary": "구글과 삼성전자가 함께 신제품을 내놨는데, 온갖 첨단기술이 들어간 만큼 사생활 침해가 될 수 있다는 걱정도 나옵니다.홍영재 테크전문기자입니다.",
       "keyPoints": [
         "구글과 삼성전자가 함께 신제품을 내놨는데, 온갖 첨단기술이 들어간 만큼 사생활 침해가 될 수 있다는 걱정도 나옵니다.홍영재 테크전문기자입니다.",
         "▶ 영상 시청 <앵커> 최근 시험부정 문제와 맞물려서 스마트 안경 논란이 뜨겁습니다.",
-        "홍영재 테크전문기자입니다.",
-        "<기자> 출시를 앞둔 AI 안경을 제가 직접 착용하고 있는데요."
+        "홍영재 테크전문기자입니다."
       ],
-      "fullContent": "구글과 삼성전자가 함께 신제품을 내놨는데, 온갖 첨단기술이 들어간 만큼 사생활 침해가 될 수 있다는 걱정도 나옵니다.홍영재 테크전문기자입니다.\n▶ 영상 시청 <앵커> 최근 시험부정 문제와 맞물려서 스마트 안경 논란이 뜨겁습니다.\n홍영재 테크전문기자입니다.\n<기자> 출시를 앞둔 AI 안경을 제가 직접 착용하고 있는데요.",
+      "fullContent": "구글과 삼성전자가 함께 신제품을 내놨는데, 온갖 첨단기술이 들어간 만큼 사생활 침해가 될 수 있다는 걱정도 나옵니다.홍영재 테크전문기자입니다.\n▶ 영상 시청 <앵커> 최근 시험부정 문제와 맞물려서 스마트 안경 논란이 뜨겁습니다.\n홍영재 테크전문기자입니다.",
       "image": "https://img.sbs.co.kr/newimg/news/20261210/202248706.jpg",
       "keywords": [
         "반도체·AI",
@@ -6374,100 +6348,78 @@
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885784&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-      "id": "kr-04",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "04",
-      "category": "거시·정책",
-      "title": "정부, 보조금 대신 기업 지분투자…내년 4.7조 원 규모 사업부터",
-      "summary": "기획예산처는 오늘(9일) 강영규 미래전략기획실장 주재로 '범정부 성과공유형 재정전환 추진 태스크포스(TF)' 출범 회의를 열고, 이 같은 내용의 '성과공유형 재정 지원'을 본격 추진한다고 밝혔습니다.",
-      "keyPoints": [
-        "기획예산처는 오늘(9일) 강영규 미래전략기획실장 주재로 '범정부 성과공유형 재정전환 추진 태스크포스(TF)' 출범 회의를 열고, 이 같은 내용의 '성과공유형 재정 지원'을 본격 추진한다고 밝혔습니다.",
-        "성과공유형 재정지원은 정부가 기업 지분을 받고, 기업이 성장하면 이를 회수해 다음 도전에 다시 투자하는 방식으로 이뤄집니다.",
-        "현재의 재정 지원 방식은 성공하면 성과가 기업에 돌아가지만, 실패하면 사회 전체가 부담을 지는 구조라, 이를 바꾸겠다는 겁니다.",
-        "위험성이 크고, 장기적인 투자가 필요한 기술 분야를 성장시키기 위해선 정부가 '소극적 지원'에서 '능동적 투자'로 역할을 확대하고 그 성과를 재투자해야 한다는 문제의식도 반영됐습니다."
-      ],
-      "fullContent": "기획예산처는 오늘(9일) 강영규 미래전략기획실장 주재로 '범정부 성과공유형 재정전환 추진 태스크포스(TF)' 출범 회의를 열고, 이 같은 내용의 '성과공유형 재정 지원'을 본격 추진한다고 밝혔습니다.\n성과공유형 재정지원은 정부가 기업 지분을 받고, 기업이 성장하면 이를 회수해 다음 도전에 다시 투자하는 방식으로 이뤄집니다.\n현재의 재정 지원 방식은 성공하면 성과가 기업에 돌아가지만, 실패하면 사회 전체가 부담을 지는 구조라, 이를 바꾸겠다는 겁니다.\n위험성이 크고, 장기적인 투자가 필요한 기술 분야를 성장시키기 위해선 정부가 '소극적 지원'에서 '능동적 투자'로 역할을 확대하고 그 성과를 재투자해야 한다는 문제의식도 반영됐습니다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20260706/202199365.jpg",
-      "keywords": [
-        "거시·정책",
-        "SBS 경제",
-        "모닝브리핑"
-      ],
-      "source": "SBS 경제",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885721&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
       "id": "kr-05",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "05",
       "category": "증시·금융",
-      "title": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
-      "summary": "사이버 공격에 대응해 전 세계 생산시설의 가동을 일제히 중단했던 LG에너지솔루션이 모든 공장의 생산을 재개했다...",
+      "title": "[우분투칼럼] 아프리카 소비자의 일상으로 들어가는 K―소비재",
+      "summary": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 '우분투 칼럼'을 게재합니다.",
       "keyPoints": [
-        "사이버 공격에 대응해 전 세계 생산시설의 가동을 일제히 중단했던 LG에너지솔루션이 모든 공장의 생산을 재개했다...",
-        "중국 난징 2공장도 생산 재개…초유의 글로벌 셧다운 일단락 생산 차질분 만회 과제로…경찰, 사이버 공격 정식 수사 착수",
-        "이로써 해킹으로 국내 대기업이 글로벌 생산시설 전체를 멈춰 세운 초유의 사태는 사흘 반 만에 일단락됐다.",
-        "LG에너지솔루션은 한국시간 9일 오후 10시 기준 세계 6개국 15개 생산시설이 모두 시스템 복구를 마치고 생산을 재개했다고 밝혔다.",
-        "지난 6일 오전 7시 글로벌 생산시설의 가동을 중단한 지 87시간 만이다."
+        "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 '우분투 칼럼'을 게재합니다.",
+        "우분투 칼럼에는 인류...",
+        "황규득 한국외국어대학교 국가전략언어대학장",
+        "우분투 칼럼에는 인류 고향이자 '기회의 땅'인 아프리카를 오랜 기간 연구해온 여러 교수와 전문가가 참여합니다.",
+        "아프리카를 다양한 시선으로 바라보고 분석하는 우분투 칼럼에 독자 여러분의 많은 관심을 기대합니다."
       ],
-      "fullContent": "사이버 공격에 대응해 전 세계 생산시설의 가동을 일제히 중단했던 LG에너지솔루션이 모든 공장의 생산을 재개했다...\n중국 난징 2공장도 생산 재개…초유의 글로벌 셧다운 일단락 생산 차질분 만회 과제로…경찰, 사이버 공격 정식 수사 착수\n이로써 해킹으로 국내 대기업이 글로벌 생산시설 전체를 멈춰 세운 초유의 사태는 사흘 반 만에 일단락됐다.\nLG에너지솔루션은 한국시간 9일 오후 10시 기준 세계 6개국 15개 생산시설이 모두 시스템 복구를 마치고 생산을 재개했다고 밝혔다.\n지난 6일 오전 7시 글로벌 생산시설의 가동을 중단한 지 87시간 만이다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120712820001300_P2.jpg",
+      "fullContent": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 '우분투 칼럼'을 게재합니다.\n우분투 칼럼에는 인류...\n황규득 한국외국어대학교 국가전략언어대학장\n우분투 칼럼에는 인류 고향이자 '기회의 땅'인 아프리카를 오랜 기간 연구해온 여러 교수와 전문가가 참여합니다.\n아프리카를 다양한 시선으로 바라보고 분석하는 우분투 칼럼에 독자 여러분의 많은 관심을 기대합니다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207152400898_02_i_P2.jpg",
       "keywords": [
         "증시·금융",
         "연합뉴스",
         "모닝브리핑"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209061551003"
+      "url": "https://www.yna.co.kr/view/AKR20261207152400898"
     },
     {
       "id": "kr-06",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "06",
-      "category": "거시·정책",
-      "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
-      "summary": "이재명 대통령은 9일 \"재건축이나 재개발이 특정 시기에 몰릴 경우 전월세 문제나 주택 가격 문제가 발생할 수 ...",
+      "category": "환율·채권",
+      "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
+      "summary": "한지훈 기자 채새롬 기자 이도흔 기자",
       "keyPoints": [
-        "이재명 대통령은 9일 \"재건축이나 재개발이 특정 시기에 몰릴 경우 전월세 문제나 주택 가격 문제가 발생할 수 ...",
-        "\"화염병 버티기·알박기 등도 감안…정책감사로 공공개발 위축되면 안 돼\" 창신동·돈의동 쪽방촌 공공정비 검토 지시…\"LH 인력 확충해야\"",
-        "이 대통령은 이날 서울 영등포 쪽방촌을 공공주택으로 개발하는 '주거취약지역 공공 정비사업' 현장을 찾아 관계자들과 간담회를 하면서 이같이 언급했다.",
-        "이 대통령은 홍지선 국토교통부 장관에게 \"(재건축·재개발 물량을) 순차적으로 규제하는 제도가 있느냐.",
-        "그 계획들이 현장에서 잘 준수가 되느냐\"며 \"중앙정부가 나서서 구체적으로 조정하는 시스템이 있느냐\"고 물었다."
+        "한지훈 기자 채새롬 기자 이도흔 기자",
+        "고물가·고성장이 금리 인상 지지…소비 회복세 주시 한은 총재 \"물가 목표 수렴 확신까지 긴축\"…연준 의장도 같은 발언",
+        "한국은행은 올해 하반기에만 세 차례 기준금리를 인상한 데 이어 내년에도 긴축 기조를 이어갈 것으로 보인다.",
+        "반도체 수출 호조의 온기가 가계 소득과 소비로 얼마나 확산할지를 두고 시장 전망이 엇갈리는 상황이다.",
+        "소비 회복 여부는 내년 한은 금리 인상의 시기와 폭을 가를 주요 변수로 꼽힌다."
       ],
-      "fullContent": "이재명 대통령은 9일 \"재건축이나 재개발이 특정 시기에 몰릴 경우 전월세 문제나 주택 가격 문제가 발생할 수 ...\n\"화염병 버티기·알박기 등도 감안…정책감사로 공공개발 위축되면 안 돼\" 창신동·돈의동 쪽방촌 공공정비 검토 지시…\"LH 인력 확충해야\"\n이 대통령은 이날 서울 영등포 쪽방촌을 공공주택으로 개발하는 '주거취약지역 공공 정비사업' 현장을 찾아 관계자들과 간담회를 하면서 이같이 언급했다.\n이 대통령은 홍지선 국토교통부 장관에게 \"(재건축·재개발 물량을) 순차적으로 규제하는 제도가 있느냐.\n그 계획들이 현장에서 잘 준수가 되느냐\"며 \"중앙정부가 나서서 구체적으로 조정하는 시스템이 있느냐\"고 물었다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120921620001300_P2.jpg",
+      "fullContent": "한지훈 기자 채새롬 기자 이도흔 기자\n고물가·고성장이 금리 인상 지지…소비 회복세 주시 한은 총재 \"물가 목표 수렴 확신까지 긴축\"…연준 의장도 같은 발언\n한국은행은 올해 하반기에만 세 차례 기준금리를 인상한 데 이어 내년에도 긴축 기조를 이어갈 것으로 보인다.\n반도체 수출 호조의 온기가 가계 소득과 소비로 얼마나 확산할지를 두고 시장 전망이 엇갈리는 상황이다.\n소비 회복 여부는 내년 한은 금리 인상의 시기와 폭을 가를 주요 변수로 꼽힌다.",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112603810001300_P2.jpg",
       "keywords": [
-        "거시·정책",
+        "환율·채권",
         "연합뉴스",
         "모닝브리핑"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209180151001"
+      "url": "https://www.yna.co.kr/view/AKR20261210018900002"
     },
     {
       "id": "kr-07",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "07",
-      "category": "반도체·AI",
-      "title": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
-      "summary": "반차·유연근로시간제에도 적용 김영훈 “현장 불편 해소될 것”내일부터 하루 4시간만 근무하는 노동자는 30분의 휴게시간을 갖지 않고 곧바로 퇴근할 수 있게 된다.",
+      "category": "환율·채권",
+      "title": "워시 “아직 긴축적 아냐”...연준, 내년 2차례 더 인상",
+      "summary": "연준, 기준금리 4.0~4.25%로 18명중 17명이 내년 2~3번 인상 워시 “인플레 악화되고 있진 않아”미국 연방준비제도(Fed)가 인플레이션 확산 우려에 3개월만에 다시 기준..",
       "keyPoints": [
-        "반차·유연근로시간제에도 적용 김영훈 “현장 불편 해소될 것”내일부터 하루 4시간만 근무하는 노동자는 30분의 휴게시간을 갖지 않고 곧바로 퇴근할 수 있게 된다.",
-        "입력 : 2026.12.09 18:43"
+        "연준, 기준금리 4.0~4.25%로 18명중 17명이 내년 2~3번 인상 워시 “인플레 악화되고 있진 않아”미국 연방준비제도(Fed)가 인플레이션 확산 우려에 3개월만에 다시 기준..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
+        "입력 : 2026.12.10 06:34"
       ],
-      "fullContent": "반차·유연근로시간제에도 적용 김영훈 “현장 불편 해소될 것”내일부터 하루 4시간만 근무하는 노동자는 30분의 휴게시간을 갖지 않고 곧바로 퇴근할 수 있게 된다.\n입력 : 2026.12.09 18:43",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/09/rcv.YNA.20261130.PYH2026113015660001300_R.jpg",
+      "fullContent": "연준, 기준금리 4.0~4.25%로 18명중 17명이 내년 2~3번 인상 워시 “인플레 악화되고 있진 않아”미국 연방준비제도(Fed)가 인플레이션 확산 우려에 3개월만에 다시 기준..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n입력 : 2026.12.10 06:34",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.5e59c8cf745e44ea8e4d70c0251ba5b4_R.jpg",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "매일경제",
         "모닝브리핑"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12230273"
+      "url": "https://www.mk.co.kr/news/economy/12230531"
     },
     {
       "id": "kr-08",
@@ -6475,46 +6427,48 @@
       "regionLabel": "국내",
       "badgeNum": "08",
       "category": "환율·채권",
-      "title": "“하도 찍자고 해서”…이런 사진 더 자주 나와야 국민이 편하다 [논설실 Pick]",
-      "summary": "터치, 말·감정 넘어서는 정치 거목의 자질 ‘주먹 인사’로 매력 키운 버락 오바마처럼 ‘손 온도’ 높여 국민에게 희망 주는 정치를백 마디 말보다 가만히 만나는 손이 애틋할 때가 있..",
+      "title": "워시 “트럼프 메일 아무도 중요하게 생각안해...난 못받았다”",
+      "summary": "FOMC 전날 연준에 인하 촉구 서한 워시 “통화정책 운용 독립적”연방준비제도(Fed)가 석달만에 다시 금리인상에 시동을 걸면서 연일 금리인하를 압박해온 도널드 트럼프 대통령과 충..",
       "keyPoints": [
-        "터치, 말·감정 넘어서는 정치 거목의 자질 ‘주먹 인사’로 매력 키운 버락 오바마처럼 ‘손 온도’ 높여 국민에게 희망 주는 정치를백 마디 말보다 가만히 만나는 손이 애틋할 때가 있..",
-        "입력 : 2026.12.09 18:30"
+        "FOMC 전날 연준에 인하 촉구 서한 워시 “통화정책 운용 독립적”연방준비제도(Fed)가 석달만에 다시 금리인상에 시동을 걸면서 연일 금리인하를 압박해온 도널드 트럼프 대통령과 충..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
+        "입력 : 2026.12.10 06:07"
       ],
-      "fullContent": "터치, 말·감정 넘어서는 정치 거목의 자질 ‘주먹 인사’로 매력 키운 버락 오바마처럼 ‘손 온도’ 높여 국민에게 희망 주는 정치를백 마디 말보다 가만히 만나는 손이 애틋할 때가 있..\n입력 : 2026.12.09 18:30",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.3fc7b8ec77cb4977819d33f52e2b009d_R.jpg",
+      "fullContent": "FOMC 전날 연준에 인하 촉구 서한 워시 “통화정책 운용 독립적”연방준비제도(Fed)가 석달만에 다시 금리인상에 시동을 걸면서 연일 금리인하를 압박해온 도널드 트럼프 대통령과 충..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n입력 : 2026.12.10 06:07",
+      "image": "",
       "keywords": [
         "환율·채권",
         "매일경제",
         "모닝브리핑"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12229954"
+      "url": "https://www.mk.co.kr/news/economy/12230486"
     },
     {
       "id": "kr-09",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "09",
-      "category": "증시·금융",
-      "title": "뉴욕증시, FOMC 대기하며 하락 출발",
-      "summary": "9일(현지시간) 오전 9시 34분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 15.07포인트(0.03) 하락한 50,723.73을 기록했다.",
+      "category": "반도체·AI",
+      "title": "자사주 매입 족쇄 풀린 마이크론 11%↑…반도체주 동반 상승",
+      "summary": "마이크론 주가가 반도체법(Chips Act·칩스법) 보조금과 연계된 자사주 매입 제한이 풀리면서 대규모 주주환...",
       "keyPoints": [
-        "9일(현지시간) 오전 9시 34분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 15.07포인트(0.03) 하락한 50,723.73을 기록했다.",
-        "스탠더드앤드푸어스(S&P) 500지수는 전장 대비 3.99포인트(0.05%) 내린 7,253.09, 나스닥 종합지수는 전장보다 15.50포인트(0.06%) 하락한 24,010.61을 가리켰다.",
-        "FOMC는 이날부터 이틀간 진행될 예정이다.",
-        "시장이 연방준비제도(Fed·연준)의 기준금리 25bp 인상을 기정사실로 보고 있는 만큼 투자자들은 금리 결정보다 케빈 워시 연준 의장 발언에서 내년 금리 향방에 대한 단서가 나올지 더욱 주목하고 있다.",
-        "시장참가자들은 올해 마지막 FOMC 결과를 대기하고 있다."
+        "마이크론 주가가 반도체법(Chips Act·칩스법) 보조금과 연계된 자사주 매입 제한이 풀리면서 대규모 주주환...",
+        "마이크론 테크놀로지는 이날 73.9달러(11.1%) 오른 739.1달러에 거래를 마쳤다.",
+        "마이크론은 2024년 12월 9일 칩스법 직접 보조금 협약을 체결했으며, 협약에 따라 이후 2년간 대규모 자사주 매입에 제약을 받아 왔다.",
+        "마이크론은 10월 8일 자사주 매입 승인 한도를 351억6천만달러(약 46조4천억원)로 늘렸고, 연례보고서(10-K)에 매입이 칩스법 협약에 따라 12월 9일부터 이뤄진다고 명시했다.",
+        "미국 투자기관 멜리어스리서치는 마이크론이 연간 최대 1천300억달러(약 171조6천억원)어치 자사주를 사들일 수 있다고 추정했다."
       ],
-      "fullContent": "9일(현지시간) 오전 9시 34분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 15.07포인트(0.03) 하락한 50,723.73을 기록했다.\n스탠더드앤드푸어스(S&P) 500지수는 전장 대비 3.99포인트(0.05%) 내린 7,253.09, 나스닥 종합지수는 전장보다 15.50포인트(0.06%) 하락한 24,010.61을 가리켰다.\nFOMC는 이날부터 이틀간 진행될 예정이다.\n시장이 연방준비제도(Fed·연준)의 기준금리 25bp 인상을 기정사실로 보고 있는 만큼 투자자들은 금리 결정보다 케빈 워시 연준 의장 발언에서 내년 금리 향방에 대한 단서가 나올지 더욱 주목하고 있다.\n시장참가자들은 올해 마지막 FOMC 결과를 대기하고 있다.",
-      "image": "https://img.yna.co.kr/photo/etc/af/2026/12/08/PAF20261208004501009_P2.jpg",
+      "fullContent": "마이크론 주가가 반도체법(Chips Act·칩스법) 보조금과 연계된 자사주 매입 제한이 풀리면서 대규모 주주환...\n마이크론 테크놀로지는 이날 73.9달러(11.1%) 오른 739.1달러에 거래를 마쳤다.\n마이크론은 2024년 12월 9일 칩스법 직접 보조금 협약을 체결했으며, 협약에 따라 이후 2년간 대규모 자사주 매입에 제약을 받아 왔다.\n마이크론은 10월 8일 자사주 매입 승인 한도를 351억6천만달러(약 46조4천억원)로 늘렸고, 연례보고서(10-K)에 매입이 칩스법 협약에 따라 12월 9일부터 이뤄진다고 명시했다.\n미국 투자기관 멜리어스리서치는 마이크론이 연간 최대 1천300억달러(약 171조6천억원)어치 자사주를 사들일 수 있다고 추정했다.",
+      "image": "https://img.yna.co.kr/photo/etc/gt/2025/06/26/PGT20250626012201009_P2.jpg",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "연합뉴스 마켓+",
         "모닝브리핑"
       ],
       "source": "연합뉴스 마켓+",
-      "url": "https://www.yna.co.kr/view/AKR20261209187600009"
+      "url": "https://www.yna.co.kr/view/AKR20261210017200009"
     },
     {
       "id": "kr-10",
@@ -6522,72 +6476,72 @@
       "regionLabel": "국내",
       "badgeNum": "10",
       "category": "증시·금융",
-      "title": "[게시판] 금투협, 초록우산재단과 함께 아동 학용품 2천만원어치 지원",
-      "summary": "▲ 금융투자협회는 연말을 맞아 초록우산과 함께 전국 지역아동센터와 사회복지관을 이용하는 아동들을 위해 2천만원 상당의 학용품을 전달했다고 9일 ...",
+      "title": "[코스피·코스닥 전 거래일(9일) 주요공시]",
+      "summary": "▲ 예림당[036000] \"푸른 첨단소재 신기술투자조합 제3호株 205억에 취득\"",
       "keyPoints": [
-        "▲ 금융투자협회는 연말을 맞아 초록우산과 함께 전국 지역아동센터와 사회복지관을 이용하는 아동들을 위해 2천만원 상당의 학용품을 전달했다고 9일 ...",
-        "이번 후원 재원은 법인카드 포인트와 기부금으로 조성된 신용회복위원회의 '새희망힐링펀드'를 통해 마련했다.",
-        "금투협은 내년에도 금융투자업계와 함께 다양한 사회공헌 활동을 이어갈 방침이다.",
-        "공유하기 URL이 복사되었습니다.",
-        "본문 글자 크기 조정 제보"
+        "▲ 예림당[036000] \"푸른 첨단소재 신기술투자조합 제3호株 205억에 취득\"",
+        "▲ iM뱅크, 200억원 주주배정 유상증자 결정",
+        "▲ 파라다이스, 제주서 카지노 이어 호텔도 직접 운영",
+        "▲ 식염수 대비 효과 입증 못한 'TG-C'…염증 바이오마커로 재도전",
+        "▲ 코오롱[002020], 티슈진에 1천억 투입…\"골관절염 치료제 추가 3상 준비\""
       ],
-      "fullContent": "▲ 금융투자협회는 연말을 맞아 초록우산과 함께 전국 지역아동센터와 사회복지관을 이용하는 아동들을 위해 2천만원 상당의 학용품을 전달했다고 9일 ...\n이번 후원 재원은 법인카드 포인트와 기부금으로 조성된 신용회복위원회의 '새희망힐링펀드'를 통해 마련했다.\n금투협은 내년에도 금융투자업계와 함께 다양한 사회공헌 활동을 이어갈 방침이다.\n공유하기 URL이 복사되었습니다.\n본문 글자 크기 조정 제보",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209168100008_01_i_P2.jpg",
+      "fullContent": "▲ 예림당[036000] \"푸른 첨단소재 신기술투자조합 제3호株 205억에 취득\"\n▲ iM뱅크, 200억원 주주배정 유상증자 결정\n▲ 파라다이스, 제주서 카지노 이어 호텔도 직접 운영\n▲ 식염수 대비 효과 입증 못한 'TG-C'…염증 바이오마커로 재도전\n▲ 코오롱[002020], 티슈진에 1천억 투입…\"골관절염 치료제 추가 3상 준비\"",
+      "image": "",
       "keywords": [
         "증시·금융",
         "연합뉴스 마켓+",
         "모닝브리핑"
       ],
       "source": "연합뉴스 마켓+",
-      "url": "https://www.yna.co.kr/view/AKR20261209168100008"
+      "url": "https://www.yna.co.kr/view/AKR20261209174800008"
     },
     {
       "id": "kr-11",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "11",
-      "category": "거시·정책",
-      "title": "“모비스 70층입니다, 간만에 웃네요”…CES 앞두고 9.1% 급등",
-      "summary": "내달 CES서 로봇 핵심부품 공개 피지컬AI 오토에버·글로비스도↑ 車부품 넘어 성장 재평가 기대현대차그룹이 진행하는 로봇·자율주행 등 피지컬 인공지능(AI) 사업에 대한 기대감이 ..",
-      "keyPoints": [
-        "내달 CES서 로봇 핵심부품 공개 피지컬AI 오토에버·글로비스도↑ 車부품 넘어 성장 재평가 기대현대차그룹이 진행하는 로봇·자율주행 등 피지컬 인공지능(AI) 사업에 대한 기대감이 ..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
-        "입력 : 2026.12.09 20:03"
-      ],
-      "fullContent": "내달 CES서 로봇 핵심부품 공개 피지컬AI 오토에버·글로비스도↑ 車부품 넘어 성장 재평가 기대현대차그룹이 진행하는 로봇·자율주행 등 피지컬 인공지능(AI) 사업에 대한 기대감이 ..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n입력 : 2026.12.09 20:03",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.fdc4f7092e9f4c7d91908ee938105b55_R.jpg",
-      "keywords": [
-        "거시·정책",
-        "매일경제 증권",
-        "모닝브리핑"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12230296"
-    },
-    {
-      "id": "kr-12",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "12",
       "category": "반도체·AI",
-      "title": "“이제 중국도 빼면 좀 서운합니다”…반도체 드림팀 ETF 나온다",
-      "summary": "미래에셋, 글로벌메모리TOP10 한국판 라운드힐 DRAM ETF 中 최대 D램 기업 창신메모리 한미일 대표株들과 함께 투자 대만 난야테크놀로지도 포함국내 삼성전자와 SK하이닉스, ..",
+      "title": "제미나이, 0.39초 만에 대답 ‘뚝딱’ … AI 안경 쓰면 해외여행도 ‘돈 워리~’",
+      "summary": "⑨ 제미나이 라이브·트랜슬레이트하루가 다르게 신제품이 쏟아지는 인공지능(AI) 시장에서 최근 가장 ‘폼이 좋은’ 회사는 구글이다.",
       "keyPoints": [
-        "미래에셋, 글로벌메모리TOP10 한국판 라운드힐 DRAM ETF 中 최대 D램 기업 창신메모리 한미일 대표株들과 함께 투자 대만 난야테크놀로지도 포함국내 삼성전자와 SK하이닉스, ..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
-        "입력 : 2026.12.09 19:22 업데이트 : 2026.12.09 19:35 닫기"
+        "⑨ 제미나이 라이브·트랜슬레이트하루가 다르게 신제품이 쏟아지는 인공지능(AI) 시장에서 최근 가장 ‘폼이 좋은’ 회사는 구글이다.",
+        "1년 넘게 지지부진하던 제미나이가 버전4에서 환골..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 이코노미 > 산업 AI 어디까지 써봤니 제미나이, 0.39초 만에 대답 ‘뚝딱’ … AI 안경 쓰면 해외여행도 ‘돈 워리~’ 김슬기 기자 입력 : 2026.12.10 05:10 구글 검색 선호 추가 AI 어디까지 써봤니 최신 글 브라우저 안에 AI 비서 ...",
+        "부동산 매물 찾기·결제·세금신고 ‘척척’ ‘큰 형님’ 구글의 귀환 … 제미나이 네온·무료 비서 태스크 “꽤 쓸만하네”"
       ],
-      "fullContent": "미래에셋, 글로벌메모리TOP10 한국판 라운드힐 DRAM ETF 中 최대 D램 기업 창신메모리 한미일 대표株들과 함께 투자 대만 난야테크놀로지도 포함국내 삼성전자와 SK하이닉스, ..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n입력 : 2026.12.09 19:22 업데이트 : 2026.12.09 19:35 닫기",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.72715e50ecc84b0f8fdf10ca2f118146_R.jpg",
+      "fullContent": "⑨ 제미나이 라이브·트랜슬레이트하루가 다르게 신제품이 쏟아지는 인공지능(AI) 시장에서 최근 가장 ‘폼이 좋은’ 회사는 구글이다.\n1년 넘게 지지부진하던 제미나이가 버전4에서 환골..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 이코노미 > 산업 AI 어디까지 써봤니 제미나이, 0.39초 만에 대답 ‘뚝딱’ … AI 안경 쓰면 해외여행도 ‘돈 워리~’ 김슬기 기자 입력 : 2026.12.10 05:10 구글 검색 선호 추가 AI 어디까지 써봤니 최신 글 브라우저 안에 AI 비서 ...\n부동산 매물 찾기·결제·세금신고 ‘척척’ ‘큰 형님’ 구글의 귀환 … 제미나이 네온·무료 비서 태스크 “꽤 쓸만하네”",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261207.722ab760c04c4b6a9875a9d5198dfb6b_R.gif",
       "keywords": [
         "반도체·AI",
         "매일경제 증권",
         "모닝브리핑"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12230281"
+      "url": "https://www.mk.co.kr/news/world/12229950"
+    },
+    {
+      "id": "kr-12",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "12",
+      "category": "증시·금융",
+      "title": "“韓증시 투자하기 좋은 시절 왔다 … ‘김용범 랠리’ 기대해볼 만”",
+      "summary": "‘한국의 위대한 투자자’ 특별강연 곽상준 매트릭스투자자문 대표“한국 주식시장에 투자하기 좋은 시절이 오고 있습니다.",
+      "keyPoints": [
+        "‘한국의 위대한 투자자’ 특별강연 곽상준 매트릭스투자자문 대표“한국 주식시장에 투자하기 좋은 시절이 오고 있습니다.",
+        "이제는 복잡하게 시장을 예측하기보다 저평가된 기업에 투자하고 시..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 영상 > 특별강연 매플 특별강연 “韓증시 투자하기 좋은 시절 왔다 … ‘김용범 랠리’ 기대해볼 만” 최재원 기자 입력 : 2026.12.10 04:30 구글 검색 선호 추가 매플 특별강연 최신 글 ‘장기·분산·저비용’ ...",
+        "시간을 이기는 힘, 연금투자 노하우 “2027년 다시 상승 싸이클로” ..."
+      ],
+      "fullContent": "‘한국의 위대한 투자자’ 특별강연 곽상준 매트릭스투자자문 대표“한국 주식시장에 투자하기 좋은 시절이 오고 있습니다.\n이제는 복잡하게 시장을 예측하기보다 저평가된 기업에 투자하고 시..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 영상 > 특별강연 매플 특별강연 “韓증시 투자하기 좋은 시절 왔다 … ‘김용범 랠리’ 기대해볼 만” 최재원 기자 입력 : 2026.12.10 04:30 구글 검색 선호 추가 매플 특별강연 최신 글 ‘장기·분산·저비용’ ...\n시간을 이기는 힘, 연금투자 노하우 “2027년 다시 상승 싸이클로” ...",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.725e7c574a0c446c9edcf6963af039eb_R.jpg",
+      "keywords": [
+        "증시·금융",
+        "매일경제 증권",
+        "모닝브리핑"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12229988"
     },
     {
       "id": "kr-13",
@@ -6595,13 +6549,13 @@
       "regionLabel": "국내",
       "badgeNum": "13",
       "category": "환율·채권",
-      "title": "靑, 한준호 논란에 “청문회서 책임 있는 답변 기대”",
+      "title": "中 수입 42% 급증, 내수 회복 신호인가…물량은 제자리, 단가는 상승",
       "summary": "보도 출처는 조세일보이며 주요 분류는 환율·채권입니다.",
       "keyPoints": [
         "보도 출처는 조세일보이며 주요 분류는 환율·채권입니다.",
-        "핵심 주제는 '靑, 한준호 논란에 “청문회서 책임 있는 답변 기대”'으로 관련 동향과 시장 반응이 주목됩니다."
+        "핵심 주제는 '中 수입 42% 급증, 내수 회복 신호인가…물량은 제자리, 단가는 상승'으로 관련 동향과 시장 반응이 주목됩니다."
       ],
-      "fullContent": "보도 출처는 조세일보이며 주요 분류는 환율·채권입니다.\n핵심 주제는 '靑, 한준호 논란에 “청문회서 책임 있는 답변 기대”'으로 관련 동향과 시장 반응이 주목됩니다.",
+      "fullContent": "보도 출처는 조세일보이며 주요 분류는 환율·채권입니다.\n핵심 주제는 '中 수입 42% 급증, 내수 회복 신호인가…물량은 제자리, 단가는 상승'으로 관련 동향과 시장 반응이 주목됩니다.",
       "image": "",
       "keywords": [
         "환율·채권",
@@ -6609,7 +6563,7 @@
         "모닝브리핑"
       ],
       "source": "조세일보",
-      "url": "http://www.joseilbo.com/news/news_read.php?class=32&uid=581454"
+      "url": "http://www.joseilbo.com/news/news_read.php?class=48&uid=581460"
     },
     {
       "id": "kr-14",
@@ -6617,13 +6571,13 @@
       "regionLabel": "국내",
       "badgeNum": "14",
       "category": "글로벌·산업",
-      "title": "고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6",
+      "title": "외감대상 4만4626사…선임 실수 한 번에 감사인 ‘지정’",
       "summary": "보도 출처는 조세일보이며 주요 분류는 글로벌·산업입니다.",
       "keyPoints": [
         "보도 출처는 조세일보이며 주요 분류는 글로벌·산업입니다.",
-        "핵심 주제는 '고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6'으로 관련 동향과 시장 반응이 주목됩니다."
+        "핵심 주제는 '외감대상 4만4626사…선임 실수 한 번에 감사인 ‘지정’'으로 관련 동향과 시장 반응이 주목됩니다."
       ],
-      "fullContent": "보도 출처는 조세일보이며 주요 분류는 글로벌·산업입니다.\n핵심 주제는 '고기 없이도 든든한 아침… 단백질 챙기는 채식 아침 메뉴 6'으로 관련 동향과 시장 반응이 주목됩니다.",
+      "fullContent": "보도 출처는 조세일보이며 주요 분류는 글로벌·산업입니다.\n핵심 주제는 '외감대상 4만4626사…선임 실수 한 번에 감사인 ‘지정’'으로 관련 동향과 시장 반응이 주목됩니다.",
       "image": "",
       "keywords": [
         "글로벌·산업",
@@ -6631,32 +6585,32 @@
         "모닝브리핑"
       ],
       "source": "조세일보",
-      "url": "http://www.joseilbo.com/news/news_read.php?class=81&uid=581453"
+      "url": "http://www.joseilbo.com/news/news_read.php?class=18&uid=581458"
     },
     {
       "id": "kr-15",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "15",
-      "category": "반도체·AI",
-      "title": "하루 5분 숨차게 움직이면치매 위험 절반으로 줄어",
-      "summary": "일상생활에서 숨이 찰 정도로 몸을 움직이는 시간이 하루 5분가량만 쌓여도 치매 발병 위험이 절반 수준으로 낮아진다는 연구 결과가 나왔다.",
+      "category": "글로벌·산업",
+      "title": "'32분 긴급 투입' 이강인, 환상 AS도 극장골도 날아갔다...아틀레티코, PSV 원정서 1-1 무승부→16강 직행 '빨간불'",
+      "summary": "기회를 살리지 못한 아틀레티코 마드리드가 경기 막판 실점으로 승리를 놓쳤다.",
       "keyPoints": [
-        "일상생활에서 숨이 찰 정도로 몸을 움직이는 시간이 하루 5분가량만 쌓여도 치매 발병 위험이 절반 수준으로 낮아진다는 연구 결과가 나왔다.",
-        "중국 베이징대와 홍콩시립대 연구진은 영국의 인체 정보 데이터베이스인 ‘영국 바이오뱅크’를 활용해 성인 3만1733명의 신체 활동과 치매 발병 위험의 관계를 분석한 결과를 9일 ‘영국 스포츠의학 저널’에 발표했다.",
-        "연구진은 평소 별도로 운동을 하지 않는 평균 64세 성인들을 대상으로 신체 활동 측정 기기를 통해 일주일간 움직임을 분석하고, 평균 7.4년간 이들의 건강 상태를 추적했다.",
-        "특히 엘리베이터 대신 계단을 오르고, 출근길에 빠르게 걷는 등 일상생활에서 이뤄지는 고강도 신체 활동에 주목했다.",
-        "참가자들의 이런 활동은 대부분 30초도 되지 않았다."
+        "기회를 살리지 못한 아틀레티코 마드리드가 경기 막판 실점으로 승리를 놓쳤다.",
+        "아틀레티코 마드리드는 10일 오전 5시(한국시간) 네덜란드 에인트호번의 필립스 스타디온에서 열린 2026-2027시즌 유럽축구연맹(UEFA) 챔피언스리그(UCL) 리그 페이즈 6차전에서 PSV 에인트호번과 1-1로 비겼다.",
+        "이로써 공식전 3경기 무승에 빠진 아틀레티코는 승점 8(2승 2무 2패)로 전체 19위에 그치면서 16강 다이렉트 진출과 멀어졌다.",
+        "아틀레티코는 4-4-2 포메이션으로 시작했다.",
+        "훌리안 알바레스-알렉스 바에나가 최전방에 자리했고, 파블로 바리오스-코케-조니 카르도주-줄리아노 시메오네가 중원을 채웠다."
       ],
-      "fullContent": "일상생활에서 숨이 찰 정도로 몸을 움직이는 시간이 하루 5분가량만 쌓여도 치매 발병 위험이 절반 수준으로 낮아진다는 연구 결과가 나왔다.\n중국 베이징대와 홍콩시립대 연구진은 영국의 인체 정보 데이터베이스인 ‘영국 바이오뱅크’를 활용해 성인 3만1733명의 신체 활동과 치매 발병 위험의 관계를 분석한 결과를 9일 ‘영국 스포츠의학 저널’에 발표했다.\n연구진은 평소 별도로 운동을 하지 않는 평균 64세 성인들을 대상으로 신체 활동 측정 기기를 통해 일주일간 움직임을 분석하고, 평균 7.4년간 이들의 건강 상태를 추적했다.\n특히 엘리베이터 대신 계단을 오르고, 출근길에 빠르게 걷는 등 일상생활에서 이뤄지는 고강도 신체 활동에 주목했다.\n참가자들의 이런 활동은 대부분 30초도 되지 않았다.",
-      "image": "https://biz.chosun.com/resizer/v2/MM4GMYZTG4YDGYJSMJRTSMRWMM.jpg?auth=b753acedabdb5d449bbe80e7ba3ef39add778979d4775dd6e993d36b026abf45&smart=true&width=1000&height=650",
+      "fullContent": "기회를 살리지 못한 아틀레티코 마드리드가 경기 막판 실점으로 승리를 놓쳤다.\n아틀레티코 마드리드는 10일 오전 5시(한국시간) 네덜란드 에인트호번의 필립스 스타디온에서 열린 2026-2027시즌 유럽축구연맹(UEFA) 챔피언스리그(UCL) 리그 페이즈 6차전에서 PSV 에인트호번과 1-1로 비겼다.\n이로써 공식전 3경기 무승에 빠진 아틀레티코는 승점 8(2승 2무 2패)로 전체 19위에 그치면서 16강 다이렉트 진출과 멀어졌다.\n아틀레티코는 4-4-2 포메이션으로 시작했다.\n훌리안 알바레스-알렉스 바에나가 최전방에 자리했고, 파블로 바리오스-코케-조니 카르도주-줄리아노 시메오네가 중원을 채웠다.",
+      "image": "https://biz.chosun.com/resizer/v2/GNRDAMTGMI2TKNJUHBRTCNDDG4.jpg?auth=d0d0c3814e1623d6feaac919b4a26e53378e45232715c915f09e48d5da721698&smart=true&width=530&height=759",
       "keywords": [
-        "반도체·AI",
+        "글로벌·산업",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/science-chosun/science/2026/12/10/GVSTEMRVGEYTAMBRGAZGKMJQGI/"
+      "url": "https://biz.chosun.com/sports/football/2026/12/10/MFSDIOJUMQ2DEMBSGIYTANZWGA/"
     },
     {
       "id": "kr-16",
@@ -6664,219 +6618,218 @@
       "regionLabel": "국내",
       "badgeNum": "16",
       "category": "환율·채권",
-      "title": "\"내가 누군지 모르겠던 시기 있었다\" 던, 공개연애 후 방황했나 ('던워리비햇님')",
-      "summary": "가수 던이 방황했던 시기가 있다고 고백했다.",
+      "title": "뉴욕증시, 美 연준 금리 인상·추가 긴축 예고에 혼조세 마감",
+      "summary": "미국 뉴욕증시의 3대 지수가 미 연방준비제도(Fed·연준)의 기준금리 인상과 내년 추가 긴축 예고에 보합권에서 혼조세로 마감했다.",
       "keyPoints": [
-        "가수 던이 방황했던 시기가 있다고 고백했다.",
-        "9일 유튜브 채널 '던워리비햇님'에는 '던플스테이 EP.01 : 오늘의 수행자 스트레이 키즈 현진'라는 제목의 영상이 게재됐다.",
-        "이날 던은 자신의 집에서 그룹 스트레이키즈의 멤버 현진을 만났다.",
-        "던은 \"다도를 배우고 있다.",
-        "선생님이 엄하시다\"며 현진에게 배운 대로 차를 내주었다."
+        "미국 뉴욕증시의 3대 지수가 미 연방준비제도(Fed·연준)의 기준금리 인상과 내년 추가 긴축 예고에 보합권에서 혼조세로 마감했다.",
+        "주요 지수는 장중 한때 1% 넘게 하락했으나 연준의 금리 인상이 물가 상승 압력을 완화할 것이라는 기대감에 장기금리가 하락하면서 낙폭을 만회했다.",
+        "스탠더드앤드푸어스(S&P)500지수는 전 거래일 대비 1.00포인트(0.01%) 오른 7258.08에, 나스닥종합지수는 37.28포인트(0.16%) 상승한 2만4063.38에 마감했다.",
+        "이날 뉴욕증시는 연준의 통화 정책 결정 이후 큰 변동성을 보였다.",
+        "다우지수와 S&P500지수, 나스닥지수는 장중 한때 각각 1.2%, 1.4%, 1.5%가량 하락했으나 장 마감을 앞두고 낙폭을 줄였다."
       ],
-      "fullContent": "가수 던이 방황했던 시기가 있다고 고백했다.\n9일 유튜브 채널 '던워리비햇님'에는 '던플스테이 EP.01 : 오늘의 수행자 스트레이 키즈 현진'라는 제목의 영상이 게재됐다.\n이날 던은 자신의 집에서 그룹 스트레이키즈의 멤버 현진을 만났다.\n던은 \"다도를 배우고 있다.\n선생님이 엄하시다\"며 현진에게 배운 대로 차를 내주었다.",
-      "image": "https://biz.chosun.com/resizer/v2/HFQTOMBZMFTGGNDFMQ4TMYZRGE.png?auth=2f807ece441932d30c35ecf3a07478a2117ac364f5c85d84ccada4c93c0af959&smart=true&width=650&height=354",
+      "fullContent": "미국 뉴욕증시의 3대 지수가 미 연방준비제도(Fed·연준)의 기준금리 인상과 내년 추가 긴축 예고에 보합권에서 혼조세로 마감했다.\n주요 지수는 장중 한때 1% 넘게 하락했으나 연준의 금리 인상이 물가 상승 압력을 완화할 것이라는 기대감에 장기금리가 하락하면서 낙폭을 만회했다.\n스탠더드앤드푸어스(S&P)500지수는 전 거래일 대비 1.00포인트(0.01%) 오른 7258.08에, 나스닥종합지수는 37.28포인트(0.16%) 상승한 2만4063.38에 마감했다.\n이날 뉴욕증시는 연준의 통화 정책 결정 이후 큰 변동성을 보였다.\n다우지수와 S&P500지수, 나스닥지수는 장중 한때 각각 1.2%, 1.4%, 1.5%가량 하락했으나 장 마감을 앞두고 낙폭을 줄였다.",
+      "image": "https://biz.chosun.com/resizer/v2/UCHMEQCANRJTVI6KYOXFN4DRRY.jpg?auth=4abc5ff697a549a937bcb5d1703d67dce5c115defb492460da0d9bb6608d051b&amp;smart=true&amp;width=2738&amp;height=1825",
       "keywords": [
         "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/G5RWEOJZMQZTEZJUMEYWKZRQGY/"
+      "url": "https://biz.chosun.com/international/international_economy/2026/12/10/5LJHZFCIIZHMPAD7IH6EN2MX4U/"
     },
     {
       "id": "kr-17",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "17",
-      "category": "글로벌·산업",
-      "title": "4전 4패 풀세트 악몽 끝냈다…‘러셀 38득점’ OK저축은행, 삼성화재에 0-2→3-2 대역전극",
-      "summary": "네 번의 풀세트 접전에서 모두 고개를 숙였던 OK저축은행이 마침내 웃었다.",
+      "category": "환율·채권",
+      "title": "美 연준, 기준금리 0.25%p 인상… 내년 두 차례 추가 인상 시사 (종합)",
+      "summary": "미국 중앙은행인 연방준비제도(Fed·연준)가 3개월 만에 기준금리를 추가 인상했다.",
       "keyPoints": [
-        "네 번의 풀세트 접전에서 모두 고개를 숙였던 OK저축은행이 마침내 웃었다.",
-        "두 세트를 먼저 내주고도 승부를 뒤집으며 짜릿한 역전승을 거뒀다.",
-        "OK저축은행은 지난 9일 부산 강서체육관에서 열린 HK흥국금융 2026~2027 V-리그 남자부 삼성화재와의 홈경기에서 세트 스코어 3-2로 승리했다.",
-        "시즌 3승째(7패)를 거둔 OK저축은행은 승점 12를 확보하며 4위 대한항공과 승점 차를 없앴다.",
-        "삼성화재는 승점 1점을 추가하는 데 만족해야 했다."
+        "미국 중앙은행인 연방준비제도(Fed·연준)가 3개월 만에 기준금리를 추가 인상했다.",
+        "도널드 트럼프 미국 대통령의 거센 금리 인하 압박에도 물가 상승세가 좀처럼 잡히지 않자 물가 안정에 무게를 둔 것이다.",
+        "연준은 내년 말 기준금리 전망치도 종전보다 높이면서 내년 중 두 차례 추가 금리 인상 가능성도 시사했다.",
+        "이번 금리 인상은 FOMC 위원 12명의 만장일치로 결정됐다.",
+        "앞서 연준은 지난해 9월과 10월, 12월 세 차례 연속 기준금리를 인하한 뒤 올해 들어 다섯 차례 연속 금리를 동결했다."
       ],
-      "fullContent": "네 번의 풀세트 접전에서 모두 고개를 숙였던 OK저축은행이 마침내 웃었다.\n두 세트를 먼저 내주고도 승부를 뒤집으며 짜릿한 역전승을 거뒀다.\nOK저축은행은 지난 9일 부산 강서체육관에서 열린 HK흥국금융 2026~2027 V-리그 남자부 삼성화재와의 홈경기에서 세트 스코어 3-2로 승리했다.\n시즌 3승째(7패)를 거둔 OK저축은행은 승점 12를 확보하며 4위 대한항공과 승점 차를 없앴다.\n삼성화재는 승점 1점을 추가하는 데 만족해야 했다.",
-      "image": "https://biz.chosun.com/resizer/v2/GU2DGMJYHA3TKM3FGQ4DMOJTGY.jpg?auth=a0116863e08063187fac8bc7cf88b10335db26764fc892f4ad132f9ea2c5442e&smart=true&width=650&height=460",
+      "fullContent": "미국 중앙은행인 연방준비제도(Fed·연준)가 3개월 만에 기준금리를 추가 인상했다.\n도널드 트럼프 미국 대통령의 거센 금리 인하 압박에도 물가 상승세가 좀처럼 잡히지 않자 물가 안정에 무게를 둔 것이다.\n연준은 내년 말 기준금리 전망치도 종전보다 높이면서 내년 중 두 차례 추가 금리 인상 가능성도 시사했다.\n이번 금리 인상은 FOMC 위원 12명의 만장일치로 결정됐다.\n앞서 연준은 지난해 9월과 10월, 12월 세 차례 연속 기준금리를 인하한 뒤 올해 들어 다섯 차례 연속 금리를 동결했다.",
+      "image": "https://biz.chosun.com/resizer/v2/UM3LGKHGAJJJVL2OOGH4RJTJYU.jpg?auth=214862f60d8d1f8cdb161605f6982afb3e3a02559f52df02926ff8673b77cc90&amp;smart=true&amp;width=7987&amp;height=5327",
       "keywords": [
-        "글로벌·산업",
+        "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/sports/sports_general/2026/12/10/HE2DANBVMFRDCZRRMRRGMMLFGU/"
+      "url": "https://biz.chosun.com/international/international_general/2026/12/10/5WPJUOBCMVFWRLZYZXULTVUVBE/"
     },
     {
       "id": "kr-18",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "18",
-      "category": "증시·금융",
-      "title": "철도 노사, 막판 극적 합의… 10일 총파업 유보",
-      "summary": "철도 노사가 총파업 예고일을 하루 앞둔 9일 밤 막판 협상에 돌입해 핵심 쟁점에 합의했다.",
+      "category": "환율·채권",
+      "title": "위고비 뚫었던 과거는 잊어라…'17kg 뺀' 조현아, 미모 제대로 살아난 '반전 근황'",
+      "summary": "가수 조현아가 다이어트 후 한층 달라진 비주얼을 뽐내며 근황을 전했다.",
       "keyPoints": [
-        "철도 노사가 총파업 예고일을 하루 앞둔 9일 밤 막판 협상에 돌입해 핵심 쟁점에 합의했다.",
-        "10일 오전 9시로 예고됐던 총파업이 유보되면서 모든 열차는 정상 운행된다.",
-        "한국철도공사(코레일) 등에 따르면, 노사는 이날 오후 11시 55분쯤 안전 인력 충원과 승진 제도 개선, 2인 1실 지침 철회, 숙소·처소 개선 등 핵심 쟁점에 합의했다.",
-        "양측은 본교섭을 더 열지 않고 잠정 합의서를 체결할 예정이다.",
-        "전국철도노동조합(철도노조)은 “잠정 합의를 도출함에 따라 파업은 유보한다”며 “권역별 총파업 출정식은 진행하지 않는다”고 했다."
+        "가수 조현아가 다이어트 후 한층 달라진 비주얼을 뽐내며 근황을 전했다.",
+        "9일 조현아는 자신의 SNS에 '스마일'이라는 글과 함께 여러 장의 사진을 게재했다.",
+        "공개된 사진에는 긴 머리를 자연스럽게 늘어뜨린 채 카메라를 바라보며 셀카를 찍고 있는 조현아의 모습이 담겼다.",
+        "작은 얼굴과 또렷한 이목구비, 한층 날렵해진 분위기가 시선을 사로잡았다.",
+        "특히 다이어트 이후 살아난 미모와 한층 돋보이는 비주얼이 눈길을 끌었다."
       ],
-      "fullContent": "철도 노사가 총파업 예고일을 하루 앞둔 9일 밤 막판 협상에 돌입해 핵심 쟁점에 합의했다.\n10일 오전 9시로 예고됐던 총파업이 유보되면서 모든 열차는 정상 운행된다.\n한국철도공사(코레일) 등에 따르면, 노사는 이날 오후 11시 55분쯤 안전 인력 충원과 승진 제도 개선, 2인 1실 지침 철회, 숙소·처소 개선 등 핵심 쟁점에 합의했다.\n양측은 본교섭을 더 열지 않고 잠정 합의서를 체결할 예정이다.\n전국철도노동조합(철도노조)은 “잠정 합의를 도출함에 따라 파업은 유보한다”며 “권역별 총파업 출정식은 진행하지 않는다”고 했다.",
-      "image": "https://biz.chosun.com/resizer/v2/RDSQPEWBMZOHHPHXKY2FCVAK24.JPG?auth=7324afb36fe6afb8658789a99986b0ff5207c6ce45608e3e35bc8128aceff2d2&amp;smart=true&amp;width=2095&amp;height=1557",
+      "fullContent": "가수 조현아가 다이어트 후 한층 달라진 비주얼을 뽐내며 근황을 전했다.\n9일 조현아는 자신의 SNS에 '스마일'이라는 글과 함께 여러 장의 사진을 게재했다.\n공개된 사진에는 긴 머리를 자연스럽게 늘어뜨린 채 카메라를 바라보며 셀카를 찍고 있는 조현아의 모습이 담겼다.\n작은 얼굴과 또렷한 이목구비, 한층 날렵해진 분위기가 시선을 사로잡았다.\n특히 다이어트 이후 살아난 미모와 한층 돋보이는 비주얼이 눈길을 끌었다.",
+      "image": "https://biz.chosun.com/resizer/v2/G44DSNZSGQZTGZTDMU4DKZBYGY.jpg?auth=2f4fb4c402c00e77f10f79965eb62285f6d85f49722b374a5eb31b5fdb3e248d&smart=true&width=650&height=487",
       "keywords": [
-        "증시·금융",
+        "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/topics/topics_social/2026/12/10/TK7RA6Q3JRBUTAKLD7TMRBFUUE/"
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GIZGKZRTGFRTENBXGJSGKY3CME/"
     },
     {
       "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "19",
-      "category": "반도체·AI",
-      "title": "'최하위 반란 성공!' 하나은행, 김소니아 빠진 BNK 잡고 2연패 탈출…국대센터 진안 21점 맹활약",
-      "summary": "여자프로농구(WKBL) 최하위 부천 하나은행이 부산 BNK를 꺾고 연패 탈출에 성공했다.",
+      "category": "글로벌·산업",
+      "title": "100% 공개매수 요구하면 무산될 수도... 유진·다올證 M&A 내년 초 윤곽",
+      "summary": "이 기사는 2026년 12월 9일 16시 49분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.",
       "keyPoints": [
-        "여자프로농구(WKBL) 최하위 부천 하나은행이 부산 BNK를 꺾고 연패 탈출에 성공했다.",
-        "국가대표 센터 진안(30, 하나은행)이 팀 공격을 이끌며 귀중한 원정 승리를 견인했다.",
-        "하나은행은 9일 부산 사직실내체육관에서 열린 2026~2027 WKBL 정규리그 원정경기에서 BNK를 69-53(27-15 12-22 17-9 13-7)으로 제압했다.",
-        "이날 승리로 하나은행은 2연패에서 벗어났지만 3승 8패로 여전히 최하위에 머물렀다.",
-        "반면 김소니아가 무릎 부상으로 결장한 BNK는 2연패에 빠졌고, 5승 6패를 기록하며 아산 우리은행과 공동 4위가 됐다."
+        "이 기사는 2026년 12월 9일 16시 49분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.",
+        "유진투자증권의 실사가 빨라야 내년 1월 마무리되고, 정부와 의무공개매수 제도 개선 방향을 논의한 뒤에야 거래 조건이 확정될 것으로 보이기 때문이다.",
+        "자대위도 다음 달 차기 회의를 열어 논의를 이어갈 예정이다.",
+        "유진투자증권은 경영진 지분만 매수하는 방안이 제동이 걸린 만큼, 안분비례 방식 등을 통해 일반 주주 지분 또한 매입하는 방안을 선택할 가능성이 있다.",
+        "하지만 이 경우엔 가격이 문제다."
       ],
-      "fullContent": "여자프로농구(WKBL) 최하위 부천 하나은행이 부산 BNK를 꺾고 연패 탈출에 성공했다.\n국가대표 센터 진안(30, 하나은행)이 팀 공격을 이끌며 귀중한 원정 승리를 견인했다.\n하나은행은 9일 부산 사직실내체육관에서 열린 2026~2027 WKBL 정규리그 원정경기에서 BNK를 69-53(27-15 12-22 17-9 13-7)으로 제압했다.\n이날 승리로 하나은행은 2연패에서 벗어났지만 3승 8패로 여전히 최하위에 머물렀다.\n반면 김소니아가 무릎 부상으로 결장한 BNK는 2연패에 빠졌고, 5승 6패를 기록하며 아산 우리은행과 공동 4위가 됐다.",
-      "image": "https://biz.chosun.com/resizer/v2/GFSTAMRVGBSTMOJYMZRDKNJZGM.jpg?auth=85708b63c4f77289f8fefc5be1ef03cfefc4bf97873ad2f87bab986c4aa9b240&smart=true&width=650&height=439",
+      "fullContent": "이 기사는 2026년 12월 9일 16시 49분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.\n유진투자증권의 실사가 빨라야 내년 1월 마무리되고, 정부와 의무공개매수 제도 개선 방향을 논의한 뒤에야 거래 조건이 확정될 것으로 보이기 때문이다.\n자대위도 다음 달 차기 회의를 열어 논의를 이어갈 예정이다.\n유진투자증권은 경영진 지분만 매수하는 방안이 제동이 걸린 만큼, 안분비례 방식 등을 통해 일반 주주 지분 또한 매입하는 방안을 선택할 가능성이 있다.\n하지만 이 경우엔 가격이 문제다.",
+      "image": "https://biz.chosun.com/resizer/v2/VVCKFNBZSVCQNN3RA4RG5OECVM.jpg?auth=4436f339ee99d7400637c82c469cc5cccb8a417e7a194bf1a29a33c79901863f&amp;smart=true&amp;width=579&amp;height=366",
       "keywords": [
-        "반도체·AI",
+        "글로벌·산업",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/sports/sports_general/2026/12/10/GA3TEN3BMFQWENDFHE2DMYRYGU/"
+      "url": "https://biz.chosun.com/stock/market_trend/2026/12/10/KAEZUSKS3VDQ7COQSTKMBG2G5Y/"
     },
     {
       "id": "kr-20",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "20",
-      "category": "환율·채권",
-      "title": "혜리, 입은 거 맞아?…한쪽은 란제리만 드러난 '파격 드레스룩'",
-      "summary": "가수 겸 배우 혜리가 과감하고 독특한 드레스 스타일링으로 시선을 사로잡았다.",
+      "category": "거시·정책",
+      "title": "美 하원, 셧다운 방지 임시예산안 처리… 상원은 이란전 예산 놓고 교착",
+      "summary": "미국 연방정부의 셧다운(일시적 업무정지) 시한을 이틀 앞두고 미 연방 하원이 이를 막기 위한 임시예산안(CR)을 통과시켰다.",
       "keyPoints": [
-        "가수 겸 배우 혜리가 과감하고 독특한 드레스 스타일링으로 시선을 사로잡았다.",
-        "9일 혜리는 자신의 SNS를 통해 여러 장의 사진을 공개했다.",
-        "공개된 사진 속 혜리는 블랙 드레스를 걸친 채 색다른 패션 감각을 뽐내고 있다.",
-        "특히 눈길을 끈 것은 드레스의 독특한 디자인이다.",
-        "한쪽 측면이 통째로 오픈된 듯한 과감한 스타일로, 반대편과 달리 한쪽은 시스루 브라톱을 그대로 드러내 파격적인 분위기를 연출했다."
+        "미국 연방정부의 셧다운(일시적 업무정지) 시한을 이틀 앞두고 미 연방 하원이 이를 막기 위한 임시예산안(CR)을 통과시켰다.",
+        "그러나 상원에서는 이란 전쟁 관련 예산 지원 제한 문제를 둘러싼 여야 협상이 교착 상태에 빠지면서 셧다운 가능성은 여전히 남아 있다.",
+        "9일(현지 시각) AP·로이터통신 등에 따르면 미 하원은 이날 대다수 연방 부처와 기관의 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용의 임시예산안을 찬성 344표, 반대 74표로 가결했다.",
+        "해당 예산안에는 입법부와 군사 건설, 재향군인 업무 관련 예산을 2027회계연도가 끝나는 내년 9월 30일까지 지원하는 내용도 포함됐다.",
+        "임시예산안은 공화당뿐 아니라 민주당 의원들도 대거 찬성표를 던지면서 초당적 지지를 얻었다."
       ],
-      "fullContent": "가수 겸 배우 혜리가 과감하고 독특한 드레스 스타일링으로 시선을 사로잡았다.\n9일 혜리는 자신의 SNS를 통해 여러 장의 사진을 공개했다.\n공개된 사진 속 혜리는 블랙 드레스를 걸친 채 색다른 패션 감각을 뽐내고 있다.\n특히 눈길을 끈 것은 드레스의 독특한 디자인이다.\n한쪽 측면이 통째로 오픈된 듯한 과감한 스타일로, 반대편과 달리 한쪽은 시스루 브라톱을 그대로 드러내 파격적인 분위기를 연출했다.",
-      "image": "https://biz.chosun.com/resizer/v2/GJSWMNTCHE2TENZUGM2WEMLFMY.jpg?auth=1a313358708a6fd5f5cbafd6d1360884f07ab0b5d2e2920da6811d2b4584bfcf&smart=true&width=650&height=312",
+      "fullContent": "미국 연방정부의 셧다운(일시적 업무정지) 시한을 이틀 앞두고 미 연방 하원이 이를 막기 위한 임시예산안(CR)을 통과시켰다.\n그러나 상원에서는 이란 전쟁 관련 예산 지원 제한 문제를 둘러싼 여야 협상이 교착 상태에 빠지면서 셧다운 가능성은 여전히 남아 있다.\n9일(현지 시각) AP·로이터통신 등에 따르면 미 하원은 이날 대다수 연방 부처와 기관의 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용의 임시예산안을 찬성 344표, 반대 74표로 가결했다.\n해당 예산안에는 입법부와 군사 건설, 재향군인 업무 관련 예산을 2027회계연도가 끝나는 내년 9월 30일까지 지원하는 내용도 포함됐다.\n임시예산안은 공화당뿐 아니라 민주당 의원들도 대거 찬성표를 던지면서 초당적 지지를 얻었다.",
+      "image": "https://biz.chosun.com/resizer/v2/EHDCRGCSZNPPJF2JKWSASFY74E.jpg?auth=3e485148097cdd378c6a3c083e769582b0d9ab2cbe5905275c0c74b44d93fbbf&amp;smart=true&amp;width=4000&amp;height=2667",
       "keywords": [
-        "환율·채권",
+        "거시·정책",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GM3DIOJWGUZTOM3GMY2TQYRWME/"
+      "url": "https://biz.chosun.com/international/international_general/2026/12/10/24F3SQL4ABE6TE3FGAVWW2UEIY/"
     },
     {
       "id": "gl-01",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "01",
-      "category": "거시·정책",
-      "title": "JCB는 굴착기를 러시아에 판매했다는 주장에 대해 대답해야 할 질문이 있다고 No 10은 말합니다.",
-      "summary": "회사는 러시아의 우크라이나 전쟁에 반대하며 '법의 내용과 정신'에 따라 행동했다고 밝혔습니다.",
-      "keyPoints": [
-        "회사는 러시아의 우크라이나 전쟁에 반대하며 '법의 내용과 정신'에 따라 행동했다고 밝혔습니다.",
-        "Archie Mitchell 비즈니스 기자",
-        "게시일 2026년 12월 9일, 07:34 GMT 1시간 전에 업데이트됨",
-        "주제: JCB가 굴착기를 러시아에 판매했다는 주장에 대해 답변할 질문이 있다고 No 10은 말합니다."
-      ],
-      "fullContent": "회사는 러시아의 우크라이나 전쟁에 반대하며 '법의 내용과 정신'에 따라 행동했다고 밝혔습니다.\nArchie Mitchell 비즈니스 기자\n게시일 2026년 12월 9일, 07:34 GMT 1시간 전에 업데이트됨\n주제: JCB가 굴착기를 러시아에 판매했다는 주장에 대해 답변할 질문이 있다고 No 10은 말합니다.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
-      "keywords": [
-        "거시·정책",
-        "BBC Business",
-        "모닝브리핑"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-02",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "02",
       "category": "환율·채권",
-      "title": "트럼프가 금리 인하를 요구하면 연준은 금리를 인상할 것으로 예상됩니다. 그 의미는 다음과 같습니다.",
-      "summary": "연준의 이자율 결정은 모기지부터 자동차 대출까지 모든 것에 영향을 미칩니다.",
+      "title": "연준은 미국 금리를 인상하고 2027년에 추가 인상 가능성을 시사합니다.",
+      "summary": "이는 트럼프 대통령이 금리 인상을 “매우 불공평하다”며 금리를 낮추면 정부가 부채를 갚는 데 도움이 될 것이라고 말한 이후 나온 것이다.",
       "keyPoints": [
-        "연준의 이자율 결정은 모기지부터 자동차 대출까지 모든 것에 영향을 미칩니다.",
-        "레이첼 클런(Rachel Clun) 비즈니스 리포터",
-        "게시일 2026년 10월 28일 31분 전에 업데이트됨",
-        "게시일: 2026년 10월 28일"
+        "이는 트럼프 대통령이 금리 인상을 “매우 불공평하다”며 금리를 낮추면 정부가 부채를 갚는 데 도움이 될 것이라고 말한 이후 나온 것이다.",
+        "Rachel Clun 비즈니스 기자, 뉴욕에서 보도",
+        "비즈니스 리포터, 뉴욕에서 취재",
+        "1시간 전 게시됨"
       ],
-      "fullContent": "연준의 이자율 결정은 모기지부터 자동차 대출까지 모든 것에 영향을 미칩니다.\n레이첼 클런(Rachel Clun) 비즈니스 리포터\n게시일 2026년 10월 28일 31분 전에 업데이트됨\n게시일: 2026년 10월 28일",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d7/live/753fb120-d30d-11f1-ad4f-5d2bbacf0caf.jpg",
+      "fullContent": "이는 트럼프 대통령이 금리 인상을 “매우 불공평하다”며 금리를 낮추면 정부가 부채를 갚는 데 도움이 될 것이라고 말한 이후 나온 것이다.\nRachel Clun 비즈니스 기자, 뉴욕에서 보도\n비즈니스 리포터, 뉴욕에서 취재\n1시간 전 게시됨",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
       "keywords": [
         "환율·채권",
         "BBC Business",
         "모닝브리핑"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gl-03",
+      "id": "gl-02",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "03",
+      "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "Anthropic은 Claude AI가 보안 시스템을 크랙하는 데 사용되는 것을 차단하려고 시도합니다.",
-      "summary": "기술 대기업들은 AI 공격에 대한 두려움 때문에 조직에 사이버 보안 조치를 강화할 것을 촉구했습니다.",
+      "title": "기업은 Microsoft 소프트웨어의 취약점으로 인해 시스템을 패치하라는 지시를 받았습니다.",
+      "summary": "NCSC는 이 취약점으로 인해 악의적인 행위자가 컴퓨터에서 원격으로 코드를 실행할 수 있다고 밝혔습니다.",
       "keyPoints": [
-        "기술 대기업들은 AI 공격에 대한 두려움 때문에 조직에 사이버 보안 조치를 강화할 것을 촉구했습니다.",
-        "작성자: Osmond Chia 비즈니스 리포터",
-        "게시일 2026년 12월 9일, 01:28 GMT 2시간 전에 업데이트됨",
-        "주제: Anthropic은 Claude AI가 보안 시스템을 크랙하는 데 사용되는 것을 차단하려고 합니다."
+        "NCSC는 이 취약점으로 인해 악의적인 행위자가 컴퓨터에서 원격으로 코드를 실행할 수 있다고 밝혔습니다.",
+        "작성자: Tom Gerken(기술 기자) 및 Kali Hays(기술 기자)",
+        "게시일 2026년 12월 9일, 17:24 GMT 3시간 전에 업데이트됨",
+        "주제: 기업은 Microsoft 소프트웨어의 취약점으로 인해 시스템을 패치하라는 지시를 받았습니다."
       ],
-      "fullContent": "기술 대기업들은 AI 공격에 대한 두려움 때문에 조직에 사이버 보안 조치를 강화할 것을 촉구했습니다.\n작성자: Osmond Chia 비즈니스 리포터\n게시일 2026년 12월 9일, 01:28 GMT 2시간 전에 업데이트됨\n주제: Anthropic은 Claude AI가 보안 시스템을 크랙하는 데 사용되는 것을 차단하려고 합니다.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+      "fullContent": "NCSC는 이 취약점으로 인해 악의적인 행위자가 컴퓨터에서 원격으로 코드를 실행할 수 있다고 밝혔습니다.\n작성자: Tom Gerken(기술 기자) 및 Kali Hays(기술 기자)\n게시일 2026년 12월 9일, 17:24 GMT 3시간 전에 업데이트됨\n주제: 기업은 Microsoft 소프트웨어의 취약점으로 인해 시스템을 패치하라는 지시를 받았습니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
       "keywords": [
         "반도체·AI",
         "BBC Business",
         "모닝브리핑"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-03",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "03",
+      "category": "환율·채권",
+      "title": "Hargreaves Lansdown 사이버 공격으로 NI 번호 및 계정 정보 도난",
+      "summary": "이 사건으로 인해 이름, 생년월일 등 기타 개인정보가 유출됐다.",
+      "keyPoints": [
+        "이 사건으로 인해 이름, 생년월일 등 기타 개인정보가 유출됐다.",
+        "작성자: Laura Cress, 기술 기자, Lauren Turner",
+        "게시일: 2026년 12월 9일, 16:43 GMT 2시간 전에 업데이트됨",
+        "주제: Hargreaves Lansdown 사이버 공격으로 NI 번호 및 계정 정보가 도난당했습니다."
+      ],
+      "fullContent": "이 사건으로 인해 이름, 생년월일 등 기타 개인정보가 유출됐다.\n작성자: Laura Cress, 기술 기자, Lauren Turner\n게시일: 2026년 12월 9일, 16:43 GMT 2시간 전에 업데이트됨\n주제: Hargreaves Lansdown 사이버 공격으로 NI 번호 및 계정 정보가 도난당했습니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+      "keywords": [
+        "환율·채권",
+        "BBC Business",
+        "모닝브리핑"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-04",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "04",
-      "category": "글로벌·산업",
-      "title": "JCB 사장, 러시아 전쟁 장비 주장에 대해 국회의원 심문에 직면",
-      "summary": "모스크바 유통업체가 계속해서 제품을 받았다는 주장이 있은 후 최고 경영자에게 증거 제시 요청 JCB의 최고 경영자(CEO)는 우크라이나에 대한 모스크바의 전쟁 노력을 돕기 위해 굴착기를 러시아로 선적했다는 의혹에 대한 질문에 답변하기 위해 의회에 소환되었습니다.",
+      "category": "환율·채권",
+      "title": "연준, 인플레이션 억제 위해 올해 두 번째 금리 인상 결의안 표결",
+      "summary": "중앙은행 금리결정위원회는 수요일 만장일치로 금리를 4~4.25% 범위에서 0.25%포인트 인상했다.",
       "keyPoints": [
-        "모스크바 유통업체가 계속해서 제품을 받았다는 주장이 있은 후 최고 경영자에게 증거 제시 요청 JCB의 최고 경영자(CEO)는 우크라이나에 대한 모스크바의 전쟁 노력을 돕기 위해 굴착기를 러시아로 선적했다는 의혹에 대한 질문에 답변하기 위해 의회에 소환되었습니다.",
-        "비즈니스 위원회 의장인 Liam Byrne 의원은 Graeme Macdonald에게 \"채널 4 뉴스에서 제기한 심각한 주장과 관련하여\" 2027년 1월 12일에 출석할 것을 요청하는 편지를 보냈습니다.",
-        "주제: JCB 사장은 러시아 전쟁 장비 주장과 관련해 의원으로부터 심문을 받고 있습니다."
+        "중앙은행 금리결정위원회는 수요일 만장일치로 금리를 4~4.25% 범위에서 0.25%포인트 인상했다.",
+        "주제: 연준은 인플레이션을 억제하기 위해 올해 두 번째로 금리를 인상하기로 투표했습니다."
       ],
-      "fullContent": "모스크바 유통업체가 계속해서 제품을 받았다는 주장이 있은 후 최고 경영자에게 증거 제시 요청 JCB의 최고 경영자(CEO)는 우크라이나에 대한 모스크바의 전쟁 노력을 돕기 위해 굴착기를 러시아로 선적했다는 의혹에 대한 질문에 답변하기 위해 의회에 소환되었습니다.\n비즈니스 위원회 의장인 Liam Byrne 의원은 Graeme Macdonald에게 \"채널 4 뉴스에서 제기한 심각한 주장과 관련하여\" 2027년 1월 12일에 출석할 것을 요청하는 편지를 보냈습니다.\n주제: JCB 사장은 러시아 전쟁 장비 주장과 관련해 의원으로부터 심문을 받고 있습니다.",
-      "image": "https://i.guim.co.uk/img/media/527cfc7867acd69dfd1a1dd9ab0f4e43c2f64956/543_0_2681_2144/master/2681.jpg?width=140&quality=85&auto=format&fit=max&s=f9d1cdaefa5a249b9be9a7eecdc8dceb",
+      "fullContent": "중앙은행 금리결정위원회는 수요일 만장일치로 금리를 4~4.25% 범위에서 0.25%포인트 인상했다.\n주제: 연준은 인플레이션을 억제하기 위해 올해 두 번째로 금리를 인상하기로 투표했습니다.",
+      "image": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=971d86aa31af954b26a55217a21f2009",
       "keywords": [
-        "글로벌·산업",
+        "환율·채권",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims"
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
     },
     {
       "id": "gl-05",
@@ -6884,21 +6837,21 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "증시·금융",
-      "title": "영국의 '강도 남작' 인수 회사인 멜로즈(Melrose)가 88억 파운드의 인수 입찰을 받았습니다.",
-      "summary": "GKN Aerospace의 회사인 Melrose Industries는 FTSE 100에 또 다른 손실을 기록할 수 있는 거래에서 88억 파운드의 제안이 이루어졌다고 말했습니다.",
+      "title": "해커는 사이버 공격 후 Hargreaves Lansdown 클라이언트 데이터에 액세스합니다.",
+      "summary": "온라인 투자 플랫폼은 수요일부터 고객에게 연락하기 시작하여 보안 침해를 당했으며 '무단 제3자'가 일부 고객 데이터에 접근했다고 알렸습니다.",
       "keyPoints": [
-        "GKN Aerospace의 회사인 Melrose Industries는 FTSE 100에 또 다른 손실을 기록할 수 있는 거래에서 88억 파운드의 제안이 이루어졌다고 말했습니다.",
-        "주제: 영국의 '강도 남작' 인수 회사인 Melrose가 자체적으로 88억 파운드의 인수 입찰을 받았습니다."
+        "온라인 투자 플랫폼은 수요일부터 고객에게 연락하기 시작하여 보안 침해를 당했으며 '무단 제3자'가 일부 고객 데이터에 접근했다고 알렸습니다.",
+        "주제: 해커는 사이버 공격 후 Hargreaves Lansdown 클라이언트 데이터에 액세스합니다."
       ],
-      "fullContent": "GKN Aerospace의 회사인 Melrose Industries는 FTSE 100에 또 다른 손실을 기록할 수 있는 거래에서 88억 파운드의 제안이 이루어졌다고 말했습니다.\n주제: 영국의 '강도 남작' 인수 회사인 Melrose가 자체적으로 88억 파운드의 인수 입찰을 받았습니다.",
-      "image": "https://i.guim.co.uk/img/media/cda109379310ea513413fb4bc77a29491bf1fe5d/667_238_2969_2376/master/2969.jpg?width=140&quality=85&auto=format&fit=max&s=34bc4db3e20dfeca43a2c2a2753f8180",
+      "fullContent": "온라인 투자 플랫폼은 수요일부터 고객에게 연락하기 시작하여 보안 침해를 당했으며 '무단 제3자'가 일부 고객 데이터에 접근했다고 알렸습니다.\n주제: 해커는 사이버 공격 후 Hargreaves Lansdown 클라이언트 데이터에 액세스합니다.",
+      "image": "https://i.guim.co.uk/img/media/6830d0aecc723285a68d2fd2e0a32140c9b0c1d8/0_0_4083_3267/master/4083.jpg?width=140&quality=85&auto=format&fit=max&s=5de07a916bb27bd9b7cc82144720a279",
       "keywords": [
         "증시·금융",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid"
+      "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
     },
     {
       "id": "gl-06",
@@ -6906,27 +6859,49 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "거시·정책",
-      "title": "영국 기업에 대한 사이버 공격의 배후에는 이란이 있을 가능성이 높다고 보안장관이 밝혔습니다.",
-      "summary": "댄 자비스 영국 보안장관은 이란 정부가 장비에 대한 공격을 감행해 영국 기업이 영향을 받았을 가능성이 \"매우 높다\"고 말했다.",
+      "title": "영국의 '강도 남작' 인수 회사인 멜로즈(Melrose)가 88억 파운드의 인수 입찰을 받았습니다.",
+      "summary": "GKN Aerospace의 회사인 Melrose Industries는 FTSE 100에 또 다른 손실을 기록할 수 있는 거래에서 88억 파운드의 제안이 이루어졌다고 말했습니다.",
       "keyPoints": [
-        "댄 자비스 영국 보안장관은 이란 정부가 장비에 대한 공격을 감행해 영국 기업이 영향을 받았을 가능성이 \"매우 높다\"고 말했다.",
-        "주제: 영국 기업에 대한 사이버 공격의 배후에는 이란이 있을 가능성이 높다고 보안장관이 밝혔습니다."
+        "GKN Aerospace의 회사인 Melrose Industries는 FTSE 100에 또 다른 손실을 기록할 수 있는 거래에서 88억 파운드의 제안이 이루어졌다고 말했습니다.",
+        "주제: 영국의 '강도 남작' 인수 회사인 Melrose가 자체적으로 £88억 인수 입찰을 받았습니다."
       ],
-      "fullContent": "댄 자비스 영국 보안장관은 이란 정부가 장비에 대한 공격을 감행해 영국 기업이 영향을 받았을 가능성이 \"매우 높다\"고 말했다.\n주제: 영국 기업에 대한 사이버 공격의 배후에는 이란이 있을 가능성이 높다고 보안장관이 밝혔습니다.",
-      "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=140&quality=85&auto=format&fit=max&s=b239cacf11421d313ca03e36bcc47370",
+      "fullContent": "GKN Aerospace의 회사인 Melrose Industries는 FTSE 100에 또 다른 손실을 기록할 수 있는 거래에서 88억 파운드의 제안이 이루어졌다고 말했습니다.\n주제: 영국의 '강도 남작' 인수 회사인 Melrose가 자체적으로 £88억 인수 입찰을 받았습니다.",
+      "image": "https://i.guim.co.uk/img/media/cda109379310ea513413fb4bc77a29491bf1fe5d/667_238_2969_2376/master/2969.jpg?width=140&quality=85&auto=format&fit=max&s=34bc4db3e20dfeca43a2c2a2753f8180",
       "keywords": [
         "거시·정책",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid"
     },
     {
       "id": "gl-07",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "07",
+      "category": "환율·채권",
+      "title": "DoubleLine의 Gundlach는 연준이 앞으로 더 많은 금리 인상을 지적함에 따라 '신용 악화의 전형적인 징후'를 경고합니다.",
+      "summary": "DoubleLine CEO Jeffrey Gundlach는 연준이 금리를 인상하고 더 높은 2027년 정책 경로를 예상한 후 신용 상황이 악화될 것이라고 경고했습니다.",
+      "keyPoints": [
+        "DoubleLine CEO Jeffrey Gundlach는 연준이 금리를 인상하고 더 높은 2027년 정책 경로를 예상한 후 신용 상황이 악화될 것이라고 경고했습니다.",
+        "주제: DoubleLine의 Gundlach는 연준이 앞으로 더 많은 금리 인상을 지적함에 따라 '신용 악화의 전형적인 징후'를 경고합니다."
+      ],
+      "fullContent": "DoubleLine CEO Jeffrey Gundlach는 연준이 금리를 인상하고 더 높은 2027년 정책 경로를 예상한 후 신용 상황이 악화될 것이라고 경고했습니다.\n주제: DoubleLine의 Gundlach는 연준이 앞으로 더 많은 금리 인상을 지적함에 따라 '신용 악화의 전형적인 징후'를 경고합니다.",
+      "image": "",
+      "keywords": [
+        "환율·채권",
+        "CNBC Finance",
+        "모닝브리핑"
+      ],
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+    },
+    {
+      "id": "gl-08",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "08",
       "category": "반도체·AI",
       "title": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의에 참석",
       "summary": "JPMorgan Chase, Goldman Sachs 및 IBM의 CEO는 백악관 AI 보안 라운드 테이블에서 JD Vance 및 Jay Clayton과 합류할 예정입니다.",
@@ -6943,28 +6918,6 @@
       ],
       "source": "CNBC Finance",
       "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
-    },
-    {
-      "id": "gl-08",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "08",
-      "category": "환율·채권",
-      "title": "Jensen Huang의 스포트라이트는 미중 기술 경쟁의 더 큰 변화를 숨기고 있습니다.",
-      "summary": "CSIS에 따르면 중국은 2019년부터 2024년까지 산업 정책에 5조 달러 이상을 지출했는데 이는 미국의 5배가 넘는 수치입니다.",
-      "keyPoints": [
-        "CSIS에 따르면 중국은 2019년부터 2024년까지 산업 정책에 5조 달러 이상을 지출했는데 이는 미국의 5배가 넘는 수치입니다.",
-        "주제: Jensen Huang의 스포트라이트는 미중 기술 경쟁의 더 큰 변화를 숨깁니다."
-      ],
-      "fullContent": "CSIS에 따르면 중국은 2019년부터 2024년까지 산업 정책에 5조 달러 이상을 지출했는데 이는 미국의 5배가 넘는 수치입니다.\n주제: Jensen Huang의 스포트라이트는 미중 기술 경쟁의 더 큰 변화를 숨깁니다.",
-      "image": "",
-      "keywords": [
-        "환율·채권",
-        "CNBC Finance",
-        "모닝브리핑"
-      ],
-      "source": "CNBC Finance",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
     }
   ],
   "schedule": [
