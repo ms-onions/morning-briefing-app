@@ -171,7 +171,6 @@
         </div>
       </div>
 
-      <!-- 4단 메인 탭: 날씨/시장 · 빅테크뉴스 · 국내뉴스 · 해외뉴스 -->
       <div class="grid grid-cols-4 sm:inline-flex items-center p-1 rounded-2xl bg-indigo-100/60 dark:bg-slate-800/80 border border-indigo-200/50 dark:border-slate-700/70 w-full sm:w-auto gap-1">
         <button id="tabMarketBtn" onclick="switchMainTab('market')" class="px-2 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-sm shadow-indigo-500/25 transition-all truncate">
           날씨/시장
@@ -348,19 +347,17 @@
       <button id="resetNewsFiltersBtn" class="hidden text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">필터 초기화</button>
     </div>
 
-    <!-- 빅테크뉴스 단독 섹션 -->
     <section id="bigTechNewsSection" class="hidden space-y-3.5">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2">
           <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-violet-500 to-purple-600 text-white text-xs font-extrabold shadow-xs">★</span>
-          <h2 class="text-base sm:text-lg font-extrabold tracking-tight">주요 빅테크 뉴스 (원문)</h2>
+          <h2 class="text-base sm:text-lg font-extrabold tracking-tight">주요 빅테크 뉴스</h2>
         </div>
         <span id="bigTechBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-violet-500 to-purple-600 text-white shadow-2xs">20건</span>
       </div>
       <div id="bigTechNewsList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 국내뉴스 단독 섹션 -->
     <section id="domesticSection" class="hidden space-y-3.5">
       <div class="flex items-center justify-between">
         <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2"><span>🇰🇷 국내 경제 주요 뉴스</span></h2>
@@ -369,10 +366,9 @@
       <div id="domesticList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
     </section>
 
-    <!-- 해외뉴스 단독 섹션 -->
     <section id="globalSection" class="hidden space-y-3.5">
       <div class="flex items-center justify-between">
-        <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2"><span>🌍 해외 경제 주요 뉴스 (원문)</span></h2>
+        <h2 class="text-base sm:text-lg font-extrabold tracking-tight flex items-center gap-2"><span>🌍 해외 경제 주요 뉴스</span></h2>
         <span id="globalBadgeCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-fuchsia-500 to-rose-500 text-white shadow-2xs">20건</span>
       </div>
       <div id="globalList" class="grid grid-cols-2 gap-3 sm:gap-4"></div>
@@ -525,6 +521,17 @@
       '반도체·AI': 'bg-violet-50 text-violet-700 border-violet-200/80 dark:bg-violet-950/60 dark:text-violet-300 dark:border-violet-800',
       '환율·채권': 'bg-amber-50 text-amber-700 border-amber-200/80 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800',
       '글로벌·산업': 'bg-rose-50 text-rose-700 border-rose-200/80 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800'
+    };
+
+    const BIGTECH_BADGE_COLORS = {
+      'Tesla': 'bg-rose-50 text-rose-700 border-rose-200/80 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800',
+      'Microsoft': 'bg-sky-50 text-sky-700 border-sky-200/80 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800',
+      'Google': 'bg-amber-50 text-amber-700 border-amber-200/80 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800',
+      'NVIDIA': 'bg-emerald-50 text-emerald-700 border-emerald-200/80 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800',
+      'Apple': 'bg-slate-100 text-slate-700 border-slate-200/80 dark:bg-slate-800 dark:text-slate-200 dark:border-slate-700',
+      'Amazon': 'bg-orange-50 text-orange-700 border-orange-200/80 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800',
+      'Meta': 'bg-indigo-50 text-indigo-700 border-indigo-200/80 dark:bg-indigo-950/60 dark:text-indigo-300 dark:border-indigo-800',
+      'OpenAI': 'bg-teal-50 text-teal-700 border-teal-200/80 dark:bg-teal-950/60 dark:text-teal-300 dark:border-teal-800'
     };
 
     const SCHEDULE_BADGE_COLORS = {
@@ -1156,19 +1163,41 @@
         const hit = (item.title || '').toLowerCase().includes(q)
           || (item.summary || '').toLowerCase().includes(q)
           || (item.keyPoints || []).join(' ').toLowerCase().includes(q)
-          || (item.source || '').toLowerCase().includes(q);
+          || (item.source || '').toLowerCase().includes(q)
+          || (item.badgeTag || '').toLowerCase().includes(q);
         if (!hit) return false;
       }
       return true;
     }
 
-    function createNewsCardHTML(item, badgeOverrideClass = null) {
+    function inferBigTechTag(item) {
+      if (item.badgeTag) return item.badgeTag;
+      const txt = `${item.title || ''} ${item.summary || ''}`;
+      if (/\b(tsla|tesla|elon musk|cybertruck|optimus|fsd)\b/i.test(txt)) return 'Tesla';
+      if (/\b(msft|microsoft|satya nadella|copilot|azure)\b/i.test(txt)) return 'Microsoft';
+      if (/\b(googl|goog|google|alphabet|gemini|waymo|youtube)\b/i.test(txt)) return 'Google';
+      if (/\b(nvda|nvidia|jensen huang|cuda|blackwell)\b/i.test(txt)) return 'NVIDIA';
+      if (/\b(aapl|apple|iphone|ipad|macbook|ios)\b/i.test(txt)) return 'Apple';
+      if (/\b(amzn|amazon|aws|prime)\b/i.test(txt)) return 'Amazon';
+      if (/\b(meta|facebook|instagram|whatsapp|mark zuckerberg|llama)\b/i.test(txt)) return 'Meta';
+      if (/\b(openai|chatgpt|sam altman)\b/i.test(txt)) return 'OpenAI';
+      return 'BigTech';
+    }
+
+    function createNewsCardHTML(item, options = {}) {
       const isBookmarked = newsState.bookmarks.includes(item.id);
       const isRead = newsState.readIds.includes(item.id);
-      const catStyle = CATEGORY_COLORS[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
-      const numBadge = badgeOverrideClass || (item.region === 'domestic'
+      const isBigTechCard = options.isBigTech || item.regionLabel === '빅테크';
+
+      const displayTag = isBigTechCard ? inferBigTechTag(item) : item.category;
+      const catStyle = isBigTechCard
+        ? (BIGTECH_BADGE_COLORS[displayTag] || 'bg-violet-50 text-violet-700 border-violet-200/80 dark:bg-violet-950/60 dark:text-violet-300 dark:border-violet-800')
+        : (CATEGORY_COLORS[item.category] || 'bg-slate-100 text-slate-700 border-slate-200');
+
+      const numBadge = options.badgeOverrideClass || (item.region === 'domestic'
         ? 'bg-gradient-to-br from-blue-500 to-indigo-600 text-white'
         : 'bg-gradient-to-br from-fuchsia-500 to-rose-600 text-white');
+
       const thumbHTML = item.image
         ? `<div class="mb-2.5 overflow-hidden rounded-xl border border-indigo-100/80 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
              <img src="${item.image}" alt="" loading="lazy" class="w-full h-24 sm:h-32 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.style.display='none'" />
@@ -1183,7 +1212,7 @@
             <div class="flex items-center justify-between gap-1.5 mb-2.5">
               <div class="flex items-center gap-1.5 flex-wrap">
                 <span class="inline-flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 rounded-lg text-[11px] sm:text-xs font-black ${numBadge} shrink-0 shadow-2xs">${item.badgeNum}</span>
-                <span class="px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold border ${catStyle}">${item.category}</span>
+                <span class="px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold border ${catStyle}">${displayTag}</span>
               </div>
               <div class="flex items-center gap-0.5 shrink-0">
                 <button onclick="toggleRead('${item.id}', event)" title="읽음 표시" class="px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-lg text-[10px] sm:text-xs font-bold ${isRead ? 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/70 dark:text-emerald-300' : 'text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'} transition">✓</button>
@@ -1246,7 +1275,10 @@
         } else {
           bigTechSec.classList.remove('hidden');
           emptyEl.classList.add('hidden');
-          document.getElementById('bigTechNewsList').innerHTML = bigTechItems.map(n => createNewsCardHTML(n, 'bg-gradient-to-br from-violet-600 to-purple-600 text-white')).join('');
+          document.getElementById('bigTechNewsList').innerHTML = bigTechItems.map(n => createNewsCardHTML(n, {
+            isBigTech: true,
+            badgeOverrideClass: 'bg-gradient-to-br from-violet-600 to-purple-600 text-white'
+          })).join('');
         }
       } else if (currentMainTab === 'domestic') {
         document.getElementById('visibleCount').textContent = domesticItems.length;
@@ -1352,7 +1384,8 @@
         modalImgWrap.classList.add('hidden');
       }
 
-      document.getElementById('modalBadges').innerHTML = `<span class="px-2.5 py-0.5 rounded-lg text-xs font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 text-white">${item.regionLabel} #${item.badgeNum}</span><span class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-800 border border-indigo-100 dark:border-slate-700">${item.category}</span>`;
+      const modalTag = item.regionLabel === '빅테크' ? inferBigTechTag(item) : item.category;
+      document.getElementById('modalBadges').innerHTML = `<span class="px-2.5 py-0.5 rounded-lg text-xs font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 text-white">${item.regionLabel} #${item.badgeNum}</span><span class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-800 border border-indigo-100 dark:border-slate-700">${modalTag}</span>`;
       document.getElementById('modalTitle').textContent = item.title;
       document.getElementById('modalSource').textContent = item.source;
 
