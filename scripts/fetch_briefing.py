@@ -44,6 +44,20 @@ NOISE_PATTERNS = [
     r"Thank you for your patience",
 ]
 
+BIGTECH_PATTERNS = [
+    ("Tesla", r"\b(tsla|tesla|elon musk|cybertruck|optimus|fsd|autopilot)\b"),
+    ("Microsoft", r"\b(msft|microsoft|satya nadella|copilot|azure|xbox)\b"),
+    ("Google", r"\b(googl|goog|google|alphabet|sundar pichai|gemini|deepmind|waymo|youtube)\b"),
+    ("NVIDIA", r"\b(nvda|nvidia|jensen huang|cuda|blackwell|rubin|geforce)\b"),
+    ("Apple", r"\b(aapl|apple|tim cook|iphone|ipad|macbook|ios|vision pro|siri)\b"),
+    ("Amazon", r"\b(amzn|amazon|andy jassy|aws|prime)\b"),
+    ("Meta", r"\b(meta|facebook|instagram|whatsapp|mark zuckerberg|llama|quest)\b"),
+    ("Broadcom", r"\b(avgo|broadcom|vmware)\b"),
+    ("Micron", r"\b(mu|micron|hbm)\b"),
+    ("AMD", r"\b(amd|advanced micro devices|lisa su|ryzen|epyc|instinct)\b"),
+    ("OpenAI", r"\b(openai|chatgpt|sam altman|sora)\b"),
+]
+
 
 def safe_num(val, decimals=2, default=0.0):
     try:
@@ -67,6 +81,16 @@ def safe_opt_num(val, decimals=2):
         return round(num, decimals)
     except Exception:
         return None
+
+
+def detect_bigtech_label(title, summary="", default_tag="BigTech"):
+    haystack = f"{title or ''} {summary or ''}"
+    for brand, pat in BIGTECH_PATTERNS:
+        if re.search(pat, haystack, re.IGNORECASE):
+            return brand
+    if default_tag and default_tag not in ("BigTech", "TechCrunch", "The Verge", "Ars Technica", "WIRED", "CNBC Tech"):
+        return default_tag
+    return "BigTech"
 
 
 def is_korean_domestic_article(title, summary=""):
@@ -333,15 +357,31 @@ def is_clean_sentence(s):
     return True
 
 
-def extract_page_paragraphs(target_url):
+def extract_page_details(target_url, need_image=False):
+    result = {"paragraphs": [], "image": ""}
     if not target_url or not target_url.startswith("http") or not HAS_BS4:
-        return []
+        return result
     try:
         res = requests.get(target_url, headers=HEADERS, timeout=7, allow_redirects=True)
         if not res.ok:
-            return []
+            return result
         res.encoding = res.apparent_encoding or res.encoding
-        soup = BeautifulSoup(res.text[:250000], "html.parser")
+        soup = BeautifulSoup(res.text[:280000], "html.parser")
+
+        if need_image:
+            for meta_sel in [
+                'meta[property="og:image"]',
+                'meta[name="twitter:image"]',
+                'meta[name="twitter:image:src"]',
+                'link[rel="image_src"]',
+            ]:
+                m_tag = soup.select_one(meta_sel)
+                if m_tag:
+                    cand = (m_tag.get("content") or m_tag.get("href") or "").strip()
+                    if cand.startswith("http") and "logo" not in cand.lower():
+                        result["image"] = cand
+                        break
+
         for tag in soup(["script", "style", "nav", "header", "footer", "aside", "figure", "button"]):
             tag.decompose()
 
@@ -355,9 +395,10 @@ def extract_page_paragraphs(target_url):
                         candidates.append(txt)
                 if len(candidates) >= 5:
                     break
-        return candidates[:8]
+        result["paragraphs"] = candidates[:8]
     except Exception:
-        return []
+        pass
+    return result
 
 
 def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, region):
@@ -413,22 +454,28 @@ def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, reg
 
 
 def enrich_article_details(item):
-    """번역 없이 원문(한국어/영어) 그대로 4~5줄 세부내용 추출"""
     url = item.get("url", "")
     raw_rss = item.get("rawSummary", "")
     orig_title = item["title"]
     region = item.get("region", "domestic")
     target_url = decode_google_news_url(url) if (url and url != "#") else ""
+    need_img = not bool(item.get("image"))
 
-    page_lines = extract_page_paragraphs(target_url) if target_url else []
+    page_info = extract_page_details(target_url, need_image=need_img) if target_url else {"paragraphs": [], "image": ""}
+    if need_img and page_info.get("image"):
+        item["image"] = page_info["image"]
+
     lines = compose_four_to_five_lines(
-        page_lines,
+        page_info.get("paragraphs", []),
         orig_title,
         raw_rss,
         item.get("source", ""),
         item.get("category", ""),
         region,
     )
+
+    if item.get("regionLabel") == "빅테크":
+        item["badgeTag"] = detect_bigtech_label(orig_title, raw_rss, item.get("badgeTag", "BigTech"))
 
     item["keyPoints"] = lines
     item["fullContent"] = "\n".join(lines)
@@ -494,6 +541,8 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
         elif any(k in title for k in ["예산", "정부", "정책", "관세", "성장률", "물가", "고용", "Inflation", "Tariff", "GDP"]):
             cat = "거시·정책"
 
+        badge_tag = detect_bigtech_label(title, clean_rss, tag_prefix) if region_label == "빅테크" else cat
+
         initial_points = compose_four_to_five_lines([], title, clean_rss, source, cat, region)
         card_summary = initial_points[0] if initial_points else title
         if len(card_summary) > 150:
@@ -507,6 +556,7 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
             "region": region,
             "regionLabel": region_label or ("국내" if region == "domestic" else "해외"),
             "badgeNum": f"{idx:02d}",
+            "badgeTag": badge_tag,
             "category": cat,
             "title": title,
             "summary": card_summary,
@@ -647,7 +697,7 @@ def fetch_global_news_with_images(limit=20):
 
 
 def fetch_priority_bigtech_news(limit=20):
-    """빅테크 뉴스 20건 (MSFT/GOOGL/TSLA 우선 + TechCrunch, The Verge, Ars Technica, Wired, CNBC Tech, MarketWatch, Yahoo Finance 종합)"""
+    """빅테크 뉴스 20건 (MSFT/GOOGL/TSLA 우선 + TechCrunch, The Verge, Ars Technica, Wired, CNBC Tech, Yahoo Finance 종합)"""
     feeds = [
         ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT,GOOGL,TSLA&region=US&lang=en-US", "Yahoo Finance", 4, "BigTech"),
         ("https://techcrunch.com/feed/", "TechCrunch", 4, "TechCrunch"),
