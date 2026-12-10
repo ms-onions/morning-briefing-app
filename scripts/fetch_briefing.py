@@ -6,8 +6,6 @@ import os
 import re
 import subprocess
 import sys
-import threading
-import time
 from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
 import pytz
@@ -15,34 +13,20 @@ import requests
 import yfinance as yf
 import feedparser
 
-for pkg, mod in [
-    ("deep-translator", "deep_translator"),
-    ("beautifulsoup4", "bs4"),
-]:
-    try:
-        __import__(mod)
-    except Exception:
-        try:
-            subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", pkg])
-        except Exception:
-            pass
-
-try:
-    from deep_translator import GoogleTranslator
-    HAS_TRANSLATOR = True
-except Exception:
-    HAS_TRANSLATOR = False
-
 try:
     from bs4 import BeautifulSoup
     HAS_BS4 = True
 except Exception:
-    HAS_BS4 = False
+    try:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "beautifulsoup4"])
+        from bs4 import BeautifulSoup
+        HAS_BS4 = True
+    except Exception:
+        HAS_BS4 = False
 
 KST = pytz.timezone("Asia/Seoul")
 NOW_KST = datetime.now(KST)
 WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
-TRANSLATE_LOCK = threading.Lock()
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
@@ -57,7 +41,7 @@ NOISE_PATTERNS = [
     r"관련\s*기사", r"많이\s*본\s*뉴스", r"추천\s*기사", r"이메일", r"@",
     r"입력\s*20\d\d", r"수정\s*20\d\d", r"기자\s*=", r"특파원\s*=",
     r"Google\s*검색에서\s*매일경제", r"더\s*자주\s*볼\s*수\s*있습니다",
-    r"K-드라마\s*인기\s*요인과\s*경제적\s*파급", r"Thank you for your patience",
+    r"Thank you for your patience",
 ]
 
 
@@ -86,16 +70,13 @@ def safe_opt_num(val, decimals=2):
 
 
 def is_korean_domestic_article(title, summary=""):
-    """국내 뉴스용 한국어 기사 판별 (일본어 가나 및 외국어 전용 기사 제외)"""
     t = str(title or "").strip()
     if not t:
         return False
-    # 히라가나 또는 가타카나가 포함되어 있으면 일본어 기사로 간주하여 제외
     if re.search(r"[ぁ-んァ-ン]", t) or re.search(r"[ぁ-んァ-ン]", str(summary or "")):
         return False
     ko_chars = len(re.findall(r"[가-힣]", t))
     en_chars = len(re.findall(r"[A-Za-z]", t))
-    # 제목에 한글이 최소 2글자 이상 있고, 영문보다 한글 비중이 충분해야 통과
     if ko_chars < 2:
         return False
     if en_chars > ko_chars * 1.5:
@@ -107,105 +88,7 @@ def normalize_title_key(title):
     s = str(title or "").strip()
     s = re.sub(r"^[\[\(【][^\]\)】]{1,12}[\]\)】]\s*", "", s)
     s = re.sub(r"[^\w가-힣]", "", s).lower()
-    return s[:28]
-
-
-def _needs_translation(text):
-    if not text:
-        return False
-    clean = str(text).strip()
-    if not clean:
-        return False
-    ko_chars = len(re.findall(r"[가-힣]", clean))
-    en_chars = len(re.findall(r"[A-Za-z]", clean))
-    return en_chars > 0 and ko_chars < en_chars * 0.4
-
-
-def translate_to_ko(text):
-    """영문 텍스트를 한국어로 안정적으로 번역 (속도 제한 회피 + 4중 백업)"""
-    if not _needs_translation(text):
-        return str(text).strip() if text else ""
-
-    clean = str(text).strip()[:3800]
-
-    with TRANSLATE_LOCK:
-        time.sleep(0.35)
-
-        try:
-            resp = requests.get(
-                "https://translate.googleapis.com/translate_a/single",
-                params={"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": clean},
-                headers={"User-Agent": HEADERS["User-Agent"]},
-                timeout=12,
-            )
-            if resp.ok:
-                data = resp.json()
-                joined = "".join(seg[0] for seg in data[0] if seg and seg[0])
-                if joined and len(re.findall(r"[가-힣]", joined)) > 0:
-                    return joined.strip()
-        except Exception:
-            pass
-
-        try:
-            resp = requests.get(
-                "https://clients5.google.com/translate_a/t",
-                params={"client": "dict-chrome-ex", "sl": "en", "tl": "ko", "q": clean},
-                headers={"User-Agent": HEADERS["User-Agent"]},
-                timeout=12,
-            )
-            if resp.ok:
-                data = resp.json()
-                if isinstance(data, list) and data:
-                    first = data[0]
-                    joined = first[0] if isinstance(first, list) else str(first)
-                    if joined and len(re.findall(r"[가-힣]", joined)) > 0:
-                        return joined.strip()
-        except Exception:
-            pass
-
-        if HAS_TRANSLATOR:
-            try:
-                translated = GoogleTranslator(source="en", target="ko").translate(clean)
-                if translated and len(re.findall(r"[가-힣]", translated)) > 0:
-                    return translated.strip()
-            except Exception:
-                pass
-
-        if len(clean) <= 480:
-            try:
-                resp = requests.get(
-                    "https://api.mymemory.translated.net/get",
-                    params={"q": clean, "langpair": "en|ko"},
-                    timeout=10,
-                )
-                if resp.ok:
-                    translated = resp.json().get("responseData", {}).get("translatedText", "")
-                    if translated and len(re.findall(r"[가-힣]", translated)) > 0:
-                        return translated.strip()
-            except Exception:
-                pass
-
-    return clean
-
-
-def translate_lines_batch(lines):
-    """여러 문장을 한 번에 묶어 번역해 API 호출 횟수를 줄이고 누락 방지"""
-    if not lines:
-        return lines
-
-    sep = "\n@@\n"
-    joined = sep.join(lines)
-    translated_joined = translate_to_ko(joined)
-
-    if "@@" in translated_joined:
-        parts = [p.strip() for p in translated_joined.split("@@")]
-        if len(parts) == len(lines) and all(len(re.findall(r"[가-힣]", p)) > 0 for p in parts):
-            return parts
-
-    result = []
-    for line in lines:
-        result.append(translate_to_ko(line))
-    return result
+    return s[:30]
 
 
 def fmt_date_ko(dt):
@@ -530,6 +413,7 @@ def compose_four_to_five_lines(page_lines, title, raw_rss, source, category, reg
 
 
 def enrich_article_details(item):
+    """번역 없이 원문(한국어/영어) 그대로 4~5줄 세부내용 추출"""
     url = item.get("url", "")
     raw_rss = item.get("rawSummary", "")
     orig_title = item["title"]
@@ -545,12 +429,6 @@ def enrich_article_details(item):
         item.get("category", ""),
         region,
     )
-
-    if region == "global":
-        item["title"] = translate_to_ko(orig_title)
-        ko_lines = translate_lines_batch(lines[:5])
-        if ko_lines:
-            lines = ko_lines
 
     item["keyPoints"] = lines
     item["fullContent"] = "\n".join(lines)
@@ -585,7 +463,7 @@ def deduplicate_shared_boilerplate(items):
     return items
 
 
-def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=20, tag_prefix=None):
+def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=25, tag_prefix=None, region_label=None):
     news_list = []
     categories = ["증시·금융", "거시·정책", "반도체·AI", "환율·채권", "글로벌·산업"]
     for offset, entry in enumerate(entries[:limit]):
@@ -607,13 +485,13 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
             source = default_source
 
         cat = categories[idx % len(categories)]
-        if any(k in title for k in ["반도체", "AI", "엔비디아", "NVIDIA", "칩", "TSMC", "삼성전자", "하이닉스", "MSFT", "GOOGL", "TSLA", "Microsoft", "Google", "Tesla"]):
+        if any(k in title for k in ["반도체", "AI", "엔비디아", "NVIDIA", "칩", "TSMC", "삼성전자", "하이닉스", "MSFT", "GOOGL", "TSLA", "Microsoft", "Google", "Tesla", "OpenAI", "Apple", "Meta", "Amazon"]):
             cat = "반도체·AI"
-        elif any(k in title for k in ["환율", "금리", "국채", "달러", "엔화", "연준", "Fed", "한은"]):
+        elif any(k in title for k in ["환율", "금리", "국채", "달러", "엔화", "연준", "Fed", "한은", "Treasury", "Yield"]):
             cat = "환율·채권"
-        elif any(k in title for k in ["코스피", "코스닥", "나스닥", "다우", "S&P", "증시", "주가"]):
+        elif any(k in title for k in ["코스피", "코스닥", "나스닥", "다우", "S&P", "증시", "주가", "Stock", "Nasdaq", "Dow", "Wall Street"]):
             cat = "증시·금융"
-        elif any(k in title for k in ["예산", "정부", "정책", "관세", "성장률", "물가", "고용"]):
+        elif any(k in title for k in ["예산", "정부", "정책", "관세", "성장률", "물가", "고용", "Inflation", "Tariff", "GDP"]):
             cat = "거시·정책"
 
         initial_points = compose_four_to_five_lines([], title, clean_rss, source, cat, region)
@@ -622,12 +500,12 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
             card_summary = card_summary[:147] + "..."
 
         prefix_code = "kr" if region == "domestic" else "gl"
-        kw_list = [tag_prefix, cat, source] if tag_prefix else [cat, source, "모닝브리핑"]
+        kw_list = [tag_prefix, cat, source] if tag_prefix else [cat, source, "DailyBriefing"]
 
         news_list.append({
             "id": f"{prefix_code}-{idx:02d}",
             "region": region,
-            "regionLabel": "국내" if region == "domestic" else "해외",
+            "regionLabel": region_label or ("국내" if region == "domestic" else "해외"),
             "badgeNum": f"{idx:02d}",
             "category": cat,
             "title": title,
@@ -644,18 +522,18 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
 
 
 def fetch_domestic_news(limit=20):
-    """국내 경제 뉴스 20건 (한국어 기사 전용): 한국경제 · 조선비즈 · SBS 경제 · 연합뉴스 · 이데일리 · 매일경제 · 조세일보"""
+    """국내 경제 뉴스 20건 (조선비즈 제외 · 주요 경제전문지 중심)"""
     feeds = [
         ("https://www.hankyung.com/feed/economy", "한국경제", 2),
-        ("https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml", "조선비즈", 2),
-        ("https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER", "SBS 경제", 2),
-        ("https://www.yna.co.kr/rss/economy.xml", "연합뉴스", 2),
-        ("https://rss.edaily.co.kr/economy_news.xml", "이데일리", 2),
         ("https://www.mk.co.kr/rss/30100041/", "매일경제", 2),
-        ("https://www.yna.co.kr/rss/market.xml", "연합뉴스 마켓+", 2),
+        ("https://m.sedaily.com/rss/economy", "서울경제", 2),
+        ("https://www.fnnews.com/rss/r20/fn_realnews_all.xml", "파이낸셜뉴스", 2),
+        ("https://view.asiae.co.kr/rss/all.htm", "아시아경제", 2),
+        ("https://rss.edaily.co.kr/economy_news.xml", "이데일리", 2),
+        ("https://www.yna.co.kr/rss/economy.xml", "연합뉴스", 2),
         ("https://www.hankyung.com/feed/stock", "한국경제 증권", 2),
         ("https://www.mk.co.kr/rss/50200011/", "매일경제 증권", 2),
-        ("https://www.joseilbo.com/Contents/rss/rss_total.php", "조세일보", 2),
+        ("https://m.sedaily.com/rss/market", "서울경제 마켓시그널", 2),
     ]
     collected = []
     seen_keys = set()
@@ -670,6 +548,7 @@ def fetch_domestic_news(limit=20):
             default_source=default_src,
             start_idx=len(collected) + 1,
             limit=quota + 10,
+            region_label="국내",
         )
         added = 0
         for item in parsed:
@@ -692,6 +571,7 @@ def fetch_domestic_news(limit=20):
                 default_source=default_src,
                 start_idx=len(collected) + 1,
                 limit=limit * 2,
+                region_label="국내",
             )
             for item in parsed:
                 key = normalize_title_key(item["title"])
@@ -706,15 +586,18 @@ def fetch_domestic_news(limit=20):
     return deduplicate_shared_boilerplate(collected)
 
 
-def fetch_global_news_with_images(limit=10):
+def fetch_global_news_with_images(limit=20):
+    """해외 경제 뉴스 20건 (영문 원문 유지 · 주요 글로벌 경제매체 종합)"""
     feeds = [
-        ("https://feeds.bbci.co.uk/news/business/rss.xml", "BBC Business", 3),
-        ("https://www.theguardian.com/uk/business/rss", "The Guardian", 3),
-        ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance", 2),
-        ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance", 2),
+        ("https://feeds.bbci.co.uk/news/business/rss.xml", "BBC Business", 4),
+        ("https://www.theguardian.com/uk/business/rss", "The Guardian", 4),
+        ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664", "CNBC Finance", 4),
+        ("https://feeds.content.dowjones.io/public/rss/mw_topstories", "MarketWatch", 3),
+        ("https://finance.yahoo.com/news/rssindex", "Yahoo Finance", 3),
+        ("https://feeds.bloomberg.com/markets/news.rss", "Bloomberg Markets", 2),
     ]
     collected = []
-    seen_titles = set()
+    seen_keys = set()
     for feed_url, default_src, quota in feeds:
         if len(collected) >= limit:
             break
@@ -724,32 +607,60 @@ def fetch_global_news_with_images(limit=10):
             region="global",
             default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=quota + 3,
+            limit=quota + 8,
+            region_label="해외",
         )
         added = 0
         for item in parsed:
-            if item["title"] not in seen_titles and added < quota and len(collected) < limit:
-                seen_titles.add(item["title"])
+            key = normalize_title_key(item["title"])
+            if key and key not in seen_keys and added < quota and len(collected) < limit:
+                seen_keys.add(key)
                 item["id"] = f"gl-{len(collected) + 1:02d}"
                 item["badgeNum"] = f"{len(collected) + 1:02d}"
                 collected.append(item)
                 added += 1
 
-    with ThreadPoolExecutor(max_workers=3) as executor:
+    if len(collected) < limit:
+        for feed_url, default_src, _ in feeds:
+            if len(collected) >= limit:
+                break
+            feed = feedparser.parse(feed_url)
+            parsed = parse_entries_to_items(
+                feed.entries,
+                region="global",
+                default_source=default_src,
+                start_idx=len(collected) + 1,
+                limit=limit * 2,
+                region_label="해외",
+            )
+            for item in parsed:
+                key = normalize_title_key(item["title"])
+                if key and key not in seen_keys and len(collected) < limit:
+                    seen_keys.add(key)
+                    item["id"] = f"gl-{len(collected) + 1:02d}"
+                    item["badgeNum"] = f"{len(collected) + 1:02d}"
+                    collected.append(item)
+
+    with ThreadPoolExecutor(max_workers=5) as executor:
         collected = list(executor.map(enrich_article_details, collected))
     return deduplicate_shared_boilerplate(collected)
 
 
-def fetch_priority_bigtech_news(limit=6):
-    priority_feeds = [
-        ("MSFT", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT&region=US&lang=en-US", "Yahoo Finance · MSFT"),
-        ("GOOGL", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US", "Yahoo Finance · GOOGL"),
-        ("TSLA", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSLA&region=US&lang=en-US", "Yahoo Finance · TSLA"),
+def fetch_priority_bigtech_news(limit=20):
+    """빅테크 뉴스 20건 (MSFT/GOOGL/TSLA 우선 + TechCrunch, The Verge, Ars Technica, Wired, CNBC Tech, MarketWatch, Yahoo Finance 종합)"""
+    feeds = [
+        ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT,GOOGL,TSLA&region=US&lang=en-US", "Yahoo Finance", 4, "BigTech"),
+        ("https://techcrunch.com/feed/", "TechCrunch", 4, "TechCrunch"),
+        ("https://www.theverge.com/rss/index.xml", "The Verge", 3, "The Verge"),
+        ("https://feeds.arstechnica.com/arstechnica/index", "Ars Technica", 3, "Ars Technica"),
+        ("https://www.wired.com/feed/rss", "WIRED", 2, "WIRED"),
+        ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910", "CNBC Tech", 2, "CNBC Tech"),
+        ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,AAPL,AMZN,META,AVGO,AMD&region=US&lang=en-US", "Yahoo Finance · Semi/AI", 2, "BigTech"),
     ]
     collected = []
-    seen_titles = set()
+    seen_keys = set()
 
-    for ticker, feed_url, default_src in priority_feeds:
+    for feed_url, default_src, quota, tag in feeds:
         if len(collected) >= limit:
             break
         feed = feedparser.parse(feed_url)
@@ -758,39 +669,50 @@ def fetch_priority_bigtech_news(limit=6):
             region="global",
             default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=4,
-            tag_prefix=ticker,
+            limit=quota + 8,
+            tag_prefix=tag,
+            region_label="빅테크",
         )
-        added_for_ticker = 0
+        added = 0
         for item in items:
-            if item["title"] not in seen_titles and added_for_ticker < 2 and len(collected) < limit:
-                seen_titles.add(item["title"])
-                item["id"] = f"bt-{len(collected) + 1:02d}"
-                item["badgeNum"] = f"{len(collected) + 1:02d}"
+            key = normalize_title_key(item["title"])
+            if key and key not in seen_keys and added < quota and len(collected) < limit:
+                seen_keys.add(key)
                 collected.append(item)
-                added_for_ticker += 1
+                added += 1
 
     if len(collected) < limit:
-        extra_url = "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,AAPL,AMZN,META,AVGO,AMD&region=US&lang=en-US"
-        fb_feed = feedparser.parse(extra_url)
-        fb_items = parse_entries_to_items(
-            fb_feed.entries,
-            region="global",
-            default_source="Yahoo Finance · BigTech",
-            start_idx=len(collected) + 1,
-            limit=limit * 2,
-        )
-        for item in fb_items:
-            if item["title"] not in seen_titles and len(collected) < limit:
-                seen_titles.add(item["title"])
-                item["id"] = f"bt-{len(collected) + 1:02d}"
-                item["badgeNum"] = f"{len(collected) + 1:02d}"
-                collected.append(item)
+        for feed_url, default_src, _, tag in feeds:
+            if len(collected) >= limit:
+                break
+            feed = feedparser.parse(feed_url)
+            items = parse_entries_to_items(
+                feed.entries,
+                region="global",
+                default_source=default_src,
+                start_idx=len(collected) + 1,
+                limit=limit * 2,
+                tag_prefix=tag,
+                region_label="빅테크",
+            )
+            for item in items:
+                key = normalize_title_key(item["title"])
+                if key and key not in seen_keys and len(collected) < limit:
+                    seen_keys.add(key)
+                    collected.append(item)
 
-    result = collected[:limit]
-    with ThreadPoolExecutor(max_workers=3) as executor:
-        result = list(executor.map(enrich_article_details, result))
-    return deduplicate_shared_boilerplate(result)
+    priority_regex = re.compile(r"(msft|microsoft|googl|goog|google|alphabet|tsla|tesla)", re.IGNORECASE)
+    priority_items = [x for x in collected if priority_regex.search(f"{x['title']} {x['summary']}")]
+    other_items = [x for x in collected if not priority_regex.search(f"{x['title']} {x['summary']}")]
+    ordered = (priority_items + other_items)[:limit]
+
+    for idx, item in enumerate(ordered, start=1):
+        item["id"] = f"bt-{idx:02d}"
+        item["badgeNum"] = f"{idx:02d}"
+
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        ordered = list(executor.map(enrich_article_details, ordered))
+    return deduplicate_shared_boilerplate(ordered)
 
 
 def build_schedule():
@@ -858,8 +780,8 @@ def main():
     os.makedirs("public/data", exist_ok=True)
 
     domestic_news = fetch_domestic_news(20)
-    global_news = fetch_global_news_with_images(10)
-    tech_news_raw = fetch_priority_bigtech_news(limit=6)
+    global_news = fetch_global_news_with_images(20)
+    tech_news_raw = fetch_priority_bigtech_news(20)
 
     payload = {
         "updatedAt": fmt_datetime_en_wd(NOW_KST),
