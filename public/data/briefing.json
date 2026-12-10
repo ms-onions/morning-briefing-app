@@ -1,20 +1,16 @@
 {
-  "updatedAt": "2026년 12월 11일(Fri) 01:00 KST",
+  "updatedAt": "2026년 12월 11일(Fri) 07:00 KST",
   "dateStr": "2026-12-11",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7122.59,
-      "diff": -135.48,
-      "pct": -1.87,
+      "price": 7046.57,
+      "diff": -211.5,
+      "pct": -2.91,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 7520.93
-          },
           {
             "date": "11-11",
             "value": 7619.38
@@ -97,7 +93,7 @@
           },
           {
             "date": "12-10",
-            "value": 7122.55
+            "value": 7046.57
           }
         ],
         "weekly": [
@@ -207,7 +203,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 7122.55
+            "value": 7046.57
           }
         ],
         "monthly": [
@@ -305,7 +301,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7122.59
+            "value": 7046.57
           }
         ]
       }
@@ -314,15 +310,11 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 23636.57,
-      "diff": -426.81,
-      "pct": -1.77,
+      "price": 23334.34,
+      "diff": -729.04,
+      "pct": -3.03,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 25065.87
-          },
           {
             "date": "11-11",
             "value": 25466.19
@@ -405,7 +397,7 @@
           },
           {
             "date": "12-10",
-            "value": 23636.57
+            "value": 23334.34
           }
         ],
         "weekly": [
@@ -515,7 +507,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 23636.57
+            "value": 23334.34
           }
         ],
         "monthly": [
@@ -613,7 +605,7 @@
           },
           {
             "date": "2026-12",
-            "value": 23636.57
+            "value": 23334.34
           }
         ]
       }
@@ -622,15 +614,11 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 49584.67,
-      "diff": -1150.5,
-      "pct": -2.27,
+      "price": 49148.59,
+      "diff": -1586.58,
+      "pct": -3.13,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 52231.89
-          },
           {
             "date": "11-11",
             "value": 52486.49
@@ -713,7 +701,7 @@
           },
           {
             "date": "12-10",
-            "value": 49584.67
+            "value": 49148.59
           }
         ],
         "weekly": [
@@ -823,7 +811,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 49584.67
+            "value": 49148.59
           }
         ],
         "monthly": [
@@ -921,7 +909,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49584.67
+            "value": 49148.59
           }
         ]
       }
@@ -930,15 +918,11 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2681.02,
-      "diff": -53.84,
-      "pct": -1.97,
+      "price": 2653.03,
+      "diff": -81.83,
+      "pct": -2.99,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 2821.38
-          },
           {
             "date": "11-11",
             "value": 2846.26
@@ -1021,7 +1005,7 @@
           },
           {
             "date": "12-10",
-            "value": 2681.02
+            "value": 2653.03
           }
         ],
         "weekly": [
@@ -1131,7 +1115,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 2681.02
+            "value": 2653.03
           }
         ],
         "monthly": [
@@ -1229,7 +1213,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2681.02
+            "value": 2653.03
           }
         ]
       }
@@ -1237,11 +1221,11 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 26.4,
+      "score": 24.1,
       "prev": 28.8,
-      "diff": -2.4,
-      "pct": -8.33,
-      "label": "공포 (Fear)",
+      "diff": -4.7,
+      "pct": -16.32,
+      "label": "극단적 공포 (Extreme Fear)",
       "history": {
         "daily": [
           {
@@ -1358,11 +1342,11 @@
           },
           {
             "date": "12-10",
-            "value": 26.4
+            "value": 24.1
           },
           {
             "date": "12-11",
-            "value": 26.4
+            "value": 24.1
           }
         ],
         "weekly": [
@@ -1564,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 23.49,
-      "diff": 2.76,
-      "pct": 13.31,
+      "price": 26.23,
+      "diff": 5.5,
+      "pct": 26.53,
       "history": {
         "daily": [
           {
@@ -1659,7 +1643,7 @@
           },
           {
             "date": "12-10",
-            "value": 23.49
+            "value": 26.23
           }
         ],
         "weekly": [
@@ -1769,7 +1753,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 23.49
+            "value": 26.23
           }
         ],
         "monthly": [
@@ -1867,15 +1851,15 @@
           },
           {
             "date": "2026-12",
-            "value": 23.49
+            "value": 26.23
           }
         ]
       }
     },
     "us10y": {
-      "price": 4.935,
-      "diff": -0.002,
-      "pct": -0.04,
+      "price": 4.929,
+      "diff": -0.008,
+      "pct": -0.16,
       "history": {
         "daily": [
           {
@@ -1964,7 +1948,7 @@
           },
           {
             "date": "12-10",
-            "value": 4.935
+            "value": 4.929
           }
         ],
         "weekly": [
@@ -2074,7 +2058,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 4.935
+            "value": 4.929
           }
         ],
         "monthly": [
@@ -2172,15 +2156,15 @@
           },
           {
             "date": "2026-12",
-            "value": 4.935
+            "value": 4.929
           }
         ]
       }
     },
     "wti": {
-      "price": 81.59,
-      "diff": -0.42,
-      "pct": -0.51,
+      "price": 81.37,
+      "diff": -0.64,
+      "pct": -0.78,
       "history": {
         "daily": [
           {
@@ -2269,7 +2253,7 @@
           },
           {
             "date": "12-10",
-            "value": 81.59
+            "value": 81.37
           }
         ],
         "weekly": [
@@ -2379,7 +2363,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 81.59
+            "value": 81.37
           }
         ],
         "monthly": [
@@ -2461,15 +2445,15 @@
           },
           {
             "date": "2026-12",
-            "value": 81.59
+            "value": 81.37
           }
         ]
       }
     },
     "gold": {
-      "price": 3761.8,
-      "diff": -40.0,
-      "pct": -1.05,
+      "price": 3705.3,
+      "diff": -96.5,
+      "pct": -2.54,
       "history": {
         "daily": [
           {
@@ -2558,7 +2542,7 @@
           },
           {
             "date": "12-10",
-            "value": 3761.4
+            "value": 3705.3
           }
         ],
         "weekly": [
@@ -2668,7 +2652,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 3761.8
+            "value": 3705.3
           }
         ],
         "monthly": [
@@ -2750,15 +2734,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3761.8
+            "value": 3705.3
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1326.73,
-      "diff": 9.47,
-      "pct": 0.72,
+      "price": 1329.81,
+      "diff": 12.55,
+      "pct": 0.95,
       "history": {
         "daily": [
           {
@@ -2851,7 +2835,7 @@
           },
           {
             "date": "12-10",
-            "value": 1326.73
+            "value": 1329.81
           }
         ],
         "weekly": [
@@ -2961,7 +2945,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 1326.73
+            "value": 1329.81
           }
         ],
         "monthly": [
@@ -3059,7 +3043,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1326.73
+            "value": 1329.81
           }
         ]
       }
@@ -3068,18 +3052,14 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 450.19,
-      "diff": -7.7,
-      "pct": -1.68,
-      "per": 23.5,
-      "pbr": 7.11,
+      "price": 441.6,
+      "diff": -16.29,
+      "pct": -3.56,
+      "per": 23.05,
+      "pbr": 6.97,
       "roe": 34.22,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 532.13
-          },
           {
             "date": "11-11",
             "value": 520.13
@@ -3162,7 +3142,7 @@
           },
           {
             "date": "12-10",
-            "value": 450.17
+            "value": 441.6
           }
         ],
         "weekly": [
@@ -3272,7 +3252,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 450.17
+            "value": 441.6
           }
         ],
         "monthly": [
@@ -3370,25 +3350,21 @@
           },
           {
             "date": "2026-12",
-            "value": 450.17
+            "value": 441.6
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 274.43,
-      "diff": -8.11,
-      "pct": -2.87,
-      "per": 14.49,
-      "pbr": 5.12,
+      "price": 271.98,
+      "diff": -10.56,
+      "pct": -3.74,
+      "per": 14.36,
+      "pbr": 5.07,
       "roe": 44.29,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 287.16
-          },
           {
             "date": "11-11",
             "value": 293.22
@@ -3471,7 +3447,7 @@
           },
           {
             "date": "12-10",
-            "value": 274.43
+            "value": 271.98
           }
         ],
         "weekly": [
@@ -3581,7 +3557,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 274.43
+            "value": 271.98
           }
         ],
         "monthly": [
@@ -3679,25 +3655,21 @@
           },
           {
             "date": "2026-12",
-            "value": 274.43
+            "value": 271.98
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 351.6,
-      "diff": 2.58,
-      "pct": 0.74,
-      "per": 390.66,
-      "pbr": 15.57,
+      "price": 347.87,
+      "diff": -1.15,
+      "pct": -0.33,
+      "per": 386.52,
+      "pbr": 15.4,
       "roe": 3.84,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 379.78
-          },
           {
             "date": "11-11",
             "value": 390.84
@@ -3780,7 +3752,7 @@
           },
           {
             "date": "12-10",
-            "value": 351.6
+            "value": 347.87
           }
         ],
         "weekly": [
@@ -3890,7 +3862,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 351.6
+            "value": 347.87
           }
         ],
         "monthly": [
@@ -3988,25 +3960,21 @@
           },
           {
             "date": "2026-12",
-            "value": 351.6
+            "value": 347.87
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 345.67,
-      "diff": -6.6,
-      "pct": -1.87,
-      "per": 38.71,
-      "pbr": 44.82,
+      "price": 341.43,
+      "diff": -10.84,
+      "pct": -3.08,
+      "per": 38.23,
+      "pbr": 44.27,
       "roe": 142.26,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 348.25
-          },
           {
             "date": "11-11",
             "value": 355.36
@@ -4089,7 +4057,7 @@
           },
           {
             "date": "12-10",
-            "value": 345.67
+            "value": 341.43
           }
         ],
         "weekly": [
@@ -4199,7 +4167,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 345.67
+            "value": 341.43
           }
         ],
         "monthly": [
@@ -4297,25 +4265,21 @@
           },
           {
             "date": "2026-12",
-            "value": 345.67
+            "value": 341.43
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 127.15,
-      "diff": -5.67,
-      "pct": -4.27,
-      "per": 13.36,
-      "pbr": 11.5,
+      "price": 125.57,
+      "diff": -7.25,
+      "pct": -5.46,
+      "per": 13.19,
+      "pbr": 11.35,
       "roe": 117.36,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 168.62
-          },
           {
             "date": "11-11",
             "value": 173.45
@@ -4398,7 +4362,7 @@
           },
           {
             "date": "12-10",
-            "value": 127.16
+            "value": 125.57
           }
         ],
         "weekly": [
@@ -4508,7 +4472,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 127.15
+            "value": 125.57
           }
         ],
         "monthly": [
@@ -4606,25 +4570,21 @@
           },
           {
             "date": "2026-12",
-            "value": 127.16
+            "value": 125.57
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 251.99,
-      "diff": -5.56,
-      "pct": -2.16,
-      "per": 20.05,
-      "pbr": 4.44,
+      "price": 249.89,
+      "diff": -7.66,
+      "pct": -2.97,
+      "per": 19.88,
+      "pbr": 4.4,
       "roe": 27.42,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 270.87
-          },
           {
             "date": "11-11",
             "value": 266.17
@@ -4707,7 +4667,7 @@
           },
           {
             "date": "12-10",
-            "value": 251.99
+            "value": 249.89
           }
         ],
         "weekly": [
@@ -4817,7 +4777,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 251.99
+            "value": 249.89
           }
         ],
         "monthly": [
@@ -4915,25 +4875,21 @@
           },
           {
             "date": "2026-12",
-            "value": 251.99
+            "value": 249.89
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 651.5,
-      "diff": 0.33,
-      "pct": 0.05,
-      "per": 21.49,
-      "pbr": 6.11,
+      "price": 649.34,
+      "diff": -1.83,
+      "pct": -0.28,
+      "per": 21.82,
+      "pbr": 6.09,
       "roe": 32.26,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 641.39
-          },
           {
             "date": "11-11",
             "value": 628.77
@@ -5016,7 +4972,7 @@
           },
           {
             "date": "12-10",
-            "value": 651.5
+            "value": 649.34
           }
         ],
         "weekly": [
@@ -5126,7 +5082,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 651.5
+            "value": 649.34
           }
         ],
         "monthly": [
@@ -5224,25 +5180,21 @@
           },
           {
             "date": "2026-12",
-            "value": 651.5
+            "value": 649.34
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 328.06,
-      "diff": 11.69,
-      "pct": 3.7,
-      "per": 41.63,
-      "pbr": 15.71,
+      "price": 322.66,
+      "diff": 6.29,
+      "pct": 1.99,
+      "per": 40.95,
+      "pbr": 15.45,
       "roe": 46.92,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 331.98
-          },
           {
             "date": "11-11",
             "value": 345.22
@@ -5325,7 +5277,7 @@
           },
           {
             "date": "12-10",
-            "value": 328.03
+            "value": 322.66
           }
         ],
         "weekly": [
@@ -5435,7 +5387,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 328.03
+            "value": 322.66
           }
         ],
         "monthly": [
@@ -5533,25 +5485,21 @@
           },
           {
             "date": "2026-12",
-            "value": 328.01
+            "value": 322.66
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 741.13,
-      "diff": 2.05,
-      "pct": 0.28,
-      "per": 8.97,
-      "pbr": 6.06,
+      "price": 709.77,
+      "diff": -29.31,
+      "pct": -3.97,
+      "per": 8.59,
+      "pbr": 5.8,
       "roe": 88.26,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 725.11
-          },
           {
             "date": "11-11",
             "value": 811.3
@@ -5634,7 +5582,7 @@
           },
           {
             "date": "12-10",
-            "value": 741.26
+            "value": 709.77
           }
         ],
         "weekly": [
@@ -5744,7 +5692,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 741.26
+            "value": 709.77
           }
         ],
         "monthly": [
@@ -5842,25 +5790,21 @@
           },
           {
             "date": "2026-12",
-            "value": 741.26
+            "value": 709.77
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 419.14,
-      "diff": -18.71,
-      "pct": -4.27,
-      "per": 89.56,
-      "pbr": 10.05,
+      "price": 407.45,
+      "diff": -30.4,
+      "pct": -6.94,
+      "per": 87.06,
+      "pbr": 9.77,
       "roe": 11.96,
       "history": {
         "daily": [
-          {
-            "date": "11-10",
-            "value": 515.21
-          },
           {
             "date": "11-11",
             "value": 552.9
@@ -5943,7 +5887,7 @@
           },
           {
             "date": "12-10",
-            "value": 419.14
+            "value": 407.45
           }
         ],
         "weekly": [
@@ -6053,7 +5997,7 @@
           },
           {
             "date": "26.12.07",
-            "value": 419.14
+            "value": 407.45
           }
         ],
         "monthly": [
@@ -6151,7 +6095,7 @@
           },
           {
             "date": "2026-12",
-            "value": 419.14
+            "value": 407.45
           }
         ]
       }
@@ -6164,15 +6108,16 @@
       "regionLabel": "해외",
       "badgeNum": "01",
       "category": "반도체·AI",
-      "title": "2026~2031년 56억 8천만 달러 규모의 AI 이미지 인식 시장을 형성하는 동향 및 전략, Google, Clarifai, IBM, Intel, Micron Technology, Microsoft, NVIDIA 및 기타 주요 업체 포함",
-      "summary": "2026년 9월 10일 (GLOBE NEWSWIRE) -- \"AI 이미지 인식 - 시장 점유율 분석, 산업 동향 및 통계, 성장 예측(2026-2031)\"이 ResearchAndMarkets.com의 제품에 추가되었습니다.",
+      "title": "저는 58세입니다. Microsoft의 인수를 받아들여 12월 31일에 401(k)에 $400,000의 회사 주식을 가지고 은퇴했습니다. IRA에 넣어야 하나요?",
+      "summary": "Microsoft의 인수를 받아들인 58세 여성은 401(k)에 400,000달러의 회사 주식을 보유하고 있으며 그 가치는 80,000달러입니다.",
       "keyPoints": [
-        "2026년 9월 10일 (GLOBE NEWSWIRE) -- \"AI 이미지 인식 - 시장 점유율 분석, 산업 동향 및 통계, 성장 예측(2026-2031)\"이 ResearchAndMarkets.com의 제품에 추가되었습니다.",
-        "전 세계 AI 영상인식 시장 규모는 2025년 49억7000만 달러에서 2026년 56억8000만 달러에서 2031년 110억7000만 달러로 성장할 것으로 예상된다.",
-        "시장은 클라우드 기반 인공 지능의 지원을 받아 2026~2031년 예측 기간 동안 14.31%의 CAGR을 기록할 것으로 예상됩니다.",
-        "출처: 야후파이낸스·MSFT(반도체·AI)."
+        "Microsoft의 인수를 받아들인 58세 여성은 401(k)에 400,000달러의 회사 주식을 보유하고 있으며 그 가치는 80,000달러입니다.",
+        "주식으로 공제하면 $320,000의 이익에 15%의 세금이 부과됩니다.",
+        "다른 모든 것과 함께 IRA에 포함되면 나중에 소득으로 과세됩니다. 24% 세율로 $28,800가 더 추가됩니다.",
+        "작성자: Danielle Liverance 2026년 12월 10일 오후 3시 17분(ET) 게시 · 5분 분량 𝕏 f",
+        "다니엘 리버런스"
       ],
-      "fullContent": "2026년 9월 10일 (GLOBE NEWSWIRE) -- \"AI 이미지 인식 - 시장 점유율 분석, 산업 동향 및 통계, 성장 예측(2026-2031)\"이 ResearchAndMarkets.com의 제품에 추가되었습니다.\n전 세계 AI 영상인식 시장 규모는 2025년 49억7000만 달러에서 2026년 56억8000만 달러에서 2031년 110억7000만 달러로 성장할 것으로 예상된다.\n시장은 클라우드 기반 인공 지능의 지원을 받아 2026~2031년 예측 기간 동안 14.31%의 CAGR을 기록할 것으로 예상됩니다.\n출처: 야후파이낸스·MSFT(반도체·AI).",
+      "fullContent": "Microsoft의 인수를 받아들인 58세 여성은 401(k)에 400,000달러의 회사 주식을 보유하고 있으며 그 가치는 80,000달러입니다.\n주식으로 공제하면 $320,000의 이익에 15%의 세금이 부과됩니다.\n다른 모든 것과 함께 IRA에 포함되면 나중에 소득으로 과세됩니다. 24% 세율로 $28,800가 더 추가됩니다.\n작성자: Danielle Liverance 2026년 12월 10일 오후 3시 17분(ET) 게시 · 5분 분량 𝕏 f\n다니엘 리버런스",
       "image": "",
       "keywords": [
         "MSFT",
@@ -6180,32 +6125,32 @@
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-5-68-161900364.html?.tsrc=rss"
+      "url": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/?.tsrc=rss"
     },
     {
       "id": "bt-02",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "02",
-      "category": "증시·금융",
-      "title": "의견: David Bianco에 따르면 \"500에 20 후행 배수\"가 있으면 S&P가 2030년에 10,000이 됩니다.",
-      "summary": "주요 내용DWS의 David Bianco는 2030년에 S&P 500에서 500달러의 수익을 올릴 것으로 예상합니다.",
+      "category": "반도체·AI",
+      "title": "Microsoft는 인류에 대한 이해관계를 4배로 늘렸습니다. 이제 자사의 캐시카우가 십자선에 있습니다.",
+      "summary": "Microsoft는 Anthropic에 자금을 조달하고 서버를 임대하지만 Claude의 에이전트는 Microsoft의 수익성이 높은 사용자 단위 소프트웨어가 의존하는 작업을 수행하는 방법을 배우고 있습니다.",
       "keyPoints": [
-        "주요 내용DWS의 David Bianco는 2030년에 S&P 500에서 500달러의 수익을 올릴 것으로 예상합니다.",
-        "후행 이익의 20배로 지수는 12월 12일보다 약 38% 높은 10,000이 됩니다.",
-        "DWS Americas CIO David Bianco는 S&P 500이 10,000에 도달할 수 있다고 생각하며 거기에 도달하려면 두 개의 숫자만 있으면 됩니다.",
-        "화요일 CNBC의 Squawk on the Street 에피소드에서 비앙코는 2030년에 \"S&P에서 500달러의 수익\"을 올릴 것으로 예상한다고 말했습니다.",
-        "그런 다음 그는 계산을 했습니다. \"500, 2030에 20의 배수가 있으면 10,000이 됩니다.\" 12월 지수는 7,257로 마감됐다."
+        "Microsoft는 Anthropic에 자금을 조달하고 서버를 임대하지만 Claude의 에이전트는 Microsoft의 수익성이 높은 사용자 단위 소프트웨어가 의존하는 작업을 수행하는 방법을 배우고 있습니다.",
+        "청구서 마감일에 이 파트너십의 어느 쪽이 먼저 나오나요?",
+        "작성자: Alex Sirois 2026년 12월 10일 오후 12:45(ET) 게시 · 3분 분량 𝕏 f",
+        "게시일: 2026년 12월 10일, 오후 12:45(ET) · 읽기 시간 3분",
+        "Google 검색에서 우리를 선호 소스로 추가하세요"
       ],
-      "fullContent": "주요 내용DWS의 David Bianco는 2030년에 S&P 500에서 500달러의 수익을 올릴 것으로 예상합니다.\n후행 이익의 20배로 지수는 12월 12일보다 약 38% 높은 10,000이 됩니다.\nDWS Americas CIO David Bianco는 S&P 500이 10,000에 도달할 수 있다고 생각하며 거기에 도달하려면 두 개의 숫자만 있으면 됩니다.\n화요일 CNBC의 Squawk on the Street 에피소드에서 비앙코는 2030년에 \"S&P에서 500달러의 수익\"을 올릴 것으로 예상한다고 말했습니다.\n그런 다음 그는 계산을 했습니다. \"500, 2030에 20의 배수가 있으면 10,000이 됩니다.\" 12월 지수는 7,257로 마감됐다.",
+      "fullContent": "Microsoft는 Anthropic에 자금을 조달하고 서버를 임대하지만 Claude의 에이전트는 Microsoft의 수익성이 높은 사용자 단위 소프트웨어가 의존하는 작업을 수행하는 방법을 배우고 있습니다.\n청구서 마감일에 이 파트너십의 어느 쪽이 먼저 나오나요?\n작성자: Alex Sirois 2026년 12월 10일 오후 12:45(ET) 게시 · 3분 분량 𝕏 f\n게시일: 2026년 12월 10일, 오후 12:45(ET) · 읽기 시간 3분\nGoogle 검색에서 우리를 선호 소스로 추가하세요",
       "image": "",
       "keywords": [
         "MSFT",
-        "증시·금융",
+        "반도체·AI",
         "Yahoo Finance · MSFT"
       ],
       "source": "Yahoo Finance · MSFT",
-      "url": "https://www.tikr.com/blog/opinion-a-20-trailing-multiple-on-500-puts-the-sp-at-10000-in-2030-per-david-bianco?ref=yahoofinance&tlnk=yf-261210-r6qwf363&.tsrc=rss"
+      "url": "https://247wallst.com/investing/2026/12/10/microsoft-quadrupled-its-anthropic-stake-now-its-own-cash-cow-is-in-the-crosshairs/?.tsrc=rss"
     },
     {
       "id": "bt-03",
@@ -6213,15 +6158,16 @@
       "regionLabel": "해외",
       "badgeNum": "03",
       "category": "반도체·AI",
-      "title": "Google Rent Backstop에 따라 TeraWulf(WULF)의 불황이 바뀔 수 있는 이유를 알아보세요.",
-      "summary": "Alphabet은 Anthropic과 20년 임대 계약을 맺고 TeraWulf가 계획하고 있는 켄터키주 Hawesville에서 계획된 50억 달러 규모의 데이터 센터 프로젝트를 지원하기로 합의했습니다.",
+      "title": "양자 컴퓨터는 단 21초 만에 비트코인을 해독할 수 있다고 구글이 밝혔습니다.",
+      "summary": "연구원은 '내 생각에는 이 공격이 사용되기 훨씬 전에 취약한 시스템이 포스트 양자 암호화로 전환되었을 것'이라고 말했습니다.",
       "keyPoints": [
-        "Alphabet은 Anthropic과 20년 임대 계약을 맺고 TeraWulf가 계획하고 있는 켄터키주 Hawesville에서 계획된 50억 달러 규모의 데이터 센터 프로젝트를 지원하기로 합의했습니다.",
-        "이 계약에는 임차인이 투자 등급 신용 등급에 도달할 때까지 Anthropic의 임대료 보장이 포함되어 있습니다.",
-        "각 데이터 홀이 완전히 전달될 때만 활성화되고 Anthropic이 업그레이드되면 종료될 수 있는 Google의 백스톱 구조는 일괄적인 장기 현금을 제공하는 것이 아니라 TeraWulf의 자금 조달 및 신용 액세스를 직접 목표로 합니다...",
-        "출처: 야후파이낸스·GOOGL(반도체·AI)."
+        "연구원은 '내 생각에는 이 공격이 사용되기 훨씬 전에 취약한 시스템이 포스트 양자 암호화로 전환되었을 것'이라고 말했습니다.",
+        "이 기사를 북마크에 추가하려면 독립 회원이 되십시오. 나중에 읽거나 참고할 수 있도록 좋아하는 기사와 이야기를 북마크에 추가하고 싶으십니까?",
+        "지금 독립 멤버십을 시작하세요.",
+        "지금 가입하세요. 이미 회원이신가요?",
+        "나중에 읽거나 참고할 수 있도록 좋아하는 기사와 이야기를 북마크에 추가하고 싶으십니까?"
       ],
-      "fullContent": "Alphabet은 Anthropic과 20년 임대 계약을 맺고 TeraWulf가 계획하고 있는 켄터키주 Hawesville에서 계획된 50억 달러 규모의 데이터 센터 프로젝트를 지원하기로 합의했습니다.\n이 계약에는 임차인이 투자 등급 신용 등급에 도달할 때까지 Anthropic의 임대료 보장이 포함되어 있습니다.\n각 데이터 홀이 완전히 전달될 때만 활성화되고 Anthropic이 업그레이드되면 종료될 수 있는 Google의 백스톱 구조는 일괄적인 장기 현금을 제공하는 것이 아니라 TeraWulf의 자금 조달 및 신용 액세스를 직접 목표로 합니다...\n출처: 야후파이낸스·GOOGL(반도체·AI).",
+      "fullContent": "연구원은 '내 생각에는 이 공격이 사용되기 훨씬 전에 취약한 시스템이 포스트 양자 암호화로 전환되었을 것'이라고 말했습니다.\n이 기사를 북마크에 추가하려면 독립 회원이 되십시오. 나중에 읽거나 참고할 수 있도록 좋아하는 기사와 이야기를 북마크에 추가하고 싶으십니까?\n지금 독립 멤버십을 시작하세요.\n지금 가입하세요. 이미 회원이신가요?\n나중에 읽거나 참고할 수 있도록 좋아하는 기사와 이야기를 북마크에 추가하고 싶으십니까?",
       "image": "",
       "keywords": [
         "GOOGL",
@@ -6229,32 +6175,32 @@
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-terawulf-160823950.html?.tsrc=rss"
+      "url": "https://www.independent.co.uk/tech/quantum-computer-bitcoin-google-crypto-b3100510.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "04",
-      "category": "반도체·AI",
-      "title": "비트코인 양자 공격에는 아직 존재하지 않는 기술을 기반으로 구축된 13개의 기계가 필요하다는 Google 연구 결과에도 불구하고 전략은 6% 하락했습니다.",
-      "summary": "양자 연구는 전략에 대한 일일 랠리를 촉발시켰지만 판매자는 빠르게 돌아왔습니다.",
+      "category": "글로벌·산업",
+      "title": "Nvidia가 Neocloud 파트너에 대한 자금 조달 위험을 지적함에 따라 TeraWulf는 9% 하락하고 Applied Digital은 11% 하락했습니다.",
+      "summary": "주요 사항TeraWulf와 Applied Digital은 Nvidia의 서류 제출로 AI 클라우드 파트너에 대한 자금 조달 위험이 표시된 후 하락했습니다.",
       "keyPoints": [
-        "양자 연구는 전략에 대한 일일 랠리를 촉발시켰지만 판매자는 빠르게 돌아왔습니다.",
-        "비트코인이 하락하고 연준의 긴축정책으로 인해 주식의 반등은 어떤 이론적인 해킹보다 더 어려운 시험에 직면해 있으며, 동료들도 같은 압력을 느끼고 있습니다.",
-        "작성자 David Moadel 2026년 12월 10일 오전 10시 57분(ET) 게시 · 4분 읽기 Market Movers 데스크.",
-        "편집자: 데이빗 모델(David Moadel).",
-        "게시일: 2026년 12월 10일, 오전 10:57(ET) · 4분 분량"
+        "주요 사항TeraWulf와 Applied Digital은 Nvidia의 서류 제출로 AI 클라우드 파트너에 대한 자금 조달 위험이 표시된 후 하락했습니다.",
+        "Alphabet의 Google은 Anthropic이 TeraWulf의 켄터키 캠퍼스에서 지불할 임대료를 지원하지만 임대료가 배송된 후에만 지원합니다.",
+        "TeraWulf(WULF)는 Nvidia(NVDA)가 10분기 지연으로 네오클라우드 파트너에 대한 자금 조달 위험을 지적한 후 오늘 9% 하락했고 Applied Digital(APLD)도 같은 우려로 11% 하락했습니다.",
+        "분석가들은 TeraWulf의 매출이 2025년 1억 6,800만 달러에서 2028년 17억 4,000만 달러로 증가할 것으로 예상합니다.",
+        "이러한 추정치는 채권 계획보다 앞서며 Nvidia의 서류에는 TeraWulf의 임대 계약이 변경되지 않습니다."
       ],
-      "fullContent": "양자 연구는 전략에 대한 일일 랠리를 촉발시켰지만 판매자는 빠르게 돌아왔습니다.\n비트코인이 하락하고 연준의 긴축정책으로 인해 주식의 반등은 어떤 이론적인 해킹보다 더 어려운 시험에 직면해 있으며, 동료들도 같은 압력을 느끼고 있습니다.\n작성자 David Moadel 2026년 12월 10일 오전 10시 57분(ET) 게시 · 4분 읽기 Market Movers 데스크.\n편집자: 데이빗 모델(David Moadel).\n게시일: 2026년 12월 10일, 오전 10:57(ET) · 4분 분량",
+      "fullContent": "주요 사항TeraWulf와 Applied Digital은 Nvidia의 서류 제출로 AI 클라우드 파트너에 대한 자금 조달 위험이 표시된 후 하락했습니다.\nAlphabet의 Google은 Anthropic이 TeraWulf의 켄터키 캠퍼스에서 지불할 임대료를 지원하지만 임대료가 배송된 후에만 지원합니다.\nTeraWulf(WULF)는 Nvidia(NVDA)가 10분기 지연으로 네오클라우드 파트너에 대한 자금 조달 위험을 지적한 후 오늘 9% 하락했고 Applied Digital(APLD)도 같은 우려로 11% 하락했습니다.\n분석가들은 TeraWulf의 매출이 2025년 1억 6,800만 달러에서 2028년 17억 4,000만 달러로 증가할 것으로 예상합니다.\n이러한 추정치는 채권 계획보다 앞서며 Nvidia의 서류에는 TeraWulf의 임대 계약이 변경되지 않습니다.",
       "image": "",
       "keywords": [
         "GOOGL",
-        "반도체·AI",
+        "글로벌·산업",
         "Yahoo Finance · GOOGL"
       ],
       "source": "Yahoo Finance · GOOGL",
-      "url": "https://247wallst.com/investing/2026/12/10/strategy-is-down-6-despite-google-research-showing-a-bitcoin-quantum-attack-would-need-13-machines-built-on-technology-that-doesnt-exist-yet/?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/terawulf-sinks-9-applied-digital-down-11-as-nvidia-flags-funding-risks-for-neocloud-partners?ref=yahoofinance&tlnk=yf-261210-mrcj56hr&.tsrc=rss"
     },
     {
       "id": "bt-05",
@@ -6262,15 +6208,16 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "반도체·AI",
-      "title": "분석가: Tesla는 이제 '휴머노이드 로봇과 자율성'에 투자하고 있습니다.",
-      "summary": "출처: 야후파이낸스·TSLA(반도체·AI).",
+      "title": "SpaceX와 Tesla가 합병을 폐기했습니다. 내가 지금 당장 주식을 사지 않는 이유.",
+      "summary": "메가딜이 종료되면서 투자자들은 서로 매우 다른 두 가지 사업을 스스로 평가해야 합니다.",
       "keyPoints": [
-        "출처: 야후파이낸스·TSLA(반도체·AI).",
-        "주제: 분석가: Tesla는 이제 '휴머노이드 로봇과 자율성'에 투자하고 있습니다.",
-        "글로벌 주식, 금리, 부문 정서에 대한 시장 영향에 초점이 맞춰져 있습니다.",
-        "전체 기사 세부정보는 아래 원본 소스 링크를 통해 확인할 수 있습니다."
+        "메가딜이 종료되면서 투자자들은 서로 매우 다른 두 가지 사업을 스스로 평가해야 합니다.",
+        "무료 기사 프리미엄 서비스 살펴보기",
+        "Neil Patel 작성 – 2026년 12월 10일 오후 4시 19분(EST)",
+        "밸류에이션 문제로 협상이 무산됐고, 테슬라의 합병 프리미엄은 하루아침에 사라졌다.",
+        "SpaceX의 AI 사업은 호황을 누리고 있지만 지출은 수익보다 훨씬 앞서 있습니다."
       ],
-      "fullContent": "출처: 야후파이낸스·TSLA(반도체·AI).\n주제: 분석가: Tesla는 이제 '휴머노이드 로봇과 자율성'에 투자하고 있습니다.\n글로벌 주식, 금리, 부문 정서에 대한 시장 영향에 초점이 맞춰져 있습니다.\n전체 기사 세부정보는 아래 원본 소스 링크를 통해 확인할 수 있습니다.",
+      "fullContent": "메가딜이 종료되면서 투자자들은 서로 매우 다른 두 가지 사업을 스스로 평가해야 합니다.\n무료 기사 프리미엄 서비스 살펴보기\nNeil Patel 작성 – 2026년 12월 10일 오후 4시 19분(EST)\n밸류에이션 문제로 협상이 무산됐고, 테슬라의 합병 프리미엄은 하루아침에 사라졌다.\nSpaceX의 AI 사업은 호황을 누리고 있지만 지출은 수익보다 훨씬 앞서 있습니다.",
       "image": "",
       "keywords": [
         "TSLA",
@@ -6278,31 +6225,32 @@
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html?.tsrc=rss"
+      "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss"
     },
     {
       "id": "bt-06",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "06",
-      "category": "환율·채권",
-      "title": "연준의 금리 결정과 Nvidia 및 Broadcom에 대한 Sozzi의 수익 분석",
-      "summary": "Yahoo Finance 편집장 Brian Sozzi는 수요일 연방준비은행의 금리 인상 결정과 이것이 어떻게 월스트리트와 정치 사이에 충돌을 일으키는지 분석했습니다.",
+      "category": "반도체·AI",
+      "title": "Tesla는 지난 12월 이후 30% 하락한 후에도 10년 만에 1,000달러를 28,738달러로 전환했습니다.",
+      "summary": "핵심 사항 10년 전 Tesla에 투자한 1,000달러는 현재 28,738달러의 가치가 있으며, S&P 500의 동일한 금액인 3,324달러와 비교됩니다.",
       "keyPoints": [
-        "Yahoo Finance 편집장 Brian Sozzi는 수요일 연방준비은행의 금리 인상 결정과 이것이 어떻게 월스트리트와 정치 사이에 충돌을 일으키는지 분석했습니다.",
-        "William Blair 그룹의 에너지 및 전력 기술 부문 책임자인 Jed Dorsheim은 Sozzi와 함께 Tesla(TSLA)-SpaceX(SPCX) 합병 실패에 대한 일대일 대화를 나눴습니다.",
-        "출처 : 야후파이낸스·TSLA(환율·채권).",
-        "주제: 연준의 금리 결정과 Nvidia 및 Broadcom에 대한 Sozzi의 수익 분석."
+        "핵심 사항 10년 전 Tesla에 투자한 1,000달러는 현재 28,738달러의 가치가 있으며, S&P 500의 동일한 금액인 3,324달러와 비교됩니다.",
+        "10년 전, 1,000달러는 Tesla(TSLA)의 약 83주를 매입했습니다.",
+        "이제 그 주식은 2025년 12월 최고치보다 30% 낮은 주가에도 불구하고 28,738달러의 가치가 있습니다.",
+        "Tesla는 12월 1일 분할 조정 $12.10으로 마감했습니다.",
+        "현재 가격인 409.69달러로 환산하면 거의 34배에 달하는 금액입니다."
       ],
-      "fullContent": "Yahoo Finance 편집장 Brian Sozzi는 수요일 연방준비은행의 금리 인상 결정과 이것이 어떻게 월스트리트와 정치 사이에 충돌을 일으키는지 분석했습니다.\nWilliam Blair 그룹의 에너지 및 전력 기술 부문 책임자인 Jed Dorsheim은 Sozzi와 함께 Tesla(TSLA)-SpaceX(SPCX) 합병 실패에 대한 일대일 대화를 나눴습니다.\n출처 : 야후파이낸스·TSLA(환율·채권).\n주제: 연준의 금리 결정과 Nvidia 및 Broadcom에 대한 Sozzi의 수익 분석.",
+      "fullContent": "핵심 사항 10년 전 Tesla에 투자한 1,000달러는 현재 28,738달러의 가치가 있으며, S&P 500의 동일한 금액인 3,324달러와 비교됩니다.\n10년 전, 1,000달러는 Tesla(TSLA)의 약 83주를 매입했습니다.\n이제 그 주식은 2025년 12월 최고치보다 30% 낮은 주가에도 불구하고 28,738달러의 가치가 있습니다.\nTesla는 12월 1일 분할 조정 $12.10으로 마감했습니다.\n현재 가격인 409.69달러로 환산하면 거의 34배에 달하는 금액입니다.",
       "image": "",
       "keywords": [
         "TSLA",
-        "환율·채권",
+        "반도체·AI",
         "Yahoo Finance · TSLA"
       ],
       "source": "Yahoo Finance · TSLA",
-      "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss"
     }
   ],
   "economyNews": [
@@ -6312,45 +6260,49 @@
       "regionLabel": "국내",
       "badgeNum": "01",
       "category": "거시·정책",
-      "title": "안효섭,’달콤한 손키스 날리는 버건디 왕자님’[O! STAR 숏폼]",
-      "summary": "배우 안효섭이 포토타임을 가지고 있다.",
+      "title": "K푸드 열풍에도 한국에만 머무는 ‘맥심’... 동서는 수출 안하나, 못하나",
+      "summary": "지난 2021년 인기를 끈 드라마 ‘빈센조’에서는 아메리카노를 ‘구정물’이라며 에스프레소만 마시는 주인공(송중기)이 한국식 커피믹스의 맛에 매료되는 장면이 등장한다.",
       "keyPoints": [
-        "배우 안효섭이 포토타임을 가지고 있다."
+        "지난 2021년 인기를 끈 드라마 ‘빈센조’에서는 아메리카노를 ‘구정물’이라며 에스프레소만 마시는 주인공(송중기)이 한국식 커피믹스의 맛에 매료되는 장면이 등장한다.",
+        "같은 해 필리핀 코스모폴리탄은 맥심 커피믹스의 구매처를 소개했고, 홍콩 사우스차이나모닝포스트는 지난 2023년 ‘무빙’과 ‘빈센조’, ‘나의 아저씨’ 등 케이(K)드라마에 등장한 한국식 커피믹스에 대해 보도했다.",
+        "이처럼 ‘K 열풍’을 타고 커피믹스에 대한 해외의 관심은 커졌지만, 국내 시장을 장악하고 있는 ##동서식품## 커피믹스의 수출 소식은 들리지 않는다.",
+        "특히 동서식품 합작사인 미국 식품 회사 몬델리즈가 커피 사업을 정리하고 있는데도, 동서식품 해외 사업에는 새로운 소식이 없어 업계의 관심이 쏠린다.",
+        "◇ 몬델리즈는 커피 사업 접었지만… 맥심 상표권은 해외에 11일 오레오(Oreo), 리츠(Ritz) 등의 브랜드를 보유한 미국 몬델리즈의 올해 3분기 보고서와 ##동서##의 3분기 보고서를 종합하면 기존 합작 사업 구조에 큰 변화는 감지되지 않는다."
       ],
-      "fullContent": "배우 안효섭이 포토타임을 가지고 있다.",
-      "image": "https://biz.chosun.com/resizer/v2/MEYGMODGGVQTOMRUG5RTKNDGHE.jpg?auth=93e40b795295bd3581f7af3940c2d73152bbb4c0dfa7586d0a3486e2dcca8708&smart=true&width=530&height=942",
+      "fullContent": "지난 2021년 인기를 끈 드라마 ‘빈센조’에서는 아메리카노를 ‘구정물’이라며 에스프레소만 마시는 주인공(송중기)이 한국식 커피믹스의 맛에 매료되는 장면이 등장한다.\n같은 해 필리핀 코스모폴리탄은 맥심 커피믹스의 구매처를 소개했고, 홍콩 사우스차이나모닝포스트는 지난 2023년 ‘무빙’과 ‘빈센조’, ‘나의 아저씨’ 등 케이(K)드라마에 등장한 한국식 커피믹스에 대해 보도했다.\n이처럼 ‘K 열풍’을 타고 커피믹스에 대한 해외의 관심은 커졌지만, 국내 시장을 장악하고 있는 ##동서식품## 커피믹스의 수출 소식은 들리지 않는다.\n특히 동서식품 합작사인 미국 식품 회사 몬델리즈가 커피 사업을 정리하고 있는데도, 동서식품 해외 사업에는 새로운 소식이 없어 업계의 관심이 쏠린다.\n◇ 몬델리즈는 커피 사업 접었지만… 맥심 상표권은 해외에 11일 오레오(Oreo), 리츠(Ritz) 등의 브랜드를 보유한 미국 몬델리즈의 올해 3분기 보고서와 ##동서##의 3분기 보고서를 종합하면 기존 합작 사업 구조에 큰 변화는 감지되지 않는다.",
+      "image": "https://biz.chosun.com/resizer/v2/SD5UQHWM6FLOTGWHYPTP2FW4VQ.JPG?auth=70b0a89eabd26b92173edaa4a8621e252bee2697f72fca135dfb57a911aaaf57&smart=true&width=4928&height=3040",
       "keywords": [
         "거시·정책",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/GE2DCNRUMZRDKMDBG5SDKYJTGI/"
+      "url": "https://biz.chosun.com/distribution/food/2026/12/11/CQEQRY7TONENXCUQX74X4BMJD4/"
     },
     {
       "id": "kr-02",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "02",
-      "category": "반도체·AI",
-      "title": "'13남매 장녀' 남보라, 母와 홈쇼핑까지 진출..김치 사업 열혈 행보",
-      "summary": "배우 남보라가 어머니와 함께 홈쇼핑 방송에 나서며 김치 사업에 남다른 열정을 드러냈다.",
+      "category": "환율·채권",
+      "title": "장동민, 결혼 간절한 양상국에 선 넘은 독설…\"결혼도 돈 빨아먹으려 하면 누가 오냐\" ('구해줘 홈즈')",
+      "summary": "홈즈’ 개그맨 장동민이 결혼을 간절히 원하는 양상국에게 거침없는 농담을 던져 웃음을 안겼다.",
       "keyPoints": [
-        "배우 남보라가 어머니와 함께 홈쇼핑 방송에 나서며 김치 사업에 남다른 열정을 드러냈다.",
-        "최근 남보라는 개인 SNS를 통해 \"겨울엔 김치죠.",
-        "지금 배추며 무, 다 맛있을 때 잖아요\"라는 글과 함께 여러 장의 사진을 게재했다.",
-        "공개된 사진에는 김치 판매를 위한 홈쇼핑 방송에 나선 남보라의 모습이 담겼다.",
-        "분홍색 앞치마에 두건을 착용한 남보라는 먹음직스럽게 차려진 김치를 소개하며 환한 미소를 짓고 있다."
+        "홈즈’ 개그맨 장동민이 결혼을 간절히 원하는 양상국에게 거침없는 농담을 던져 웃음을 안겼다.",
+        "10일 전파를 탄 MBC ‘구해줘!",
+        "홈즈’에는 용인 시민인 개그맨 양상국과 캐럴 ‘Christmas Tree’로 컴백한 가수 츄, 아나운서 김대호가 출연해 ‘양대츄’ 조합으로 호흡을 맞췄다.",
+        "이날 출연진은 양상국의 결혼에 관한 이야기를 나눴다.",
+        "결혼을 위해 노력하고 있느냐는 질문에 양상국은 “저는 너무 하고 싶어서 유튜브 콘텐츠도 결혼에 관련된”이라고 말하며 결혼 관련 콘텐츠를 시도하고 있다고 밝혔다."
       ],
-      "fullContent": "배우 남보라가 어머니와 함께 홈쇼핑 방송에 나서며 김치 사업에 남다른 열정을 드러냈다.\n최근 남보라는 개인 SNS를 통해 \"겨울엔 김치죠.\n지금 배추며 무, 다 맛있을 때 잖아요\"라는 글과 함께 여러 장의 사진을 게재했다.\n공개된 사진에는 김치 판매를 위한 홈쇼핑 방송에 나선 남보라의 모습이 담겼다.\n분홍색 앞치마에 두건을 착용한 남보라는 먹음직스럽게 차려진 김치를 소개하며 환한 미소를 짓고 있다.",
-      "image": "https://biz.chosun.com/resizer/v2/GNTDMZRUGUZTSYJTMI3WCYRQHA.jpg?auth=4e70c10b80734db03becc0a7a28e8e26cab12c1829447d34b74baf8fbec00928&smart=true&width=600&height=500",
+      "fullContent": "홈즈’ 개그맨 장동민이 결혼을 간절히 원하는 양상국에게 거침없는 농담을 던져 웃음을 안겼다.\n10일 전파를 탄 MBC ‘구해줘!\n홈즈’에는 용인 시민인 개그맨 양상국과 캐럴 ‘Christmas Tree’로 컴백한 가수 츄, 아나운서 김대호가 출연해 ‘양대츄’ 조합으로 호흡을 맞췄다.\n이날 출연진은 양상국의 결혼에 관한 이야기를 나눴다.\n결혼을 위해 노력하고 있느냐는 질문에 양상국은 “저는 너무 하고 싶어서 유튜브 콘텐츠도 결혼에 관련된”이라고 말하며 결혼 관련 콘텐츠를 시도하고 있다고 밝혔다.",
+      "image": "https://biz.chosun.com/resizer/v2/GA2DQN3GMJQWGYJQGA2DCN3DGM.png?auth=1b614fdbfe07e4a249e5c2afc32786e5d319d049616952a758733b14040e7bb7&smart=true&width=650&height=367",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/MEYTCODDHE3DSMLCG4ZGIMDFMY/"
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/MQYGMMLCGJRWGOJYMRRTMNJVMQ/"
     },
     {
       "id": "kr-03",
@@ -6358,23 +6310,23 @@
       "regionLabel": "국내",
       "badgeNum": "03",
       "category": "환율·채권",
-      "title": "광화문 스타벅스 24년 만에 폐점…저가 커피 약진",
-      "summary": "오래 영업한 스타벅스 매장이 속속 사라지고 있는데, 반면 … ▶ 영상 시청 <앵커> 커피 체인 스타벅스가 서울 광화문 한복판에 20년 넘게 지켜왔던 매장 문을 닫습니다.",
+      "title": "서울 집값 꺾였지만 전세난 계속…'5억 이하' 없다",
+      "summary": "이에 비해 전세값은 96주째 상승세를 이어가고 있어서 세입자들의 부담이 갈수록 커지고 있습니다.엄민재 기자가 보도합니다.",
       "keyPoints": [
-        "오래 영업한 스타벅스 매장이 속속 사라지고 있는데, 반면 … ▶ 영상 시청 <앵커> 커피 체인 스타벅스가 서울 광화문 한복판에 20년 넘게 지켜왔던 매장 문을 닫습니다.",
-        "오래 영업한 스타벅스 매장이 속속 사라지고 있는데, 반면 후발주자인 저가 커피의 성장세는 가파릅니다.",
-        "<기자> 2002년 겨울, 서울 광화문에 들어선 스타벅스 매장.",
-        "한때 전국 매출 1위도 기록했던 곳인데, 24년 만에 마지막 영업일을 맞았습니다."
+        "이에 비해 전세값은 96주째 상승세를 이어가고 있어서 세입자들의 부담이 갈수록 커지고 있습니다.엄민재 기자가 보도합니다.",
+        "▶ 영상 시청 <앵커> 지난주 하락세로 돌아섰던 서울 아파트값이 이번 주에는 더 떨어졌습니다.",
+        "엄민재 기자가 보도합니다.",
+        "전용 84㎡ 전세가 지난달 4억 5천만 원에 계약됐습니다."
       ],
-      "fullContent": "오래 영업한 스타벅스 매장이 속속 사라지고 있는데, 반면 … ▶ 영상 시청 <앵커> 커피 체인 스타벅스가 서울 광화문 한복판에 20년 넘게 지켜왔던 매장 문을 닫습니다.\n오래 영업한 스타벅스 매장이 속속 사라지고 있는데, 반면 후발주자인 저가 커피의 성장세는 가파릅니다.\n<기자> 2002년 겨울, 서울 광화문에 들어선 스타벅스 매장.\n한때 전국 매출 1위도 기록했던 곳인데, 24년 만에 마지막 영업일을 맞았습니다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261211/202249109.jpg",
+      "fullContent": "이에 비해 전세값은 96주째 상승세를 이어가고 있어서 세입자들의 부담이 갈수록 커지고 있습니다.엄민재 기자가 보도합니다.\n▶ 영상 시청 <앵커> 지난주 하락세로 돌아섰던 서울 아파트값이 이번 주에는 더 떨어졌습니다.\n엄민재 기자가 보도합니다.\n전용 84㎡ 전세가 지난달 4억 5천만 원에 계약됐습니다.",
+      "image": "https://img.sbs.co.kr/newimg/news/20261211/202249144.jpg",
       "keywords": [
         "환율·채권",
         "SBS 경제",
         "모닝브리핑"
       ],
       "source": "SBS 경제",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887812&plink=RSSLINK&cooper=RSSREADER"
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887929&plink=RSSLINK&cooper=RSSREADER"
     },
     {
       "id": "kr-04",
@@ -6382,48 +6334,48 @@
       "regionLabel": "국내",
       "badgeNum": "04",
       "category": "글로벌·산업",
-      "title": "서울 집값 꺾였지만 전세난 계속…'5억 이하' 없다",
-      "summary": "하지만 전셋값은 96주째 연속 상승했습니다.보도에 엄민재 기자입니다.",
+      "title": "광화문 스타벅스 24년 만에 폐점…저가 커피 약진",
+      "summary": "이곳뿐 아니라 오래 영업을 해온 스타벅스 매장들이 속속 문… ▶ 영상 시청 <앵커> 서울 광화문 한복판에서 20년 넘게 자리를 지켜왔던 스타벅스 매장이 문을 닫았습니다.",
       "keyPoints": [
-        "하지만 전셋값은 96주째 연속 상승했습니다.보도에 엄민재 기자입니다.",
-        "서울 도봉구 쌍문동 한양7차 아파트입니다.전용 84㎡ 전세가 지난달 4억 5천만 원에 계약됐습니다.서울 25개 구 중에 국민평형 평균 전셋값이 5억 원 이하인 곳은 이제 여기 1곳, 도봉구만 남았습니다.[노유진/도봉구 공인중개사 : 전세 매물은 지금 거의 없고요.",
-        "▶ 영상 시청 <앵커> 지난주 하락세로 돌아섰던 서울 아파트값이 이번 주에 더 떨어졌습니다.",
-        "하지만 전셋값은 96주째 연속 상승했습니다."
+        "이곳뿐 아니라 오래 영업을 해온 스타벅스 매장들이 속속 문… ▶ 영상 시청 <앵커> 서울 광화문 한복판에서 20년 넘게 자리를 지켜왔던 스타벅스 매장이 문을 닫았습니다.",
+        "안희재 기자가 보도합니다.",
+        "<기자> 2002년 겨울, 서울 광화문에 들어선 스타벅스 매장.",
+        "한때 전국 매출 1위도 기록했던 곳인데, 24년 만에 마지막 영업일을 맞았습니다."
       ],
-      "fullContent": "하지만 전셋값은 96주째 연속 상승했습니다.보도에 엄민재 기자입니다.\n서울 도봉구 쌍문동 한양7차 아파트입니다.전용 84㎡ 전세가 지난달 4억 5천만 원에 계약됐습니다.서울 25개 구 중에 국민평형 평균 전셋값이 5억 원 이하인 곳은 이제 여기 1곳, 도봉구만 남았습니다.[노유진/도봉구 공인중개사 : 전세 매물은 지금 거의 없고요.\n▶ 영상 시청 <앵커> 지난주 하락세로 돌아섰던 서울 아파트값이 이번 주에 더 떨어졌습니다.\n하지만 전셋값은 96주째 연속 상승했습니다.",
-      "image": "https://img.sbs.co.kr/newimg/news/20261211/202249105.jpg",
+      "fullContent": "이곳뿐 아니라 오래 영업을 해온 스타벅스 매장들이 속속 문… ▶ 영상 시청 <앵커> 서울 광화문 한복판에서 20년 넘게 자리를 지켜왔던 스타벅스 매장이 문을 닫았습니다.\n안희재 기자가 보도합니다.\n<기자> 2002년 겨울, 서울 광화문에 들어선 스타벅스 매장.\n한때 전국 매출 1위도 기록했던 곳인데, 24년 만에 마지막 영업일을 맞았습니다.",
+      "image": "https://img.sbs.co.kr/newimg/news/20261211/202249143.jpg",
       "keywords": [
         "글로벌·산업",
         "SBS 경제",
         "모닝브리핑"
       ],
       "source": "SBS 경제",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887808&plink=RSSLINK&cooper=RSSREADER"
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887928&plink=RSSLINK&cooper=RSSREADER"
     },
     {
       "id": "kr-05",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "05",
-      "category": "증시·금융",
-      "title": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가취득…지분율 50%",
-      "summary": "코스피 상장사 DL[000210]은 자회사인 DL케미칼이 석유화학제품 제조업 업체 여천NCC의 주식 6천213만6천846주를 ...",
+      "category": "반도체·AI",
+      "title": "서초구, 생명보험사회공헌재단과 'AI 마음건강 상담서비스' 맞손",
+      "summary": "협약에 따라 재단은 AI 마음건강 상담 공간(부스) 설치와 안정적인 서비스 운영을 지원하고, 서초구는 설치 장소 제공과 현장 관리, 관련 프로그램 연계 등을 맡게 된다.",
       "keyPoints": [
-        "코스피 상장사 DL[000210]은 자회사인 DL케미칼이 석유화학제품 제조업 업체 여천NCC의 주식 6천213만6천846주를 ...",
-        "주식 취득 뒤 DL케미칼의 여천NCC 지분율은 50%가 된다.",
-        "주식 취득 예정일은 내년 3월 31일이다.",
-        "DL은 이번 주식 취득의 목적을 \"국내 석유화학 산업의 구조적 공급과잉 해소 및 경쟁력 강화를 위한 여수 사업재편 참여\"라고 밝혔다.",
-        "※ 이 기사는 연합인포맥스가 제공한 공시 데이터를 토대로 알고리즘에 의해 자동 작성돼 편집자의 데스킹을 거쳤습니다."
+        "협약에 따라 재단은 AI 마음건강 상담 공간(부스) 설치와 안정적인 서비스 운영을 지원하고, 서초구는 설치 장소 제공과 현장 관리, 관련 프로그램 연계 등을 맡게 된다.",
+        "구는 다음 달 중 양재도서관과 서초청년센터 등 2곳에 마음건강 상담 공간을 설치할 예정이다.",
+        "이 서비스는 다중 양식(멀티모달) AI 기술을 활용해 이용자의 심리 상태를 분석하고 상담을 진행하며, 상담 결과지를 이용자에게 제공한다.",
+        "상담 결과에 따라 구에서 운영하는 스마트맞춤형정서지원센터, 맞춤형 소집단 프로그램은 물론 재단의 '마들랜'(자살예방 SNS상담시스템), '다들어줄개'(청소년 종합상담시스템) 등과 연계해 후속 상담을 지원한다.",
+        "고위험군으로 확인된 대상자에게는 보건소 정신건강평가상담을 진행한다."
       ],
-      "fullContent": "코스피 상장사 DL[000210]은 자회사인 DL케미칼이 석유화학제품 제조업 업체 여천NCC의 주식 6천213만6천846주를 ...\n주식 취득 뒤 DL케미칼의 여천NCC 지분율은 50%가 된다.\n주식 취득 예정일은 내년 3월 31일이다.\nDL은 이번 주식 취득의 목적을 \"국내 석유화학 산업의 구조적 공급과잉 해소 및 경쟁력 강화를 위한 여수 사업재편 참여\"라고 밝혔다.\n※ 이 기사는 연합인포맥스가 제공한 공시 데이터를 토대로 알고리즘에 의해 자동 작성돼 편집자의 데스킹을 거쳤습니다.",
-      "image": "https://img.yna.co.kr/photo/cms/2022/07/30/42/PCM20220730000042003_P2.jpg",
+      "fullContent": "협약에 따라 재단은 AI 마음건강 상담 공간(부스) 설치와 안정적인 서비스 운영을 지원하고, 서초구는 설치 장소 제공과 현장 관리, 관련 프로그램 연계 등을 맡게 된다.\n구는 다음 달 중 양재도서관과 서초청년센터 등 2곳에 마음건강 상담 공간을 설치할 예정이다.\n이 서비스는 다중 양식(멀티모달) AI 기술을 활용해 이용자의 심리 상태를 분석하고 상담을 진행하며, 상담 결과지를 이용자에게 제공한다.\n상담 결과에 따라 구에서 운영하는 스마트맞춤형정서지원센터, 맞춤형 소집단 프로그램은 물론 재단의 '마들랜'(자살예방 SNS상담시스템), '다들어줄개'(청소년 종합상담시스템) 등과 연계해 후속 상담을 지원한다.\n고위험군으로 확인된 대상자에게는 보건소 정신건강평가상담을 진행한다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211013400004_01_i_P2.jpg",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "연합뉴스",
         "모닝브리핑"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210184200008"
+      "url": "https://www.yna.co.kr/view/AKR20261211013400004"
     },
     {
       "id": "kr-06",
@@ -6431,48 +6383,45 @@
       "regionLabel": "국내",
       "badgeNum": "06",
       "category": "거시·정책",
-      "title": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
-      "summary": "해양수산부는 내년 4월부터 어항 내 수산동식물 포획·채취 행위 등을 원칙적으로 금지하는 것과 관련해 낚시를 일...",
+      "title": "[OECD 30년] ③ 성장 신화 넘어 다음 30년…한국 경제 대전환 과제",
+      "summary": "경제·혁신 7위에도 총요소생산성 30위…산업·기업 간 격차 잠재성장률 반등에도 인구 감소 부담…AI 육성·노동시장 개혁 필요",
       "keyPoints": [
-        "해양수산부는 내년 4월부터 어항 내 수산동식물 포획·채취 행위 등을 원칙적으로 금지하는 것과 관련해 낚시를 일...",
-        "해수부는 이날 설명자료를 내고 어촌·어항법 개정에 따라 어항 내 낚시가 전면 금지돼 낚시객과 관광객이 줄어들 수 있다는 우려가 제기된 데 대해 이같이 설명했다.",
-        "개정된 어촌·어항법은 어항 내 수산동식물 포획·채취 행위 등을 금지하는 내용을 담고 있으며, 내년 4월 22일부터 시행된다.",
-        "해수부는 \"어항은 어촌 주민들의 생활 터전이자 어업활동의 근거지인 동시에 많은 국민이 찾는 공간이지만, 어항 내 낚시객과 방문객의 안전사고를 예방하고 어업활동을 보장하기 위해 포획·채취 행위 등을 원칙적으로 금지했다\"고 설명했다.",
-        "다만 어촌 소득 증진과 낚시객 안전 확보 등의 조건을 충족하면 낚시 등을 허용할 수 있도록 제도화했다고 덧붙였다."
+        "경제·혁신 7위에도 총요소생산성 30위…산업·기업 간 격차 잠재성장률 반등에도 인구 감소 부담…AI 육성·노동시장 개혁 필요",
+        "경제·혁신 역량은 OECD 회원국 중 7위로 도약했지만 총요소생산성(TFP)은 30위에 머물고 산업·기업 간 생산성 격차도 뚜렷하다.",
+        "최근 반도체 호조에 힘입어 잠재성장률이 반등할 것으로 전망되지만 특정 산업에 대한 성장 의존도가 높은 데다 저출산·고령화에 따른 노동력 감소까지 예고돼 있다.",
+        "향후 30년간 지속 가능한 성장을 이어가려면 인공지능(AI) 등 신산업을 육성하고 노동시장 개혁과 규제 완화를 통해 경제 체질을 근본적으로 바꿔야 한다는 제언이 나온다.",
+        "한국경제인협회의 자체 분석 결과에 따르면, 한국의 경제·혁신 종합순위는 38개국 중 공동 7위로, OECD 가입 당시(17위)보다 10계단 상승했다."
       ],
-      "fullContent": "해양수산부는 내년 4월부터 어항 내 수산동식물 포획·채취 행위 등을 원칙적으로 금지하는 것과 관련해 낚시를 일...\n해수부는 이날 설명자료를 내고 어촌·어항법 개정에 따라 어항 내 낚시가 전면 금지돼 낚시객과 관광객이 줄어들 수 있다는 우려가 제기된 데 대해 이같이 설명했다.\n개정된 어촌·어항법은 어항 내 수산동식물 포획·채취 행위 등을 금지하는 내용을 담고 있으며, 내년 4월 22일부터 시행된다.\n해수부는 \"어항은 어촌 주민들의 생활 터전이자 어업활동의 근거지인 동시에 많은 국민이 찾는 공간이지만, 어항 내 낚시객과 방문객의 안전사고를 예방하고 어업활동을 보장하기 위해 포획·채취 행위 등을 원칙적으로 금지했다\"고 설명했다.\n다만 어촌 소득 증진과 낚시객 안전 확보 등의 조건을 충족하면 낚시 등을 허용할 수 있도록 제도화했다고 덧붙였다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/12/PYH2026111216790006500_P2.jpg",
+      "fullContent": "경제·혁신 7위에도 총요소생산성 30위…산업·기업 간 격차 잠재성장률 반등에도 인구 감소 부담…AI 육성·노동시장 개혁 필요\n경제·혁신 역량은 OECD 회원국 중 7위로 도약했지만 총요소생산성(TFP)은 30위에 머물고 산업·기업 간 생산성 격차도 뚜렷하다.\n최근 반도체 호조에 힘입어 잠재성장률이 반등할 것으로 전망되지만 특정 산업에 대한 성장 의존도가 높은 데다 저출산·고령화에 따른 노동력 감소까지 예고돼 있다.\n향후 30년간 지속 가능한 성장을 이어가려면 인공지능(AI) 등 신산업을 육성하고 노동시장 개혁과 규제 완화를 통해 경제 체질을 근본적으로 바꿔야 한다는 제언이 나온다.\n한국경제인협회의 자체 분석 결과에 따르면, 한국의 경제·혁신 종합순위는 38개국 중 공동 7위로, OECD 가입 당시(17위)보다 10계단 상승했다.",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111717400001300_P2.jpg",
       "keywords": [
         "거시·정책",
         "연합뉴스",
         "모닝브리핑"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210191800030"
+      "url": "https://www.yna.co.kr/view/AKR20261210196900002"
     },
     {
       "id": "kr-07",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "07",
-      "category": "증시·금융",
-      "title": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
-      "summary": "이재명 대통령이 국내 주식시장에 대해 여전히 저평가돼 있다며 자본시장 정상화를 핵심 경제 정책으로 꼽았다.",
+      "category": "환율·채권",
+      "title": "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은",
+      "summary": "한은, 반도체 기업 분석 설비투자 등 빼고 남은 자금 1년새 8배 늘며 사내유보금↑ 배당성향 높여 내수 촉진해야한국은행이 삼성전자와 SK하이닉스가 올해 벌어들인 순이익 가운데 배..",
       "keyPoints": [
-        "이재명 대통령이 국내 주식시장에 대해 여전히 저평가돼 있다며 자본시장 정상화를 핵심 경제 정책으로 꼽았다.",
-        "코스피가 당초 예상보다 빠르게 상승해 불안감을 느끼기도 했다면서도 구조적..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문"
+        "한은, 반도체 기업 분석 설비투자 등 빼고 남은 자금 1년새 8배 늘며 사내유보금↑ 배당성향 높여 내수 촉진해야한국은행이 삼성전자와 SK하이닉스가 올해 벌어들인 순이익 가운데 배.."
       ],
-      "fullContent": "이재명 대통령이 국내 주식시장에 대해 여전히 저평가돼 있다며 자본시장 정상화를 핵심 경제 정책으로 꼽았다.\n코스피가 당초 예상보다 빠르게 상승해 불안감을 느끼기도 했다면서도 구조적..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.ce01557190ae48e3922d88bc19479ec3_R.png",
+      "fullContent": "한은, 반도체 기업 분석 설비투자 등 빼고 남은 자금 1년새 8배 늘며 사내유보금↑ 배당성향 높여 내수 촉진해야한국은행이 삼성전자와 SK하이닉스가 올해 벌어들인 순이익 가운데 배..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20260915.daa453ba1b104b109e20f664d914e7f3_R.jpg",
       "keywords": [
-        "증시·금융",
+        "환율·채권",
         "매일경제",
         "모닝브리핑"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12231428"
+      "url": "https://www.mk.co.kr/news/economy/12231557"
     },
     {
       "id": "kr-08",
@@ -6480,71 +6429,68 @@
       "regionLabel": "국내",
       "badgeNum": "08",
       "category": "환율·채권",
-      "title": "“같은 수술인데 1900만원 차이”…다급한 환자 울리는 로봇수술비",
-      "summary": "같은 암 로봇수술을 받더라도 병원에 따라 수술비가 최대 1900만원 차이 나는 것으로 나타났다.",
+      "title": "“31일 오후 4시전 연금 넣으면 수백만원 이득” … 노후준비·절세 ‘한 번에’",
+      "summary": "연금 중도해지 땐 세금 부담…“여윳돈으로 납입해야”1년 중 ‘연금’이라는 단어가 유독 자주 들리는 12월이다.",
       "keyPoints": [
-        "같은 암 로봇수술을 받더라도 병원에 따라 수술비가 최대 1900만원 차이 나는 것으로 나타났다.",
-        "건강보험이 적용되지 않는 로봇수술의 안전성과 효과성이 충분히 검증되지 않은 상황에서.."
+        "연금 중도해지 땐 세금 부담…“여윳돈으로 납입해야”1년 중 ‘연금’이라는 단어가 유독 자주 들리는 12월이다.",
+        "연말 보너스 등 여윳돈을 연금계좌에 넣으면 연말정산 때 최대 148만..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 인베스트 > 연금 배짱 편한 은퇴 “31일 오후 4시전 연금 넣으면 수백만원 이득” … 노후준비·절세 ‘한 번에’ 류영상 기자 입력 : 2026.12.11 04:30 구글 검색 선호 추가 배짱 편한 은퇴 최신 글 “1억1000만원 넣으면 평생 월 296만원” … 국민연금으로 ‘금퇴족’ 되는 법 “이러다 노후 자금 다 날리겠어” … 5060 폐업 급증에 찾아낸 생존법",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설"
       ],
-      "fullContent": "같은 암 로봇수술을 받더라도 병원에 따라 수술비가 최대 1900만원 차이 나는 것으로 나타났다.\n건강보험이 적용되지 않는 로봇수술의 안전성과 효과성이 충분히 검증되지 않은 상황에서..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.31e67131e90843958cf7b932bff2b48f_R.png",
+      "fullContent": "연금 중도해지 땐 세금 부담…“여윳돈으로 납입해야”1년 중 ‘연금’이라는 단어가 유독 자주 들리는 12월이다.\n연말 보너스 등 여윳돈을 연금계좌에 넣으면 연말정산 때 최대 148만..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 인베스트 > 연금 배짱 편한 은퇴 “31일 오후 4시전 연금 넣으면 수백만원 이득” … 노후준비·절세 ‘한 번에’ 류영상 기자 입력 : 2026.12.11 04:30 구글 검색 선호 추가 배짱 편한 은퇴 최신 글 “1억1000만원 넣으면 평생 월 296만원” … 국민연금으로 ‘금퇴족’ 되는 법 “이러다 노후 자금 다 날리겠어” … 5060 폐업 급증에 찾아낸 생존법\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261209.076a4a0e727a40bcace85f6be82aac4d_R.png",
       "keywords": [
         "환율·채권",
         "매일경제",
         "모닝브리핑"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12231411"
+      "url": "https://www.mk.co.kr/news/economy/12231002"
     },
     {
       "id": "kr-09",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "09",
-      "category": "증시·금융",
-      "title": "뉴욕증시, CPI·브로드컴 실적 소화하며 혼조 출발",
-      "summary": "10일(현지시간) 오전 9시 49분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 553.22포인트(1.09) 하락한 50,181.95를 기록했다.",
+      "category": "반도체·AI",
+      "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓",
+      "summary": "이날 뉴욕증시에서 다우존스30 산업평균지수는 전장보다 1,586.58포인트(3.13%) 내린 49,148.59에 거래를 마쳤다.",
       "keyPoints": [
-        "10일(현지시간) 오전 9시 49분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 553.22포인트(1.09) 하락한 50,181.95를 기록했다.",
-        "스탠더드앤드푸어스(S&P) 500지수는 전장 대비 24.00포인트(0.33%) 내린 7,234.07, 나스닥 종합지수는 전장보다 32.35포인트(0.13%) 상승한 24,095.73을 가리켰다.",
-        "시장 예상치와 일치하는 수치다.",
-        "변동성이 큰 에너지와 식료품을 제외한 근원 CPI는 전년 대비 2.9% 올라 역시 시장 예상치에 부합했다.",
-        "시장 예상에는 부합했으나 여전히 높은 수준을 유지하면서 연방준비제도(Fed·연준)의 내년 1월 기준금리 25bp 인상 베팅이 강해졌다."
+        "이날 뉴욕증시에서 다우존스30 산업평균지수는 전장보다 1,586.58포인트(3.13%) 내린 49,148.59에 거래를 마쳤다.",
+        "스탠더드앤드푸어스(S&P) 500지수는 전장보다 211.50포인트(2.91%) 내린 7,046.57에, 기술주 중심의 나스닥 종합지수는 729.04포인트(3.03%) 하락한 23,334.34에 각각 마감했다."
       ],
-      "fullContent": "10일(현지시간) 오전 9시 49분 현재 뉴욕증권거래소에서 다우존스30산업평균지수는 전장보다 553.22포인트(1.09) 하락한 50,181.95를 기록했다.\n스탠더드앤드푸어스(S&P) 500지수는 전장 대비 24.00포인트(0.33%) 내린 7,234.07, 나스닥 종합지수는 전장보다 32.35포인트(0.13%) 상승한 24,095.73을 가리켰다.\n시장 예상치와 일치하는 수치다.\n변동성이 큰 에너지와 식료품을 제외한 근원 CPI는 전년 대비 2.9% 올라 역시 시장 예상치에 부합했다.\n시장 예상에는 부합했으나 여전히 높은 수준을 유지하면서 연방준비제도(Fed·연준)의 내년 1월 기준금리 25bp 인상 베팅이 강해졌다.",
-      "image": "https://img.yna.co.kr/photo/reuters/2026/12/10/PRU20261210149701009_P2.jpg",
+      "fullContent": "이날 뉴욕증시에서 다우존스30 산업평균지수는 전장보다 1,586.58포인트(3.13%) 내린 49,148.59에 거래를 마쳤다.\n스탠더드앤드푸어스(S&P) 500지수는 전장보다 211.50포인트(2.91%) 내린 7,046.57에, 기술주 중심의 나스닥 종합지수는 729.04포인트(3.03%) 하락한 23,334.34에 각각 마감했다.",
+      "image": "https://img.yna.co.kr/photo/reuters/2026/12/10/PRU20261210204301009_P2.jpg",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "연합뉴스 마켓+",
         "모닝브리핑"
       ],
       "source": "연합뉴스 마켓+",
-      "url": "https://www.yna.co.kr/view/AKR20261211000400009"
+      "url": "https://www.yna.co.kr/view/AKR20261211009251072"
     },
     {
       "id": "kr-10",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "10",
-      "category": "거시·정책",
-      "title": "李대통령 \"韓주식시장 저평가 여전…이제 조정 국면\"",
-      "summary": "이재명 대통령은 10일 국내 주식시장이 큰 변동성을 보이는 것을 두고 \"산이 높으면 골이 깊다고 이제 조정 국...",
+      "category": "증시·금융",
+      "title": "[코스피·코스닥 전 거래일(10일) 주요공시]",
+      "summary": "▲ 한화갤러리아[452260], 파이브가이즈 운영사 350억에 매각…지분 9% 유지",
       "keyPoints": [
-        "이재명 대통령은 10일 국내 주식시장이 큰 변동성을 보이는 것을 두고 \"산이 높으면 골이 깊다고 이제 조정 국...",
-        "'대통령의 Y' 출연…\"3대 민생 프로젝트, 주거·일자리·서민금융이 핵심\"",
-        "이 대통령은 이날 유튜브에 공개된 대국민 소통 유튜브 대담 방송 '대통령의 Y' 2회에서 \"여전히 우리 대한민국 주식시장은 저평가돼 있다.",
-        "자본시장 정상화는 경제 영역의 정책 중 가장 핵심\"이라며 이같이 말했다.",
-        "이 대통령은 \"임기 끝날 때쯤까지는 (코스피) 5천은 넘길 수 있겠다 생각했다\"며 \"그 후에 너무 빨리, 너무 많이 급격하게 올라가 사실 불안하기도 했다\"고 밝혔다."
+        "▲ 한화갤러리아[452260], 파이브가이즈 운영사 350억에 매각…지분 9% 유지",
+        "▲ 이마트[139480], 신세계프라퍼티로부터 동서울터미널·센터필드 지분인수",
+        "▲ 한화오션, 이번엔 4천700억 LNG-FSRU 수주…이틀새 3.7조 잭팟"
       ],
-      "fullContent": "이재명 대통령은 10일 국내 주식시장이 큰 변동성을 보이는 것을 두고 \"산이 높으면 골이 깊다고 이제 조정 국...\n'대통령의 Y' 출연…\"3대 민생 프로젝트, 주거·일자리·서민금융이 핵심\"\n이 대통령은 이날 유튜브에 공개된 대국민 소통 유튜브 대담 방송 '대통령의 Y' 2회에서 \"여전히 우리 대한민국 주식시장은 저평가돼 있다.\n자본시장 정상화는 경제 영역의 정책 중 가장 핵심\"이라며 이같이 말했다.\n이 대통령은 \"임기 끝날 때쯤까지는 (코스피) 5천은 넘길 수 있겠다 생각했다\"며 \"그 후에 너무 빨리, 너무 많이 급격하게 올라가 사실 불안하기도 했다\"고 밝혔다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110414050001300_P2.jpg",
+      "fullContent": "▲ 한화갤러리아[452260], 파이브가이즈 운영사 350억에 매각…지분 9% 유지\n▲ 이마트[139480], 신세계프라퍼티로부터 동서울터미널·센터필드 지분인수\n▲ 한화오션, 이번엔 4천700억 LNG-FSRU 수주…이틀새 3.7조 잭팟",
+      "image": "",
       "keywords": [
-        "거시·정책",
+        "증시·금융",
         "연합뉴스 마켓+",
         "모닝브리핑"
       ],
       "source": "연합뉴스 마켓+",
-      "url": "https://www.yna.co.kr/view/AKR20261210197200001"
+      "url": "https://www.yna.co.kr/view/AKR20261210191700008"
     },
     {
       "id": "kr-11",
@@ -6552,45 +6498,44 @@
       "regionLabel": "국내",
       "badgeNum": "11",
       "category": "증시·금융",
-      "title": "“오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’",
-      "summary": "코스피 1.71% 올라 5350선 주요지수 정기변경 변수 넘겨 IT섹터 편출 삼성SDI·LG전자 동시호가서 직전가 대비 반등선물·옵션 동시 만기일에다 주요 지수의 정기 변경에 따라..",
+      "title": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
+      "summary": "미국의 고물가에 따른 추가 금리 인상 우려와 인공지능(AI) 인프라 투자 불안이 겹치면서 뉴욕증시가 급락했다.",
       "keyPoints": [
-        "코스피 1.71% 올라 5350선 주요지수 정기변경 변수 넘겨 IT섹터 편출 삼성SDI·LG전자 동시호가서 직전가 대비 반등선물·옵션 동시 만기일에다 주요 지수의 정기 변경에 따라..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
-        "입력 : 2026.12.10 18:03"
+        "미국의 고물가에 따른 추가 금리 인상 우려와 인공지능(AI) 인프라 투자 불안이 겹치면서 뉴욕증시가 급락했다.",
+        "다우지수와 나스닥지수는 3% 넘게 하락했다.",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설"
       ],
-      "fullContent": "코스피 1.71% 올라 5350선 주요지수 정기변경 변수 넘겨 IT섹터 편출 삼성SDI·LG전자 동시호가서 직전가 대비 반등선물·옵션 동시 만기일에다 주요 지수의 정기 변경에 따라..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n입력 : 2026.12.10 18:03",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/10/rcv.YNA.20261210.PYH2026121018640001300_R.jpg",
+      "fullContent": "미국의 고물가에 따른 추가 금리 인상 우려와 인공지능(AI) 인프라 투자 불안이 겹치면서 뉴욕증시가 급락했다.\n다우지수와 나스닥지수는 3% 넘게 하락했다.\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/11/rcv.YNA.20261211.PRU20261211045501009_R.jpg",
       "keywords": [
         "증시·금융",
         "매일경제 증권",
         "모닝브리핑"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12231320"
+      "url": "https://www.mk.co.kr/news/world/12231566"
     },
     {
       "id": "kr-12",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "12",
-      "category": "환율·채권",
-      "title": "KB증권, 10년만에 단독대표 체제로…IB·WM 시너지 강화",
-      "summary": "강진두 대표 중심 경영체제 일원화 신속한 의사결정·자본운용 효율화 초대형 IB 경쟁력 강화에 속도KB증권이 강진두 대표 단독 체제로 전환하며 경영 효율화와 미래 성장동력 확보에 속..",
+      "category": "반도체·AI",
+      "title": "“단일종목 ETF는 태어나지 말았어야 해”…美서도 ‘최악’ 꼽혔다",
+      "summary": "美모닝스타 “올해 최악의 신규ETF” 최고의 신상품은 美 소형주 액티브미국 상장지수펀드(ETF) 시장에서도 단일종목·레버리지 ETF가 ‘최악의 신상품’으로 꼽혔다.",
       "keyPoints": [
-        "강진두 대표 중심 경영체제 일원화 신속한 의사결정·자본운용 효율화 초대형 IB 경쟁력 강화에 속도KB증권이 강진두 대표 단독 체제로 전환하며 경영 효율화와 미래 성장동력 확보에 속..",
-        "입력 : 2026.12.10 17:47"
+        "美모닝스타 “올해 최악의 신규ETF” 최고의 신상품은 美 소형주 액티브미국 상장지수펀드(ETF) 시장에서도 단일종목·레버리지 ETF가 ‘최악의 신상품’으로 꼽혔다."
       ],
-      "fullContent": "강진두 대표 중심 경영체제 일원화 신속한 의사결정·자본운용 효율화 초대형 IB 경쟁력 강화에 속도KB증권이 강진두 대표 단독 체제로 전환하며 경영 효율화와 미래 성장동력 확보에 속..\n입력 : 2026.12.10 17:47",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.4e1786784f36498482d66742257df626_R.jpg",
+      "fullContent": "美모닝스타 “올해 최악의 신규ETF” 최고의 신상품은 美 소형주 액티브미국 상장지수펀드(ETF) 시장에서도 단일종목·레버리지 ETF가 ‘최악의 신상품’으로 꼽혔다.",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/11/rcv.YNA.20261210.PEP20261210102301009_R.jpg",
       "keywords": [
-        "환율·채권",
+        "반도체·AI",
         "매일경제 증권",
         "모닝브리핑"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12231316"
+      "url": "https://www.mk.co.kr/news/stock/12231555"
     },
     {
       "id": "kr-13",
@@ -6642,24 +6587,24 @@
       "regionLabel": "국내",
       "badgeNum": "15",
       "category": "반도체·AI",
-      "title": "여친이 집 비운 사이 사고 쳤다! '女 12명과 새벽 호텔 소동' 첼시 에이스, 결별 위기설까지...英 매체 \"SNS 모든 흔적 삭제했다\"",
-      "summary": "콜 파머(24, 첼시)가 여성 12명을 포함한 일행과 새벽에 호텔을 찾았다가 경찰까지 출동하는 소동을 빚었다.",
+      "title": "51세 하리수 맞아? 확 달라진 외모에 의미심장 발언까지 “심경변화”[핫피플]",
+      "summary": "가수 겸 방송인 하리수가 달라진 비주얼을 공개했다.",
       "keyPoints": [
-        "콜 파머(24, 첼시)가 여성 12명을 포함한 일행과 새벽에 호텔을 찾았다가 경찰까지 출동하는 소동을 빚었다.",
-        "그 여파로 약혼까지 바라보던 여자친구와의 결별설에 휩싸였다.",
-        "영국 '데일리 메일'은 9일(이하 한국시간) \"파머의 독실한 기독교인 여자친구가 인스타그램에서 그의 모든 흔적을 삭제했다.",
-        "파머와 팀 동료 모건 로저스가 새벽 5시 메이페어의 한 호텔에서 쫓겨났다는 보도가 나온 뒤였다\"라며 파머의 호텔 소동 이후 달라진 여자친구 올리비아 홀더의 소셜 미디어에 주목했다.",
-        "두 사람은 지난해 12월부터 공개적으로 교제해 왔다."
+        "가수 겸 방송인 하리수가 달라진 비주얼을 공개했다.",
+        "하리수는 11일 자신의 SNS에 “갑자기 심경의 변화 앞머리 내리고 머리카락 전체 기장 50센치 잘라내기.",
+        "중단발로 변신”이라는 글과 함께 사진을 공개했다.",
+        "사진 속 하리수는 셀카를 찍으며 달라진 스타일을 선보이고 있다.",
+        "오랫동안 유지해 온 긴 머리 대신 한층 짧아진 중단발에 앞머리까지 더해 이전과는 또 다른 분위기를 완성했다."
       ],
-      "fullContent": "콜 파머(24, 첼시)가 여성 12명을 포함한 일행과 새벽에 호텔을 찾았다가 경찰까지 출동하는 소동을 빚었다.\n그 여파로 약혼까지 바라보던 여자친구와의 결별설에 휩싸였다.\n영국 '데일리 메일'은 9일(이하 한국시간) \"파머의 독실한 기독교인 여자친구가 인스타그램에서 그의 모든 흔적을 삭제했다.\n파머와 팀 동료 모건 로저스가 새벽 5시 메이페어의 한 호텔에서 쫓겨났다는 보도가 나온 뒤였다\"라며 파머의 호텔 소동 이후 달라진 여자친구 올리비아 홀더의 소셜 미디어에 주목했다.\n두 사람은 지난해 12월부터 공개적으로 교제해 왔다.",
-      "image": "https://biz.chosun.com/resizer/v2/MQZWEMJUGJSGGZBRMU4TGODGGM.jpg?auth=9fefd59155155b27f39d263037d426793f24a2b3c612703782b1fb0fddb3a218&smart=true&width=530&height=568",
+      "fullContent": "가수 겸 방송인 하리수가 달라진 비주얼을 공개했다.\n하리수는 11일 자신의 SNS에 “갑자기 심경의 변화 앞머리 내리고 머리카락 전체 기장 50센치 잘라내기.\n중단발로 변신”이라는 글과 함께 사진을 공개했다.\n사진 속 하리수는 셀카를 찍으며 달라진 스타일을 선보이고 있다.\n오랫동안 유지해 온 긴 머리 대신 한층 짧아진 중단발에 앞머리까지 더해 이전과는 또 다른 분위기를 완성했다.",
+      "image": "https://biz.chosun.com/resizer/v2/MUZDMNDBHFSGKZJTHE3TGNBVMI.png?auth=c9abc4d73fdadf8dda94da3083e0b42ea74ec7a81ecb1a75b9671848400847f6&smart=true&width=530&height=622",
       "keywords": [
         "반도체·AI",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/sports/football/2026/12/11/GM3TANTBMVSGEOJQMFSGMOLCGA/"
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/MNSDMOBTGRRTIYTCMU3GMMRSGY/"
     },
     {
       "id": "kr-16",
@@ -6667,20 +6612,24 @@
       "regionLabel": "국내",
       "badgeNum": "16",
       "category": "환율·채권",
-      "title": "김민하,’블랙으로 더 돋보이는 뼈말라 몸매’ [O! STAR 숏폼]",
-      "summary": "배우 김민하가 포토타임을 가지고 있다.",
+      "title": "'역대급 FA 폭등' 노시환 11년 307억 계약, 다시 보니 선녀같다…“FA 되면 우리가 잡는다는 보장 없어” 결국 한화가 옳았다",
+      "summary": "프로야구 SSG 랜더스 구자욱, 삼성 라이온즈 원태인, KIA 타이거즈 홍창기 등이 100억원이 넘은 대형 계약을 맺으면서 스토브리그가 뜨겁게 불타오르고 있는 가운데 한화 이글스 노시환의 연장계약이 다시 조명받고 있다.",
       "keyPoints": [
-        "배우 김민하가 포토타임을 가지고 있다."
+        "프로야구 SSG 랜더스 구자욱, 삼성 라이온즈 원태인, KIA 타이거즈 홍창기 등이 100억원이 넘은 대형 계약을 맺으면서 스토브리그가 뜨겁게 불타오르고 있는 가운데 한화 이글스 노시환의 연장계약이 다시 조명받고 있다.",
+        "올해 KBO FA 시장은 그 어느 때보다 뜨겁다.",
+        "22명의 선수가 FA 자격을 얻었고 지난 10일까지 9명의 선수가 계약을 맺었다.",
+        "계약이 성사된 선수가 아직 절반도 되지 않지만 벌써 계약 총액이 790억원에 달해 2021년(989억원), 2022년(823억1500만원)에 이어 역대 3위에 올라있다.",
+        "역대 최고 기록은 물론 사상 첫 1000억원 돌파도 예상되는 시장 상황이다."
       ],
-      "fullContent": "배우 김민하가 포토타임을 가지고 있다.",
-      "image": "https://biz.chosun.com/resizer/v2/GA3DOMZQGUYDKYRSMU3TSMZSME.jpg?auth=642f8d6d6603a35e94ace96e8cc80cc2ba3a7050271605e8d3ee574a1855b9d0&smart=true&width=530&height=942",
+      "fullContent": "프로야구 SSG 랜더스 구자욱, 삼성 라이온즈 원태인, KIA 타이거즈 홍창기 등이 100억원이 넘은 대형 계약을 맺으면서 스토브리그가 뜨겁게 불타오르고 있는 가운데 한화 이글스 노시환의 연장계약이 다시 조명받고 있다.\n올해 KBO FA 시장은 그 어느 때보다 뜨겁다.\n22명의 선수가 FA 자격을 얻었고 지난 10일까지 9명의 선수가 계약을 맺었다.\n계약이 성사된 선수가 아직 절반도 되지 않지만 벌써 계약 총액이 790억원에 달해 2021년(989억원), 2022년(823억1500만원)에 이어 역대 3위에 올라있다.\n역대 최고 기록은 물론 사상 첫 1000억원 돌파도 예상되는 시장 상황이다.",
+      "image": "https://biz.chosun.com/resizer/v2/GFRDQOBVMMZWCMZRGI3WIYRVG4.jpg?auth=273ae7781cd5aad27b0b8b14325d616affb5d0a01c25dcc8702afa418ec98884&smart=true&width=530&height=652",
       "keywords": [
         "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/GQ2DANZXGI3DIZLDGQYTCNDDGQ/"
+      "url": "https://biz.chosun.com/sports/baseball/2026/12/11/GBRTENJUMM2WEM3CMVSWKNLFMM/"
     },
     {
       "id": "kr-17",
@@ -6688,24 +6637,24 @@
       "regionLabel": "국내",
       "badgeNum": "17",
       "category": "글로벌·산업",
-      "title": "‘구자욱 308억 역대 최대 계약’ 예비 FA 최대어, 구자욱에 놀라고 금액에 놀랐다 “놀랍고 재밌는 시장, 동기부여 돼”",
-      "summary": "SSG는 10일 인천 그랜드오스티엄 CMCC홀에서 구자욱의 입단식을 개최했다.",
+      "title": "정우성에 '떨떠름'했던 혜리, 이번엔 소파에 기댔다고 논란..가혹한 시선 [Oh!쎈 이슈]",
+      "summary": "가수 겸 배우 혜리가 때아닌 시상식 태도 논란에 휩싸였다.",
       "keyPoints": [
-        "SSG는 10일 인천 그랜드오스티엄 CMCC홀에서 구자욱의 입단식을 개최했다.",
-        "2027시즌 선수단 주장 최정을 비롯해 김광현, 조병현, 노경은, 박성한, 오태곤 등 주요선수들이 참석해 구자욱에게 축하 인사를 건넸다.",
-        "박성한은 이날 인터뷰에서 “누군가의 입단식에 와본 것은 처음이라 내가 더 긴장되는 것 같다.",
-        "기대가 되고 설렌다”고 말했다.",
-        "“자욱이형에게 가장 바라는 것은 삼성에 있을 때처럼 잘해주는 것”이라고 말한 박성한은 “야구를 가장 잘해주는 게 1번이고 야구 외적으로는 우리 팀에 잘 스며들었으면 하는 바람”이라면서 “자욱이 형이 와서 우리 팀이 내년에 진짜 강해질 것 같다는 얘기를 많이 했다."
+        "가수 겸 배우 혜리가 때아닌 시상식 태도 논란에 휩싸였다.",
+        "과거 시상식에서 포착된 표정만으로도 화제의 중심에 섰던 혜리.",
+        "이번에는 앉아 있는 자세까지 평가의 대상이 되면서 지나치게 엄격한 잣대를 들이대는 것이 아니냐는 시각도 나온다.",
+        "혜리는 지난 5일과 6일 대만 가오슝 내셔널 스타디움에서 열린 '2026 아시아 아티스트 어워즈'에 참석해 '아시아 프리미어 스타'와 '베스트 액터'를 수상하며 2관왕의 영예를 안았다.",
+        "그러나 수상의 기쁨도 잠시, 뜻밖의 태도 논란이 불거졌다."
       ],
-      "fullContent": "SSG는 10일 인천 그랜드오스티엄 CMCC홀에서 구자욱의 입단식을 개최했다.\n2027시즌 선수단 주장 최정을 비롯해 김광현, 조병현, 노경은, 박성한, 오태곤 등 주요선수들이 참석해 구자욱에게 축하 인사를 건넸다.\n박성한은 이날 인터뷰에서 “누군가의 입단식에 와본 것은 처음이라 내가 더 긴장되는 것 같다.\n기대가 되고 설렌다”고 말했다.\n“자욱이형에게 가장 바라는 것은 삼성에 있을 때처럼 잘해주는 것”이라고 말한 박성한은 “야구를 가장 잘해주는 게 1번이고 야구 외적으로는 우리 팀에 잘 스며들었으면 하는 바람”이라면서 “자욱이 형이 와서 우리 팀이 내년에 진짜 강해질 것 같다는 얘기를 많이 했다.",
-      "image": "https://biz.chosun.com/resizer/v2/MMZDONBXG44DGMTGGI4DKZJRGA.jpg?auth=b732b21648c204e8b1e063c9869bcf083369a1ce2d879ff5082c0c883cdf7c4e&smart=true&width=530&height=687",
+      "fullContent": "가수 겸 배우 혜리가 때아닌 시상식 태도 논란에 휩싸였다.\n과거 시상식에서 포착된 표정만으로도 화제의 중심에 섰던 혜리.\n이번에는 앉아 있는 자세까지 평가의 대상이 되면서 지나치게 엄격한 잣대를 들이대는 것이 아니냐는 시각도 나온다.\n혜리는 지난 5일과 6일 대만 가오슝 내셔널 스타디움에서 열린 '2026 아시아 아티스트 어워즈'에 참석해 '아시아 프리미어 스타'와 '베스트 액터'를 수상하며 2관왕의 영예를 안았다.\n그러나 수상의 기쁨도 잠시, 뜻밖의 태도 논란이 불거졌다.",
+      "image": "https://biz.chosun.com/resizer/v2/GIYTEZJVGYZGEYJYGFSDKNRVGM.jpg?auth=3516a3ab130046b8697f879110810f1415c3b8c1062a61e2c27d78cddca1bccb&smart=true&width=600&height=500",
       "keywords": [
         "글로벌·산업",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/sports/baseball/2026/12/11/MVSTSOJVGE4WMNRSGEZTIZDGG4/"
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/MU3DEYZTGMYDGZBQGFSDGOBWGI/"
     },
     {
       "id": "kr-18",
@@ -6713,49 +6662,49 @@
       "regionLabel": "국내",
       "badgeNum": "18",
       "category": "증시·금융",
-      "title": "\"야구 선수들은 동료애가 없다!\" 베츠 왜 작심 발언했나, 깜짝 행보 눈길…ML 유격수들 한자리에 모은다",
-      "summary": "메이저리그 직장폐쇄로 구단과 접촉이 막힌 가운데 ‘유격수 아카데미’가 열린다.",
+      "title": "제시, 6개월만에 올린 SNS에 깜짝…힙 반이 보이는 과감한 자태",
+      "summary": "가수 제시가 과감한 스타일링으로 독보적인 섹시미를 뽐냈다.",
       "keyPoints": [
-        "메이저리그 직장폐쇄로 구단과 접촉이 막힌 가운데 ‘유격수 아카데미’가 열린다.",
-        "LA 다저스를 대표하는 스타 무키 베츠(34)가 현역 최고 유격수 바비 위트 주니어(26·캔자스시티 로열스)와 손을 잡고 특별한 자리를 준비한다.",
-        "베츠는 지난 10일(이하 한국시간) 위트와 함께 SNS를 통해 공동 성명으로 ‘유격수 아카데미’ 설립 소식을 알렸다.",
-        "메이저리그 정상급 현역 유격수들과 고교 유망주들을 한자리에 모아 훈련하며 서로 아이디어를 공유하고, 경기장 밖에서 유대감을 쌓으며 동반 성장하기 위한 목적이다.",
-        "첫 유격수 아카데미는 내달 16~19일 LA에서 열린다."
+        "가수 제시가 과감한 스타일링으로 독보적인 섹시미를 뽐냈다.",
+        "11일 제시는 자신의 인스타그램에 \"감사합니다.",
+        "다음에 또 만나요\"라는 글을 필리핀어와 영어로 올리며 함께 사진을 게시했다.",
+        "공개된 사진 속 제시는 속옷이 비치는 화이트 시스루 셔츠에 과감한 디스트로이드 디자인의 초미니 하의를 매치한 모습이다.",
+        "셔츠의 밑단을 묶어 잘록한 허리라인을 드러낸 제시는 볼륨감 넘치는 몸매로 시선을 사로잡았다."
       ],
-      "fullContent": "메이저리그 직장폐쇄로 구단과 접촉이 막힌 가운데 ‘유격수 아카데미’가 열린다.\nLA 다저스를 대표하는 스타 무키 베츠(34)가 현역 최고 유격수 바비 위트 주니어(26·캔자스시티 로열스)와 손을 잡고 특별한 자리를 준비한다.\n베츠는 지난 10일(이하 한국시간) 위트와 함께 SNS를 통해 공동 성명으로 ‘유격수 아카데미’ 설립 소식을 알렸다.\n메이저리그 정상급 현역 유격수들과 고교 유망주들을 한자리에 모아 훈련하며 서로 아이디어를 공유하고, 경기장 밖에서 유대감을 쌓으며 동반 성장하기 위한 목적이다.\n첫 유격수 아카데미는 내달 16~19일 LA에서 열린다.",
-      "image": "https://biz.chosun.com/resizer/v2/MFRDENDCGE2DGODCMQYTENJUMQ.jpg?auth=37fce9bb643b721a3ba1017508d7253fbe26af481d97a6777436205fd22d62ca&smart=true&width=650&height=433",
+      "fullContent": "가수 제시가 과감한 스타일링으로 독보적인 섹시미를 뽐냈다.\n11일 제시는 자신의 인스타그램에 \"감사합니다.\n다음에 또 만나요\"라는 글을 필리핀어와 영어로 올리며 함께 사진을 게시했다.\n공개된 사진 속 제시는 속옷이 비치는 화이트 시스루 셔츠에 과감한 디스트로이드 디자인의 초미니 하의를 매치한 모습이다.\n셔츠의 밑단을 묶어 잘록한 허리라인을 드러낸 제시는 볼륨감 넘치는 몸매로 시선을 사로잡았다.",
+      "image": "https://biz.chosun.com/resizer/v2/MEYTIZJVGMYDIZDBME3GKNRSGQ.jpg?auth=d727867eea4fd43926706f38efec7961d478511226118cd67f311150808ccc74&smart=true&width=900&height=640",
       "keywords": [
         "증시·금융",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/sports/baseball/2026/12/11/HEZGGNRTMZRTOMJYGU3GCNZWMM/"
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/GA2TOZRZHBRGMMTGHEYTCYRUHA/"
     },
     {
       "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "19",
-      "category": "반도체·AI",
-      "title": "美 타임 ‘올해의 인물’에 다리오 아모데이 앤트로픽 CEO",
-      "summary": "타임이 AI 관련 인물을 올해의 인물로 선정한 것은 2년 연속이다.",
+      "category": "환율·채권",
+      "title": "美 사이버전 지휘부에 외국 세력 침입… 공군 플랫폼서는 중국산 코드 발견",
+      "summary": "미군의 사이버 작전을 총괄하는 사이버사령부 내부 네트워크에 외국 세력이 침입한 것으로 전해졌다.",
       "keyPoints": [
-        "타임이 AI 관련 인물을 올해의 인물로 선정한 것은 2년 연속이다.",
-        "타임은 10일(현지시각) 아모데이 CEO를 올해의 인물로 선정하며 “새로운 형태의 지능을 개척하고, 새로운 시대가 가져올 가능성과 위험성에 목소리를 내며, 시대를 규정할 경쟁을 이끌었다”고 밝혔다.",
-        "샘 제이컵스 타임 편집장은 독자들에게 보낸 서한에서 “올해의 가장 중요한 뉴스들은 번번이 AI의 폭발적인 능력 향상과 연결됐으며 놀라울 정도로 자주 아모데이 자신과도 연결됐다”고 했다.",
-        "제이컵스 편집장은 아모데이 CEO를 “격변하는 현시대의 창조자”이자 “AI 시대의 예언자”라고 평가했다.",
-        "설립된 지 6년이 채 되지 않은 앤트로픽이 기술 혁신과 사업 확장 양측에서 AI 산업을 선도하고 있다고 설명했다."
+        "미군의 사이버 작전을 총괄하는 사이버사령부 내부 네트워크에 외국 세력이 침입한 것으로 전해졌다.",
+        "미 공군의 소프트웨어 배포 플랫폼에서는 중국산 코드가 발견된 뒤 접근 제한 조치가 내려졌다.",
+        "10일(현지시각) NBC방송은 사안을 아는 소식통 2명을 인용해 외국 세력이 미 사이버사령부의 내부 업무용 네트워크 두 곳에 침입했다고 보도했다.",
+        "침입 주체와 정보 유출 여부, 피해 규모는 아직 알려지지 않았다.",
+        "NBC는 이와 별도로 미 국방부의 소프트웨어 공급망을 겨냥한 사이버 공격이 진행되면서 군의 소프트웨어 개발 업무에도 접근 제한 조치가 내려졌다고 전했다."
       ],
-      "fullContent": "타임이 AI 관련 인물을 올해의 인물로 선정한 것은 2년 연속이다.\n타임은 10일(현지시각) 아모데이 CEO를 올해의 인물로 선정하며 “새로운 형태의 지능을 개척하고, 새로운 시대가 가져올 가능성과 위험성에 목소리를 내며, 시대를 규정할 경쟁을 이끌었다”고 밝혔다.\n샘 제이컵스 타임 편집장은 독자들에게 보낸 서한에서 “올해의 가장 중요한 뉴스들은 번번이 AI의 폭발적인 능력 향상과 연결됐으며 놀라울 정도로 자주 아모데이 자신과도 연결됐다”고 했다.\n제이컵스 편집장은 아모데이 CEO를 “격변하는 현시대의 창조자”이자 “AI 시대의 예언자”라고 평가했다.\n설립된 지 6년이 채 되지 않은 앤트로픽이 기술 혁신과 사업 확장 양측에서 AI 산업을 선도하고 있다고 설명했다.",
-      "image": "https://biz.chosun.com/resizer/v2/HA2WIOBWMNSGKYRUHFRTANLBGU.jpg?auth=2c4f3885c5cfbe135f2904dc26e500d1bb8d44475d3737b557192004600bf302&amp;smart=true&amp;width=5000&amp;height=3333",
+      "fullContent": "미군의 사이버 작전을 총괄하는 사이버사령부 내부 네트워크에 외국 세력이 침입한 것으로 전해졌다.\n미 공군의 소프트웨어 배포 플랫폼에서는 중국산 코드가 발견된 뒤 접근 제한 조치가 내려졌다.\n10일(현지시각) NBC방송은 사안을 아는 소식통 2명을 인용해 외국 세력이 미 사이버사령부의 내부 업무용 네트워크 두 곳에 침입했다고 보도했다.\n침입 주체와 정보 유출 여부, 피해 규모는 아직 알려지지 않았다.\nNBC는 이와 별도로 미 국방부의 소프트웨어 공급망을 겨냥한 사이버 공격이 진행되면서 군의 소프트웨어 개발 업무에도 접근 제한 조치가 내려졌다고 전했다.",
+      "image": "https://biz.chosun.com/resizer/v2/LZDFMY4DHBAWLFPAZZ5DGPREXQ.png?auth=7ddee0bb65b390250fb497bfb50385a87ebd3cbc4d03c470c332841fe9cf4aaa&amp;smart=true&amp;width=1672&amp;height=941",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/11/T5VCNXAZF5E2TGZW5PESDTNPKQ/"
+      "url": "https://biz.chosun.com/international/international_general/2026/12/11/JXM426EXKBFULK6CN6QM2BMMWE/"
     },
     {
       "id": "kr-20",
@@ -6763,24 +6712,24 @@
       "regionLabel": "국내",
       "badgeNum": "20",
       "category": "글로벌·산업",
-      "title": "늙지 않고 영원히 살 수 있을까… ‘불사 해파리’서 찾은 장수의 단서",
-      "summary": "대부분의 동물은 태어나 성장하고 늙어 죽지만 바닷속에는 이러한 생애주기를 거꾸로 돌릴 수 있는 생명체가 있다.",
+      "title": "이영애, 55세에도 이렇게 맑다고?…산소 같은 투명 피부에 '감탄'",
+      "summary": "배우 이영애가 나이를 잊은 청순한 미모와 투명한 피부로 감탄을 자아냈다.",
       "keyPoints": [
-        "대부분의 동물은 태어나 성장하고 늙어 죽지만 바닷속에는 이러한 생애주기를 거꾸로 돌릴 수 있는 생명체가 있다.",
-        "‘불사 해파리’, ‘불멸의 해파리’라 불리는 홍해파리(Turritopsis dohrnii)다.",
-        "최근 연구자들이 홍해파리의 유전자 작동 방식을 조절해 이틀 만에 성체 해파리를 어린 개체로 되돌리는 데 성공했다.",
-        "예브게니 로가예프 러시아 시리우스 과학기술대 유전학 및 생명과학 과학센터 연구책임자 연구진은 홍해파리의 세포와 유전체를 분석해 생애주기를 되돌리는 데 관여하는 생물학적 메커니즘을 확인했다고 11일 밝혔다.",
-        "해파리는 바위나 산호 등에 붙어 사는 작은 말미잘과 비슷한 ‘폴립’ 단계를 거쳐 물속을 자유롭게 헤엄치는 성체로 성장한다."
+        "배우 이영애가 나이를 잊은 청순한 미모와 투명한 피부로 감탄을 자아냈다.",
+        "11일 이영애는 자신의 SNS에 사진을 공개했다.",
+        "공개된 사진에는 소파에 앉아 커피잔을 손에 든 채 환하게 웃고 있는 이영애의 모습이 담겼다.",
+        "편안하고 자연스러운 일상 속에서도 특유의 우아한 분위기와 아름다운 미소가 눈길을 끌었다.",
+        "특히 55세라는 나이가 믿기지 않을 만큼 맑고 투명한 피부가 시선을 사로잡았다."
       ],
-      "fullContent": "대부분의 동물은 태어나 성장하고 늙어 죽지만 바닷속에는 이러한 생애주기를 거꾸로 돌릴 수 있는 생명체가 있다.\n‘불사 해파리’, ‘불멸의 해파리’라 불리는 홍해파리(Turritopsis dohrnii)다.\n최근 연구자들이 홍해파리의 유전자 작동 방식을 조절해 이틀 만에 성체 해파리를 어린 개체로 되돌리는 데 성공했다.\n예브게니 로가예프 러시아 시리우스 과학기술대 유전학 및 생명과학 과학센터 연구책임자 연구진은 홍해파리의 세포와 유전체를 분석해 생애주기를 되돌리는 데 관여하는 생물학적 메커니즘을 확인했다고 11일 밝혔다.\n해파리는 바위나 산호 등에 붙어 사는 작은 말미잘과 비슷한 ‘폴립’ 단계를 거쳐 물속을 자유롭게 헤엄치는 성체로 성장한다.",
-      "image": "https://biz.chosun.com/resizer/v2/5DPXS4GYPVEB3LPE2KJQ6ZE2LI.jpg?auth=2f914faec80e4cc431316c1caf767b362af94bae9d97cf2b9d417ec1a907c8b3&amp;smart=true&amp;width=3129&amp;height=2901",
+      "fullContent": "배우 이영애가 나이를 잊은 청순한 미모와 투명한 피부로 감탄을 자아냈다.\n11일 이영애는 자신의 SNS에 사진을 공개했다.\n공개된 사진에는 소파에 앉아 커피잔을 손에 든 채 환하게 웃고 있는 이영애의 모습이 담겼다.\n편안하고 자연스러운 일상 속에서도 특유의 우아한 분위기와 아름다운 미소가 눈길을 끌었다.\n특히 55세라는 나이가 믿기지 않을 만큼 맑고 투명한 피부가 시선을 사로잡았다.",
+      "image": "https://biz.chosun.com/resizer/v2/MFSGIYLGGAZGMYLDMQ4TSZJTGU.png?auth=5dc173d07ecd615beae76c27ec9405e5d86293e00401ea8d446af29f839c2227&smart=true&width=650&height=642",
       "keywords": [
         "글로벌·산업",
         "조선비즈",
         "모닝브리핑"
       ],
       "source": "조선비즈",
-      "url": "https://biz.chosun.com/science-chosun/science/2026/12/11/MZHDFW65UVAINBQWOOG3U3ZHZI/"
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/GFSGMY3BGJRGCYTGGZQTGNZXGU/"
     },
     {
       "id": "gl-01",
@@ -6788,23 +6737,23 @@
       "regionLabel": "해외",
       "badgeNum": "01",
       "category": "거시·정책",
-      "title": "아이슬란드 슈퍼마켓은 사장이 영국 생활비 챔피언이 되기 전에 제트기를 구입했습니다.",
-      "summary": "아이슬란드는 사장이 정부의 생활비 차르로 임명되기 직전에 개인용 고급 제트기를 구입했습니다.",
+      "title": "황은 밀수 우려 속에서 엔비디아가 칩 판매 모델을 전면 개편할 것이라고 말했다.",
+      "summary": "황이 미국 국회의원들에게 한 발언은 회사의 AI 칩이 중국으로 밀반입되어 국가 안보에 대한 우려를 불러일으켰다는 사실을 인정한 지 불과 며칠 만에 나온 것입니다.",
       "keyPoints": [
-        "아이슬란드는 사장이 정부의 생활비 차르로 임명되기 직전에 개인용 고급 제트기를 구입했습니다.",
-        "톰 에스피너(Tom Espiner) 비즈니스 리포터",
-        "게시일: 2026년 12월 10일, 14:17 GMT 2시간 전에 업데이트됨",
-        "주제: 아이슬란드 슈퍼마켓은 상사가 영국 생활비 챔피언이 되기 전에 제트기를 구입했습니다."
+        "황이 미국 국회의원들에게 한 발언은 회사의 AI 칩이 중국으로 밀반입되어 국가 안보에 대한 우려를 불러일으켰다는 사실을 인정한 지 불과 며칠 만에 나온 것입니다.",
+        "Ana Faguy 워싱턴 DC",
+        "게시일: 2026년 12월 10일, 20:34 GMT 58분 전에 업데이트됨",
+        "주제: Huang은 Nvidia가 밀수 우려 속에서 칩 판매 모델을 전면 개편할 것이라고 말했습니다."
       ],
-      "fullContent": "아이슬란드는 사장이 정부의 생활비 차르로 임명되기 직전에 개인용 고급 제트기를 구입했습니다.\n톰 에스피너(Tom Espiner) 비즈니스 리포터\n게시일: 2026년 12월 10일, 14:17 GMT 2시간 전에 업데이트됨\n주제: 아이슬란드 슈퍼마켓은 상사가 영국 생활비 챔피언이 되기 전에 제트기를 구입했습니다.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+      "fullContent": "황이 미국 국회의원들에게 한 발언은 회사의 AI 칩이 중국으로 밀반입되어 국가 안보에 대한 우려를 불러일으켰다는 사실을 인정한 지 불과 며칠 만에 나온 것입니다.\nAna Faguy 워싱턴 DC\n게시일: 2026년 12월 10일, 20:34 GMT 58분 전에 업데이트됨\n주제: Huang은 Nvidia가 밀수 우려 속에서 칩 판매 모델을 전면 개편할 것이라고 말했습니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
       "keywords": [
         "거시·정책",
         "BBC Business",
         "모닝브리핑"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-02",
@@ -6812,23 +6761,23 @@
       "regionLabel": "해외",
       "badgeNum": "02",
       "category": "반도체·AI",
-      "title": "엔비디아, 중국 스파이 스캔들로 인해 젠슨 황의 급여를 1달러로 삭감하고 벌금을 부과할 수도 있다고 경고",
-      "summary": "황의 행위로 인해 Nvidia의 운영에 대한 여러 차례 조사가 이루어졌습니다.",
+      "title": "아이슬란드 슈퍼마켓은 사장이 영국 생활비 챔피언이 되기 전에 제트기를 구입했습니다.",
+      "summary": "아이슬란드는 사장이 정부의 생활비 차르로 임명되기 직전에 개인용 고급 제트기를 구입했습니다.",
       "keyPoints": [
-        "황의 행위로 인해 Nvidia의 운영에 대한 여러 차례 조사가 이루어졌습니다.",
-        "작성자: Kali Hays(기술 기자) 및 Osmond Chia(비즈니스 기자)",
-        "게시일 2026년 12월 9일 6시간 전에 업데이트됨",
-        "게시일: 2026년 12월 9일"
+        "아이슬란드는 사장이 정부의 생활비 차르로 임명되기 직전에 개인용 고급 제트기를 구입했습니다.",
+        "톰 에스피너(Tom Espiner) 비즈니스 리포터",
+        "게시일: 2026년 12월 10일, 14:17 GMT 7시간 전에 업데이트됨",
+        "주제: 아이슬란드 슈퍼마켓은 상사가 영국 생활비 챔피언이 되기 전에 제트기를 구입했습니다."
       ],
-      "fullContent": "황의 행위로 인해 Nvidia의 운영에 대한 여러 차례 조사가 이루어졌습니다.\n작성자: Kali Hays(기술 기자) 및 Osmond Chia(비즈니스 기자)\n게시일 2026년 12월 9일 6시간 전에 업데이트됨\n게시일: 2026년 12월 9일",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+      "fullContent": "아이슬란드는 사장이 정부의 생활비 차르로 임명되기 직전에 개인용 고급 제트기를 구입했습니다.\n톰 에스피너(Tom Espiner) 비즈니스 리포터\n게시일: 2026년 12월 10일, 14:17 GMT 7시간 전에 업데이트됨\n주제: 아이슬란드 슈퍼마켓은 상사가 영국 생활비 챔피언이 되기 전에 제트기를 구입했습니다.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
       "keywords": [
         "반도체·AI",
         "BBC Business",
         "모닝브리핑"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-03",
@@ -6836,15 +6785,15 @@
       "regionLabel": "해외",
       "badgeNum": "03",
       "category": "환율·채권",
-      "title": "Royal Mail 6일 배송 의무를 변경해야 할 수도 있다고 규제 당국이 밝혔습니다.",
+      "title": "Royal Mail의 6일 배송 의무를 변경해야 할 수도 있다고 규제 당국이 밝혔습니다.",
       "summary": "Royal Mail은 현재 보편적 서비스 의무에 따라 영국 주소로 일주일에 6일 편지를 배달해야 합니다.",
       "keyPoints": [
         "Royal Mail은 현재 보편적 서비스 의무에 따라 영국 주소로 일주일에 6일 편지를 배달해야 합니다.",
         "Anuk Weerawardana 비즈니스 기자",
-        "3시간 전에 게시됨",
+        "9시간 전에 게시됨",
         "주제: Royal Mail 6일 배송 의무를 변경해야 할 수도 있다고 규제 당국이 밝혔습니다."
       ],
-      "fullContent": "Royal Mail은 현재 보편적 서비스 의무에 따라 영국 주소로 일주일에 6일 편지를 배달해야 합니다.\nAnuk Weerawardana 비즈니스 기자\n3시간 전에 게시됨\n주제: Royal Mail 6일 배송 의무를 변경해야 할 수도 있다고 규제 당국이 밝혔습니다.",
+      "fullContent": "Royal Mail은 현재 보편적 서비스 의무에 따라 영국 주소로 일주일에 6일 편지를 배달해야 합니다.\nAnuk Weerawardana 비즈니스 기자\n9시간 전에 게시됨\n주제: Royal Mail 6일 배송 의무를 변경해야 할 수도 있다고 규제 당국이 밝혔습니다.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg",
       "keywords": [
         "환율·채권",
@@ -6860,22 +6809,21 @@
       "regionLabel": "해외",
       "badgeNum": "04",
       "category": "글로벌·산업",
-      "title": "Gatwick은 두 번째 활주로와 함께 두 터미널을 모두 확장할 계획을 발표했습니다.",
-      "summary": "예산의 약 절반인 36억 파운드가 2035년까지 비상 활주로를 일상적으로 사용하도록 하고 영국에서 두 번째로 바쁜 공항에서 연간 약 100,000편의 항공편을 추가로 허용하는 작업에 사용될 것이라고 말했습니다.",
+      "title": "힐리, 내년 인플레이션에 맞춰 공공부문 임금 인상 약속 거부",
+      "summary": "총리는 성장 전망을 뛰어넘을 것이라고 확신하지만 재무부가 내년 지출 검토 전에 각 부처에 더 이상 자금을 제공하지 않을 것임을 확인했다고 말했습니다.",
       "keyPoints": [
-        "예산의 약 절반인 36억 파운드가 2035년까지 비상 활주로를 일상적으로 사용하도록 하고 영국에서 두 번째로 바쁜 공항에서 연간 약 100,000편의 항공편을 추가로 허용하는 작업에 사용될 것이라고 말했습니다.",
-        "이전에는 비용이 22억 파운드로 추정되었습니다.",
-        "주제: Gatwick은 두 번째 활주로를 따라 두 터미널을 모두 확장할 계획을 발표했습니다."
+        "총리는 성장 전망을 뛰어넘을 것이라고 확신하지만 재무부가 내년 지출 검토 전에 각 부처에 더 이상 자금을 제공하지 않을 것임을 확인했다고 말했습니다.",
+        "주제: Healey는 내년에 인플레이션에 맞춰 공공 부문 임금 인상을 약속하는 것을 거부했습니다."
       ],
-      "fullContent": "예산의 약 절반인 36억 파운드가 2035년까지 비상 활주로를 일상적으로 사용하도록 하고 영국에서 두 번째로 바쁜 공항에서 연간 약 100,000편의 항공편을 추가로 허용하는 작업에 사용될 것이라고 말했습니다.\n이전에는 비용이 22억 파운드로 추정되었습니다.\n주제: Gatwick은 두 번째 활주로를 따라 두 터미널을 모두 확장할 계획을 발표했습니다.",
-      "image": "https://i.guim.co.uk/img/media/96e5748a135b1548ae3a08ab44537fa3508a959c/259_0_1241_993/master/1241.jpg?width=140&quality=85&auto=format&fit=max&s=4e8664270aba2252549ce03cc80ee529",
+      "fullContent": "총리는 성장 전망을 뛰어넘을 것이라고 확신하지만 재무부가 내년 지출 검토 전에 각 부처에 더 이상 자금을 제공하지 않을 것임을 확인했다고 말했습니다.\n주제: Healey는 내년에 인플레이션에 맞춰 공공 부문 임금 인상을 약속하는 것을 거부했습니다.",
+      "image": "https://i.guim.co.uk/img/media/80b3a69bbf934e670997d1467e3551f89b922751/1037_1086_2878_2303/master/2878.jpg?width=140&quality=85&auto=format&fit=max&s=df190f428e83dba364a10d2e48aa680f",
       "keywords": [
         "글로벌·산업",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway"
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
     },
     {
       "id": "gl-05",
@@ -6883,21 +6831,22 @@
       "regionLabel": "해외",
       "badgeNum": "05",
       "category": "증시·금융",
-      "title": "젠슨 황, 하원 정보위원회에서 증언할 예정",
-      "summary": "국회의원들이 Nvidia의 보안 프로토콜과 회사가 외국 스파이로부터 기술을 보호하는 방법에 대한 정보를 수집하려고 시도하는 동안 Huang은 미국 하원 정보위원회의 비공개 회의에 앞서 질문을 받을 예정입니다.",
+      "title": "Gatwick은 두 번째 활주로와 함께 두 터미널을 모두 확장할 계획을 발표했습니다.",
+      "summary": "현재 재개발 비용은 70억 파운드로 예상되며 프로젝트 공항에서는 2041년까지 승객 수가 두 배로 늘어날 것으로 예상됩니다. 런던 개트윅 공항은 두 번째 활주로와 함께 두 터미널을 모두 확장하여 재개발에 드는 총 지출을 70억 파운드로 늘릴 계획을 발표했습니다.",
       "keyPoints": [
-        "국회의원들이 Nvidia의 보안 프로토콜과 회사가 외국 스파이로부터 기술을 보호하는 방법에 대한 정보를 수집하려고 시도하는 동안 Huang은 미국 하원 정보위원회의 비공개 회의에 앞서 질문을 받을 예정입니다.",
-        "주제: 하원 정보위원회에서 증언하는 Jensen Huang."
+        "현재 재개발 비용은 70억 파운드로 예상되며 프로젝트 공항에서는 2041년까지 승객 수가 두 배로 늘어날 것으로 예상됩니다. 런던 개트윅 공항은 두 번째 활주로와 함께 두 터미널을 모두 확장하여 재개발에 드는 총 지출을 70억 파운드로 늘릴 계획을 발표했습니다.",
+        "예산의 약 절반인 36억 파운드가 2035년까지 비상 활주로를 일상적으로 사용하도록 하고 영국에서 두 번째로 바쁜 공항에서 연간 약 100,000편의 항공편을 추가로 허용하는 작업에 사용될 것이라고 말했습니다.",
+        "이전에는 비용이 22억 파운드로 추정되었습니다."
       ],
-      "fullContent": "국회의원들이 Nvidia의 보안 프로토콜과 회사가 외국 스파이로부터 기술을 보호하는 방법에 대한 정보를 수집하려고 시도하는 동안 Huang은 미국 하원 정보위원회의 비공개 회의에 앞서 질문을 받을 예정입니다.\n주제: 하원 정보위원회에서 증언하는 Jensen Huang.",
-      "image": "https://i.guim.co.uk/img/media/260b5f1a1d35258a4306168aba460a521418501c/389_0_3896_3117/master/3896.jpg?width=140&quality=85&auto=format&fit=max&s=c95e33d8aa3d7c4f74799bdadcb481a3",
+      "fullContent": "현재 재개발 비용은 70억 파운드로 예상되며 프로젝트 공항에서는 2041년까지 승객 수가 두 배로 늘어날 것으로 예상됩니다. 런던 개트윅 공항은 두 번째 활주로와 함께 두 터미널을 모두 확장하여 재개발에 드는 총 지출을 70억 파운드로 늘릴 계획을 발표했습니다.\n예산의 약 절반인 36억 파운드가 2035년까지 비상 활주로를 일상적으로 사용하도록 하고 영국에서 두 번째로 바쁜 공항에서 연간 약 100,000편의 항공편을 추가로 허용하는 작업에 사용될 것이라고 말했습니다.\n이전에는 비용이 22억 파운드로 추정되었습니다.",
+      "image": "https://i.guim.co.uk/img/media/0ee3d132b2b1933ec7b7acf75c6f1ff8ea7eaf8c/450_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=bd82105521705ce05d29d1199bb85105",
       "keywords": [
         "증시·금융",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway"
     },
     {
       "id": "gl-06",
@@ -6905,22 +6854,22 @@
       "regionLabel": "해외",
       "badgeNum": "06",
       "category": "거시·정책",
-      "title": "영국 기업 Nscale, 자금 압박으로 인해 Anthropic 데이터 센터 작업 중단",
-      "summary": "Nvidia 지원 회사의 미국 웨스트버지니아 현장 '일시적 중단'으로 AI 구축 자금에 대한 우려가 가중됨",
+      "title": "젠슨 황, 하원 정보위원회 증언에서 유감 표명",
+      "summary": "Guardian이 입수한 증언의 사본에 따르면 황은 위원회에서 준비한 성명에서 \"나는 Nvidia와 같은 회사의 리더가 해야 하는 방식으로 [내 장치를] 보호하지 않았습니다\"라고 말했습니다.",
       "keyPoints": [
-        "Nvidia 지원 회사의 미국 웨스트버지니아 현장 '일시적 중단'으로 AI 구축 자금에 대한 우려가 가중됨",
-        "칩 회사 엔비디아(Nvidia)의 지원을 받는 엔스케일(Nscale)은 웨스트버지니아 언덕에 있는 거대한 데이터센터 클러스터에 대한 작업을 \"일시적으로 중단\"할 것이라고 말했습니다.",
-        "데이터센터는 Anthropic을 위해 건설될 예정이었고, 지난 8월 Anthropic은 AI 모델을 구동하기 위해 이 사이트를 사용하여 최대 450억 달러를 지출할 것이라고 밝혔습니다."
+        "Guardian이 입수한 증언의 사본에 따르면 황은 위원회에서 준비한 성명에서 \"나는 Nvidia와 같은 회사의 리더가 해야 하는 방식으로 [내 장치를] 보호하지 않았습니다\"라고 말했습니다.",
+        "“더 조심했어야 했는데.” 계속 읽으세요...",
+        "주제: Jensen Huang은 하원 정보위원회 증언에서 후회를 표명했습니다."
       ],
-      "fullContent": "Nvidia 지원 회사의 미국 웨스트버지니아 현장 '일시적 중단'으로 AI 구축 자금에 대한 우려가 가중됨\n칩 회사 엔비디아(Nvidia)의 지원을 받는 엔스케일(Nscale)은 웨스트버지니아 언덕에 있는 거대한 데이터센터 클러스터에 대한 작업을 \"일시적으로 중단\"할 것이라고 말했습니다.\n데이터센터는 Anthropic을 위해 건설될 예정이었고, 지난 8월 Anthropic은 AI 모델을 구동하기 위해 이 사이트를 사용하여 최대 450억 달러를 지출할 것이라고 밝혔습니다.",
-      "image": "https://i.guim.co.uk/img/media/8a901eef5ae46b9b1841212ae0befd3de3db8597/336_0_1339_1071/master/1339.jpg?width=140&quality=85&auto=format&fit=max&s=071bd0042a3d82cfd8efd4ec5206d68c",
+      "fullContent": "Guardian이 입수한 증언의 사본에 따르면 황은 위원회에서 준비한 성명에서 \"나는 Nvidia와 같은 회사의 리더가 해야 하는 방식으로 [내 장치를] 보호하지 않았습니다\"라고 말했습니다.\n“더 조심했어야 했는데.” 계속 읽으세요...\n주제: Jensen Huang은 하원 정보위원회 증언에서 후회를 표명했습니다.",
+      "image": "https://i.guim.co.uk/img/media/c20d4ee566b6b36094da3b19c25fd73d05092d37/1176_133_3904_3123/master/3904.jpg?width=140&quality=85&auto=format&fit=max&s=dd71664eabaf327d50868397bbe11425",
       "keywords": [
         "거시·정책",
         "The Guardian",
         "모닝브리핑"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
     },
     {
       "id": "gl-07",
@@ -6928,13 +6877,37 @@
       "regionLabel": "해외",
       "badgeNum": "07",
       "category": "반도체·AI",
+      "title": "다리오 아모데이(Dario Amodei)가 승자로 밝혀진 후 예측 시장은 '올해의 인물'로 떠오릅니다.",
+      "summary": "Anthropic CEO인 Dario Amodei가 이 영예를 받을 확률은 단 1%에 불과했습니다.",
+      "keyPoints": [
+        "Anthropic CEO인 Dario Amodei가 이 영예를 받을 확률은 단 1%에 불과했습니다.",
+        "뉴욕 시장 조란 맘다니(Zohran Mamdani)의 확률은 90%가 넘었습니다.",
+        "주제: 예측 시장은 Dario Amodei가 승자로 밝혀진 후 '올해의 인물'로 선정되었습니다."
+      ],
+      "fullContent": "Anthropic CEO인 Dario Amodei가 이 영예를 받을 확률은 단 1%에 불과했습니다.\n뉴욕 시장 조란 맘다니(Zohran Mamdani)의 확률은 90%가 넘었습니다.\n주제: 예측 시장은 Dario Amodei가 승자로 밝혀진 후 '올해의 인물'로 선정되었습니다.",
+      "image": "",
+      "keywords": [
+        "반도체·AI",
+        "CNBC Finance",
+        "모닝브리핑"
+      ],
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+    },
+    {
+      "id": "gl-08",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "08",
+      "category": "반도체·AI",
       "title": "미국 경쟁업체가 성능을 장악하고 비용 격차를 극복하면서 중국 AI 모델이 입지를 잃음",
       "summary": "목요일 현재, 업계 인텔리전스 벤치마크를 운영하는 인공 분석(Artificial Analysis) 순위에서 중국 AI 모델은 상위 10위 안에 들지 않았습니다.",
       "keyPoints": [
         "목요일 현재, 업계 인텔리전스 벤치마크를 운영하는 인공 분석(Artificial Analysis) 순위에서 중국 AI 모델은 상위 10위 안에 들지 않았습니다.",
-        "주제: 미국 경쟁업체가 성능을 장악하고 비용 격차를 극복하면서 중국 AI 모델이 입지를 잃습니다."
+        "주제: 미국 경쟁업체가 성능을 장악하고 비용 격차를 극복하면서 중국 AI 모델이 입지를 잃습니다.",
+        "전체 기사 세부정보는 아래 원본 소스 링크를 통해 확인할 수 있습니다."
       ],
-      "fullContent": "목요일 현재, 업계 인텔리전스 벤치마크를 운영하는 인공 분석(Artificial Analysis) 순위에서 중국 AI 모델은 상위 10위 안에 들지 않았습니다.\n주제: 미국 경쟁업체가 성능을 장악하고 비용 격차를 극복하면서 중국 AI 모델이 입지를 잃습니다.",
+      "fullContent": "목요일 현재, 업계 인텔리전스 벤치마크를 운영하는 인공 분석(Artificial Analysis) 순위에서 중국 AI 모델은 상위 10위 안에 들지 않았습니다.\n주제: 미국 경쟁업체가 성능을 장악하고 비용 격차를 극복하면서 중국 AI 모델이 입지를 잃습니다.\n전체 기사 세부정보는 아래 원본 소스 링크를 통해 확인할 수 있습니다.",
       "image": "",
       "keywords": [
         "반도체·AI",
@@ -6943,28 +6916,6 @@
       ],
       "source": "CNBC Finance",
       "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
-    },
-    {
-      "id": "gl-08",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "08",
-      "category": "환율·채권",
-      "title": "연준의 금리 결정과 Warsh의 기자 회견에서 얻은 5가지 주요 시사점은 다음과 같습니다.",
-      "summary": "수요일에 연준은 금리를 1/4%포인트 인상했습니다.",
-      "keyPoints": [
-        "수요일에 연준은 금리를 1/4%포인트 인상했습니다.",
-        "주제: 연준의 금리 결정과 Warsh의 기자 회견에서 얻은 5가지 핵심 내용은 다음과 같습니다."
-      ],
-      "fullContent": "수요일에 연준은 금리를 1/4%포인트 인상했습니다.\n주제: 연준의 금리 결정과 Warsh의 기자 회견에서 얻은 5가지 핵심 내용은 다음과 같습니다.",
-      "image": "",
-      "keywords": [
-        "환율·채권",
-        "CNBC Finance",
-        "모닝브리핑"
-      ],
-      "source": "CNBC Finance",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
     }
   ],
   "schedule": [
