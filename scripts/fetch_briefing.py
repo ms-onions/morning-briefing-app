@@ -46,8 +46,8 @@ NOISE_PATTERNS = [
 
 BIGTECH_PATTERNS = [
     ("Tesla", r"\b(tsla|tesla|elon musk|cybertruck|optimus|fsd|autopilot)\b"),
-    ("Microsoft", r"\b(msft|microsoft|satya nadella|copilot|azure|xbox)\b"),
     ("Google", r"\b(googl|goog|google|alphabet|sundar pichai|gemini|deepmind|waymo|youtube)\b"),
+    ("Microsoft", r"\b(msft|microsoft|satya nadella|copilot|azure|xbox)\b"),
     ("NVIDIA", r"\b(nvda|nvidia|jensen huang|cuda|blackwell|rubin|geforce)\b"),
     ("Apple", r"\b(aapl|apple|tim cook|iphone|ipad|macbook|ios|vision pro|siri)\b"),
     ("Amazon", r"\b(amzn|amazon|andy jassy|aws|prime)\b"),
@@ -91,6 +91,14 @@ def detect_bigtech_label(title, summary="", default_tag="BigTech"):
     if default_tag and default_tag not in ("BigTech", "TechCrunch", "The Verge", "Ars Technica", "WIRED", "CNBC Tech"):
         return default_tag
     return "BigTech"
+
+
+def get_bigtech_sort_rank(tag):
+    if tag in ("Tesla", "Google", "Microsoft"):
+        return 0
+    if tag and tag != "BigTech":
+        return 1
+    return 2
 
 
 def is_korean_domestic_article(title, summary=""):
@@ -572,7 +580,6 @@ def parse_entries_to_items(entries, region, default_source, start_idx=1, limit=2
 
 
 def fetch_domestic_news(limit=20):
-    """국내 경제 뉴스 20건 (조선비즈 제외 · 주요 경제전문지 중심)"""
     feeds = [
         ("https://www.hankyung.com/feed/economy", "한국경제", 2),
         ("https://www.mk.co.kr/rss/30100041/", "매일경제", 2),
@@ -637,7 +644,6 @@ def fetch_domestic_news(limit=20):
 
 
 def fetch_global_news_with_images(limit=20):
-    """해외 경제 뉴스 20건 (영문 원문 유지 · 주요 글로벌 경제매체 종합)"""
     feeds = [
         ("https://feeds.bbci.co.uk/news/business/rss.xml", "BBC Business", 4),
         ("https://www.theguardian.com/uk/business/rss", "The Guardian", 4),
@@ -697,71 +703,48 @@ def fetch_global_news_with_images(limit=20):
 
 
 def fetch_priority_bigtech_news(limit=20):
-    """빅테크 뉴스 20건 (MSFT/GOOGL/TSLA 우선 + TechCrunch, The Verge, Ars Technica, Wired, CNBC Tech, Yahoo Finance 종합)"""
+    """빅테크 뉴스 20건: Tesla/Google/Microsoft 최상단 -> 기타 빅테크 기업 -> 미확인(BigTech) 최후순위"""
     feeds = [
-        ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT,GOOGL,TSLA&region=US&lang=en-US", "Yahoo Finance", 4, "BigTech"),
+        ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSLA,GOOGL,MSFT&region=US&lang=en-US", "Yahoo Finance", 6, "BigTech"),
         ("https://techcrunch.com/feed/", "TechCrunch", 4, "TechCrunch"),
         ("https://www.theverge.com/rss/index.xml", "The Verge", 3, "The Verge"),
         ("https://feeds.arstechnica.com/arstechnica/index", "Ars Technica", 3, "Ars Technica"),
         ("https://www.wired.com/feed/rss", "WIRED", 2, "WIRED"),
         ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910", "CNBC Tech", 2, "CNBC Tech"),
-        ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,AAPL,AMZN,META,AVGO,AMD&region=US&lang=en-US", "Yahoo Finance · Semi/AI", 2, "BigTech"),
+        ("https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA,AAPL,AMZN,META,AVGO,AMD&region=US&lang=en-US", "Yahoo Finance · Semi/AI", 4, "BigTech"),
     ]
     collected = []
     seen_keys = set()
 
     for feed_url, default_src, quota, tag in feeds:
-        if len(collected) >= limit:
-            break
         feed = feedparser.parse(feed_url)
         items = parse_entries_to_items(
             feed.entries,
             region="global",
             default_source=default_src,
             start_idx=len(collected) + 1,
-            limit=quota + 8,
+            limit=quota + 10,
             tag_prefix=tag,
             region_label="빅테크",
         )
         added = 0
         for item in items:
             key = normalize_title_key(item["title"])
-            if key and key not in seen_keys and added < quota and len(collected) < limit:
+            if key and key not in seen_keys and added < quota:
                 seen_keys.add(key)
                 collected.append(item)
                 added += 1
 
-    if len(collected) < limit:
-        for feed_url, default_src, _, tag in feeds:
-            if len(collected) >= limit:
-                break
-            feed = feedparser.parse(feed_url)
-            items = parse_entries_to_items(
-                feed.entries,
-                region="global",
-                default_source=default_src,
-                start_idx=len(collected) + 1,
-                limit=limit * 2,
-                tag_prefix=tag,
-                region_label="빅테크",
-            )
-            for item in items:
-                key = normalize_title_key(item["title"])
-                if key and key not in seen_keys and len(collected) < limit:
-                    seen_keys.add(key)
-                    collected.append(item)
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        collected = list(executor.map(enrich_article_details, collected))
 
-    priority_regex = re.compile(r"(msft|microsoft|googl|goog|google|alphabet|tsla|tesla)", re.IGNORECASE)
-    priority_items = [x for x in collected if priority_regex.search(f"{x['title']} {x['summary']}")]
-    other_items = [x for x in collected if not priority_regex.search(f"{x['title']} {x['summary']}")]
-    ordered = (priority_items + other_items)[:limit]
+    collected.sort(key=lambda it: get_bigtech_sort_rank(it.get("badgeTag", "BigTech")))
+    ordered = collected[:limit]
 
     for idx, item in enumerate(ordered, start=1):
         item["id"] = f"bt-{idx:02d}"
         item["badgeNum"] = f"{idx:02d}"
 
-    with ThreadPoolExecutor(max_workers=5) as executor:
-        ordered = list(executor.map(enrich_article_details, ordered))
     return deduplicate_shared_boilerplate(ordered)
 
 
