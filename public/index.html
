@@ -327,15 +327,8 @@
         </div>
       </div>
 
-      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-        <span class="text-[11px] font-extrabold text-indigo-500 shrink-0 mr-1">TAG</span>
-        <button data-category="all" class="cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 text-white transition">전체</button>
-        <button data-category="증시·금융" class="cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50/90 dark:bg-slate-800 text-emerald-700 dark:text-slate-300 border border-emerald-200/70 dark:border-slate-700 transition">증시·금융</button>
-        <button data-category="거시·정책" class="cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-blue-50/90 dark:bg-slate-800 text-blue-700 dark:text-slate-300 border border-blue-200/70 dark:border-slate-700 transition">거시·정책</button>
-        <button data-category="반도체·AI" class="cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-violet-50/90 dark:bg-slate-800 text-violet-700 dark:text-slate-300 border border-violet-200/70 dark:border-slate-700 transition">반도체·AI</button>
-        <button data-category="환율·채권" class="cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50/90 dark:bg-slate-800 text-amber-700 dark:text-slate-300 border border-amber-200/70 dark:border-slate-700 transition">환율·채권</button>
-        <button data-category="글로벌·산업" class="cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-rose-50/90 dark:bg-slate-800 text-rose-700 dark:text-slate-300 border border-rose-200/70 dark:border-slate-700 transition">글로벌·산업</button>
-      </div>
+      <!-- 탭에 따라 동적으로 바뀌는 TAG 필터 바 -->
+      <div id="tagFilterContainer" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
     </div>
 
     <div class="flex items-center justify-between px-1">
@@ -515,6 +508,30 @@
       timeframe: 'daily'
     };
 
+    const ECON_TAG_LIST = [
+      { value: 'all', label: '전체', pillClass: 'bg-white/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700' },
+      { value: '증시·금융', label: '증시·금융', pillClass: 'bg-emerald-50/90 dark:bg-slate-800 text-emerald-700 dark:text-slate-300 border border-emerald-200/70 dark:border-slate-700' },
+      { value: '거시·정책', label: '거시·정책', pillClass: 'bg-blue-50/90 dark:bg-slate-800 text-blue-700 dark:text-slate-300 border border-blue-200/70 dark:border-slate-700' },
+      { value: '반도체·AI', label: '반도체·AI', pillClass: 'bg-violet-50/90 dark:bg-slate-800 text-violet-700 dark:text-slate-300 border border-violet-200/70 dark:border-slate-700' },
+      { value: '환율·채권', label: '환율·채권', pillClass: 'bg-amber-50/90 dark:bg-slate-800 text-amber-700 dark:text-slate-300 border border-amber-200/70 dark:border-slate-700' },
+      { value: '글로벌·산업', label: '글로벌·산업', pillClass: 'bg-rose-50/90 dark:bg-slate-800 text-rose-700 dark:text-slate-300 border border-rose-200/70 dark:border-slate-700' }
+    ];
+
+    const BIGTECH_TAG_LIST = [
+      { value: 'all', label: '전체', pillClass: 'bg-white/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700' },
+      { value: 'Tesla', label: 'Tesla', pillClass: 'bg-rose-50/90 dark:bg-slate-800 text-rose-700 dark:text-slate-300 border border-rose-200/70 dark:border-slate-700' },
+      { value: 'Google', label: 'Google', pillClass: 'bg-amber-50/90 dark:bg-slate-800 text-amber-700 dark:text-slate-300 border border-amber-200/70 dark:border-slate-700' },
+      { value: 'Microsoft', label: 'Microsoft', pillClass: 'bg-sky-50/90 dark:bg-slate-800 text-sky-700 dark:text-slate-300 border border-sky-200/70 dark:border-slate-700' },
+      { value: 'NVIDIA', label: 'NVIDIA', pillClass: 'bg-emerald-50/90 dark:bg-slate-800 text-emerald-700 dark:text-slate-300 border border-emerald-200/70 dark:border-slate-700' },
+      { value: 'Apple', label: 'Apple', pillClass: 'bg-slate-100/90 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700' },
+      { value: 'Amazon', label: 'Amazon', pillClass: 'bg-orange-50/90 dark:bg-slate-800 text-orange-700 dark:text-slate-300 border border-orange-200/70 dark:border-slate-700' },
+      { value: 'Meta', label: 'Meta', pillClass: 'bg-indigo-50/90 dark:bg-slate-800 text-indigo-700 dark:text-slate-300 border border-indigo-200/70 dark:border-slate-700' },
+      { value: 'AMD', label: 'AMD', pillClass: 'bg-red-50/90 dark:bg-slate-800 text-red-700 dark:text-slate-300 border border-red-200/70 dark:border-slate-700' },
+      { value: 'Broadcom', label: 'Broadcom', pillClass: 'bg-cyan-50/90 dark:bg-slate-800 text-cyan-700 dark:text-slate-300 border border-cyan-200/70 dark:border-slate-700' },
+      { value: 'Micron', label: 'Micron', pillClass: 'bg-blue-50/90 dark:bg-slate-800 text-blue-700 dark:text-slate-300 border border-blue-200/70 dark:border-slate-700' },
+      { value: 'OpenAI', label: 'OpenAI', pillClass: 'bg-teal-50/90 dark:bg-slate-800 text-teal-700 dark:text-slate-300 border border-teal-200/70 dark:border-slate-700' }
+    ];
+
     const CATEGORY_COLORS = {
       '증시·금융': 'bg-emerald-50 text-emerald-700 border-emerald-200/80 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800',
       '거시·정책': 'bg-blue-50 text-blue-700 border-blue-200/80 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-800',
@@ -531,6 +548,9 @@
       'Apple': 'bg-slate-100 text-slate-700 border-slate-200/80 dark:bg-slate-800 dark:text-slate-200 dark:border-slate-700',
       'Amazon': 'bg-orange-50 text-orange-700 border-orange-200/80 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800',
       'Meta': 'bg-indigo-50 text-indigo-700 border-indigo-200/80 dark:bg-indigo-950/60 dark:text-indigo-300 dark:border-indigo-800',
+      'AMD': 'bg-red-50 text-red-700 border-red-200/80 dark:bg-red-950/60 dark:text-red-300 dark:border-red-800',
+      'Broadcom': 'bg-cyan-50 text-cyan-700 border-cyan-200/80 dark:bg-cyan-950/60 dark:text-cyan-300 dark:border-cyan-800',
+      'Micron': 'bg-blue-50 text-blue-700 border-blue-200/80 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-800',
       'OpenAI': 'bg-teal-50 text-teal-700 border-teal-200/80 dark:bg-teal-950/60 dark:text-teal-300 dark:border-teal-800'
     };
 
@@ -547,8 +567,30 @@
       '정규장': 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
     };
 
+    function renderTagFilterPills() {
+      const container = document.getElementById('tagFilterContainer');
+      if (!container) return;
+      const list = currentMainTab === 'bigtech' ? BIGTECH_TAG_LIST : ECON_TAG_LIST;
+      const pillsHTML = list.map(t => {
+        const isActive = newsState.category === t.value;
+        const cls = isActive
+          ? 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 text-white transition'
+          : `cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold ${t.pillClass} transition`;
+        return `<button type="button" onclick="selectCategoryTag('${t.value}')" class="${cls}">${t.label}</button>`;
+      }).join('');
+      container.innerHTML = `<span class="text-[11px] font-extrabold text-indigo-500 shrink-0 mr-1">TAG</span>${pillsHTML}`;
+    }
+
+    function selectCategoryTag(val) {
+      newsState.category = val;
+      renderTagFilterPills();
+      renderNewsSection();
+    }
+
     function switchMainTab(tab) {
       currentMainTab = tab;
+      newsState.category = 'all';
+
       const marketView = document.getElementById('marketView');
       const newsView = document.getElementById('newsView');
       const bigTechSec = document.getElementById('bigTechNewsSection');
@@ -585,6 +627,7 @@
         bigTechSec.classList.toggle('hidden', tab !== 'bigtech');
         domesticSec.classList.toggle('hidden', tab !== 'domestic');
         globalSec.classList.toggle('hidden', tab !== 'global');
+        renderTagFilterPills();
         renderNewsSection();
       }
 
@@ -1155,33 +1198,44 @@
       return true;
     }
 
+    function inferBigTechTag(item) {
+      if (item.badgeTag && item.badgeTag !== 'BigTech') return item.badgeTag;
+      const txt = `${item.title || ''} ${item.summary || ''}`;
+      if (/\b(tsla|tesla|elon musk|cybertruck|optimus|fsd|autopilot)\b/i.test(txt)) return 'Tesla';
+      if (/\b(googl|goog|google|alphabet|sundar pichai|gemini|deepmind|waymo|youtube)\b/i.test(txt)) return 'Google';
+      if (/\b(msft|microsoft|satya nadella|copilot|azure|xbox)\b/i.test(txt)) return 'Microsoft';
+      if (/\b(nvda|nvidia|jensen huang|cuda|blackwell|rubin|geforce)\b/i.test(txt)) return 'NVIDIA';
+      if (/\b(aapl|apple|tim cook|iphone|ipad|macbook|ios|vision pro|siri)\b/i.test(txt)) return 'Apple';
+      if (/\b(amzn|amazon|andy jassy|aws|prime)\b/i.test(txt)) return 'Amazon';
+      if (/\b(meta|facebook|instagram|whatsapp|mark zuckerberg|llama|quest)\b/i.test(txt)) return 'Meta';
+      if (/\b(avgo|broadcom|vmware)\b/i.test(txt)) return 'Broadcom';
+      if (/\b(mu|micron|hbm)\b/i.test(txt)) return 'Micron';
+      if (/\b(amd|advanced micro devices|lisa su|ryzen|epyc|instinct)\b/i.test(txt)) return 'AMD';
+      if (/\b(openai|chatgpt|sam altman|sora)\b/i.test(txt)) return 'OpenAI';
+      return item.badgeTag || 'BigTech';
+    }
+
     function matchNewsFilter(item) {
       if (newsState.bookmarkOnly && !newsState.bookmarks.includes(item.id)) return false;
-      if (newsState.category !== 'all' && item.category !== newsState.category) return false;
+      if (newsState.category !== 'all') {
+        if (currentMainTab === 'bigtech') {
+          const brand = inferBigTechTag(item);
+          if (brand !== newsState.category) return false;
+        } else {
+          if (item.category !== newsState.category) return false;
+        }
+      }
       if (newsState.search.trim() !== '') {
         const q = newsState.search.trim().toLowerCase();
+        const brand = inferBigTechTag(item).toLowerCase();
         const hit = (item.title || '').toLowerCase().includes(q)
           || (item.summary || '').toLowerCase().includes(q)
           || (item.keyPoints || []).join(' ').toLowerCase().includes(q)
           || (item.source || '').toLowerCase().includes(q)
-          || (item.badgeTag || '').toLowerCase().includes(q);
+          || brand.includes(q);
         if (!hit) return false;
       }
       return true;
-    }
-
-    function inferBigTechTag(item) {
-      if (item.badgeTag) return item.badgeTag;
-      const txt = `${item.title || ''} ${item.summary || ''}`;
-      if (/\b(tsla|tesla|elon musk|cybertruck|optimus|fsd)\b/i.test(txt)) return 'Tesla';
-      if (/\b(msft|microsoft|satya nadella|copilot|azure)\b/i.test(txt)) return 'Microsoft';
-      if (/\b(googl|goog|google|alphabet|gemini|waymo|youtube)\b/i.test(txt)) return 'Google';
-      if (/\b(nvda|nvidia|jensen huang|cuda|blackwell)\b/i.test(txt)) return 'NVIDIA';
-      if (/\b(aapl|apple|iphone|ipad|macbook|ios)\b/i.test(txt)) return 'Apple';
-      if (/\b(amzn|amazon|aws|prime)\b/i.test(txt)) return 'Amazon';
-      if (/\b(meta|facebook|instagram|whatsapp|mark zuckerberg|llama)\b/i.test(txt)) return 'Meta';
-      if (/\b(openai|chatgpt|sam altman)\b/i.test(txt)) return 'OpenAI';
-      return 'BigTech';
     }
 
     function createNewsCardHTML(item, options = {}) {
@@ -1198,6 +1252,8 @@
         ? 'bg-gradient-to-br from-blue-500 to-indigo-600 text-white'
         : 'bg-gradient-to-br from-fuchsia-500 to-rose-600 text-white');
 
+      const displayNum = options.displayNum || item.badgeNum;
+
       const thumbHTML = item.image
         ? `<div class="mb-2.5 overflow-hidden rounded-xl border border-indigo-100/80 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
              <img src="${item.image}" alt="" loading="lazy" class="w-full h-24 sm:h-32 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.style.display='none'" />
@@ -1211,7 +1267,7 @@
           <div>
             <div class="flex items-center justify-between gap-1.5 mb-2.5">
               <div class="flex items-center gap-1.5 flex-wrap">
-                <span class="inline-flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 rounded-lg text-[11px] sm:text-xs font-black ${numBadge} shrink-0 shadow-2xs">${item.badgeNum}</span>
+                <span class="inline-flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 rounded-lg text-[11px] sm:text-xs font-black ${numBadge} shrink-0 shadow-2xs">${displayNum}</span>
                 <span class="px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold border ${catStyle}">${displayTag}</span>
               </div>
               <div class="flex items-center gap-0.5 shrink-0">
@@ -1236,12 +1292,19 @@
       `;
     }
 
+    function getBigTechBrandPriority(tag) {
+      if (tag === 'Tesla' || tag === 'Google' || tag === 'Microsoft') return 0;
+      if (tag && tag !== 'BigTech') return 1;
+      return 2;
+    }
+
     function getSortedBigTechNews() {
-      const priorityRegex = /(msft|microsoft|googl|goog|google|alphabet|tsla|tesla)/i;
       const rawBtNews = [...(briefingData.bigTechNews || [])];
-      const priorityNews = rawBtNews.filter(n => priorityRegex.test(`${n.title} ${n.summary}`));
-      const otherNews = rawBtNews.filter(n => !priorityRegex.test(`${n.title} ${n.summary}`));
-      return [...priorityNews, ...otherNews];
+      return rawBtNews.sort((a, b) => {
+        const rankA = getBigTechBrandPriority(inferBigTechTag(a));
+        const rankB = getBigTechBrandPriority(inferBigTechTag(b));
+        return rankA - rankB;
+      });
     }
 
     function renderNewsSection() {
@@ -1275,8 +1338,9 @@
         } else {
           bigTechSec.classList.remove('hidden');
           emptyEl.classList.add('hidden');
-          document.getElementById('bigTechNewsList').innerHTML = bigTechItems.map(n => createNewsCardHTML(n, {
+          document.getElementById('bigTechNewsList').innerHTML = bigTechItems.map((n, idx) => createNewsCardHTML(n, {
             isBigTech: true,
+            displayNum: String(idx + 1).padStart(2, '0'),
             badgeOverrideClass: 'bg-gradient-to-br from-violet-600 to-purple-600 text-white'
           })).join('');
         }
@@ -1427,11 +1491,7 @@
           ? 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition flex items-center gap-1'
           : 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition flex items-center gap-1';
       });
-      document.querySelectorAll('.cat-pill').forEach(b => {
-        b.className = b.dataset.category === 'all'
-          ? 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 text-white transition'
-          : 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700 transition';
-      });
+      renderTagFilterPills();
       renderNewsSection();
     }
 
@@ -1444,6 +1504,8 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+      renderTagFilterPills();
+
       document.getElementById('themeToggle').addEventListener('click', () => {
         document.documentElement.classList.toggle('dark');
       });
@@ -1460,18 +1522,6 @@
             b.className = b.dataset.bookmarkFilter === btn.dataset.bookmarkFilter
               ? 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-extrabold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-2xs transition flex items-center gap-1'
               : 'bm-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition flex items-center gap-1';
-          });
-          renderNewsSection();
-        });
-      });
-
-      document.querySelectorAll('.cat-pill').forEach(btn => {
-        btn.addEventListener('click', () => {
-          newsState.category = btn.dataset.category;
-          document.querySelectorAll('.cat-pill').forEach(b => {
-            b.className = b.dataset.category === newsState.category
-              ? 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-indigo-600 to-violet-600 text-white transition'
-              : 'cat-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-white/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700 transition';
           });
           renderNewsSection();
         });
