@@ -1,24 +1,16 @@
 {
-  "updatedAt": "2026년 12월 14일(Mon) 21:00 KST",
+  "updatedAt": "2026년 12월 14일(Mon) 23:00 KST",
   "dateStr": "2026-12-14",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7066.17,
-      "diff": 19.6,
-      "pct": 0.28,
+      "price": 7114.13,
+      "diff": 47.96,
+      "pct": 0.68,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 7592.4
-          },
-          {
-            "date": "11-13",
-            "value": 7561.67
-          },
           {
             "date": "11-16",
             "value": 7416.59
@@ -94,13 +86,13 @@
           {
             "date": "12-11",
             "value": 7066.17
+          },
+          {
+            "date": "12-14",
+            "value": 7114.13
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 7431.46
-          },
           {
             "date": "26.06.15",
             "value": 7500.58
@@ -204,6 +196,10 @@
           {
             "date": "26.12.07",
             "value": 7066.17
+          },
+          {
+            "date": "26.12.14",
+            "value": 7114.25
           }
         ],
         "monthly": [
@@ -301,7 +297,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7066.17
+            "value": 7114.25
           }
         ]
       }
@@ -310,19 +306,11 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 23587.96,
-      "diff": 253.62,
-      "pct": 1.09,
+      "price": 23862.57,
+      "diff": 274.61,
+      "pct": 1.16,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 25366.09
-          },
-          {
-            "date": "11-13",
-            "value": 25136.27
-          },
           {
             "date": "11-16",
             "value": 24509.76
@@ -398,13 +386,13 @@
           {
             "date": "12-11",
             "value": 23587.96
+          },
+          {
+            "date": "12-14",
+            "value": 23862.57
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 25888.84
-          },
           {
             "date": "26.06.15",
             "value": 26517.93
@@ -508,6 +496,10 @@
           {
             "date": "26.12.07",
             "value": 23587.96
+          },
+          {
+            "date": "26.12.14",
+            "value": 23862.57
           }
         ],
         "monthly": [
@@ -605,7 +597,7 @@
           },
           {
             "date": "2026-12",
-            "value": 23587.96
+            "value": 23862.57
           }
         ]
       }
@@ -614,19 +606,11 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 48993.88,
-      "diff": -154.71,
-      "pct": -0.31,
+      "price": 49039.68,
+      "diff": 45.8,
+      "pct": 0.09,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 52297.09
-          },
-          {
-            "date": "11-13",
-            "value": 52347.55
-          },
           {
             "date": "11-16",
             "value": 51608.17
@@ -702,13 +686,13 @@
           {
             "date": "12-11",
             "value": 48993.88
+          },
+          {
+            "date": "12-14",
+            "value": 49039.68
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 51202.26
-          },
           {
             "date": "26.06.15",
             "value": 51564.7
@@ -812,6 +796,10 @@
           {
             "date": "26.12.07",
             "value": 48993.88
+          },
+          {
+            "date": "26.12.14",
+            "value": 49037.18
           }
         ],
         "monthly": [
@@ -909,7 +897,7 @@
           },
           {
             "date": "2026-12",
-            "value": 48993.88
+            "value": 49037.18
           }
         ]
       }
@@ -918,19 +906,11 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2646.16,
-      "diff": -6.87,
-      "pct": -0.26,
+      "price": 2661.74,
+      "diff": 15.58,
+      "pct": 0.59,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 2799.06
-          },
-          {
-            "date": "11-13",
-            "value": 2790.49
-          },
           {
             "date": "11-16",
             "value": 2742.94
@@ -1006,13 +986,13 @@
           {
             "date": "12-11",
             "value": 2646.16
+          },
+          {
+            "date": "12-14",
+            "value": 2661.74
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 2943.99
-          },
           {
             "date": "26.06.15",
             "value": 2979.77
@@ -1116,6 +1096,10 @@
           {
             "date": "26.12.07",
             "value": 2646.16
+          },
+          {
+            "date": "26.12.14",
+            "value": 2661.74
           }
         ],
         "monthly": [
@@ -1213,7 +1197,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2646.16
+            "value": 2661.74
           }
         ]
       }
@@ -1221,11 +1205,11 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 24.5,
+      "score": 28.1,
       "prev": 24.5,
-      "diff": 0.0,
-      "pct": 0.0,
-      "label": "극단적 공포 (Extreme Fear)",
+      "diff": 3.6,
+      "pct": 14.69,
+      "label": "공포 (Fear)",
       "history": {
         "daily": [
           {
@@ -1338,15 +1322,15 @@
           },
           {
             "date": "12-11",
-            "value": 24.5
+            "value": 27.8
           },
           {
             "date": "12-14",
-            "value": 24.5
+            "value": 28.9
           },
           {
             "date": "12-14",
-            "value": 24.5
+            "value": 28.1
           }
         ],
         "weekly": [
@@ -1548,9 +1532,9 @@
       }
     },
     "vix": {
-      "price": 23.66,
-      "diff": 0.41,
-      "pct": 1.76,
+      "price": 22.57,
+      "diff": -0.68,
+      "pct": -2.92,
       "history": {
         "daily": [
           {
@@ -1635,7 +1619,7 @@
           },
           {
             "date": "12-14",
-            "value": 23.66
+            "value": 22.57
           }
         ],
         "weekly": [
@@ -1745,7 +1729,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 23.66
+            "value": 22.57
           }
         ],
         "monthly": [
@@ -1843,29 +1827,17 @@
           },
           {
             "date": "2026-12",
-            "value": 23.66
+            "value": 22.57
           }
         ]
       }
     },
     "us10y": {
       "price": 4.883,
-      "diff": -0.046,
-      "pct": -0.93,
+      "diff": 0.0,
+      "pct": 0.0,
       "history": {
         "daily": [
-          {
-            "date": "11-11",
-            "value": 4.998
-          },
-          {
-            "date": "11-12",
-            "value": 5.103
-          },
-          {
-            "date": "11-13",
-            "value": 5.154
-          },
           {
             "date": "11-16",
             "value": 5.121
@@ -1941,13 +1913,13 @@
           {
             "date": "12-11",
             "value": 4.883
+          },
+          {
+            "date": "12-14",
+            "value": 4.883
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 4.487
-          },
           {
             "date": "26.06.15",
             "value": 4.451
@@ -2050,6 +2022,10 @@
           },
           {
             "date": "26.12.07",
+            "value": 4.883
+          },
+          {
+            "date": "26.12.14",
             "value": 4.883
           }
         ],
@@ -2154,9 +2130,9 @@
       }
     },
     "wti": {
-      "price": 78.0,
-      "diff": 0.8,
-      "pct": 1.04,
+      "price": 78.23,
+      "diff": 1.03,
+      "pct": 1.33,
       "history": {
         "daily": [
           {
@@ -2237,7 +2213,7 @@
           },
           {
             "date": "12-14",
-            "value": 78.0
+            "value": 78.23
           }
         ],
         "weekly": [
@@ -2347,7 +2323,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 78.0
+            "value": 78.23
           }
         ],
         "monthly": [
@@ -2429,15 +2405,15 @@
           },
           {
             "date": "2026-12",
-            "value": 78.0
+            "value": 78.23
           }
         ]
       }
     },
     "gold": {
-      "price": 3724.5,
-      "diff": -19.2,
-      "pct": -0.51,
+      "price": 3717.8,
+      "diff": -25.9,
+      "pct": -0.69,
       "history": {
         "daily": [
           {
@@ -2518,7 +2494,7 @@
           },
           {
             "date": "12-14",
-            "value": 3724.5
+            "value": 3717.8
           }
         ],
         "weekly": [
@@ -2628,7 +2604,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 3724.5
+            "value": 3717.8
           }
         ],
         "monthly": [
@@ -2710,15 +2686,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3724.5
+            "value": 3717.8
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1325.19,
-      "diff": -0.72,
-      "pct": -0.05,
+      "price": 1324.56,
+      "diff": -1.35,
+      "pct": -0.1,
       "history": {
         "daily": [
           {
@@ -2803,7 +2779,7 @@
           },
           {
             "date": "12-14",
-            "value": 1325.19
+            "value": 1324.56
           }
         ],
         "weekly": [
@@ -2917,7 +2893,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 1325.19
+            "value": 1324.56
           }
         ],
         "monthly": [
@@ -3015,7 +2991,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1325.19
+            "value": 1324.56
           }
         ]
       }
@@ -3024,22 +3000,14 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 439.91,
-      "diff": -1.69,
-      "pct": -0.38,
-      "per": 22.96,
-      "pbr": 6.94,
+      "price": 440.08,
+      "diff": 0.17,
+      "pct": 0.04,
+      "per": 22.97,
+      "pbr": 6.95,
       "roe": 34.22,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 521.99
-          },
-          {
-            "date": "11-13",
-            "value": 522.87
-          },
           {
             "date": "11-16",
             "value": 516.99
@@ -3115,13 +3083,13 @@
           {
             "date": "12-11",
             "value": 439.91
+          },
+          {
+            "date": "12-14",
+            "value": 440.16
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 389.25
-          },
           {
             "date": "26.06.15",
             "value": 377.96
@@ -3225,6 +3193,10 @@
           {
             "date": "26.12.07",
             "value": 439.91
+          },
+          {
+            "date": "26.12.14",
+            "value": 440.16
           }
         ],
         "monthly": [
@@ -3322,29 +3294,21 @@
           },
           {
             "date": "2026-12",
-            "value": 439.91
+            "value": 440.08
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 268.85,
-      "diff": -3.13,
-      "pct": -1.15,
-      "per": 14.04,
-      "pbr": 5.01,
+      "price": 272.82,
+      "diff": 3.97,
+      "pct": 1.48,
+      "per": 14.25,
+      "pbr": 5.09,
       "roe": 44.29,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 298.47
-          },
-          {
-            "date": "11-13",
-            "value": 295.54
-          },
           {
             "date": "11-16",
             "value": 283.5
@@ -3420,13 +3384,13 @@
           {
             "date": "12-11",
             "value": 268.85
+          },
+          {
+            "date": "12-14",
+            "value": 272.82
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 359.17
-          },
           {
             "date": "26.06.15",
             "value": 367.51
@@ -3530,6 +3494,10 @@
           {
             "date": "26.12.07",
             "value": 268.85
+          },
+          {
+            "date": "26.12.14",
+            "value": 272.82
           }
         ],
         "monthly": [
@@ -3627,29 +3595,21 @@
           },
           {
             "date": "2026-12",
-            "value": 268.85
+            "value": 272.82
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 349.17,
-      "diff": 1.3,
-      "pct": 0.37,
-      "per": 387.97,
-      "pbr": 15.46,
+      "price": 366.0,
+      "diff": 16.83,
+      "pct": 4.82,
+      "per": 406.67,
+      "pbr": 16.2,
       "roe": 3.84,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 397.45
-          },
-          {
-            "date": "11-13",
-            "value": 390.22
-          },
           {
             "date": "11-16",
             "value": 379.74
@@ -3725,13 +3685,13 @@
           {
             "date": "12-11",
             "value": 349.17
+          },
+          {
+            "date": "12-14",
+            "value": 366.0
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 406.43
-          },
           {
             "date": "26.06.15",
             "value": 400.49
@@ -3835,6 +3795,10 @@
           {
             "date": "26.12.07",
             "value": 349.17
+          },
+          {
+            "date": "26.12.14",
+            "value": 366.16
           }
         ],
         "monthly": [
@@ -3932,29 +3896,21 @@
           },
           {
             "date": "2026-12",
-            "value": 349.17
+            "value": 366.16
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 338.65,
-      "diff": -2.78,
-      "pct": -0.81,
-      "per": 37.71,
-      "pbr": 43.91,
+      "price": 339.67,
+      "diff": 1.02,
+      "pct": 0.3,
+      "per": 37.83,
+      "pbr": 44.05,
       "roe": 142.26,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 354.88
-          },
-          {
-            "date": "11-13",
-            "value": 356.27
-          },
           {
             "date": "11-16",
             "value": 352.78
@@ -4030,13 +3986,13 @@
           {
             "date": "12-11",
             "value": 338.65
+          },
+          {
+            "date": "12-14",
+            "value": 339.67
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 290.66
-          },
           {
             "date": "26.06.15",
             "value": 297.53
@@ -4140,6 +4096,10 @@
           {
             "date": "26.12.07",
             "value": 338.65
+          },
+          {
+            "date": "26.12.14",
+            "value": 339.67
           }
         ],
         "monthly": [
@@ -4237,29 +4197,21 @@
           },
           {
             "date": "2026-12",
-            "value": 338.65
+            "value": 339.74
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 127.53,
-      "diff": 1.96,
-      "pct": 1.56,
-      "per": 13.7,
-      "pbr": 11.51,
+      "price": 128.04,
+      "diff": 0.51,
+      "pct": 0.4,
+      "per": 13.77,
+      "pbr": 11.57,
       "roe": 117.36,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 165.92
-          },
-          {
-            "date": "11-13",
-            "value": 162.59
-          },
           {
             "date": "11-16",
             "value": 155.89
@@ -4335,13 +4287,13 @@
           {
             "date": "12-11",
             "value": 127.53
+          },
+          {
+            "date": "12-14",
+            "value": 128.04
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 204.63
-          },
           {
             "date": "26.06.15",
             "value": 210.12
@@ -4445,6 +4397,10 @@
           {
             "date": "26.12.07",
             "value": 127.53
+          },
+          {
+            "date": "26.12.14",
+            "value": 128.04
           }
         ],
         "monthly": [
@@ -4542,29 +4498,21 @@
           },
           {
             "date": "2026-12",
-            "value": 127.53
+            "value": 128.1
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 252.39,
-      "diff": 2.5,
-      "pct": 1.0,
-      "per": 20.08,
-      "pbr": 4.45,
+      "price": 255.33,
+      "diff": 2.94,
+      "pct": 1.16,
+      "per": 20.31,
+      "pbr": 4.5,
       "roe": 27.42,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 267.44
-          },
-          {
-            "date": "11-13",
-            "value": 266.66
-          },
           {
             "date": "11-16",
             "value": 257.75
@@ -4640,13 +4588,13 @@
           {
             "date": "12-11",
             "value": 252.39
+          },
+          {
+            "date": "12-14",
+            "value": 255.31
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 238.55
-          },
           {
             "date": "26.06.15",
             "value": 244.39
@@ -4750,6 +4698,10 @@
           {
             "date": "26.12.07",
             "value": 252.39
+          },
+          {
+            "date": "26.12.14",
+            "value": 255.31
           }
         ],
         "monthly": [
@@ -4847,29 +4799,21 @@
           },
           {
             "date": "2026-12",
-            "value": 252.39
+            "value": 255.33
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 687.34,
-      "diff": 38.0,
-      "pct": 5.85,
+      "price": 687.22,
+      "diff": -0.12,
+      "pct": -0.02,
       "per": 23.45,
       "pbr": 6.45,
       "roe": 32.26,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 623.61
-          },
-          {
-            "date": "11-13",
-            "value": 641.69
-          },
           {
             "date": "11-16",
             "value": 626.41
@@ -4945,13 +4889,13 @@
           {
             "date": "12-11",
             "value": 687.34
+          },
+          {
+            "date": "12-14",
+            "value": 687.29
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 566.01
-          },
           {
             "date": "26.06.15",
             "value": 576.76
@@ -5055,6 +4999,10 @@
           {
             "date": "26.12.07",
             "value": 687.34
+          },
+          {
+            "date": "26.12.14",
+            "value": 687.22
           }
         ],
         "monthly": [
@@ -5152,29 +5100,21 @@
           },
           {
             "date": "2026-12",
-            "value": 687.34
+            "value": 687.22
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 350.8,
-      "diff": 28.14,
-      "pct": 8.72,
-      "per": 37.68,
-      "pbr": 14.9,
+      "price": 362.95,
+      "diff": 12.15,
+      "pct": 3.46,
+      "per": 38.98,
+      "pbr": 15.42,
       "roe": 46.92,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 364.36
-          },
-          {
-            "date": "11-13",
-            "value": 347.01
-          },
           {
             "date": "11-16",
             "value": 333.4
@@ -5250,13 +5190,13 @@
           {
             "date": "12-11",
             "value": 350.8
+          },
+          {
+            "date": "12-14",
+            "value": 362.89
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 380.77
-          },
           {
             "date": "26.06.15",
             "value": 409.95
@@ -5360,6 +5300,10 @@
           {
             "date": "26.12.07",
             "value": 350.8
+          },
+          {
+            "date": "26.12.14",
+            "value": 362.89
           }
         ],
         "monthly": [
@@ -5457,29 +5401,21 @@
           },
           {
             "date": "2026-12",
-            "value": 350.8
+            "value": 362.89
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 756.75,
-      "diff": 46.98,
-      "pct": 6.62,
-      "per": 10.18,
-      "pbr": 6.19,
+      "price": 800.49,
+      "diff": 43.74,
+      "pct": 5.78,
+      "per": 10.77,
+      "pbr": 6.54,
       "roe": 88.26,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 798.44
-          },
-          {
-            "date": "11-13",
-            "value": 778.31
-          },
           {
             "date": "11-16",
             "value": 719.02
@@ -5555,13 +5491,13 @@
           {
             "date": "12-11",
             "value": 756.75
+          },
+          {
+            "date": "12-14",
+            "value": 800.41
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 981.3
-          },
           {
             "date": "26.06.15",
             "value": 1133.64
@@ -5665,6 +5601,10 @@
           {
             "date": "26.12.07",
             "value": 756.75
+          },
+          {
+            "date": "26.12.14",
+            "value": 800.49
           }
         ],
         "monthly": [
@@ -5762,29 +5702,21 @@
           },
           {
             "date": "2026-12",
-            "value": 756.75
+            "value": 800.54
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 420.28,
-      "diff": 12.83,
-      "pct": 3.15,
-      "per": 89.8,
-      "pbr": 10.08,
+      "price": 434.48,
+      "diff": 14.2,
+      "pct": 3.38,
+      "per": 92.84,
+      "pbr": 10.42,
       "roe": 11.96,
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 585.3
-          },
-          {
-            "date": "11-13",
-            "value": 534.06
-          },
           {
             "date": "11-16",
             "value": 504.28
@@ -5860,13 +5792,13 @@
           {
             "date": "12-11",
             "value": 420.28
+          },
+          {
+            "date": "12-14",
+            "value": 434.48
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.08",
-            "value": 511.57
-          },
           {
             "date": "26.06.15",
             "value": 537.37
@@ -5970,6 +5902,10 @@
           {
             "date": "26.12.07",
             "value": 420.28
+          },
+          {
+            "date": "26.12.14",
+            "value": 434.48
           }
         ],
         "monthly": [
@@ -6067,7 +6003,7 @@
           },
           {
             "date": "2026-12",
-            "value": 420.28
+            "value": 434.48
           }
         ]
       }
@@ -6079,24 +6015,23 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "01",
-      "badgeTag": "Google",
+      "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Google's new AI predicts how our cells talk to each other",
-      "summary": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use.",
+      "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+      "summary": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitch...",
       "keyPoints": [
-        "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use.",
-        "Host Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI.",
-        "Topic: Google's new AI predicts how our cells talk to each other."
+        "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitches and aging infrastructure, as well as the mounting real-world impact.",
+        "Topic: Outages hit Meta and Microsoft Azure. Neither was a cyberattack.."
       ],
-      "fullContent": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use.\nHost Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI.\nTopic: Google's new AI predicts how our cells talk to each other.",
-      "image": "https://s.yimg.com/lo/mysterio/api/35bf76bec109d1efd6b9a1f7e8c9f5532f59e23504efcfeb1dae784e603b0bdb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2F5e4ecfb1-6de0-491b-a0dd-427966a3f903%2Fmain%2F1280x720%2F8m32s992ms%2Fmatch%2Fimage.jpg",
+      "fullContent": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitches and aging infrastructure, as well as the mounting real-world impact.\nTopic: Outages hit Meta and Microsoft Azure. Neither was a cyberattack..",
+      "image": "https://s.yimg.com/lo/mysterio/api/42221a191d8c9c84cb7337f03e4549f95ac8aa70507b502b022c4c7fd103a96f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F2f5a5f44-3a99-40b1-96b3-fc9333e02b33_78c81792f4df37729a01494c06bf7539edee5d2b4ed0aa149094e846d540be5c.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/googles-ai-predicts-cells-talk-120000474.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html?.tsrc=rss"
     },
     {
       "id": "bt-02",
@@ -6105,23 +6040,24 @@
       "badgeNum": "02",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
-      "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars",
-      "summary": "Elon Musk says every car with AI4 can be a robotaxi, a claim that could reshape Tesla's supply story overnight.",
+      "title": "Musk Calls Tesla’s Christmas Release “a Lot of Fun.” Owners Who Paid $15,000 for FSD Might Disagree",
+      "summary": "Key TakeawaysTesla’s 2026 holiday software update leads with FSD V15, but only Model Y cars with Tesla’s newer AI4 computer get it for now.",
       "keyPoints": [
-        "Elon Musk says every car with AI4 can be a robotaxi, a claim that could reshape Tesla's supply story overnight.",
-        "But between capable hardware and paid rides sit approvals, owner terms, and a valuation that leaves no room for delay.",
-        "By Omor Ibne Ehsan Published December 14, 2026, 7:32am ET · 4 min read 𝕏 f",
-        "Published December 14, 2026, 7:32am ET · 4 min read"
+        "Key TakeawaysTesla’s 2026 holiday software update leads with FSD V15, but only Model Y cars with Tesla’s newer AI4 computer get it for now.",
+        "Tesla hasn’t announced V15 for cars with its older Hardware 3 computer, including some whose owners paid $15,000 for FSD.",
+        "Tesla ( TSLA ) is rolling out its 2026 holiday software update, and Elon Musk is a fan.",
+        "“The Tesla Christmas Special software release is a lot of fun,” Musk wrote on X on Dec.",
+        "8, the day Tesla posted the update’s notes."
       ],
-      "fullContent": "Elon Musk says every car with AI4 can be a robotaxi, a claim that could reshape Tesla's supply story overnight.\nBut between capable hardware and paid rides sit approvals, owner terms, and a valuation that leaves no room for delay.\nBy Omor Ibne Ehsan Published December 14, 2026, 7:32am ET · 4 min read 𝕏 f\nPublished December 14, 2026, 7:32am ET · 4 min read",
-      "image": "https://247wallst.com/wp-content/uploads/2021/06/imageForEntry27-QMM.jpg",
+      "fullContent": "Key TakeawaysTesla’s 2026 holiday software update leads with FSD V15, but only Model Y cars with Tesla’s newer AI4 computer get it for now.\nTesla hasn’t announced V15 for cars with its older Hardware 3 computer, including some whose owners paid $15,000 for FSD.\nTesla ( TSLA ) is rolling out its 2026 holiday software update, and Elon Musk is a fan.\n“The Tesla Christmas Special software release is a lot of fun,” Musk wrote on X on Dec.\n8, the day Tesla posted the update’s notes.",
+      "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1796484357/images/elon-musk-onstage-ev-charging-stations/elon-musk-onstage-ev-charging-stations.png?_i=AA",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/musk-calls-teslas-christmas-release-a-lot-of-fun-owners-who-paid-15000-for-fsd-might-disagree?ref=yahoofinance&tlnk=yf-261214-2wx7cxrh&.tsrc=rss"
     },
     {
       "id": "bt-03",
@@ -6130,23 +6066,24 @@
       "badgeNum": "03",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
-      "summary": "An Azure storage failure and a Meta app blackout hit on the same day, and the market barely blinked.",
+      "title": "Microsoft’s new subscription fee for Solitaire is angering fans",
+      "summary": "‘Nickel and dimed for almost everything,’ says one frustrated user",
       "keyPoints": [
-        "An Azure storage failure and a Meta app blackout hit on the same day, and the market barely blinked.",
-        "Three specific triggers could still turn a quiet Sunday glitch into a real problem for both stocks.",
-        "By Trey Thoelcke Published December 14, 2026, 7:19am ET · 3 min read 𝕏 f",
-        "Published December 14, 2026, 7:19am ET · 3 min read"
+        "‘Nickel and dimed for almost everything,’ says one frustrated user",
+        "Become an Independent member to bookmark this article Want to bookmark your favourite articles and stories to read or reference later?",
+        "Start your Independent Membership today.",
+        "Join today Already a member?",
+        "Want to bookmark your favourite articles and stories to read or reference later?"
       ],
-      "fullContent": "An Azure storage failure and a Meta app blackout hit on the same day, and the market barely blinked.\nThree specific triggers could still turn a quiet Sunday glitch into a real problem for both stocks.\nBy Trey Thoelcke Published December 14, 2026, 7:19am ET · 3 min read 𝕏 f\nPublished December 14, 2026, 7:19am ET · 3 min read",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/should-instagram-and-whatsapp-going-down-during-a-microsoft-azure-outag-0247b900.jpg",
+      "fullContent": "‘Nickel and dimed for almost everything,’ says one frustrated user\nBecome an Independent member to bookmark this article Want to bookmark your favourite articles and stories to read or reference later?\nStart your Independent Membership today.\nJoin today Already a member?\nWant to bookmark your favourite articles and stories to read or reference later?",
+      "image": "https://static.the-independent.com/2026/12/14/12/22/solitaire-subscription-microsoft.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/14/should-instagram-and-whatsapp-going-down-during-a-microsoft-azure-outage-worry-meta-investors/?.tsrc=rss"
+      "url": "https://www.independent.co.uk/tech/solitaire-subscription-microsoft-windows-fee-b3102319.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
@@ -6155,21 +6092,21 @@
       "badgeNum": "04",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market",
-      "summary": "Oracle shares climb in the run-up to the software company’s earnings, while Anthropic drops ahead of its post-IPO lockup expiring.",
+      "title": "Microsoft President Drops Stark Warning on Growing AI Threat",
+      "summary": "Silicon Valley's biggest technology gamble faces another costly challenge.",
       "keyPoints": [
-        "Oracle shares climb in the run-up to the software company’s earnings, while Anthropic drops ahead of its post-IPO lockup expiring.",
-        "Topic: Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market."
+        "Silicon Valley's biggest technology gamble faces another costly challenge.",
+        "Topic: Microsoft President Drops Stark Warning on Growing AI Threat."
       ],
-      "fullContent": "Oracle shares climb in the run-up to the software company’s earnings, while Anthropic drops ahead of its post-IPO lockup expiring.\nTopic: Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market.",
-      "image": "https://s.yimg.com/lo/mysterio/api/826235d81d7f52f4235207f64eabcb9f22d93d263cae33b38195e645b4d9845b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Fc8855354615ad68516016d614e497faf.jpg_up.jpg",
+      "fullContent": "Silicon Valley's biggest technology gamble faces another costly challenge.\nTopic: Microsoft President Drops Stark Warning on Growing AI Threat.",
+      "image": "",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-meta%2C-microsoft%2C.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-drops-stark-warning-141858697.html?.tsrc=rss"
     },
     {
       "id": "bt-05",
@@ -6178,16 +6115,16 @@
       "badgeNum": "05",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-      "summary": "Xbox moderation didn’t like GTA 6’s tits and ass.",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+      "summary": "Xbox moderation didn’t like GTA VI’s tits and ass.",
       "keyPoints": [
-        "Xbox moderation didn’t like GTA 6’s tits and ass.",
-        "| Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI.",
+        "Xbox moderation didn’t like GTA VI’s tits and ass.",
+        "| Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI .",
         "The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles.",
-        "Xbox walks back profanity suspensions over GTA 6 achievement Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement.﻿",
-        "Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement.﻿"
+        "Xbox lifts bans triggered by profane GTA VI achievement Reaching the third chapter of Grand Theft Auto VI became a problem for Xbox players because of its name.",
+        "Reaching the third chapter of Grand Theft Auto VI became a problem for Xbox players because of its name."
       ],
-      "fullContent": "Xbox moderation didn’t like GTA 6’s tits and ass.\n| Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI.\nThe \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles.\nXbox walks back profanity suspensions over GTA 6 achievement Microsoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement.﻿\nMicrosoft’s moderation tools were incorrectly issuing bans for an automatically shared lewd achievement.﻿",
+      "fullContent": "Xbox moderation didn’t like GTA VI’s tits and ass.\n| Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI .\nThe \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles.\nXbox lifts bans triggered by profane GTA VI achievement Reaching the third chapter of Grand Theft Auto VI became a problem for Xbox players because of its name.\nReaching the third chapter of Grand Theft Auto VI became a problem for Xbox players because of its name.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
@@ -6228,6 +6165,54 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "07",
+      "badgeTag": "Google",
+      "category": "반도체·AI",
+      "title": "Global AR/VR/MR Market Report 2027-2037: Industry Shifts from VR Headsets to AI Smart Glasses and AR Display Glasses as Meta, Google/Samsung, Apple and Chinese Brands Compete",
+      "summary": "Report forecasts revenue, shipments and prices across 12 end-use industries and five regions, assesses waveguide, display and optics technologies, ...",
+      "keyPoints": [
+        "Report forecasts revenue, shipments and prices across 12 end-use industries and five regions, assesses waveguide, display and optics technologies, and profiles 128 companies.Dublin, Dec.",
+        "14, 2026 (GLOBE NEWSWIRE) -- \"The Global AR/VR/MR Market 2027-2037\" has been added to ResearchAndMarkets.com's offering.",
+        "AR, VR and MR Market Outlook Highlights Shift Toward AI Smart Glasses and AR Display Glasses Through 2037 The report provides a comprehensive assessment of the global augmented reality, virtua",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI)."
+      ],
+      "fullContent": "Report forecasts revenue, shipments and prices across 12 end-use industries and five regions, assesses waveguide, display and optics technologies, and profiles 128 companies.Dublin, Dec.\n14, 2026 (GLOBE NEWSWIRE) -- \"The Global AR/VR/MR Market 2027-2037\" has been added to ResearchAndMarkets.com's offering.\nAR, VR and MR Market Outlook Highlights Shift Toward AI Smart Glasses and AR Display Glasses Through 2037 The report provides a comprehensive assessment of the global augmented reality, virtua\nSource: Yahoo Finance · Semi/AI (반도체·AI).",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/technology/articles/global-ar-vr-mr-market-144100666.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-08",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "08",
+      "badgeTag": "OpenAI",
+      "category": "반도체·AI",
+      "title": "OpenAI's Latest Breakthrough Raises Stakes in AI Race",
+      "summary": "The ChatGPT maker is looking to regain lost momentum.",
+      "keyPoints": [
+        "The ChatGPT maker is looking to regain lost momentum.",
+        "Topic: OpenAI's Latest Breakthrough Raises Stakes in AI Race."
+      ],
+      "fullContent": "The ChatGPT maker is looking to regain lost momentum.\nTopic: OpenAI's Latest Breakthrough Raises Stakes in AI Race.",
+      "image": "",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openais-latest-breakthrough-raises-stakes-141749889.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-09",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "09",
       "badgeTag": "Apple",
       "category": "반도체·AI",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -6250,79 +6235,29 @@
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
     },
     {
-      "id": "bt-08",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "08",
-      "badgeTag": "Meta",
-      "category": "반도체·AI",
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-      "keyPoints": [
-        "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-        "Topic: Meta outage disrupts Instagram, Facebook and WhatsApp."
-      ],
-      "fullContent": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.\nTopic: Meta outage disrupts Instagram, Facebook and WhatsApp.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108523975-1793864595075-gettyimages-2278857871-20090101260603-99-617385.jpeg?v=1794424576&w=1920&h=1080",
-      "keywords": [
-        "CNBC Tech",
-        "반도체·AI",
-        "CNBC Tech"
-      ],
-      "source": "CNBC Tech",
-      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-    },
-    {
-      "id": "bt-09",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "09",
-      "badgeTag": "NVIDIA",
-      "category": "거시·정책",
-      "title": "Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers",
-      "summary": "There’s no blueprint for quickly rebuilding investors’ trust.",
-      "keyPoints": [
-        "There’s no blueprint for quickly rebuilding investors’ trust.",
-        "Free Article Explore Premium Services",
-        "By Sean Williams – Dec 14, 2026 at 7:01AM EST",
-        "No trend has captivated investors quite like the artificial intelligence (AI) revolution, and no company is more paramount to its success than Nvidia.",
-        "Nvidia filed its delayed third-quarter 10-Q last week, exposing a potential litany of lawsuits, fines, and investigations."
-      ],
-      "fullContent": "There’s no blueprint for quickly rebuilding investors’ trust.\nFree Article Explore Premium Services\nBy Sean Williams – Dec 14, 2026 at 7:01AM EST\nNo trend has captivated investors quite like the artificial intelligence (AI) revolution, and no company is more paramount to its success than Nvidia.\nNvidia filed its delayed third-quarter 10-Q last week, exposing a potential litany of lawsuits, fines, and investigations.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-      "keywords": [
-        "BigTech",
-        "거시·정책",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/14/nvidia-10q-filing-is-a-mess-theres-bigger-problem-for-jensen-huang-beyond-the-numbers/?.tsrc=rss"
-    },
-    {
       "id": "bt-10",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "10",
-      "badgeTag": "Apple",
-      "category": "반도체·AI",
-      "title": "Is Apple Stock High On Profit Or Fewer Shares?",
-      "summary": "If you own Apple, you have watched the stock rise about 22% over the past year to $338.65 at Friday's close.",
+      "badgeTag": "Broadcom",
+      "category": "환율·채권",
+      "title": "Third-Party Optical Transceivers Market Forecast to Grow from $3.43 Billion (2026) to $6.34 Billion by 2032, Profiling Broadcom, Coherent, Lumentum & 24 Other Key Players",
+      "summary": "Report covers SFP to OSFP form factors, 10G to 800G modules, PAM4 and coherent optics, and qualification and supplier evaluation across cloud, AI, ...",
       "keyPoints": [
-        "If you own Apple, you have watched the stock rise about 22% over the past year to $338.65 at Friday's close.",
-        "At that price you pay about 38 times what the company earned per share in its latest full year.",
-        "Apple's per-share earnings have grown, but a good part of that growth over the past five years came from Apple buying back its own shares rather than from earning more, and analysts expect the same mix ahead.",
-        "That matters before you decide how much of your money should ride on a price this high",
-        "AAPL YTD +25.0% SPY YTD +4.2% QQQ YTD +4.6% Analyze AAPL →"
+        "Report covers SFP to OSFP form factors, 10G to 800G modules, PAM4 and coherent optics, and qualification and supplier evaluation across cloud, AI, telecom and enterprise networks.Dublin, Dec.",
+        "14, 2026 (GLOBE NEWSWIRE) -- \"Third-Party Optical Transceivers Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering.",
+        "The third-party optical transceivers market research report examines how network leaders are balancing performance, sourcing flexibility, interoperability,",
+        "Source: Yahoo Finance · Semi/AI (환율·채권)."
       ],
-      "fullContent": "If you own Apple, you have watched the stock rise about 22% over the past year to $338.65 at Friday's close.\nAt that price you pay about 38 times what the company earned per share in its latest full year.\nApple's per-share earnings have grown, but a good part of that growth over the past five years came from Apple buying back its own shares rather than from earning more, and analysts expect the same mix ahead.\nThat matters before you decide how much of your money should ride on a price this high\nAAPL YTD +25.0% SPY YTD +4.2% QQQ YTD +4.6% Analyze AAPL →",
-      "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/05/26031031/nokia-mobile-phone-old-cellphone-nokia-phone-stockpack-pixabay.jpg",
+      "fullContent": "Report covers SFP to OSFP form factors, 10G to 800G modules, PAM4 and coherent optics, and qualification and supplier evaluation across cloud, AI, telecom and enterprise networks.Dublin, Dec.\n14, 2026 (GLOBE NEWSWIRE) -- \"Third-Party Optical Transceivers Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering.\nThe third-party optical transceivers market research report examines how network leaders are balancing performance, sourcing flexibility, interoperability,\nSource: Yahoo Finance · Semi/AI (환율·채권).",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "환율·채권",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.trefis.com/stock/aapl/articles/634555/is-apple-stock-high-on-profit-or-fewer-shares/2026-12-14?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/articles/third-party-optical-transceivers-market-144100634.html?.tsrc=rss"
     },
     {
       "id": "bt-11",
@@ -6331,44 +6266,50 @@
       "badgeNum": "11",
       "badgeTag": "Apple",
       "category": "반도체·AI",
-      "title": "Apple Hits $4.96T at 37x Earnings—Meta’s 3.64B Users Cost Half as Much",
-      "summary": "Apple just posted record iPhone sales on its new CEO's first call, while Meta absorbed a nearly $10 billion legal hit and still grew ads.",
+      "title": "Is Now a Good Time to Buy Apple (AAPL) Stock?",
+      "summary": "Apple stock has made many people rich, but think about its valuation before you jump in.",
       "keyPoints": [
-        "Apple just posted record iPhone sales on its new CEO's first call, while Meta absorbed a nearly $10 billion legal hit and still grew ads.",
-        "One of these stocks asks you to pay far more, and the gap may not be justified."
+        "Apple stock has made many people rich, but think about its valuation before you jump in.",
+        "Free Article Explore Premium Services",
+        "By Selena Maranjian – Dec 14, 2026 at 9:15AM EST",
+        "Apple is the most valuable company on earth, with a market capitalization near $5 trillion.",
+        "It's a great company, but it's best not to buy into great companies without considering the valuation."
       ],
-      "fullContent": "Apple just posted record iPhone sales on its new CEO's first call, while Meta absorbed a nearly $10 billion legal hit and still grew ads.\nOne of these stocks asks you to pay far more, and the gap may not be justified.",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/apple-hits-4-96t-at-37x-earnings-meta-s-3-64b-user-featured-1797220324677-scaled.webp",
+      "fullContent": "Apple stock has made many people rich, but think about its valuation before you jump in.\nFree Article Explore Premium Services\nBy Selena Maranjian – Dec 14, 2026 at 9:15AM EST\nApple is the most valuable company on earth, with a market capitalization near $5 trillion.\nIt's a great company, but it's best not to buy into great companies without considering the valuation.",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffbf65e5f5e2e818d01e1e077ff4617b28c7756b8-1280x720.png&w=1200&op=resize",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://247wallst.com/investing/2026/12/14/apple-hits-4-96t-at-37x-earnings-metas-3-64b-users-cost-half-as-much/?.tsrc=rss"
+      "url": "https://www.fool.com/investing/2026/12/14/is-now-a-good-time-to-buy-apple-aapl-stock/?.tsrc=rss"
     },
     {
       "id": "bt-12",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "12",
-      "badgeTag": "Broadcom",
-      "category": "반도체·AI",
-      "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
-      "summary": "Two chip giants just confirmed that hyperscalers can't get custom AI silicon fast enough, yet only one comes with a cash cushion and a safety net.",
+      "badgeTag": "NVIDIA",
+      "category": "증시·금융",
+      "title": "Broadcom Says XPUs Are “Rapidly Gaining Share” From GPUs. AMD Has the Most to Lose",
+      "summary": "Key TakeawaysBroadcom’s AI semiconductor revenue rose 245%, and CEO Hock Tan said its custom XPUs are “rapidly gaining share” from merchant GPUs.",
       "keyPoints": [
-        "Two chip giants just confirmed that hyperscalers can't get custom AI silicon fast enough, yet only one comes with a cash cushion and a safety net.",
-        "Which stock holds up if the AI boom hits a snag?"
+        "Key TakeawaysBroadcom’s AI semiconductor revenue rose 245%, and CEO Hock Tan said its custom XPUs are “rapidly gaining share” from merchant GPUs.",
+        "AMD has more to lose than Nvidia, since its 2027 growth leans on Helios GPU deals with OpenAI, Meta and Anthropic.",
+        "Broadcom ( AVGO ) was up 9% on Dec.",
+        "11 after its AI semiconductor revenue jumped 245% to $22.3 billion in its fiscal fourth quarter.",
+        "But the line that should worry AMD ( AMD ) shareholders came from CEO Hock Tan on the call:"
       ],
-      "fullContent": "Two chip giants just confirmed that hyperscalers can't get custom AI silicon fast enough, yet only one comes with a cash cushion and a safety net.\nWhich stock holds up if the AI boom hits a snag?",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/marvell-drops-8-before-raising-guidance-while-broa-featured-1797220444234-scaled.webp",
+      "fullContent": "Key TakeawaysBroadcom’s AI semiconductor revenue rose 245%, and CEO Hock Tan said its custom XPUs are “rapidly gaining share” from merchant GPUs.\nAMD has more to lose than Nvidia, since its 2027 growth leans on Helios GPU deals with OpenAI, Meta and Anthropic.\nBroadcom ( AVGO ) was up 9% on Dec.\n11 after its AI semiconductor revenue jumped 245% to $22.3 billion in its fiscal fourth quarter.\nBut the line that should worry AMD ( AMD ) shareholders came from CEO Hock Tan on the call:",
+      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1791459629/images/FEATURED-IMAGE-MAKER-1716/FEATURED-IMAGE-MAKER-1716.png?_i=AA",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "증시·금융",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://247wallst.com/investing/2026/12/14/marvell-drops-8-before-raising-guidance-while-broadcom-rides-a-125b-ai-run-rate/?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/broadcom-says-xpus-are-rapidly-gaining-share-from-gpus-amd-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261214-f3qv5h6w&.tsrc=rss"
     },
     {
       "id": "bt-13",
@@ -6377,49 +6318,26 @@
       "badgeNum": "13",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
-      "title": "Jimmie Johnson has a NASCAR team and investors are lining up",
-      "summary": "And he admits the biggest culture shock of moving from driver to owner is learning just how slowly things move at the top.",
+      "title": "Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen",
+      "summary": "Topic: Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen.",
       "keyPoints": [
-        "And he admits the biggest culture shock of moving from driver to owner is learning just how slowly things move at the top.",
-        "Topic: Jimmie Johnson has a NASCAR team and investors are lining up."
+        "Topic: Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen."
       ],
-      "fullContent": "And he admits the biggest culture shock of moving from driver to owner is learning just how slowly things move at the top.\nTopic: Jimmie Johnson has a NASCAR team and investors are lining up.",
-      "image": "https://s.yimg.com/lo/mysterio/api/048a2200951d977cf23a94c640c0be90bd5d5387517a3e2612ddbcffb2a6d434/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fpp-thumbnail-jimmie-johnson2-1210_5717.png",
+      "fullContent": "Topic: Stag Raises $10.2M to Stop Infrastructure Incidents and Outages Before They Happen.",
+      "image": "https://s.yimg.com/lo/mysterio/api/f55cb1f9df10061698f51081ca0f972004b8dfd3389004eb9839da6cb2b5e270/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F90e2994c76dee0d03335d50b4fa52060.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/jimmie-johnson-nascar-team-investors-120000738.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/stag-raises-10-2m-stop-144000369.html?.tsrc=rss"
     },
     {
       "id": "bt-14",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "14",
-      "badgeTag": "BigTech",
-      "category": "환율·채권",
-      "title": "Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson",
-      "summary": "Topic: Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson.",
-      "keyPoints": [
-        "Topic: Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson."
-      ],
-      "fullContent": "Topic: Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson.",
-      "image": "https://s.yimg.com/lo/mysterio/api/da8e8bae842f800fca5f98573d7785f01ae4efb4d0be1bdf9c098bb7ac0d6436/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fpp-thumbnail-jimmiejohnson1-1210_2604.png",
-      "keywords": [
-        "BigTech",
-        "환율·채권",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/why-nascars-tv-deal-worth-110000400.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-15",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "15",
       "badgeTag": "BigTech",
       "category": "환율·채권",
       "title": "The best apps to make new friends right now",
@@ -6442,10 +6360,10 @@
       "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
     },
     {
-      "id": "bt-16",
+      "id": "bt-15",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "16",
+      "badgeNum": "15",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
       "title": "Claude users’ biggest request is AI safety",
@@ -6468,10 +6386,10 @@
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     },
     {
-      "id": "bt-17",
+      "id": "bt-16",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "17",
+      "badgeNum": "16",
       "badgeTag": "BigTech",
       "category": "증시·금융",
       "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
@@ -6494,10 +6412,10 @@
       "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
     },
     {
-      "id": "bt-18",
+      "id": "bt-17",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "18",
+      "badgeNum": "17",
       "badgeTag": "BigTech",
       "category": "거시·정책",
       "title": "The best games of 2026",
@@ -6520,10 +6438,10 @@
       "url": "https://www.theverge.com/entertainment/1048609/best-games-2026"
     },
     {
-      "id": "bt-19",
+      "id": "bt-18",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "19",
+      "badgeNum": "18",
       "badgeTag": "BigTech",
       "category": "환율·채권",
       "title": "Justice made more music for GTA VI than the rest of their albums combined",
@@ -6546,10 +6464,10 @@
       "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
     },
     {
-      "id": "bt-20",
+      "id": "bt-19",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "20",
+      "badgeNum": "19",
       "badgeTag": "BigTech",
       "category": "증시·금융",
       "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
@@ -6570,6 +6488,32 @@
       ],
       "source": "Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+    },
+    {
+      "id": "bt-20",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "20",
+      "badgeTag": "BigTech",
+      "category": "거시·정책",
+      "title": "For sale: Custom space program, ready to launch",
+      "summary": "D uring the third year of the war in Ukraine, reports of something stunning emerged: Ukraine had hidden drones within Russian borders, then set the...",
+      "keyPoints": [
+        "D uring the third year of the war in Ukraine, reports of something stunning emerged: Ukraine had hidden drones within Russian borders, then set them loose to perform a sneak attack on its invader’s airfields.",
+        "To independently verify how successful that attack was, The New York Times turned , in part, to a satellite company called Umbra.",
+        "Umbra operates radar satellites, with sensors that can cut through clouds and see through darkness, revealing information about what’s going on below at any hour, regardless of whether it’s a clear day or a cloud-filled one.",
+        "The spacecraft beam radio waves to the ground (and to the tops of buildings and the burnt skeletons of jets); those waves bounce off and return to the spacecraft.",
+        "By how the waves have changed, software can generate a picture of the landscape."
+      ],
+      "fullContent": "D uring the third year of the war in Ukraine, reports of something stunning emerged: Ukraine had hidden drones within Russian borders, then set them loose to perform a sneak attack on its invader’s airfields.\nTo independently verify how successful that attack was, The New York Times turned , in part, to a satellite company called Umbra.\nUmbra operates radar satellites, with sensors that can cut through clouds and see through darkness, revealing information about what’s going on below at any hour, regardless of whether it’s a clear day or a cloud-filled one.\nThe spacecraft beam radio waves to the ground (and to the tops of buildings and the burnt skeletons of jets); those waves bounce off and return to the spacecraft.\nBy how the waves have changed, software can generate a picture of the landscape.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+      "keywords": [
+        "Ars Technica",
+        "거시·정책",
+        "Ars Technica"
+      ],
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
     }
   ],
   "economyNews": [
@@ -6580,7 +6524,7 @@
       "badgeNum": "01",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "한은, 국내 생산 金 첫 매입",
+      "title": "한은, 13년만에 金 사들였다",
       "summary": "한국은행이 사상 처음으로 국내에서 생산된 금을 매입했다고 14일 밝혔다.",
       "keyPoints": [
         "한국은행이 사상 처음으로 국내에서 생산된 금을 매입했다고 14일 밝혔다.",
@@ -6588,7 +6532,7 @@
         "이번 매입으로 한은의 금 보유량은 104.7.."
       ],
       "fullContent": "한국은행이 사상 처음으로 국내에서 생산된 금을 매입했다고 14일 밝혔다.\n한은이 실물 금을 사들인 것은 2013년 이후 13년 만이다.\n이번 매입으로 한은의 금 보유량은 104.7..",
-      "image": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/15/20261215_01170102000001_M00.jpg",
       "keywords": [
         "환율·채권",
         "매일경제",
@@ -6629,6 +6573,32 @@
       "badgeNum": "03",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
+      "title": "한때 1만8000원 주고 사 먹었는데…“갑자기 가격이 왜 이래” 뚝 떨어진 딸기값, 무슨 일?",
+      "summary": "한때 1만8000원 주고 사 먹었는데…“갑자기 가격이 왜 이래” 뚝 떨어진 딸기값, 무슨 일?",
+      "keyPoints": [
+        "한때 1만8000원 주고 사 먹었는데…“갑자기 가격이 왜 이래” 뚝 떨어진 딸기값, 무슨 일?",
+        "비싸서 장바구니에서 슬쩍 내려놓던 딸기가 한 달 새 값이 반으로 줄었다.",
+        "올겨울 딸기는 출하 초기보다 가격 부담이 크게 덜하다.",
+        "같은 날 도매가격은 5㎏당 1만8380원으로 1년 전보다 15.49% 내렸다.",
+        "한국농촌경제연구원은 이달 가락시장 딸기(상품) 도매가격을 2㎏당 3만8000원 안팎으로 내다봤다."
+      ],
+      "fullContent": "한때 1만8000원 주고 사 먹었는데…“갑자기 가격이 왜 이래” 뚝 떨어진 딸기값, 무슨 일?\n비싸서 장바구니에서 슬쩍 내려놓던 딸기가 한 달 새 값이 반으로 줄었다.\n올겨울 딸기는 출하 초기보다 가격 부담이 크게 덜하다.\n같은 날 도매가격은 5㎏당 1만8380원으로 1년 전보다 15.49% 내렸다.\n한국농촌경제연구원은 이달 가락시장 딸기(상품) 도매가격을 2㎏당 3만8000원 안팎으로 내다봤다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/14/news-p.v1.20261214.3ac35b7d41434dd6868414810fd6e78b_P1.png",
+      "keywords": [
+        "환율·채권",
+        "서울경제",
+        "DailyBriefing"
+      ],
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20126629"
+    },
+    {
+      "id": "kr-04",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "04",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "60억에 빨간 줄 긋고 40억…1년 만에 초초급매로 나오는 압구정 현대아파트",
       "summary": "60억에 빨간 줄 긋고 40억…1년 만에 초초급매로 나오는 압구정 현대아파트",
       "keyPoints": [
@@ -6641,38 +6611,12 @@
       "fullContent": "60억에 빨간 줄 긋고 40억…1년 만에 초초급매로 나오는 압구정 현대아파트\n강남 재건축 단지에서 직전 거래보다 수억~10억 원 낮은 거래와 호가가 잇따르고 있다.\n서울 아파트값이 95주 만에 하락으로 돌아선 뒤 낙폭을 키우는 양상이다.\n압구정과 대치, 잠실 등 고가 재건축 단지가 약세를 이끌고 있다는 관측이다.\n14일 국토교통부 실거래가 공개시스템에 따르면 압구정 현대6차 전용 145㎡는 지난달 4일 64억5000만 원(6층)에 팔려 7월 같은 면적 거래(74억5000만 원·8층)보다 10억 원 낮았다.",
       "image": "https://wimg.sedaily.com/news/cms/2026/12/14/news-p.v1.20261214.1d0b0138c3954d8ab867aef4efce88a9_P1.png",
       "keywords": [
-        "환율·채권",
-        "서울경제",
-        "DailyBriefing"
-      ],
-      "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20126605"
-    },
-    {
-      "id": "kr-04",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "04",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "“월급에서 40%나 떼간다?” 203만원 내고 5400만원 받았다는데…청년들 국민연금 어쩌나",
-      "summary": "“월급에서 40%나 떼간다?” 203만원 내고 5400만원 받았다는데…청년들 국민연금 어쩌나",
-      "keyPoints": [
-        "“월급에서 40%나 떼간다?” 203만원 내고 5400만원 받았다는데…청년들 국민연금 어쩌나",
-        "국민연금 초창기 가입자들이 납부한 보험료의 평균 26배가 넘는 연금을 받은 것으로 나타났다.",
-        "반면 현재 20세 청년의 수익비는 1.7배에 그치는 가운데 기금이 소진된 이후에는 소득의 40% 가까이를 보험료로 내야 할 수 있다는 분석까지 나왔다.",
-        "203만원 내고 5400만원 받았다…초창기 가입자 수익비 26배",
-        "14일 국회 보건복지위원회 소속 최보윤 국민의힘 의원이 국민연금공단으로부터 제출받은 자료에 따르면 출생연도별 평균 연금 지급 기간이 300개월(25년)을 넘는 1928~1939년생 수급자는 14만8679명으로 집계됐다."
-      ],
-      "fullContent": "“월급에서 40%나 떼간다?” 203만원 내고 5400만원 받았다는데…청년들 국민연금 어쩌나\n국민연금 초창기 가입자들이 납부한 보험료의 평균 26배가 넘는 연금을 받은 것으로 나타났다.\n반면 현재 20세 청년의 수익비는 1.7배에 그치는 가운데 기금이 소진된 이후에는 소득의 40% 가까이를 보험료로 내야 할 수 있다는 분석까지 나왔다.\n203만원 내고 5400만원 받았다…초창기 가입자 수익비 26배\n14일 국회 보건복지위원회 소속 최보윤 국민의힘 의원이 국민연금공단으로부터 제출받은 자료에 따르면 출생연도별 평균 연금 지급 기간이 300개월(25년)을 넘는 1928~1939년생 수급자는 14만8679명으로 집계됐다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/14/news-p.v1.20261214.3259115647a544ffa987d6375a0cd854_P1.jpg",
-      "keywords": [
         "글로벌·산업",
         "서울경제",
         "DailyBriefing"
       ],
       "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20126604"
+      "url": "https://m.sedaily.com/article/20126605"
     },
     {
       "id": "kr-05",
@@ -6681,24 +6625,24 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "'가능한 사랑' 오스카 앞두고 또 수상…전도연 후보 여부는 내년 1월",
-      "summary": "보스턴영화비평가협회는 13일(현지시간) 공식 X 계정을 통해 '가능한 사랑'을 최우수 비영어영화(Best Non-English Language Film)로 선정했다고 밝혔다.",
+      "title": "\"경기 안심제설 추진\"...추미애, 서수원~의왕간 고속화도로 제설기지 점검",
+      "summary": "추미애 경기도지사가 지난해 겨울 기습 폭설 당시 출퇴근길 교통정체를 교훈 삼아 민자도로의 제설 대비 태세를 직접 점검했다.",
       "keyPoints": [
-        "보스턴영화비평가협회는 13일(현지시간) 공식 X 계정을 통해 '가능한 사랑'을 최우수 비영어영화(Best Non-English Language Film)로 선정했다고 밝혔다.",
-        "고담어워즈와 뉴욕·로스앤젤레스·시카고 영화비평가협회상 등을 포함해 올 미국 시상식 시즌 11번째 수상이다.",
-        "영화·TV 비평 웹사이트 로튼토마토는 앞서 '가능한 사랑'이 고담어워즈(2관왕), 뉴욕영화비평가협회(2관왕), LA영화비평가협회(3관왕), 애틀랜타·아프리카계미국인·시카고영화비평가협회(각 1관왕) 등 6개 단체로부터 10개 트로피를 받았다고 집계한 바 있다.",
-        "'가능한 사랑'은 해고 노동자 호",
-        "신진아 문화스포츠부 [email protected] \"K콘텐츠 'IP자산화'로 투자금 확보해야\" 2026-12-14 19:05 커머스·플랫폼 등 연결 'K콘텐츠 사업화'… IP 확장 협력도 2026-12-14 19:05"
+        "추미애 경기도지사가 지난해 겨울 기습 폭설 당시 출퇴근길 교통정체를 교훈 삼아 민자도로의 제설 대비 태세를 직접 점검했다.",
+        "추 지사는 14일 의왕시 서수원~의왕간 고속화도로 제설 전진기지를 찾아 경기남부도로(주)로부터 제설제 1718t, 제설차량 14대, 제설인력 45명, 자동염수분사장치 12개소 확보 현황과 겨울철 제설대책을 보고받고 시설과 근무자들을 격려했다.",
+        "추 지사는 \"작년 폭설로 교통이 마비됐을 때 제설 비품이 있었지만 실전 대응이 약했다\"며 \"눈이 내릴 때 제설제를 적기에 살포하도록 훈련돼 있어야 한다\"며 \"다음 주 눈 예보가 있는 만큼 민자도로를 포함한 모든 도로 관리에 만전을 기해 달라\"고 당부했다.",
+        "일 교통량 15만7000대에 달하는 서수원~의왕간 고속화도로는 수원·",
+        "도는 지난해 12월 4일 퇴근길 기습 첫눈 당시 사전제설 지연으로 극심한 정체를 겪은 바 있다."
       ],
-      "fullContent": "보스턴영화비평가협회는 13일(현지시간) 공식 X 계정을 통해 '가능한 사랑'을 최우수 비영어영화(Best Non-English Language Film)로 선정했다고 밝혔다.\n고담어워즈와 뉴욕·로스앤젤레스·시카고 영화비평가협회상 등을 포함해 올 미국 시상식 시즌 11번째 수상이다.\n영화·TV 비평 웹사이트 로튼토마토는 앞서 '가능한 사랑'이 고담어워즈(2관왕), 뉴욕영화비평가협회(2관왕), LA영화비평가협회(3관왕), 애틀랜타·아프리카계미국인·시카고영화비평가협회(각 1관왕) 등 6개 단체로부터 10개 트로피를 받았다고 집계한 바 있다.\n'가능한 사랑'은 해고 노동자 호\n신진아 문화스포츠부 [email protected] \"K콘텐츠 'IP자산화'로 투자금 확보해야\" 2026-12-14 19:05 커머스·플랫폼 등 연결 'K콘텐츠 사업화'… IP 확장 협력도 2026-12-14 19:05",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/14/202612140906467395_e.jpg",
+      "fullContent": "추미애 경기도지사가 지난해 겨울 기습 폭설 당시 출퇴근길 교통정체를 교훈 삼아 민자도로의 제설 대비 태세를 직접 점검했다.\n추 지사는 14일 의왕시 서수원~의왕간 고속화도로 제설 전진기지를 찾아 경기남부도로(주)로부터 제설제 1718t, 제설차량 14대, 제설인력 45명, 자동염수분사장치 12개소 확보 현황과 겨울철 제설대책을 보고받고 시설과 근무자들을 격려했다.\n추 지사는 \"작년 폭설로 교통이 마비됐을 때 제설 비품이 있었지만 실전 대응이 약했다\"며 \"눈이 내릴 때 제설제를 적기에 살포하도록 훈련돼 있어야 한다\"며 \"다음 주 눈 예보가 있는 만큼 민자도로를 포함한 모든 도로 관리에 만전을 기해 달라\"고 당부했다.\n일 교통량 15만7000대에 달하는 서수원~의왕간 고속화도로는 수원·\n도는 지난해 12월 4일 퇴근길 기습 첫눈 당시 사전제설 지연으로 극심한 정체를 겪은 바 있다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/14/202612141154229346_e.jpg",
       "keywords": [
         "증시·금융",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612140931514628"
+      "url": "https://www.fnnews.com/news/202612141151064298"
     },
     {
       "id": "kr-06",
@@ -6707,24 +6651,24 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "\"내가 전현무 못 될 게 뭐냐\"…KBS 떠났다가 7억 빚진 아나운서",
-      "summary": "방송인 전현무처럼 성공하겠다는 꿈을 품고 KBS를 퇴사한 아나운서 출신 김선근(42)이 7억원의 빚을 지게 된 사연을 공개한다.",
+      "title": "우리금융, 생산적·포용금융 37.8조원 공급...\"연간 목표 조기 달성\"",
+      "summary": "우리금융그룹이 올해 11월까지 생산적·포용금융에 37조8000억원을 공급하며 연간 목표의 149%를 조기 달성했다.",
       "keyPoints": [
-        "방송인 전현무처럼 성공하겠다는 꿈을 품고 KBS를 퇴사한 아나운서 출신 김선근(42)이 7억원의 빚을 지게 된 사연을 공개한다.",
-        "프리랜서 선언 후 방송 일감이 끊긴 그는 밤마다 음식 배달과 세탁물 수거로 생계를 이어가고 있다.",
-        "14일 KBS 1TV '인간극장'은 '달려라 김선근' 편을 통해 프리랜서 전향 이후 생활고를 겪고 있는 김선근과 가족들의 일상을 공개한다.",
-        "고려대 영어영문학과 출신인 김선근은 2012년 연합뉴스TV에서 방송 생활을 시작해 2014년 KBS 아나운서가 됐다.",
-        "'연예가중계'를 비롯해 '6시 내고향', '스포츠9', '노래가 좋아' 등 교양과 예능, 스포츠 프로그램을 두루 진행하며 얼굴을 알렸다."
+        "우리금융그룹이 올해 11월까지 생산적·포용금융에 37조8000억원을 공급하며 연간 목표의 149%를 조기 달성했다.",
+        "우리금융은 내년에는 지역과 중소기업에 대한 지원을 확대하고, 금융취약계층의 자립을 돕는 맞춤형 금융·비금융 서비스를 강화할 예정이다.",
+        "14일 금융권에 따르면 우리금융은 지난 11일 임종룡 우리금융 회장과 주요 계열사 최고경영자(CEO)가 참석한 가운데 '첨단전략산업금융협의회'를 열고, 미래동반성장 프로젝트의 성과와 내년 추진 계획을 논의했다.",
+        "우리금융은 올해 11월까지 누적 34조3000억원의 생산적금융을 공급했다.",
+        "이는 연간 목표인 21조8000억원을 넘어선 규모다."
       ],
-      "fullContent": "방송인 전현무처럼 성공하겠다는 꿈을 품고 KBS를 퇴사한 아나운서 출신 김선근(42)이 7억원의 빚을 지게 된 사연을 공개한다.\n프리랜서 선언 후 방송 일감이 끊긴 그는 밤마다 음식 배달과 세탁물 수거로 생계를 이어가고 있다.\n14일 KBS 1TV '인간극장'은 '달려라 김선근' 편을 통해 프리랜서 전향 이후 생활고를 겪고 있는 김선근과 가족들의 일상을 공개한다.\n고려대 영어영문학과 출신인 김선근은 2012년 연합뉴스TV에서 방송 생활을 시작해 2014년 KBS 아나운서가 됐다.\n'연예가중계'를 비롯해 '6시 내고향', '스포츠9', '노래가 좋아' 등 교양과 예능, 스포츠 프로그램을 두루 진행하며 얼굴을 알렸다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/14/202612140940011860_e.jpg",
+      "fullContent": "우리금융그룹이 올해 11월까지 생산적·포용금융에 37조8000억원을 공급하며 연간 목표의 149%를 조기 달성했다.\n우리금융은 내년에는 지역과 중소기업에 대한 지원을 확대하고, 금융취약계층의 자립을 돕는 맞춤형 금융·비금융 서비스를 강화할 예정이다.\n14일 금융권에 따르면 우리금융은 지난 11일 임종룡 우리금융 회장과 주요 계열사 최고경영자(CEO)가 참석한 가운데 '첨단전략산업금융협의회'를 열고, 미래동반성장 프로젝트의 성과와 내년 추진 계획을 논의했다.\n우리금융은 올해 11월까지 누적 34조3000억원의 생산적금융을 공급했다.\n이는 연간 목표인 21조8000억원을 넘어선 규모다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/14/202612141348305655_e.jpg",
       "keywords": [
         "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612140937111733"
+      "url": "https://www.fnnews.com/news/202612140932557105"
     },
     {
       "id": "kr-07",
@@ -6733,50 +6677,50 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "\"매일 물 2ℓ 안 마시면 큰일난다더니\"…많이 마실수록 좋다 '착각'",
-      "summary": "매일 물 2ℓ를 꼬박꼬박 마셔야 건강을 지킬 수 있다는 오랜 상식이 정답이 아니라는 전문가 지적이 나왔다.",
+      "title": "서울고법 판사들 \"재판독립 위협 용인 못해\"…대법원장 탄핵소추에 유감",
+      "summary": "서울고등법원 판사들이 조희대 대법원장 탄핵소추와 직무 정지에 대해 우려와 유감을 나타냈다.",
       "keyPoints": [
-        "매일 물 2ℓ를 꼬박꼬박 마셔야 건강을 지킬 수 있다는 오랜 상식이 정답이 아니라는 전문가 지적이 나왔다.",
-        "개인의 체격과 연령, 기온, 신체 활동량에 따라 필요한 수분량이 천차만별인 데다, 밥과 반찬 등 일상적인 식사와 우유·차·커피 같은 음료를 통해서도 상당량의 수분을 공급받기 때문이다.",
-        "정해진 숫자에 강박적으로 매달리기보다 개인의 생활 환경과 갈증 신호, 소변 색깔 변화를 종합적으로 살피며 유연하게 수분을 보충하는 편이 현실적이라는 조언이다.",
-        "호주 ABC뉴스는 최근 영양·식품과학 전문가인 엠마 베켓 호주 가톨릭대학교 연구자의",
-        "성인 적정 수분량 기준 없어 체격·기온·활동량 따라 달라 음식 속 수분서도 보충 가능"
+        "서울고등법원 판사들이 조희대 대법원장 탄핵소추와 직무 정지에 대해 우려와 유감을 나타냈다.",
+        "서울고법은 14일 오후 3시부터 3시간 가까이 하반기 전체판사회의를 열고 이같이 밝혔다.",
+        "서울고법 판사들은 \"헌정사상 초유의 대법원장 탄핵소추와 직무 정지라는 엄중한 상황에 대해 깊은 우려와 유감을 표명한다\"는 공동 입장을 채택했다.",
+        "이어 \"재판의 독립은 민주주의와 법치주의를 지탱하는 근간이고 이를 위협하는 시도는 결코 용인될 수 없다\"며 \"우리 법관들은 어떠한 상황에서도 흔들림 없이 국민의 기본권을 보호하기 위해 주어진 책무를 다해 나갈",
+        "전체판사회의 122명 표결…121명 찬성"
       ],
-      "fullContent": "매일 물 2ℓ를 꼬박꼬박 마셔야 건강을 지킬 수 있다는 오랜 상식이 정답이 아니라는 전문가 지적이 나왔다.\n개인의 체격과 연령, 기온, 신체 활동량에 따라 필요한 수분량이 천차만별인 데다, 밥과 반찬 등 일상적인 식사와 우유·차·커피 같은 음료를 통해서도 상당량의 수분을 공급받기 때문이다.\n정해진 숫자에 강박적으로 매달리기보다 개인의 생활 환경과 갈증 신호, 소변 색깔 변화를 종합적으로 살피며 유연하게 수분을 보충하는 편이 현실적이라는 조언이다.\n호주 ABC뉴스는 최근 영양·식품과학 전문가인 엠마 베켓 호주 가톨릭대학교 연구자의\n성인 적정 수분량 기준 없어 체격·기온·활동량 따라 달라 음식 속 수분서도 보충 가능",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026121421153345751_1797250533.jpg",
+      "fullContent": "서울고등법원 판사들이 조희대 대법원장 탄핵소추와 직무 정지에 대해 우려와 유감을 나타냈다.\n서울고법은 14일 오후 3시부터 3시간 가까이 하반기 전체판사회의를 열고 이같이 밝혔다.\n서울고법 판사들은 \"헌정사상 초유의 대법원장 탄핵소추와 직무 정지라는 엄중한 상황에 대해 깊은 우려와 유감을 표명한다\"는 공동 입장을 채택했다.\n이어 \"재판의 독립은 민주주의와 법치주의를 지탱하는 근간이고 이를 위협하는 시도는 결코 용인될 수 없다\"며 \"우리 법관들은 어떠한 상황에서도 흔들림 없이 국민의 기본권을 보호하기 위해 주어진 책무를 다해 나갈\n전체판사회의 122명 표결…121명 찬성",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2023090813363568677_1797258983.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026121421221660139"
+      "url": "https://view.asiae.co.kr/article/2026121423395291999"
     },
     {
       "id": "kr-08",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "08",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "[속보] 1호선 창동~의정부 구간 운행 정상화…사다리차 복구 완료",
-      "summary": "한국은 뮤즈 VS 피클 경쟁…새 판에 뛰어든 '모두의 AI'",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "해리 왕자, 英 돌아왔는데 경호는 '찬밥'…영국 정치권까지 나서",
+      "summary": "찰스 3세 영국 국왕의 차남 해리 왕자가 가족과 함께 영국으로 돌아왔지만, 가족의 경호 문제를 둘러싼 논란은 이어지고 있다.",
       "keyPoints": [
-        "한국은 뮤즈 VS 피클 경쟁…새 판에 뛰어든 '모두의 AI'",
-        "대학가에 불붙은 '조희대 탄핵 반발'…\"권력 바뀌어도 원칙 그대로\"",
-        "운전석은 비었는데 AI와 대화하며 달렸다…테슬라 로보택시 타보니",
-        "'부정청약' 칼 빼든 경찰…내년 4월까지 집중수사",
-        "감사원 \"유승민, 딸 교수 임용 과정서 부정청탁\"…유담, 정상 심사 땐 탈락"
+        "찰스 3세 영국 국왕의 차남 해리 왕자가 가족과 함께 영국으로 돌아왔지만, 가족의 경호 문제를 둘러싼 논란은 이어지고 있다.",
+        "영국 정치권에서는 해리 왕자와 메건 마클 왕자비, 두 자녀에 대한 경찰 경호를 강화해야 한다는 목소리까지 나오고 있다.",
+        "14일(현지시간) BBC에 따르면 영국 여야 의원들은 이날 샤바나 마무드 내무장관에게 서한을 보내 해리 왕자 가족의 경찰 경호 수준을 재검토하라고 촉구했다.",
+        "의원들은 서한에서 \"해리 왕자와 메건 마클, 두 자녀에게 무슨 일이라도 발생한다면 내무부가 무엇을 알고 있었고 왜 그런 결정을 내렸",
+        "숏 뉴스 AI 요약 기술은 핵심만 전달합니다."
       ],
-      "fullContent": "한국은 뮤즈 VS 피클 경쟁…새 판에 뛰어든 '모두의 AI'\n대학가에 불붙은 '조희대 탄핵 반발'…\"권력 바뀌어도 원칙 그대로\"\n운전석은 비었는데 AI와 대화하며 달렸다…테슬라 로보택시 타보니\n'부정청약' 칼 빼든 경찰…내년 4월까지 집중수사\n감사원 \"유승민, 딸 교수 임용 과정서 부정청탁\"…유담, 정상 심사 땐 탈락",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026120710010936591_1796605269.jpg",
+      "fullContent": "찰스 3세 영국 국왕의 차남 해리 왕자가 가족과 함께 영국으로 돌아왔지만, 가족의 경호 문제를 둘러싼 논란은 이어지고 있다.\n영국 정치권에서는 해리 왕자와 메건 마클 왕자비, 두 자녀에 대한 경찰 경호를 강화해야 한다는 목소리까지 나오고 있다.\n14일(현지시간) BBC에 따르면 영국 여야 의원들은 이날 샤바나 마무드 내무장관에게 서한을 보내 해리 왕자 가족의 경찰 경호 수준을 재검토하라고 촉구했다.\n의원들은 서한에서 \"해리 왕자와 메건 마클, 두 자녀에게 무슨 일이라도 발생한다면 내무부가 무엇을 알고 있었고 왜 그런 결정을 내렸\n숏 뉴스 AI 요약 기술은 핵심만 전달합니다.",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026121422011945758_1797253279.jpg",
       "keywords": [
-        "거시·정책",
+        "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026121421240463106"
+      "url": "https://view.asiae.co.kr/article/2026121422015679670"
     },
     {
       "id": "kr-09",
@@ -6785,6 +6729,32 @@
       "badgeNum": "09",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
+      "title": "고팍스, 입출금 재개 위해 가상자산 지갑 교체 작업 착수",
+      "summary": "가상자산 거래소 고팍스가 가상자산 입출금 서비스를 재개하기 위해 지갑 교체 작업에 착수한다고 14일 밝혔다.",
+      "keyPoints": [
+        "가상자산 거래소 고팍스가 가상자산 입출금 서비스를 재개하기 위해 지갑 교체 작업에 착수한다고 14일 밝혔다.",
+        "비트코인·이더리움 등 가상자산 6종 이전 예정",
+        "해킹 협박 메일을 받았던 고팍스는 이용자 자산 보호를 위해 지난달 14일부터 가상자산 입출금을 중단하고 보안 조치를 해왔다.",
+        "고팍스는 이날 오후 공지사항을 통해 가상자산 입출금 서비스 정상화를 위해 오는 21일부터 핫월렛을 교체할 예정이라고 알렸다.",
+        "이는 지갑에 담긴 가상자산을 알려지지 않은 새로운 주소로 이전하고 입금 주소를 재발급하는 보안 조치의 일환인 것으로 전해졌다."
+      ],
+      "fullContent": "가상자산 거래소 고팍스가 가상자산 입출금 서비스를 재개하기 위해 지갑 교체 작업에 착수한다고 14일 밝혔다.\n비트코인·이더리움 등 가상자산 6종 이전 예정\n해킹 협박 메일을 받았던 고팍스는 이용자 자산 보호를 위해 지난달 14일부터 가상자산 입출금을 중단하고 보안 조치를 해왔다.\n고팍스는 이날 오후 공지사항을 통해 가상자산 입출금 서비스 정상화를 위해 오는 21일부터 핫월렛을 교체할 예정이라고 알렸다.\n이는 지갑에 담긴 가상자산을 알려지지 않은 새로운 주소로 이전하고 입금 주소를 재발급하는 보안 조치의 일환인 것으로 전해졌다.",
+      "image": "https://img.yna.co.kr/photo/cms/2026/11/06/63/PCM20261106000063990_P2.jpg",
+      "keywords": [
+        "글로벌·산업",
+        "연합뉴스",
+        "DailyBriefing"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214175300002"
+    },
+    {
+      "id": "kr-10",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "10",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지…공식 사과(종합)",
       "summary": "외부 조사기관으로 법무법인 선임…\"인격 훼손 언행 정당화 안돼\"",
       "keyPoints": [
@@ -6797,38 +6767,12 @@
       "fullContent": "외부 조사기관으로 법무법인 선임…\"인격 훼손 언행 정당화 안돼\"\n14일 제약업계에 따르면 GC녹십자MS는 이날 긴급 이사회를 열어 김연근 대표이사의 직무 정지를 의결했다.\n이사회 결과 김원기 사내이사가 대표이사 직무대행을 맡게 됐다.\nGC녹십자MS는 객관적이고 독립적인 사실관계 조사를 위해 외부 조사기관으로 법무법인 태평양을 선임할 예정이다.\nGC녹십자 관계자는 \"조사가 진행되는 동안 피해를 호소한 임직원들의 보호를 최우선으로 할 것\"이라며 \"제보·조사 참여에 따른 어떤 불이익도 발생하지 않도록 하고, 조사 결과에 따라 엄정한 후속 조치를 취하겠다\"고 말했다.",
       "image": "https://img.yna.co.kr/photo/cms/2026/09/14/73/PCM20260914000173017_P2.jpg",
       "keywords": [
-        "글로벌·산업",
-        "연합뉴스",
-        "DailyBriefing"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214163051017"
-    },
-    {
-      "id": "kr-10",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "10",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "[인사] 현대해상",
-      "summary": "▲ 대표이사 이석현 ▲ CSO 정경선",
-      "keyPoints": [
-        "▲ 대표이사 이석현 ▲ CSO 정경선",
-        "▲ ＣＰＣ전략부문장 이석영 ▲ 기업보험부문장 홍령",
-        "▲ ＣＭ사업본부장 곽종수 ▲ 강서지역단장 윤경수 ▲ 전북지역단장 강승오 ▲ ＡＭ1본부장 지민아 ▲ 자동차보상본부장 변재필 ▲ 장기보상본부장 백태현",
-        "▲ 경영지원본부장 김수연 ▲ 고객지원사업본부장 이석",
-        "▲ IT 사업본부장 김태호 ▲ 기술전략본부장 서명진"
-      ],
-      "fullContent": "▲ 대표이사 이석현 ▲ CSO 정경선\n▲ ＣＰＣ전략부문장 이석영 ▲ 기업보험부문장 홍령\n▲ ＣＭ사업본부장 곽종수 ▲ 강서지역단장 윤경수 ▲ 전북지역단장 강승오 ▲ ＡＭ1본부장 지민아 ▲ 자동차보상본부장 변재필 ▲ 장기보상본부장 백태현\n▲ 경영지원본부장 김수연 ▲ 고객지원사업본부장 이석\n▲ IT 사업본부장 김태호 ▲ 기술전략본부장 서명진",
-      "image": "",
-      "keywords": [
         "증시·금융",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214165400002"
+      "url": "https://www.yna.co.kr/view/AKR20261214163051017"
     },
     {
       "id": "kr-11",
@@ -7076,23 +7020,23 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
       "keyPoints": [
-        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-        "By Peter Hoskins and Dearbail Jordan , Business reporters",
-        "Published 14 December 2026, 03:42 GMT Updated 7 minutes ago",
-        "Topic: BP agrees $3.6bn deal to exit North Sea after 60 years."
+        "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+        "By Michael Race Business reporter",
+        "Published 14 December 2026, 13:05 GMT Updated 1 hour ago",
+        "Topic: Investment firm AJ Bell latest to be hit by suspected cyber-attack."
       ],
-      "fullContent": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.\nBy Peter Hoskins and Dearbail Jordan , Business reporters\nPublished 14 December 2026, 03:42 GMT Updated 7 minutes ago\nTopic: BP agrees $3.6bn deal to exit North Sea after 60 years.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+      "fullContent": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.\nBy Michael Race Business reporter\nPublished 14 December 2026, 13:05 GMT Updated 1 hour ago\nTopic: Investment firm AJ Bell latest to be hit by suspected cyber-attack.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
       "keywords": [
         "거시·정책",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-02",
@@ -7101,15 +7045,40 @@
       "badgeNum": "02",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "keyPoints": [
+        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+        "By Peter Hoskins and Dearbail Jordan , Business reporters",
+        "Published 14 December 2026, 03:42 GMT Updated 2 hours ago",
+        "Topic: BP agrees $3.6bn deal to exit North Sea after 60 years."
+      ],
+      "fullContent": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.\nBy Peter Hoskins and Dearbail Jordan , Business reporters\nPublished 14 December 2026, 03:42 GMT Updated 2 hours ago\nTopic: BP agrees $3.6bn deal to exit North Sea after 60 years.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+      "keywords": [
+        "반도체·AI",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-03",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "03",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
       "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
       "keyPoints": [
         "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
         "By Liv McMahon , Technology reporter and Peter Hoskins , Business reporter",
-        "Published 2 hours ago",
+        "Published 14 December 2026, 09:52 GMT Updated 2 hours ago",
         "Topic: Meta resolves outage after Instagram, Facebook and WhatsApp go down."
       ],
-      "fullContent": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.\nBy Liv McMahon , Technology reporter and Peter Hoskins , Business reporter\nPublished 2 hours ago\nTopic: Meta resolves outage after Instagram, Facebook and WhatsApp go down.",
+      "fullContent": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.\nBy Liv McMahon , Technology reporter and Peter Hoskins , Business reporter\nPublished 14 December 2026, 09:52 GMT Updated 2 hours ago\nTopic: Meta resolves outage after Instagram, Facebook and WhatsApp go down.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
       "keywords": [
         "반도체·AI",
@@ -7120,10 +7089,10 @@
       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gl-03",
+      "id": "gl-04",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "03",
+      "badgeNum": "04",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "Anthropic boss says 'we don't know how' AI models work",
@@ -7131,10 +7100,10 @@
       "keyPoints": [
         "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
         "By Peter Hoskins Business reporter",
-        "Published 7 hours ago",
+        "Published 14 December 2026, 04:45 GMT",
         "Topic: Anthropic boss says 'we don't know how' AI models work."
       ],
-      "fullContent": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.\nBy Peter Hoskins Business reporter\nPublished 7 hours ago\nTopic: Anthropic boss says 'we don't know how' AI models work.",
+      "fullContent": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.\nBy Peter Hoskins Business reporter\nPublished 14 December 2026, 04:45 GMT\nTopic: Anthropic boss says 'we don't know how' AI models work.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
       "keywords": [
         "반도체·AI",
@@ -7143,31 +7112,6 @@
       ],
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-04",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "04",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "keyPoints": [
-        "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-        "By Daniel Thomas and Charlotte McDonald , BBC News",
-        "Published 14 December 2026, 00:01 GMT",
-        "Topic: Should I ask my family to pay towards Christmas dinner?."
-      ],
-      "fullContent": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.\nBy Daniel Thomas and Charlotte McDonald , BBC News\nPublished 14 December 2026, 00:01 GMT\nTopic: Should I ask my family to pay towards Christmas dinner?.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-05",
@@ -7202,52 +7146,6 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
-      "summary": "The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the ...",
-      "keyPoints": [
-        "The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks.",
-        "Topic: Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked."
-      ],
-      "fullContent": "The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks.\nTopic: Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked.",
-      "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
-      "keywords": [
-        "거시·정책",
-        "The Guardian",
-        "DailyBriefing"
-      ],
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma"
-    },
-    {
-      "id": "gl-07",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "07",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-      "summary": "It said the deal was initially worth $2.45bn, along with up to $1.15bn in further payments based on future production and project milestones.",
-      "keyPoints": [
-        "It said the deal was initially worth $2.45bn, along with up to $1.15bn in further payments based on future production and project milestones.",
-        "Topic: BP announces $3.6bn deal to exit North Sea after more than 60 years."
-      ],
-      "fullContent": "It said the deal was initially worth $2.45bn, along with up to $1.15bn in further payments based on future production and project milestones.\nTopic: BP announces $3.6bn deal to exit North Sea after more than 60 years.",
-      "image": "https://i.guim.co.uk/img/media/a71aa36c30d94490e92d461073ff8a81441d21b6/349_0_2913_2329/master/2913.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8b98729848ef130b265fb8b37923",
-      "keywords": [
-        "반도체·AI",
-        "The Guardian",
-        "DailyBriefing"
-      ],
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
-    },
-    {
-      "id": "gl-08",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "08",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
       "title": "UK accuses Russia of launching major cyber-attack on energy sector",
       "summary": "Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust ...",
       "keyPoints": [
@@ -7257,7 +7155,7 @@
       "fullContent": "Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack.\nTopic: UK accuses Russia of launching major cyber-attack on energy sector.",
       "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
       "keywords": [
-        "환율·채권",
+        "거시·정책",
         "The Guardian",
         "DailyBriefing"
       ],
@@ -7265,12 +7163,104 @@
       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
     },
     {
+      "id": "gl-07",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "07",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
+      "summary": "The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the ...",
+      "keyPoints": [
+        "The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks.",
+        "Topic: Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked."
+      ],
+      "fullContent": "The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks.\nTopic: Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked.",
+      "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
+      "keywords": [
+        "반도체·AI",
+        "The Guardian",
+        "DailyBriefing"
+      ],
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma"
+    },
+    {
+      "id": "gl-08",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "08",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+      "summary": "The study showed 49% of the top 100 restaurant chains and pub groups have either cut (27%) or frozen (22%) the cost of three-course meals in the ru...",
+      "keyPoints": [
+        "The study showed 49% of the top 100 restaurant chains and pub groups have either cut (27%) or frozen (22%) the cost of three-course meals in the run-up to Christmas, according to research by the food service industry analysts Meaningful Vision.",
+        "Topic: Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers."
+      ],
+      "fullContent": "The study showed 49% of the top 100 restaurant chains and pub groups have either cut (27%) or frozen (22%) the cost of three-course meals in the run-up to Christmas, according to research by the food service industry analysts Meaningful Vision.\nTopic: Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers.",
+      "image": "https://i.guim.co.uk/img/media/e5b61867fc46ee39973ea6b48428003292918271/862_44_4171_3339/master/4171.jpg?width=140&quality=85&auto=format&fit=max&s=d61b80d665b368ef75daa71e2fd6b48b",
+      "keywords": [
+        "환율·채권",
+        "The Guardian",
+        "DailyBriefing"
+      ],
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers"
+    },
+    {
       "id": "gl-09",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "09",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constra...",
+      "keyPoints": [
+        "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+        "Topic: AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says."
+      ],
+      "fullContent": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.\nTopic: AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797257859&w=1920&h=1080",
+      "keywords": [
+        "반도체·AI",
+        "CNBC Finance",
+        "DailyBriefing"
+      ],
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+    },
+    {
+      "id": "gl-10",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "10",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "keyPoints": [
+        "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+        "Topic: St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation."
+      ],
+      "fullContent": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.\nTopic: St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570163-1797258588060-25_58-Alberto_Musalem_SQUAWK_BOX_261214-y130mxf.jpg?v=1797258704&w=1920&h=1080",
+      "keywords": [
+        "환율·채권",
+        "CNBC Finance",
+        "DailyBriefing"
+      ],
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+    },
+    {
+      "id": "gl-11",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "11",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
       "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
       "keyPoints": [
@@ -7280,7 +7270,7 @@
       "fullContent": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.\nTopic: 'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb.",
       "image": "https://image.cnbcfm.com/api/v1/image/108280599-1773956111350-gettyimages-2267437819-anotherday197764726_agd3gqcv.jpeg?v=1773956163&w=1920&h=1080",
       "keywords": [
-        "글로벌·산업",
+        "거시·정책",
         "CNBC Finance",
         "DailyBriefing"
       ],
@@ -7288,12 +7278,12 @@
       "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
     },
     {
-      "id": "gl-10",
+      "id": "gl-12",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "10",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
+      "badgeNum": "12",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome...",
       "keyPoints": [
@@ -7303,7 +7293,7 @@
       "fullContent": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.\nTopic: 'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility.",
       "image": "https://image.cnbcfm.com/api/v1/image/108285958-1775048847413-gettyimages-2269291716-6e6a0716_copy_dwyr67au.jpeg?v=1797026844&w=1920&h=1080",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "CNBC Finance",
         "DailyBriefing"
       ],
@@ -7311,97 +7301,50 @@
       "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
     },
     {
-      "id": "gl-11",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "11",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "keyPoints": [
-        "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-        "Topic: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes."
-      ],
-      "fullContent": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.\nTopic: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&w=1920&h=1080",
-      "keywords": [
-        "환율·채권",
-        "CNBC Finance",
-        "DailyBriefing"
-      ],
-      "source": "CNBC Finance",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-    },
-    {
-      "id": "gl-12",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor.",
-      "keyPoints": [
-        "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor.",
-        "New York City Mayor Zohran Mamdani had more than 90% odds.",
-        "Topic: Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner."
-      ],
-      "fullContent": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor.\nNew York City Mayor Zohran Mamdani had more than 90% odds.\nTopic: Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108550657-1794523910753-108550657-1794523778580-gettyimages-2235057510-yeh_8158_95i9s3ni_kxuzy9en_yn8fiozr.jpeg?v=1795019793&w=1920&h=1080",
-      "keywords": [
-        "반도체·AI",
-        "CNBC Finance",
-        "DailyBriefing"
-      ],
-      "source": "CNBC Finance",
-      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
-    },
-    {
       "id": "gl-13",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "13",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
-      "summary": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off.",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+      "summary": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
       "keyPoints": [
-        "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off.",
-        "Topic: Stocks are off to their worst December start since 2018. Now comes Oracle.."
+        "The Nasdaq-100 has done this before — and it meant a selloff each time.",
+        "Topic: A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown."
       ],
-      "fullContent": "Plus, Micron could take Nvidia’s profit-growth crown, and Wall Street wonders whether Netflix’s World Cup bet will pay off.\nTopic: Stocks are off to their worst December start since 2018. Now comes Oracle..",
-      "image": "https://images.mktw.net/im-63277309",
+      "fullContent": "The Nasdaq-100 has done this before — and it meant a selloff each time.\nTopic: A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown.",
+      "image": "https://images.mktw.net/im-75916893",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories"
     },
     {
       "id": "gl-14",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "14",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
-      "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is ove...",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.",
       "keyPoints": [
-        "The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.",
-        "Topic: The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.."
+        "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.",
+        "Topic: The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks."
       ],
-      "fullContent": "The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.\nTopic: The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant..",
-      "image": "https://images.mktw.net/im-42812753",
+      "fullContent": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.\nTopic: The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks.",
+      "image": "https://images.mktw.net/im-90514584",
       "keywords": [
-        "반도체·AI",
+        "글로벌·산업",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories"
     },
     {
       "id": "gl-15",
@@ -7410,21 +7353,21 @@
       "badgeNum": "15",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-      "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its de...",
+      "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+      "summary": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
       "keyPoints": [
-        "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
-        "Topic: The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.."
+        "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
+        "Topic: The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.."
       ],
-      "fullContent": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.\nTopic: The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise..",
-      "image": "https://images.mktw.net/im-25586558",
+      "fullContent": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.\nTopic: The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks..",
+      "image": "https://images.mktw.net/im-03090121",
       "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7433,14 +7376,14 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
-      "summary": "The market is placing too much faith in central banks’ ability to get price pressures under control, burnishing the appeal of inflation-linked bond...",
+      "title": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
+      "summary": "The London Metal Exchange will impose stricter controls to limit the short-term impact of a historic squeeze in the aluminum market, making a third...",
       "keyPoints": [
-        "The market is placing too much faith in central banks’ ability to get price pressures under control, burnishing the appeal of inflation-linked bonds, according to the head of fixed income at Amundi SA, Europe’s largest asset manager.",
+        "The London Metal Exchange will impose stricter controls to limit the short-term impact of a historic squeeze in the aluminum market, making a third intervention in a bid to maintain orderly trading.",
         "Source: Bloomberg Markets (거시·정책).",
-        "Topic: Amundi Bond Head Says Market Risks Getting Inflation Wrong Again."
+        "Topic: LME Makes Third Intervention to Rein In Aluminum Squeeze."
       ],
-      "fullContent": "The market is placing too much faith in central banks’ ability to get price pressures under control, burnishing the appeal of inflation-linked bonds, according to the head of fixed income at Amundi SA, Europe’s largest asset manager.\nSource: Bloomberg Markets (거시·정책).\nTopic: Amundi Bond Head Says Market Risks Getting Inflation Wrong Again.",
+      "fullContent": "The London Metal Exchange will impose stricter controls to limit the short-term impact of a historic squeeze in the aluminum market, making a third intervention in a bid to maintain orderly trading.\nSource: Bloomberg Markets (거시·정책).\nTopic: LME Makes Third Intervention to Rein In Aluminum Squeeze.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7448,7 +7391,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-bond-head-says-market-risks-getting-inflation-wrong-again"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze"
     },
     {
       "id": "gl-17",
@@ -7457,14 +7400,15 @@
       "badgeNum": "17",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap",
-      "summary": "US stock futures rose in cautious trading to kick off another event-packed week that will test whether beaten-down technology shares can stage a ye...",
+      "title": "China Stocks Drop as Selloff Overshadows Policy Pledges",
+      "summary": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy.",
       "keyPoints": [
-        "US stock futures rose in cautious trading to kick off another event-packed week that will test whether beaten-down technology shares can stage a year-end recovery.",
+        "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy.",
+        "From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)",
         "Source: Bloomberg Markets (증시·금융).",
-        "Topic: US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap."
+        "Topic: China Stocks Drop as Selloff Overshadows Policy Pledges."
       ],
-      "fullContent": "US stock futures rose in cautious trading to kick off another event-packed week that will test whether beaten-down technology shares can stage a year-end recovery.\nSource: Bloomberg Markets (증시·금융).\nTopic: US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap.",
+      "fullContent": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy.\nFrom politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)\nSource: Bloomberg Markets (증시·금융).\nTopic: China Stocks Drop as Selloff Overshadows Policy Pledges.",
       "image": "",
       "keywords": [
         "증시·금융",
@@ -7472,7 +7416,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-china-show-12-11-2026-video"
     },
     {
       "id": "gl-18",
@@ -7481,6 +7425,31 @@
       "badgeNum": "18",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "keyPoints": [
+        "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+        "By Daniel Thomas and Charlotte McDonald , BBC News",
+        "Published 14 December 2026, 00:01 GMT",
+        "Topic: Should I ask my family to pay towards Christmas dinner?."
+      ],
+      "fullContent": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.\nBy Daniel Thomas and Charlotte McDonald , BBC News\nPublished 14 December 2026, 00:01 GMT\nTopic: Should I ask my family to pay towards Christmas dinner?.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
+      "keywords": [
+        "반도체·AI",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-19",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "19",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
       "keyPoints": [
@@ -7493,37 +7462,12 @@
       "fullContent": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.\nBy Kevin Peachey Cost of living correspondent\nCost of living correspondent\nAs a Cub Scout, I well remember my pocket money burning a hole in my cagoule pocket as we visited some museum or gallery.\nThere was a thrill that came from spending cash at a gift shop - on a badge, or a pen with a comical moving picture.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
       "keywords": [
-        "반도체·AI",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-19",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "19",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "summary": "The Malaysia Airlines plane disappeared in 2014.",
-      "keyPoints": [
-        "The Malaysia Airlines plane disappeared in 2014.",
-        "Even if the wreckage were found today, would it tell us anything about what happened?",
-        "By Theo Leggett International business correspondent",
-        "International business correspondent"
-      ],
-      "fullContent": "The Malaysia Airlines plane disappeared in 2014.\nEven if the wreckage were found today, would it tell us anything about what happened?\nBy Theo Leggett International business correspondent\nInternational business correspondent",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
-      "keywords": [
         "환율·채권",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-20",
@@ -7532,22 +7476,24 @@
       "badgeNum": "20",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "summary": "The Malaysia Airlines plane disappeared in 2014.",
       "keyPoints": [
-        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-        "By Ben King , business correspondent and Sean Coughlan , royal correspondent",
-        "Topic: Palace warning over Andrew bankers' North Korea links."
+        "The Malaysia Airlines plane disappeared in 2014.",
+        "Even if the wreckage were found today, would it tell us anything about what happened?",
+        "By Theo Leggett International business correspondent",
+        "International business correspondent",
+        "Published 13 December 2026"
       ],
-      "fullContent": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.\nBy Ben King , business correspondent and Sean Coughlan , royal correspondent\nTopic: Palace warning over Andrew bankers' North Korea links.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+      "fullContent": "The Malaysia Airlines plane disappeared in 2014.\nEven if the wreckage were found today, would it tell us anything about what happened?\nBy Theo Leggett International business correspondent\nInternational business correspondent\nPublished 13 December 2026",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
       "keywords": [
         "글로벌·산업",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schedule": [
