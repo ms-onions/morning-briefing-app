@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 18일(Fri) 21:00 KST",
+  "updatedAt": "2026년 12월 18일(Fri) 22:00 KST",
   "dateStr": "2026-12-18",
   "indices": [
     {
@@ -1221,10 +1221,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 36.2,
+      "score": 33.8,
       "prev": 32.0,
-      "diff": 4.2,
-      "pct": 13.12,
+      "diff": 1.8,
+      "pct": 5.62,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
@@ -1338,15 +1338,15 @@
           },
           {
             "date": "12-17",
-            "value": 36.1
+            "value": 33.8
           },
           {
             "date": "12-18",
-            "value": 36.2
+            "value": 33.8
           },
           {
             "date": "12-18",
-            "value": 36.2
+            "value": 33.8
           }
         ],
         "weekly": [
@@ -1548,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 20.66,
-      "diff": 0.28,
-      "pct": 1.37,
+      "price": 20.75,
+      "diff": 0.37,
+      "pct": 1.82,
       "history": {
         "daily": [
           {
@@ -1643,7 +1643,7 @@
           },
           {
             "date": "12-18",
-            "value": 20.66
+            "value": 20.75
           }
         ],
         "weekly": [
@@ -1753,7 +1753,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 20.66
+            "value": 20.75
           }
         ],
         "monthly": [
@@ -1851,21 +1851,17 @@
           },
           {
             "date": "2026-12",
-            "value": 20.66
+            "value": 20.75
           }
         ]
       }
     },
     "us10y": {
-      "price": 4.971,
-      "diff": 0.076,
-      "pct": 1.55,
+      "price": 4.983,
+      "diff": 0.012,
+      "pct": 0.24,
       "history": {
         "daily": [
-          {
-            "date": "11-17",
-            "value": 5.103
-          },
           {
             "date": "11-18",
             "value": 5.066
@@ -1949,6 +1945,10 @@
           {
             "date": "12-17",
             "value": 4.971
+          },
+          {
+            "date": "12-18",
+            "value": 4.983
           }
         ],
         "weekly": [
@@ -2058,7 +2058,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 4.971
+            "value": 4.983
           }
         ],
         "monthly": [
@@ -2156,15 +2156,15 @@
           },
           {
             "date": "2026-12",
-            "value": 4.971
+            "value": 4.983
           }
         ]
       }
     },
     "wti": {
-      "price": 80.2,
-      "diff": -1.31,
-      "pct": -1.61,
+      "price": 80.72,
+      "diff": -0.79,
+      "pct": -0.97,
       "history": {
         "daily": [
           {
@@ -2253,7 +2253,7 @@
           },
           {
             "date": "12-18",
-            "value": 80.2
+            "value": 80.72
           }
         ],
         "weekly": [
@@ -2363,7 +2363,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 80.2
+            "value": 80.72
           }
         ],
         "monthly": [
@@ -2445,15 +2445,15 @@
           },
           {
             "date": "2026-12",
-            "value": 80.21
+            "value": 80.72
           }
         ]
       }
     },
     "gold": {
-      "price": 3676.6,
-      "diff": -58.0,
-      "pct": -1.55,
+      "price": 3658.4,
+      "diff": -76.2,
+      "pct": -2.04,
       "history": {
         "daily": [
           {
@@ -2542,7 +2542,7 @@
           },
           {
             "date": "12-18",
-            "value": 3676.6
+            "value": 3658.4
           }
         ],
         "weekly": [
@@ -2652,7 +2652,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 3676.6
+            "value": 3658.4
           }
         ],
         "monthly": [
@@ -2734,15 +2734,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3676.6
+            "value": 3658.4
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1345.27,
-      "diff": -7.93,
-      "pct": -0.59,
+      "price": 1344.88,
+      "diff": -8.32,
+      "pct": -0.61,
       "history": {
         "daily": [
           {
@@ -2835,7 +2835,7 @@
           },
           {
             "date": "12-18",
-            "value": 1345.27
+            "value": 1344.88
           }
         ],
         "weekly": [
@@ -2945,7 +2945,7 @@
           },
           {
             "date": "26.12.14",
-            "value": 1345.27
+            "value": 1344.88
           }
         ],
         "monthly": [
@@ -3043,7 +3043,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1345.27
+            "value": 1344.88
           }
         ]
       }
@@ -4580,7 +4580,7 @@
       "price": 259.43,
       "diff": 9.14,
       "pct": 3.65,
-      "per": 20.64,
+      "per": 20.97,
       "pbr": 4.57,
       "roe": 27.42,
       "history": {
@@ -6109,6 +6109,105 @@
       "badgeNum": "01",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
+      "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier",
+      "summary": "Tesla's Robotaxi Safety Questions Grow After 15 Crash Reports and Latest Cybercab Wreck",
+      "keyPoints": [
+        "Tesla's Robotaxi Safety Questions Grow After 15 Crash Reports and Latest Cybercab Wreck",
+        "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier Nauman Khan Fri, December 18, 2026 at 8:19 AM EST • 1 min read",
+        "Nauman Khan Fri, December 18, 2026 at 8:19 AM EST • 1 min read",
+        "Topic: Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier."
+      ],
+      "fullContent": "Tesla's Robotaxi Safety Questions Grow After 15 Crash Reports and Latest Cybercab Wreck\nTesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier Nauman Khan Fri, December 18, 2026 at 8:19 AM EST • 1 min read\nNauman Khan Fri, December 18, 2026 at 8:19 AM EST • 1 min read\nTopic: Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier.",
+      "image": "",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-driverless-taxi-131925000.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-02",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "02",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+      "summary": "Investing.com -- Citi on Friday trimmed its price target on Microsoft to $650 from $680 on near-term headwinds, but it maintained a Buy rating on t...",
+      "keyPoints": [
+        "Investing.com -- Citi on Friday trimmed its price target on Microsoft to $650 from $680 on near-term headwinds, but it maintained a Buy rating on the stock, arguing that it remains attractive over the balance of 2027.",
+        "Topic: Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027."
+      ],
+      "fullContent": "Investing.com -- Citi on Friday trimmed its price target on Microsoft to $650 from $680 on near-term headwinds, but it maintained a Buy rating on the stock, arguing that it remains attractive over the balance of 2027.\nTopic: Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027.",
+      "image": "",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-03",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "03",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
+      "summary": "Microsoft (NasdaqGS:MSFT) is facing a new lawsuit as four U.S.",
+      "keyPoints": [
+        "Microsoft (NasdaqGS:MSFT) is facing a new lawsuit as four U.S.",
+        "states file claims against Microsoft-backed OpenAI over AI safety.",
+        "The state attorneys general are asking a court to impose independent safety evaluations on certain OpenAI models before wider deployment.",
+        "The complaint seeks mandatory disclosure of training practices and limits on releasing what the states describe as higher risk AI systems.",
+        "Attorneys general pushing for court ordered oversight of Microsoft backed OpenAI only..."
+      ],
+      "fullContent": "Microsoft (NasdaqGS:MSFT) is facing a new lawsuit as four U.S.\nstates file claims against Microsoft-backed OpenAI over AI safety.\nThe state attorneys general are asking a court to impose independent safety evaluations on certain OpenAI models before wider deployment.\nThe complaint seeks mandatory disclosure of training practices and limits on releasing what the states describe as higher risk AI systems.\nAttorneys general pushing for court ordered oversight of Microsoft backed OpenAI only...",
+      "image": "https://s.yimg.com/lo/mysterio/api/4205389b03e9daf5966a72f44d3be0f854ed1910ad971c2406adc619eb0ee5e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2fb89ed01f3911d46e18d848163ce4ef.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-faces-lawsuit-four-131104783.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-04",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "04",
+      "badgeTag": "Tesla",
+      "category": "글로벌·산업",
+      "title": "EVDANCE Launches Side-Exit NACS Wall Chargers as Christmas Approaches, Offering 25% Holiday Savings",
+      "summary": "New 40A plug-in and 50A hardwired models bring a familiar NACS charging experience, flexible cable routing and limited-time savings as the Christma...",
+      "keyPoints": [
+        "New 40A plug-in and 50A hardwired models bring a familiar NACS charging experience, flexible cable routing and limited-time savings as the Christmas shipping deadline approaches.",
+        "LOS ANGELES, Dec.",
+        "18, 2026 (GLOBE NEWSWIRE) -- With Christmas just days away, EVDANCE today announced the launch of its new Side-Exit Wall Connector lineup, designed with Tesla owners' everyday charging habits in mind.",
+        "Featuring a side-exit cable design and a NACS connector button that opens the vehicle's charge port, t"
+      ],
+      "fullContent": "New 40A plug-in and 50A hardwired models bring a familiar NACS charging experience, flexible cable routing and limited-time savings as the Christmas shipping deadline approaches.\nLOS ANGELES, Dec.\n18, 2026 (GLOBE NEWSWIRE) -- With Christmas just days away, EVDANCE today announced the launch of its new Side-Exit Wall Connector lineup, designed with Tesla owners' everyday charging habits in mind.\nFeaturing a side-exit cable design and a NACS connector button that opens the vehicle's charge port, t",
+      "image": "https://s.yimg.com/lo/mysterio/api/da350498e641ee3bfdd5403487ddb3ce6213c580d248699c4a5fdd5e8f02dc76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fac02e5115594a2db69b323e1775bbe73.png_up.jpg",
+      "keywords": [
+        "BigTech",
+        "글로벌·산업",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/evdance-launches-side-exit-nacs-130000009.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-05",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "05",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
       "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
       "summary": "A Tesla Cybercab recently crashed into a road barrier in Austin, Texas.",
       "keyPoints": [
@@ -6125,101 +6224,6 @@
       ],
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-02",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "02",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
-      "summary": "The stellar artificial-intelligence rally is on pause Friday.",
-      "keyPoints": [
-        "The stellar artificial-intelligence rally is on pause Friday.",
-        "But a handful of tech stocks are defying the modest selling pressure.",
-        "Topic: Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling."
-      ],
-      "fullContent": "The stellar artificial-intelligence rally is on pause Friday.\nBut a handful of tech stocks are defying the modest selling pressure.\nTopic: Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling.",
-      "image": "https://s.yimg.com/lo/mysterio/api/608f5aab0048f97ca9d6f652d5aac033c0009b90abc931a244658c251a2becb5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Fcf316cf4925059a50cba39eadf2de8cc.jpg_up.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/a8a79f74-1123-3c3c-94fe-cec975f0e415/microsoft%2C-palo-alto%2C-and.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-03",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "03",
-      "badgeTag": "Microsoft",
-      "category": "환율·채권",
-      "title": "The muni bond market effectively shut down this week because of a glitch — and its administrator is staying tight-lipped",
-      "summary": "\"This is our version of the Microsoft Outlook being down,\" one municipal bond underwriter told On The Money.",
-      "keyPoints": [
-        "\"This is our version of the Microsoft Outlook being down,\" one municipal bond underwriter told On The Money.",
-        "Topic: The muni bond market effectively shut down this week because of a glitch — and its administrator is staying tight-lipped."
-      ],
-      "fullContent": "\"This is our version of the Microsoft Outlook being down,\" one municipal bond underwriter told On The Money.\nTopic: The muni bond market effectively shut down this week because of a glitch — and its administrator is staying tight-lipped.",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42662277.jpg?quality=75&strip=all&w=1200",
-      "keywords": [
-        "BigTech",
-        "환율·채권",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://nypost.com/2026/12/18/business/municipal-bond-market-effectively-shut-down-due-to-glitch-its-administrator-is-staying-tight-lipped/?.tsrc=rss"
-    },
-    {
-      "id": "bt-04",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
-      "summary": "The investment bank names Microsoft its preferred large-cap software stock, citing opportunities in cloud computing and artificial intelligence.",
-      "keyPoints": [
-        "The investment bank names Microsoft its preferred large-cap software stock, citing opportunities in cloud computing and artificial intelligence.",
-        "Topic: Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027."
-      ],
-      "fullContent": "The investment bank names Microsoft its preferred large-cap software stock, citing opportunities in cloud computing and artificial intelligence.\nTopic: Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-05",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "05",
-      "badgeTag": "Tesla",
-      "category": "증시·금융",
-      "title": "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
-      "summary": "Uber Technologies (NYSE:UBER) faces new competition as Tesla launches its Cybercab robotaxi with lower fares in Austin and parts of Europe.",
-      "keyPoints": [
-        "Uber Technologies (NYSE:UBER) faces new competition as Tesla launches its Cybercab robotaxi with lower fares in Austin and parts of Europe.",
-        "Tesla's Cybercab service undercuts Uber pricing in early US and European markets, targeting frequent urban riders with discounted autonomous trips.",
-        "Uber is also contending with fresh legal pressure from a proposed driver class action over insurance practices in US courts.",
-        "A recent jury verdict finding Uber liable for a passenger's safety adds to..."
-      ],
-      "fullContent": "Uber Technologies (NYSE:UBER) faces new competition as Tesla launches its Cybercab robotaxi with lower fares in Austin and parts of Europe.\nTesla's Cybercab service undercuts Uber pricing in early US and European markets, targeting frequent urban riders with discounted autonomous trips.\nUber is also contending with fresh legal pressure from a proposed driver class action over insurance practices in US courts.\nA recent jury verdict finding Uber liable for a passenger's safety adds to...",
-      "image": "https://s.yimg.com/lo/mysterio/api/7c7c17c59fd389ecd1268324e9d0f5a002b8f426fe99ed3e1c4c38adc65382c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F92bcde4ee40ed436afd630773d9ad7ae.jpg",
-      "keywords": [
-        "BigTech",
-        "증시·금융",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-worry-cheaper-110847391.html?.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6306,6 +6310,30 @@
       "badgeNum": "09",
       "badgeTag": "Micron",
       "category": "반도체·AI",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout.",
+      "keyPoints": [
+        "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout.",
+        "But can Micron spark a revival?",
+        "Topic: Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet."
+      ],
+      "fullContent": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout.\nBut can Micron spark a revival?\nTopic: Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&w=1920&h=1080",
+      "keywords": [
+        "CNBC Tech",
+        "반도체·AI",
+        "CNBC Tech"
+      ],
+      "source": "CNBC Tech",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+    },
+    {
+      "id": "bt-10",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "10",
+      "badgeTag": "Micron",
+      "category": "반도체·AI",
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
       "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "keyPoints": [
@@ -6323,51 +6351,30 @@
       "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
     },
     {
-      "id": "bt-10",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "10",
-      "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-      "keyPoints": [
-        "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-        "Topic: What’s next for Nvidia after Lutnick’s grilling in Congress."
-      ],
-      "fullContent": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.\nTopic: What’s next for Nvidia after Lutnick’s grilling in Congress.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108573413-1797525214387-gettyimages-2310378862-ah702252_jecsmfu4.jpeg?v=1797525262&w=1920&h=1080",
-      "keywords": [
-        "CNBC Tech",
-        "증시·금융",
-        "CNBC Tech"
-      ],
-      "source": "CNBC Tech",
-      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-    },
-    {
       "id": "bt-11",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "11",
-      "badgeTag": "NVIDIA",
-      "category": "반도체·AI",
-      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-      "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys.",
+      "badgeTag": "AMD",
+      "category": "증시·금융",
+      "title": "AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale",
+      "summary": "Lisa Su unloaded $16 million in AMD stock days before the shares exploded higher.",
       "keyPoints": [
-        "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys.",
-        "Micron earnings beat views, but shares fell late.",
-        "Topic: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys."
+        "Lisa Su unloaded $16 million in AMD stock days before the shares exploded higher.",
+        "The timing looks suspicious until you see what the filing reveals about when she made the decision, and what really moved the stock.",
+        "By Omor Ibne Ehsan Published December 18, 2026, 8:33am ET · 3 min read 𝕏 f",
+        "Published December 18, 2026, 8:33am ET · 3 min read",
+        "In Google Search Add us as a preferred source"
       ],
-      "fullContent": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys.\nMicron earnings beat views, but shares fell late.\nTopic: Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys.",
-      "image": "https://s.yimg.com/lo/mysterio/api/a3063dd34794d42ca86c86ca2b373abc85fcbd999ac035e7ac1105fb7f8ac739/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2Fe6ce284711e0b847401bbc51cf5e7e27.jpg_up.jpg",
+      "fullContent": "Lisa Su unloaded $16 million in AMD stock days before the shares exploded higher.\nThe timing looks suspicious until you see what the filing reveals about when she made the decision, and what really moved the stock.\nBy Omor Ibne Ehsan Published December 18, 2026, 8:33am ET · 3 min read 𝕏 f\nPublished December 18, 2026, 8:33am ET · 3 min read\nIn Google Search Add us as a preferred source",
+      "image": "https://247wallst.com/wp-content/uploads/2020/07/imageForEntry1-Rwt.jpg",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "증시·금융",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss"
+      "url": "https://247wallst.com/investing/2026/12/18/amd-stock-jumped-22-right-after-lisa-sus-planned-sale/?.tsrc=rss"
     },
     {
       "id": "bt-12",
@@ -6375,48 +6382,51 @@
       "regionLabel": "빅테크",
       "badgeNum": "12",
       "badgeTag": "Micron",
-      "category": "반도체·AI",
-      "title": "Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises",
-      "summary": "Investing.com - Technology stocks edged down on Friday, as renewed optimism around the artificial intelligence trade moderated following disappoint...",
-      "keyPoints": [
-        "Investing.com - Technology stocks edged down on Friday, as renewed optimism around the artificial intelligence trade moderated following disappointing guidance from chip giant Micron.",
-        "Topic: Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises."
-      ],
-      "fullContent": "Investing.com - Technology stocks edged down on Friday, as renewed optimism around the artificial intelligence trade moderated following disappointing guidance from chip giant Micron.\nTopic: Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-13",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "13",
-      "badgeTag": "NVIDIA",
       "category": "증시·금융",
-      "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
-      "summary": "Commerce says a chip location rule lands within weeks, and both Nvidia and AMD surged on the news.",
+      "title": "Why Is Advanced Micro Devices Stock Falling Today?",
+      "summary": "Advanced Micro Devices (NASDAQ:AMD) shares declined 2% in pre-market trading on Friday amid a broader semiconductor sector sell-off following the p...",
       "keyPoints": [
-        "Commerce says a chip location rule lands within weeks, and both Nvidia and AMD surged on the news.",
-        "But one of them holds China licenses the rule could reach, and the other has promised customers no kill switch.",
-        "Which stock carries the bigger risk?",
-        "By Omor Ibne Ehsan Published December 18, 2026, 7:32am ET · 3 min read 𝕏 f",
-        "Published December 18, 2026, 7:32am ET · 3 min read"
+        "Advanced Micro Devices (NASDAQ:AMD) shares declined 2% in pre-market trading on Friday amid a broader semiconductor sector sell-off following the publication of Micron Technology’s (NASDAQ:MU) quarterly financial results and forward revenue guidance.",
+        "The decline follows an 11.",
+        "Why Is Advanced Micro Devices Stock Falling Today?",
+        "Fiona Craig NASDAQ:AMD NASDAQ:MU Latest News December 18 2026 8:26AM Add as preferred source © Adobe Stock Images",
+        "NASDAQ:AMD NASDAQ:MU"
       ],
-      "fullContent": "Commerce says a chip location rule lands within weeks, and both Nvidia and AMD surged on the news.\nBut one of them holds China licenses the rule could reach, and the other has promised customers no kill switch.\nWhich stock carries the bigger risk?\nBy Omor Ibne Ehsan Published December 18, 2026, 7:32am ET · 3 min read 𝕏 f\nPublished December 18, 2026, 7:32am ET · 3 min read",
-      "image": "https://247wallst.com/wp-content/uploads/2018/01/sk-hynix-inc.jpg",
+      "fullContent": "Advanced Micro Devices (NASDAQ:AMD) shares declined 2% in pre-market trading on Friday amid a broader semiconductor sector sell-off following the publication of Micron Technology’s (NASDAQ:MU) quarterly financial results and forward revenue guidance.\nThe decline follows an 11.\nWhy Is Advanced Micro Devices Stock Falling Today?\nFiona Craig NASDAQ:AMD NASDAQ:MU Latest News December 18 2026 8:26AM Add as preferred source © Adobe Stock Images\nNASDAQ:AMD NASDAQ:MU",
+      "image": "https://us.advfn-editors.com/wp-content/uploads/2026/11/Semiconductor-3.png",
       "keywords": [
         "BigTech",
         "증시·금융",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://247wallst.com/investing/2026/12/18/what-lutnicks-chip-location-rule-could-mean-for-nvidia-and-amd-stock/?.tsrc=rss"
+      "url": "https://investorshub.advfn.com/market-news/article/42188/why-is-advanced-micro-devices-stock-falling-today?.tsrc=rss"
+    },
+    {
+      "id": "bt-13",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "13",
+      "badgeTag": "Broadcom",
+      "category": "환율·채권",
+      "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+      "summary": "Broadcom's AI chip revenue is growing at an incredible pace, setting the company up for a big jump in its bottom line over the next three years.",
+      "keyPoints": [
+        "Broadcom's AI chip revenue is growing at an incredible pace, setting the company up for a big jump in its bottom line over the next three years.",
+        "Free Article Explore Premium Services",
+        "By Harsh Chauhan – Dec 18, 2026 at 8:00AM EST",
+        "The demand for Broadcom's custom AI chips exceeds supply, which explains the company's phenomenal growth in AI chip revenue.",
+        "Broadcom stock has jumped by more than 3x over the past three years, and it can replicate this performance in the future."
+      ],
+      "fullContent": "Broadcom's AI chip revenue is growing at an incredible pace, setting the company up for a big jump in its bottom line over the next three years.\nFree Article Explore Premium Services\nBy Harsh Chauhan – Dec 18, 2026 at 8:00AM EST\nThe demand for Broadcom's custom AI chips exceeds supply, which explains the company's phenomenal growth in AI chip revenue.\nBroadcom stock has jumped by more than 3x over the past three years, and it can replicate this performance in the future.",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb9d24d18c0f51a9809f8cdb25fce013375187d3b-1290x860.jpg&w=1200&op=resize",
+      "keywords": [
+        "BigTech",
+        "환율·채권",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://www.fool.com/investing/2026/12/18/prediction-broadcom-will-become-a-usd5-trillion-company-by-2029-here-s-the-math/?.tsrc=rss"
     },
     {
       "id": "bt-14",
@@ -6424,25 +6434,23 @@
       "regionLabel": "빅테크",
       "badgeNum": "14",
       "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027",
-      "summary": "Nvidia has tumbled over just a few weeks.",
+      "category": "글로벌·산업",
+      "title": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
+      "summary": "Micron CEO Sanjay Mehrotra Warns On Data Center Limits And Nvidia Stock And AMD Stock Slip",
       "keyPoints": [
-        "Nvidia has tumbled over just a few weeks.",
-        "Free Article Explore Premium Services",
-        "By Adria Cimino – Dec 18, 2026 at 7:10AM EST Key Points Nvidia stock has soared during the AI boom, but recent turmoil has upset this momentum.",
-        "Investors are closely watching testimony from Nvidia chief Jensen Huang.",
-        "10 stocks we like better than Nvidia ›"
+        "Micron CEO Sanjay Mehrotra Warns On Data Center Limits And Nvidia Stock And AMD Stock Slip",
+        "Source: Yahoo Finance · Semi/AI (글로벌·산업).",
+        "Topic: Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits."
       ],
-      "fullContent": "Nvidia has tumbled over just a few weeks.\nFree Article Explore Premium Services\nBy Adria Cimino – Dec 18, 2026 at 7:10AM EST Key Points Nvidia stock has soared during the AI boom, but recent turmoil has upset this momentum.\nInvestors are closely watching testimony from Nvidia chief Jensen Huang.\n10 stocks we like better than Nvidia ›",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff0ed8ff776e62075a799a4776f3be439149c9bb9-2000x1334.jpg&w=1200&op=resize",
+      "fullContent": "Micron CEO Sanjay Mehrotra Warns On Data Center Limits And Nvidia Stock And AMD Stock Slip\nSource: Yahoo Finance · Semi/AI (글로벌·산업).\nTopic: Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits.",
+      "image": "",
       "keywords": [
         "BigTech",
-        "증시·금융",
+        "글로벌·산업",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/18/prediction-this-is-what-has-to-happen-for-nvidia-stock-to-go-parabolic-in-2027/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss"
     },
     {
       "id": "bt-15",
@@ -6450,25 +6458,22 @@
       "regionLabel": "빅테크",
       "badgeNum": "15",
       "badgeTag": "BigTech",
-      "category": "반도체·AI",
-      "title": "The Real Bull Case for Snowflake May Be Its Growing Role in Enterprise AI",
-      "summary": "Snowflake has already rebounded hard this year, and analysts keep raising their estimates.",
+      "category": "증시·금융",
+      "title": "America's northern neighbor urges citizens to keep emergency cash as cyberattacks surge. Could you pay if cards fail?",
+      "summary": "“The scale of cyber attacks has gone up probably another tenfold in the last few months across the board.”",
       "keyPoints": [
-        "Snowflake has already rebounded hard this year, and analysts keep raising their estimates.",
-        "A new AI product is pulling in users at a pace that could change how Wall Street values the stock.",
-        "What would it take to double down in 2027?",
-        "By Vandita Jadeja Published December 18, 2026, 7:17am ET · 3 min read Price Targets desk.",
-        "Editor: Vandita Jadeja ."
+        "“The scale of cyber attacks has gone up probably another tenfold in the last few months across the board.”",
+        "Topic: America's northern neighbor urges citizens to keep emergency cash as cyberattacks surge. Could you pay if cards fail?."
       ],
-      "fullContent": "Snowflake has already rebounded hard this year, and analysts keep raising their estimates.\nA new AI product is pulling in users at a pace that could change how Wall Street values the stock.\nWhat would it take to double down in 2027?\nBy Vandita Jadeja Published December 18, 2026, 7:17am ET · 3 min read Price Targets desk.\nEditor: Vandita Jadeja .",
-      "image": "https://247wallst.com/wp-content/uploads/2019/12/imageforentry7-pn3.jpg",
+      "fullContent": "“The scale of cyber attacks has gone up probably another tenfold in the last few months across the board.”\nTopic: America's northern neighbor urges citizens to keep emergency cash as cyberattacks surge. Could you pay if cards fail?.",
+      "image": "https://s.yimg.com/lo/mysterio/api/4551daff222994bf4996dd88e674e92e4a2e851ca2e8c9ecca1c6ae4e182bbcb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_ecomm_711%2Ffc9937aefc21e0b5e227702b52032493.jpg",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "증시·금융",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/18/the-real-bull-case-for-snowflake-may-be-its-growing-role-in-enterprise-ai/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/americas-northern-neighbor-urges-citizens-124500571.html?.tsrc=rss"
     },
     {
       "id": "bt-16",
@@ -6555,6 +6560,32 @@
       "badgeNum": "19",
       "badgeTag": "BigTech",
       "category": "거시·정책",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
+      "keyPoints": [
+        "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
+        "Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
+        "In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses.",
+        "The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
+        "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’"
+      ],
+      "fullContent": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.\nNow, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\nIn a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses.\nThe agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.\nAnthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "keywords": [
+        "The Verge",
+        "거시·정책",
+        "The Verge"
+      ],
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+      "id": "bt-20",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "20",
+      "badgeTag": "BigTech",
+      "category": "반도체·AI",
       "title": "In 2026, we asked what TVs were really doing with our data",
       "summary": "TV privacy was a major talking point at the end of this year, and will be in to 2027.",
       "keyPoints": [
@@ -6568,37 +6599,11 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
-        "거시·정책",
+        "반도체·AI",
         "The Verge"
       ],
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying"
-    },
-    {
-      "id": "bt-20",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "20",
-      "badgeTag": "BigTech",
-      "category": "환율·채권",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign rout...",
-      "keyPoints": [
-        "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers .",
-        "The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish domestic hardware production in partnership with US manufacturer Key Tronic.",
-        "The rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024 .",
-        "According to Ar … Read the full story at The Verge.",
-        "TP-Link changed its name to Arqorem in the US It’s keeping the TP-Link branding on products, however.﻿"
-      ],
-      "fullContent": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers .\nThe company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish domestic hardware production in partnership with US manufacturer Key Tronic.\nThe rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024 .\nAccording to Ar … Read the full story at The Verge.\nTP-Link changed its name to Arqorem in the US It’s keeping the TP-Link branding on products, however.﻿",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "keywords": [
-        "The Verge",
-        "환율·채권",
-        "The Verge"
-      ],
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
     }
   ],
   "economyNews": [
@@ -6617,7 +6622,7 @@
         "근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려.."
       ],
       "fullContent": "국세청이 올해의 상반기분 근로장려금을 조기에 지급했다.\n근로장려금은 소득·재산이 기준 이하인 가구에 제공하는 지원금이다.\n근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.d087f626829f4fc5bf0368f5817acdbf_R.jpg",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.61071289d3af4ae6b8c2525a318d957e_R.png",
       "keywords": [
         "거시·정책",
         "매일경제",
@@ -6708,24 +6713,24 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "韓·페루 조선·방산 협력 강화…내년 상반기 FTA 공동위 개최",
-      "summary": "정부가 페루와 조선산업 협력을 강화하고 국내 조선기자재 업체들의 중남미 시장 진출을 지원한다.",
+      "title": "인스타 팔로워 20만 돌파한 오세훈…2030은 왜 주목할까",
+      "summary": "오세훈 서울시장의 인스타그램 팔로워 수가 20만명을 넘어섰다.",
       "keyPoints": [
-        "정부가 페루와 조선산업 협력을 강화하고 국내 조선기자재 업체들의 중남미 시장 진출을 지원한다.",
-        "내년 상반기 한·페루 자유무역협정(FTA) 공동위원회를 개최해 통상협력 채널을 재가동하고 디지털 통상 네트워크 확대에도 나선다.",
-        "산업통상부는 이재명 대통령의 페루 국빈 방문을 계기로 이 같은 경제협력 성과를 도출했다고 18일 밝혔다.",
-        "박정성 산업부 통상교섭본부장은 17일(현지시간) 페루 카야오 해군기지에서 양국 정상이 임석한 가운데 후안 카를로스 레케호 알레만 페루 생산부 장관과 조선협력 업무협약(MOU)을 체결했다.",
-        "양국은 조선산업의 전략적 상생모델 구축을 위해 공동실무그룹을 설치하고 조선·해양공학 분야 기술협력, 산업표준 관련 정보교류, 인력 양성 등을 추진하기로 했다."
+        "오세훈 서울시장의 인스타그램 팔로워 수가 20만명을 넘어섰다.",
+        "6·3 지방선거를 앞둔 지난 4월과 비교해 8개월 만에 3배 이상 늘어난 규모다.",
+        "최근 차기 대선 후보 적합도 조사에서도 2030세대의 지지세가 두드러지면서 오 시장의 젊은층 내 정치적 영향력이 확대되고 있다는 분석이 나온다.18일 서울시 등에 따르면 오 시장의 인스타그램 팔로워 수는 이날 기준 20만2000명이다.",
+        "지난 4월 21일 6만명 수준이었던 팔로워 수는 지난달 24일 18만6000명까지 늘었으며 이후 3주여 만에 1만6000명이 추가로 증가했다.",
+        "보수 진영의 주요 정치인과 비교해도 격차가 크다."
       ],
-      "fullContent": "정부가 페루와 조선산업 협력을 강화하고 국내 조선기자재 업체들의 중남미 시장 진출을 지원한다.\n내년 상반기 한·페루 자유무역협정(FTA) 공동위원회를 개최해 통상협력 채널을 재가동하고 디지털 통상 네트워크 확대에도 나선다.\n산업통상부는 이재명 대통령의 페루 국빈 방문을 계기로 이 같은 경제협력 성과를 도출했다고 18일 밝혔다.\n박정성 산업부 통상교섭본부장은 17일(현지시간) 페루 카야오 해군기지에서 양국 정상이 임석한 가운데 후안 카를로스 레케호 알레만 페루 생산부 장관과 조선협력 업무협약(MOU)을 체결했다.\n양국은 조선산업의 전략적 상생모델 구축을 위해 공동실무그룹을 설치하고 조선·해양공학 분야 기술협력, 산업표준 관련 정보교류, 인력 양성 등을 추진하기로 했다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/18/202612180933064800_e.jpg",
+      "fullContent": "오세훈 서울시장의 인스타그램 팔로워 수가 20만명을 넘어섰다.\n6·3 지방선거를 앞둔 지난 4월과 비교해 8개월 만에 3배 이상 늘어난 규모다.\n최근 차기 대선 후보 적합도 조사에서도 2030세대의 지지세가 두드러지면서 오 시장의 젊은층 내 정치적 영향력이 확대되고 있다는 분석이 나온다.18일 서울시 등에 따르면 오 시장의 인스타그램 팔로워 수는 이날 기준 20만2000명이다.\n지난 4월 21일 6만명 수준이었던 팔로워 수는 지난달 24일 18만6000명까지 늘었으며 이후 3주여 만에 1만6000명이 추가로 증가했다.\n보수 진영의 주요 정치인과 비교해도 격차가 크다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/17/202612171830241735_e.jpg",
       "keywords": [
         "증시·금융",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612180941215285"
+      "url": "https://www.fnnews.com/news/202612181037379597"
     },
     {
       "id": "kr-06",
@@ -6734,32 +6739,58 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "신청인 숨지자 멈춘 가족관계 복원… 제주4·3 유족들 국회로",
-      "summary": "제주4·3 희생자가 숨진 뒤 양자로 선정된 한 유족이 가족관계를 바로잡아 달라고 신청했다.",
+      "title": "에스엠벡셀, 로봇의 '심장'에 도전…차세대 배터리 개발 순항",
+      "summary": "에스엠벡셀이 산업용 로봇의 핵심 동력원인 배터리 시장에 도전한다.",
       "keyPoints": [
-        "제주4·3 희생자가 숨진 뒤 양자로 선정된 한 유족이 가족관계를 바로잡아 달라고 신청했다.",
-        "하지만 정부의 결정이 나오기 전 신청인이 숨지자 제주도는 해당 신청을 종결했다.",
-        "아들은 아버지가 시작한 절차를 이어갈 수 없었다.",
-        "지난해 10월 제주특별자치도의회 행정사무감사에서 공개된 사례다.",
-        "1년여가 지난 지금도 유족이 입양신고 절차를 이어갈 수 있도록 하는 제주4·3특별법 개정안은 국회에 계류돼 있다."
+        "에스엠벡셀이 산업용 로봇의 핵심 동력원인 배터리 시장에 도전한다.",
+        "인공지능(AI)과 스마트팩토리 확산으로 로봇의 가동시간과 전력 운용 효율이 중요해지는 가운데 기존 배터리 제조 역량을 차세대 산업용 전력 솔루션으로 확장한다는 전략이다.",
+        "18일 에스엠벡셀에 따르면 산업용 로봇 배터리 개발 국책과제의 1차년도 전지 설계를 완료하고 에너지밀도 및 출력 평가 목표를 달성했다.",
+        "현재 개발된 전지에 대한 공인 성능평가를 진행 중이다.",
+        "이번 사업은 유일로보틱스 등과 함께 스마트팩토리 내 물류·이송 로봇에 특화된 하이브리드 배터리 시스템을 개발하는 프로젝트다."
       ],
-      "fullContent": "제주4·3 희생자가 숨진 뒤 양자로 선정된 한 유족이 가족관계를 바로잡아 달라고 신청했다.\n하지만 정부의 결정이 나오기 전 신청인이 숨지자 제주도는 해당 신청을 종결했다.\n아들은 아버지가 시작한 절차를 이어갈 수 없었다.\n지난해 10월 제주특별자치도의회 행정사무감사에서 공개된 사례다.\n1년여가 지난 지금도 유족이 입양신고 절차를 이어갈 수 있도록 하는 제주4·3특별법 개정안은 국회에 계류돼 있다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/18/202612180943276304_e.jpg",
+      "fullContent": "에스엠벡셀이 산업용 로봇의 핵심 동력원인 배터리 시장에 도전한다.\n인공지능(AI)과 스마트팩토리 확산으로 로봇의 가동시간과 전력 운용 효율이 중요해지는 가운데 기존 배터리 제조 역량을 차세대 산업용 전력 솔루션으로 확장한다는 전략이다.\n18일 에스엠벡셀에 따르면 산업용 로봇 배터리 개발 국책과제의 1차년도 전지 설계를 완료하고 에너지밀도 및 출력 평가 목표를 달성했다.\n현재 개발된 전지에 대한 공인 성능평가를 진행 중이다.\n이번 사업은 유일로보틱스 등과 함께 스마트팩토리 내 물류·이송 로봇에 특화된 하이브리드 배터리 시스템을 개발하는 프로젝트다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/18/202612181045023431_e.jpg",
       "keywords": [
         "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612180942191396"
+      "url": "https://www.fnnews.com/news/202612181041041104"
     },
     {
       "id": "kr-07",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "07",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "이란 GDP, 상반기 10.8% 역성장…재택근무·비대면 수업 늘어",
+      "summary": "미국과의 전쟁 장기화와 해상 봉쇄 여파로 이란 경제가 두 자릿수 역성장률을 기록했다.",
+      "keyPoints": [
+        "미국과의 전쟁 장기화와 해상 봉쇄 여파로 이란 경제가 두 자릿수 역성장률을 기록했다.",
+        "석유 생산과 수출이 급감한 가운데 일반 산업·서비스업도 위축되면서 경제 침체가 심화하고 있는 것으로 추정된다.",
+        "석유 부문을 제외한 GDP는 4% 줄었다.",
+        "파르샤드 로샨 이란 통계청 경제회계국장은 석유 생산과 수출 감소만으로 전체 경제성장률이 7.7%포인트 하락했다고 설명했다.",
+        "숏 뉴스 AI 요약 기술은 핵심만 전달합니다."
+      ],
+      "fullContent": "미국과의 전쟁 장기화와 해상 봉쇄 여파로 이란 경제가 두 자릿수 역성장률을 기록했다.\n석유 생산과 수출이 급감한 가운데 일반 산업·서비스업도 위축되면서 경제 침체가 심화하고 있는 것으로 추정된다.\n석유 부문을 제외한 GDP는 4% 줄었다.\n파르샤드 로샨 이란 통계청 경제회계국장은 석유 생산과 수출 감소만으로 전체 경제성장률이 7.7%포인트 하락했다고 설명했다.\n숏 뉴스 AI 요약 기술은 핵심만 전달합니다.",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026121821430252020_1797597782.jpg",
+      "keywords": [
+        "거시·정책",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026121821462010927"
+    },
+    {
+      "id": "kr-08",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "08",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "\"강남도 아니고 김포 아파트가 무려 41억?\"…감정가 6배 가격에 낙찰",
       "summary": "감정가 6억원대인 경기 김포시의 한 아파트가 법원 경매에서 41억원 넘는 금액에 낙찰되는 이례적인 일이 벌어졌다.",
       "keyPoints": [
@@ -6772,7 +6803,7 @@
       "fullContent": "감정가 6억원대인 경기 김포시의 한 아파트가 법원 경매에서 41억원 넘는 금액에 낙찰되는 이례적인 일이 벌어졌다.\n입찰자가 매수 희망가를 기재하는 과정에서 실수로 숫자 '0'을 하나 더 적은 것으로 추정된다.\n낙찰자는 3390만원이 넘는 입찰보증금을 고스란히 잃을 처지에 놓이게 됐다.\n법원행정처가 유사한 사고를 막기 위해 기일 입찰표 양식을 개편한 지 불과 45일 만에 또다시 거액 오기재 사고가 발생하면서 근본적인 제도 보완이 시급하다는 지적이 나온다.\n감정가 6배 뛴 41억 낙찰… 2순위와 36억원 이상 격차18일 부동산 경매",
       "image": "https://cphoto.asiae.co.kr/listimglink/6/2026121819023151985_1797588151.jpg",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
@@ -6780,38 +6811,38 @@
       "url": "https://view.asiae.co.kr/article/2026121821245405363"
     },
     {
-      "id": "kr-08",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "08",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "김지용 중수청장, 첫 전국 지방청장 회의 주재…책임수사제 논의",
-      "summary": "김지용 중대범죄수사청(중수청) 청장이 중수청 출범 후 처음으로 전국 6곳의 지방중수청장과 회의를 주재하고 '책임수사제' 확립 방안을 논의했다.",
-      "keyPoints": [
-        "김지용 중대범죄수사청(중수청) 청장이 중수청 출범 후 처음으로 전국 6곳의 지방중수청장과 회의를 주재하고 '책임수사제' 확립 방안을 논의했다.",
-        "이날 회의에는 김 청장이 후보자였던 시기 공개 비판하다가 감찰 대상이 된 임은정 광주지방중수청장도 참석했다.",
-        "중수청은 18일 서울 중구 청사 내 회의장에서 회의를 열고 조직·청사·시스템 등 기관의 조기 안착을 위한 그간의 성과와 향후 과제를 점검했다고 밝혔다.",
-        "김 청장 등 참석자들은 이날 책임수사제 확립을 위한 팀 중심 수사체계 및 팀 성과제를 비롯해 지난 11일 개최한 전국 차장 회의에서",
-        "김지용 중대범죄수사청장이 10일 김종철 경찰청장 후보자를 예방하기 위해 서울 서대문구 경찰청으로 들어서며 취재진의 질문에 답하고 있다."
-      ],
-      "fullContent": "김지용 중대범죄수사청(중수청) 청장이 중수청 출범 후 처음으로 전국 6곳의 지방중수청장과 회의를 주재하고 '책임수사제' 확립 방안을 논의했다.\n이날 회의에는 김 청장이 후보자였던 시기 공개 비판하다가 감찰 대상이 된 임은정 광주지방중수청장도 참석했다.\n중수청은 18일 서울 중구 청사 내 회의장에서 회의를 열고 조직·청사·시스템 등 기관의 조기 안착을 위한 그간의 성과와 향후 과제를 점검했다고 밝혔다.\n김 청장 등 참석자들은 이날 책임수사제 확립을 위한 팀 중심 수사체계 및 팀 성과제를 비롯해 지난 11일 개최한 전국 차장 회의에서\n김지용 중대범죄수사청장이 10일 김종철 경찰청장 후보자를 예방하기 위해 서울 서대문구 경찰청으로 들어서며 취재진의 질문에 답하고 있다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026111016063493942_1794294394.jpg",
-      "keywords": [
-        "환율·채권",
-        "아시아경제",
-        "DailyBriefing"
-      ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026121820444891173"
-    },
-    {
       "id": "kr-09",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "09",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+      "summary": "한국은행과 주요 금융 공공기관의 지방 이전이 금융기관 간 집적 효과를 약화시켜 서울의 국제금융허브 경쟁력에 부...",
+      "keyPoints": [
+        "한국은행과 주요 금융 공공기관의 지방 이전이 금융기관 간 집적 효과를 약화시켜 서울의 국제금융허브 경쟁력에 부...",
+        "한국씨티은행 \"금융기관 집적효과 약화, 외국 금융사 유치 정책과도 상충\"",
+        "정부가 외국계 금융회사를 서울에 유치하려 하면서도 이들의 주요 업무 상대방이 될 한국은행과 금융 공공기관은 서울 밖으로 이전하려는 등 정책 방향이 엇갈리고 있다는 지적이다.",
+        "한국씨티은행 김진욱 이코노미스트는 18일 보고서를 내고 \"정부는 외국계 금융회사를 서울에 유치하려는 한편, 이들 금융회사의 잠재 고객과 주요 기관은 서울 밖으로 이전시키려고 한다\"며 이같이 밝혔다.",
+        "김 이코노미스트는 정부가 서울 과밀화 해소와 지역 균형발전을 위해 한국은행과 주요 금융 공공기관의 이전을 검토하고 있지만, 이는 서울을 아시아 금융허브로 키우려는 기존 정책 방향과 상충된다고 지적했다."
+      ],
+      "fullContent": "한국은행과 주요 금융 공공기관의 지방 이전이 금융기관 간 집적 효과를 약화시켜 서울의 국제금융허브 경쟁력에 부...\n한국씨티은행 \"금융기관 집적효과 약화, 외국 금융사 유치 정책과도 상충\"\n정부가 외국계 금융회사를 서울에 유치하려 하면서도 이들의 주요 업무 상대방이 될 한국은행과 금융 공공기관은 서울 밖으로 이전하려는 등 정책 방향이 엇갈리고 있다는 지적이다.\n한국씨티은행 김진욱 이코노미스트는 18일 보고서를 내고 \"정부는 외국계 금융회사를 서울에 유치하려는 한편, 이들 금융회사의 잠재 고객과 주요 기관은 서울 밖으로 이전시키려고 한다\"며 이같이 밝혔다.\n김 이코노미스트는 정부가 서울 과밀화 해소와 지역 균형발전을 위해 한국은행과 주요 금융 공공기관의 이전을 검토하고 있지만, 이는 서울을 아시아 금융허브로 키우려는 기존 정책 방향과 상충된다고 지적했다.",
+      "image": "https://img.yna.co.kr/photo/cms/2022/12/03/61/PCM20221203000161990_P2.jpg",
+      "keywords": [
+        "환율·채권",
+        "연합뉴스",
+        "DailyBriefing"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218176200002"
+    },
+    {
+      "id": "kr-10",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "10",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
       "summary": "= BNK금융지주가 BNK경남은행과 BNK시스템의 차기 대표이사 최종 후보를 확정했다.",
       "keyPoints": [
@@ -6824,38 +6855,12 @@
       "fullContent": "= BNK금융지주가 BNK경남은행과 BNK시스템의 차기 대표이사 최종 후보를 확정했다.\nBNK금융지주는 18일 자회사 CEO 후보추천위원회를 열고 BNK경남은행 은행장 후보로 김태한 현 은행장을, BNK시스템 대표이사 후보로 배진호 현 부산은행 IT 그룹장을 각각 추천했다.\n자추위는 후보자들의 주요 경영성과와 경력 사항, 경영전략과 미래 비전, 외부 전문기관 평판 조회 결과 등을 종합 검토했다.\nCEO 경영 방향과 포부를 담은 프레젠테이션(PT) 발표와 심층 면접을 진행하고 경남은행의 시급한 현안에 대한 대응 의지 등을 살펴 경영역량과 리더십, 경험, 가치관을 검증했다.\n1년 연임에 성공한 김태한 경남은행 대표 후보는 현장 경험과 기업 여신 전문성, 리스크 관리 역량을 갖춘 인물로 평가됐다.",
       "image": "https://img.yna.co.kr/photo/cms/2026/07/14/55/PCM20260714000155051_P2.jpg",
       "keywords": [
-        "글로벌·산업",
-        "연합뉴스",
-        "DailyBriefing"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218173400051"
-    },
-    {
-      "id": "kr-10",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "10",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
-      "summary": "VIP자산운용은 18일 대원산업[005710]을 상대로 낸 회계장부 등 열람·등사 가처분 신청을 수원지방법원 ...",
-      "keyPoints": [
-        "VIP자산운용은 18일 대원산업[005710]을 상대로 낸 회계장부 등 열람·등사 가처분 신청을 수원지방법원 ...",
-        "\"내부거래 공정성 의구심…10년치 거래자료 포함\"",
-        "이날 VIP자산운용에 따르면 열람·등사가 허용된 자료는 대원산업과 특수관계인인 옥천산업·대진·진영공업 간 2016∼2025년 거래 계약서와 회계장부, 법인계좌 거래내역, 2021년 및 2025년 세무조사 추징 관련 서류 등이다.",
-        "VIP자산운용은 기아 카니발 등의 시트를 생산하는 코스닥 상장사인 대원산업의 순현금이 시가총액의 2배에 가깝지만 지난해 순이익의 6.5%만 배당했다며, 이런 저평가가 지속된 배경에 관계회사 내부거래의 공정성에 대한 시장의 의구심이 있다고 보고 있다고 밝혔다.",
-        "VIP자산운용은 지난해 11월부터 올해 4월까지 세 차례 주주서한을 보내 내부거래에 대한 설명과 이사회 면담을 요청했으나, 대원산업이 면담과 기업 탐방 요청을 모두 거절했다고 설명했다."
-      ],
-      "fullContent": "VIP자산운용은 18일 대원산업[005710]을 상대로 낸 회계장부 등 열람·등사 가처분 신청을 수원지방법원 ...\n\"내부거래 공정성 의구심…10년치 거래자료 포함\"\n이날 VIP자산운용에 따르면 열람·등사가 허용된 자료는 대원산업과 특수관계인인 옥천산업·대진·진영공업 간 2016∼2025년 거래 계약서와 회계장부, 법인계좌 거래내역, 2021년 및 2025년 세무조사 추징 관련 서류 등이다.\nVIP자산운용은 기아 카니발 등의 시트를 생산하는 코스닥 상장사인 대원산업의 순현금이 시가총액의 2배에 가깝지만 지난해 순이익의 6.5%만 배당했다며, 이런 저평가가 지속된 배경에 관계회사 내부거래의 공정성에 대한 시장의 의구심이 있다고 보고 있다고 밝혔다.\nVIP자산운용은 지난해 11월부터 올해 4월까지 세 차례 주주서한을 보내 내부거래에 대한 설명과 이사회 면담을 요청했으나, 대원산업이 면담과 기업 탐방 요청을 모두 거절했다고 설명했다.",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218171000008_01_i_P2.jpg",
-      "keywords": [
         "증시·금융",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218171000008"
+      "url": "https://www.yna.co.kr/view/AKR20261218173400051"
     },
     {
       "id": "kr-11",
@@ -7104,10 +7109,10 @@
       "keyPoints": [
         "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
         "By Lucy Hooker Business reporter",
-        "Published 25 minutes ago",
+        "Published 1 hour ago",
         "Topic: Cartel of building firms overcharged for schools and hospitals, regulator says."
       ],
-      "fullContent": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\nBy Lucy Hooker Business reporter\nPublished 25 minutes ago\nTopic: Cartel of building firms overcharged for schools and hospitals, regulator says.",
+      "fullContent": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.\nBy Lucy Hooker Business reporter\nPublished 1 hour ago\nTopic: Cartel of building firms overcharged for schools and hospitals, regulator says.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
       "keywords": [
         "거시·정책",
@@ -7124,15 +7129,15 @@
       "badgeNum": "02",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "title": "Flood of console sales for GTA 6 drives up UK shop sales",
       "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "keyPoints": [
         "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
         "By Faarea Masud Business reporter",
-        "Published 18 December 2026, 08:29 GMT Updated 2 hours ago",
-        "Topic: Flood of console sales for GTA 6 drives up UK retail activity."
+        "Published 18 December 2026, 08:29 GMT Updated 3 hours ago",
+        "Topic: Flood of console sales for GTA 6 drives up UK shop sales."
       ],
-      "fullContent": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.\nBy Faarea Masud Business reporter\nPublished 18 December 2026, 08:29 GMT Updated 2 hours ago\nTopic: Flood of console sales for GTA 6 drives up UK retail activity.",
+      "fullContent": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.\nBy Faarea Masud Business reporter\nPublished 18 December 2026, 08:29 GMT Updated 3 hours ago\nTopic: Flood of console sales for GTA 6 drives up UK shop sales.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
       "keywords": [
         "반도체·AI",
@@ -7181,9 +7186,9 @@
         "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
         "By Joe Tidy Cyber correspondent, World Service",
         "Cyber correspondent, World Service",
-        "Published 18 December 2026, 00:32 GMT Updated 50 minutes ago"
+        "Published 18 December 2026, 00:32 GMT Updated 1 hour ago"
       ],
-      "fullContent": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.\nBy Joe Tidy Cyber correspondent, World Service\nCyber correspondent, World Service\nPublished 18 December 2026, 00:32 GMT Updated 50 minutes ago",
+      "fullContent": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.\nBy Joe Tidy Cyber correspondent, World Service\nCyber correspondent, World Service\nPublished 18 December 2026, 00:32 GMT Updated 1 hour ago",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "keywords": [
         "글로벌·산업",
@@ -7224,7 +7229,7 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+      "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
       "summary": "MoneyFacts reports: The average 2-year fixed residential mortgage rate today is 5.93%.",
       "keyPoints": [
         "MoneyFacts reports: The average 2-year fixed residential mortgage rate today is 5.93%.",
@@ -7234,7 +7239,7 @@
         "“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch."
       ],
       "fullContent": "MoneyFacts reports: The average 2-year fixed residential mortgage rate today is 5.93%.\nThis is down from 5.95% the previous working day.\nThe average 5-year fixed residential mortgage rate today is 5.92%.\nThis is down from 5.94% the previous working day.\n“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch.",
-      "image": "https://i.guim.co.uk/img/media/3f85f3531a6cfde772f17f423068c5c6a66db1ef/573_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=958f0e6ecf6b408bb3bbf2f02da6d77e",
+      "image": "https://i.guim.co.uk/img/media/74b16e9c72c8dfbc8adbaa1e25eaf90c0dc38557/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=be8e0127389169bab9ea753074a418b1",
       "keywords": [
         "거시·정책",
         "The Guardian",
@@ -7250,21 +7255,21 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "UK car production slumps to lowest November level since 1952",
-      "summary": "The Society of Motor Manufacturers and Traders (SMMT) said total UK vehicle production of cars and commercial vehicles fell 16.1% year on year in N...",
+      "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
+      "summary": "The Competition and Markets Authority (CMA) said it had “provisionally found that 13 contractors and building surveyors broke the law by forming an...",
       "keyPoints": [
-        "The Society of Motor Manufacturers and Traders (SMMT) said total UK vehicle production of cars and commercial vehicles fell 16.1% year on year in November to 55,369, ending three consecutive months of growth.",
-        "Topic: UK car production slumps to lowest November level since 1952."
+        "The Competition and Markets Authority (CMA) said it had “provisionally found that 13 contractors and building surveyors broke the law by forming an illegal cartel and rigging construction bids”.",
+        "Topic: Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf."
       ],
-      "fullContent": "The Society of Motor Manufacturers and Traders (SMMT) said total UK vehicle production of cars and commercial vehicles fell 16.1% year on year in November to 55,369, ending three consecutive months of growth.\nTopic: UK car production slumps to lowest November level since 1952.",
-      "image": "https://i.guim.co.uk/img/media/deaf671b51bfae6f41562d0d74f9bdd988ca28b0/704_0_4827_3863/master/4827.jpg?width=140&quality=85&auto=format&fit=max&s=1b4c782343872fe7d280942bd6c8bb3d",
+      "fullContent": "The Competition and Markets Authority (CMA) said it had “provisionally found that 13 contractors and building surveyors broke the law by forming an illegal cartel and rigging construction bids”.\nTopic: Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf.",
+      "image": "https://i.guim.co.uk/img/media/193e1a6ed5d5b35297876b4d41da6d229e01feba/0_0_3741_2994/master/3741.jpg?width=140&quality=85&auto=format&fit=max&s=56776fab4b2ad505ef82cef1f396a34c",
       "keywords": [
         "반도체·AI",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952"
+      "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds"
     },
     {
       "id": "gl-08",
@@ -7388,45 +7393,44 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-      "summary": "Options dealers are primed to help push stocks higher.",
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+      "summary": "Census data flash a warning sign for an aging America",
       "keyPoints": [
-        "Options dealers are primed to help push stocks higher.",
-        "Topic: How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally."
+        "Census data flash a warning sign for an aging America",
+        "Topic: For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.."
       ],
-      "fullContent": "Options dealers are primed to help push stocks higher.\nTopic: How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally.",
-      "image": "https://images.mktw.net/im-73876492",
+      "fullContent": "Census data flash a warning sign for an aging America\nTopic: For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security..",
+      "image": "https://images.mktw.net/im-95564737",
       "keywords": [
         "환율·채권",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories"
     },
     {
       "id": "gl-14",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "14",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-      "summary": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes.",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
       "keyPoints": [
-        "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes.",
-        "Plus, why Nike is asking investors for more time — and what a historic migration shift could mean for Social Security.",
-        "Topic: The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.."
+        "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+        "Topic: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?."
       ],
-      "fullContent": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes.\nPlus, why Nike is asking investors for more time — and what a historic migration shift could mean for Social Security.\nTopic: The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead..",
-      "image": "https://images.mktw.net/im-48625886",
+      "fullContent": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”\nTopic: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?.",
+      "image": "https://images.mktw.net/im-45418197",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
     },
     {
       "id": "gl-15",
@@ -7435,22 +7439,21 @@
       "badgeNum": "15",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-      "summary": "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in.",
+      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+      "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
       "keyPoints": [
-        "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in.",
-        "But the bounce may not be durable, strategists warn.",
-        "Topic: This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.."
+        "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+        "Topic: Move over, Wegovy. Americans will have a new weight-loss shot to choose from.."
       ],
-      "fullContent": "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in.\nBut the bounce may not be durable, strategists warn.\nTopic: This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists..",
-      "image": "https://images.mktw.net/im-71105215",
+      "fullContent": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.\nTopic: Move over, Wegovy. Americans will have a new weight-loss shot to choose from..",
+      "image": "https://images.mktw.net/im-63169720",
       "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7459,14 +7462,15 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
-      "summary": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wu...",
+      "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
+      "summary": "Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be “very challenging” for the Bank of Japan to spark a yen...",
       "keyPoints": [
-        "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.",
+        "Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be “very challenging” for the Bank of Japan to spark a yen rally as the central bank raised interest rates to the highest level in nearly three decades.",
+        "He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
         "Source: Bloomberg Markets (거시·정책).",
-        "Topic: ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target."
+        "Topic: BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says."
       ],
-      "fullContent": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.\nSource: Bloomberg Markets (거시·정책).\nTopic: ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target.",
+      "fullContent": "Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be “very challenging” for the Bank of Japan to spark a yen rally as the central bank raised interest rates to the highest level in nearly three decades.\nHe speaks on “Bloomberg Surveillance.” (Source: Bloomberg)\nSource: Bloomberg Markets (거시·정책).\nTopic: BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7474,7 +7478,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video"
     },
     {
       "id": "gl-17",
@@ -7483,15 +7487,14 @@
       "badgeNum": "17",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "India’s RBI Frontloaded Hikes to Cool Prices, Minutes Show",
-      "summary": "India’s policymakers opted to frontload interest-rate hikes this month to contain broadening inflationary pressures, while leaving future decisions...",
+      "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth",
+      "summary": "Klarna Bank AB, the Swedish banking subsidiary of Klarna Group Plc, faces more extensive regulatory reporting requirements and potentially higher f...",
       "keyPoints": [
-        "India’s policymakers opted to frontload interest-rate hikes this month to contain broadening inflationary pressures, while leaving future decisions contingent on economic data, minutes of the Dec.",
-        "2-4 monetary policy meeting showed Friday.",
+        "Klarna Bank AB, the Swedish banking subsidiary of Klarna Group Plc, faces more extensive regulatory reporting requirements and potentially higher funding costs after the country’s National Debt Office classified the fintech as “systemically important.”",
         "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: India’s RBI Frontloaded Hikes to Cool Prices, Minutes Show."
+        "Topic: Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth."
       ],
-      "fullContent": "India’s policymakers opted to frontload interest-rate hikes this month to contain broadening inflationary pressures, while leaving future decisions contingent on economic data, minutes of the Dec.\n2-4 monetary policy meeting showed Friday.\nSource: Bloomberg Markets (반도체·AI).\nTopic: India’s RBI Frontloaded Hikes to Cool Prices, Minutes Show.",
+      "fullContent": "Klarna Bank AB, the Swedish banking subsidiary of Klarna Group Plc, faces more extensive regulatory reporting requirements and potentially higher funding costs after the country’s National Debt Office classified the fintech as “systemically important.”\nSource: Bloomberg Markets (반도체·AI).\nTopic: Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth.",
       "image": "",
       "keywords": [
         "반도체·AI",
@@ -7499,7 +7502,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-rbi-frontloaded-rate-hikes-to-cool-prices-minutes-show"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth"
     },
     {
       "id": "gl-18",
@@ -7513,10 +7516,10 @@
       "keyPoints": [
         "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
         "By Kurumi Mori , Japan correspondent , Tokyo and Osmond Chia , Business reporter",
-        "Published 18 December 2026, 06:11 GMT Updated 4 hours ago",
+        "Published 18 December 2026, 06:11 GMT Updated 5 hours ago",
         "Topic: Japan lifts interest rate again, ending the year with most hikes since 1989."
       ],
-      "fullContent": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.\nBy Kurumi Mori , Japan correspondent , Tokyo and Osmond Chia , Business reporter\nPublished 18 December 2026, 06:11 GMT Updated 4 hours ago\nTopic: Japan lifts interest rate again, ending the year with most hikes since 1989.",
+      "fullContent": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.\nBy Kurumi Mori , Japan correspondent , Tokyo and Osmond Chia , Business reporter\nPublished 18 December 2026, 06:11 GMT Updated 5 hours ago\nTopic: Japan lifts interest rate again, ending the year with most hikes since 1989.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
       "keywords": [
         "반도체·AI",
