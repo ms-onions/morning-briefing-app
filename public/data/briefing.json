@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 21일(Mon) 21:00 KST",
+  "updatedAt": "2026년 12월 21일(Mon) 22:00 KST",
   "dateStr": "2026-12-21",
   "indices": [
     {
@@ -1221,11 +1221,11 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 44.6,
+      "score": 46.6,
       "prev": 38.6,
-      "diff": 6.0,
-      "pct": 15.54,
-      "label": "공포 (Fear)",
+      "diff": 8.0,
+      "pct": 20.73,
+      "label": "중립 (Neutral)",
       "history": {
         "daily": [
           {
@@ -1338,15 +1338,15 @@
           },
           {
             "date": "12-18",
-            "value": 44.6
+            "value": 46.6
           },
           {
             "date": "12-21",
-            "value": 44.6
+            "value": 46.6
           },
           {
             "date": "12-21",
-            "value": 44.6
+            "value": 46.6
           }
         ],
         "weekly": [
@@ -1548,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 17.41,
-      "diff": 0.02,
-      "pct": 0.12,
+      "price": 17.33,
+      "diff": -0.06,
+      "pct": -0.35,
       "history": {
         "daily": [
           {
@@ -1635,7 +1635,7 @@
           },
           {
             "date": "12-21",
-            "value": 17.41
+            "value": 17.33
           }
         ],
         "weekly": [
@@ -1745,7 +1745,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 17.41
+            "value": 17.33
           }
         ],
         "monthly": [
@@ -1843,29 +1843,17 @@
           },
           {
             "date": "2026-12",
-            "value": 17.41
+            "value": 17.33
           }
         ]
       }
     },
     "us10y": {
-      "price": 4.979,
-      "diff": 0.008,
-      "pct": 0.16,
+      "price": 5.007,
+      "diff": 0.028,
+      "pct": 0.56,
       "history": {
         "daily": [
-          {
-            "date": "11-18",
-            "value": 5.066
-          },
-          {
-            "date": "11-19",
-            "value": 5.052
-          },
-          {
-            "date": "11-20",
-            "value": 4.912
-          },
           {
             "date": "11-23",
             "value": 4.918
@@ -1941,13 +1929,13 @@
           {
             "date": "12-18",
             "value": 4.979
+          },
+          {
+            "date": "12-21",
+            "value": 5.007
           }
         ],
         "weekly": [
-          {
-            "date": "26.06.15",
-            "value": 4.451
-          },
           {
             "date": "26.06.22",
             "value": 4.372
@@ -2051,6 +2039,10 @@
           {
             "date": "26.12.14",
             "value": 4.979
+          },
+          {
+            "date": "26.12.21",
+            "value": 5.007
           }
         ],
         "monthly": [
@@ -2148,15 +2140,15 @@
           },
           {
             "date": "2026-12",
-            "value": 4.979
+            "value": 5.007
           }
         ]
       }
     },
     "wti": {
-      "price": 81.1,
-      "diff": -0.15,
-      "pct": -0.18,
+      "price": 81.73,
+      "diff": 0.48,
+      "pct": 0.59,
       "history": {
         "daily": [
           {
@@ -2237,7 +2229,7 @@
           },
           {
             "date": "12-21",
-            "value": 81.1
+            "value": 81.73
           }
         ],
         "weekly": [
@@ -2347,7 +2339,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 81.1
+            "value": 81.73
           }
         ],
         "monthly": [
@@ -2429,15 +2421,15 @@
           },
           {
             "date": "2026-12",
-            "value": 81.1
+            "value": 81.73
           }
         ]
       }
     },
     "gold": {
-      "price": 3653.7,
-      "diff": -24.2,
-      "pct": -0.66,
+      "price": 3644.1,
+      "diff": -33.8,
+      "pct": -0.92,
       "history": {
         "daily": [
           {
@@ -2518,7 +2510,7 @@
           },
           {
             "date": "12-21",
-            "value": 3653.7
+            "value": 3644.1
           }
         ],
         "weekly": [
@@ -2628,7 +2620,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 3653.7
+            "value": 3644.1
           }
         ],
         "monthly": [
@@ -2710,15 +2702,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3653.7
+            "value": 3643.4
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1333.65,
-      "diff": -5.15,
-      "pct": -0.38,
+      "price": 1334.01,
+      "diff": -4.79,
+      "pct": -0.36,
       "history": {
         "daily": [
           {
@@ -2803,7 +2795,7 @@
           },
           {
             "date": "12-21",
-            "value": 1333.65
+            "value": 1334.01
           }
         ],
         "weekly": [
@@ -2917,7 +2909,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 1333.65
+            "value": 1334.01
           }
         ],
         "monthly": [
@@ -3015,7 +3007,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1333.65
+            "value": 1334.01
           }
         ]
       }
@@ -6081,6 +6073,58 @@
       "badgeNum": "01",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
+      "title": "Microsoft Backs OpenAI and Anthropic as Nadella Warns AI Could Cost Everyone More for Cybersecurity",
+      "summary": "Satya Nadella says every smarter AI model quietly raises everyone's defense bill, yet Microsoft profits from the labs building them and just saw it...",
+      "keyPoints": [
+        "Satya Nadella says every smarter AI model quietly raises everyone's defense bill, yet Microsoft profits from the labs building them and just saw its own code breached.",
+        "Who ends up paying, and can Microsoft come out ahead?",
+        "By Omor Ibne Ehsan Published December 21, 2026, 8:18am ET · 3 min read 𝕏 f",
+        "Published December 21, 2026, 8:18am ET · 3 min read",
+        "In Google Search Add us as a preferred source"
+      ],
+      "fullContent": "Satya Nadella says every smarter AI model quietly raises everyone's defense bill, yet Microsoft profits from the labs building them and just saw its own code breached.\nWho ends up paying, and can Microsoft come out ahead?\nBy Omor Ibne Ehsan Published December 21, 2026, 8:18am ET · 3 min read 𝕏 f\nPublished December 21, 2026, 8:18am ET · 3 min read\nIn Google Search Add us as a preferred source",
+      "image": "https://247wallst.com/wp-content/uploads/2018/12/imageforentry202.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/21/microsoft-backs-openai-and-anthropic-as-nadella-warns-ai-could-cost-everyone-more-for-cybersecurity/?.tsrc=rss"
+    },
+    {
+      "id": "bt-02",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "02",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "Every Big AI Lab but OpenAI Is “Now Public,” per Elad Gil. OpenAI’s Tougher Lenders Are Microsoft’s Problem",
+      "summary": "Key TakeawaysLenders want harsher terms from OpenAI, including financing contracts as short as three years, down from the typical five, the Financi...",
+      "keyPoints": [
+        "Key TakeawaysLenders want harsher terms from OpenAI, including financing contracts as short as three years, down from the typical five, the Financial Times reported.",
+        "With Amazon-backed Anthropic now public, investor Elad Gil says OpenAI is the one main AI lab without a public price.",
+        "OpenAI’s lenders are getting tougher, and that’s a problem for Microsoft ( MSFT ) .",
+        "The software giant owns a stake in OpenAI and relies on it for a big share of Azure’s backlog.",
+        "20, the Financial Times reported that lenders have asked OpenAI for shorter financing contracts."
+      ],
+      "fullContent": "Key TakeawaysLenders want harsher terms from OpenAI, including financing contracts as short as three years, down from the typical five, the Financial Times reported.\nWith Amazon-backed Anthropic now public, investor Elad Gil says OpenAI is the one main AI lab without a public price.\nOpenAI’s lenders are getting tougher, and that’s a problem for Microsoft ( MSFT ) .\nThe software giant owns a stake in OpenAI and relies on it for a big share of Azure’s backlog.\n20, the Financial Times reported that lenders have asked OpenAI for shorter financing contracts.",
+      "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1796729053/images/@Natee-Meepians-Images-via-Canva-@Sanket-Mishra-from-Pexels-via-Canva/@Natee-Meepians-Images-via-Canva-@Sanket-Mishra-from-Pexels-via-Canva.png?_i=AA",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/every-big-ai-lab-but-openai-is-now-public-per-elad-gil-openais-tougher-lenders-are-microsofts-problem?ref=yahoofinance&tlnk=yf-261221-rq6582hg&.tsrc=rss"
+    },
+    {
+      "id": "bt-03",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "03",
+      "badgeTag": "Microsoft",
+      "category": "글로벌·산업",
       "title": "Yorkville Ives picks five tech stocks for 2027",
       "summary": "US-based investment bank and financial services firm Yorkville Ives has highlighted Microsoft, Palantir, Apple, CrowdStrike and Amazon as its favou...",
       "keyPoints": [
@@ -6094,17 +6138,17 @@
       "image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC9TY3JlZW5zaG90LTIwMjQtMDItMTUtYXQtNy00Ny0yMC1BTS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6NjMwLCJmaXQiOiJjb3ZlciJ9fX0=",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "글로벌·산업",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
       "url": "https://www.proactiveinvestors.com/companies/news/1103898/yorkville-ives-picks-five-tech-stocks-for-2027-1103898.html?.tsrc=rss"
     },
     {
-      "id": "bt-02",
+      "id": "bt-04",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "02",
+      "badgeNum": "04",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "What Must Be True To Buy Tesla Stock Now?",
@@ -6127,78 +6171,30 @@
       "url": "https://www.trefis.com/stock/tsla/articles/637036/what-must-be-true-to-buy-tesla-stock-now/2026-12-21?.tsrc=rss"
     },
     {
-      "id": "bt-03",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "03",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business",
-      "summary": "Microsoft CEO Sounds Alarm as AI Makes Cyberattacks Cheaper and Harder to Stop",
-      "keyPoints": [
-        "Microsoft CEO Sounds Alarm as AI Makes Cyberattacks Cheaper and Harder to Stop",
-        "Topic: Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business."
-      ],
-      "fullContent": "Microsoft CEO Sounds Alarm as AI Makes Cyberattacks Cheaper and Harder to Stop\nTopic: Microsoft CEO Sounds Alarm: AI Cyberattacks Could Become a Costly Threat to Every Business.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-sounds-alarm-ai-115400571.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-04",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Microsoft’s CEO Asks Whether AI Is ‘Breaking More Things Than We’re Building’",
-      "summary": "Satya Nadella says AI has handed nation-state attack power to anyone with a message, and he wants frontier labs to change course.",
-      "keyPoints": [
-        "Satya Nadella says AI has handed nation-state attack power to anyone with a message, and he wants frontier labs to change course.",
-        "But Microsoft sells its own security model, so who benefits if his plan wins?",
-        "By Trey Thoelcke Published December 21, 2026, 6:44am ET · 3 min read 𝕏 f",
-        "Published December 21, 2026, 6:44am ET · 3 min read"
-      ],
-      "fullContent": "Satya Nadella says AI has handed nation-state attack power to anyone with a message, and he wants frontier labs to change course.\nBut Microsoft sells its own security model, so who benefits if his plan wins?\nBy Trey Thoelcke Published December 21, 2026, 6:44am ET · 3 min read 𝕏 f\nPublished December 21, 2026, 6:44am ET · 3 min read",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/microsofts-ceo-asks-whether-ai-is-breaking-more-things-than-were-buildi-26e34300.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/21/microsofts-ceo-asks-whether-ai-is-breaking-more-things-than-were-building/?.tsrc=rss"
-    },
-    {
       "id": "bt-05",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "05",
-      "badgeTag": "Microsoft",
+      "badgeTag": "Google",
       "category": "반도체·AI",
-      "title": "Microsoft CEO Satya Nadella Calls for Earlier and Lower-Cost Access to AI Cybersecurity Tools as Threats Increase",
-      "summary": "His comments come amid concerns that increasingly autonomous AI systems could enable more sophisticated cyberattacks with limited human involvement.",
+      "title": "Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story",
+      "summary": "Online Stores barely grew last quarter, yet another side of Amazon is racing ahead at a pace that rivals Microsoft and Google can't ignore.",
       "keyPoints": [
-        "His comments come amid concerns that increasingly autonomous AI systems could enable more sophisticated cyberattacks with limited human involvement.",
-        "Microsoft CEO Satya Nadella Calls for Earlier and Lower-Cost Access to AI Cybersecurity Tools as Threats Increase",
-        "Fiona Craig NASDAQ:MSFT Latest News December 21 2026 6:22AM Add as preferred source © Adobe Stock Images",
-        "December 21 2026 6:22AM",
-        "Add as preferred source"
+        "Online Stores barely grew last quarter, yet another side of Amazon is racing ahead at a pace that rivals Microsoft and Google can't ignore.",
+        "One bet could decide whether today's premium multiple holds up, and the risks are bigger than most investors realize.",
+        "By Vandita Jadeja Published December 21, 2026, 7:47am ET · 3 min read Price Targets desk.",
+        "Editor: Vandita Jadeja .",
+        "Published December 21, 2026, 7:47am ET · 3 min read"
       ],
-      "fullContent": "His comments come amid concerns that increasingly autonomous AI systems could enable more sophisticated cyberattacks with limited human involvement.\nMicrosoft CEO Satya Nadella Calls for Earlier and Lower-Cost Access to AI Cybersecurity Tools as Threats Increase\nFiona Craig NASDAQ:MSFT Latest News December 21 2026 6:22AM Add as preferred source © Adobe Stock Images\nDecember 21 2026 6:22AM\nAdd as preferred source",
-      "image": "https://us.advfn-editors.com/wp-content/uploads/2026/09/AI-head.png",
+      "fullContent": "Online Stores barely grew last quarter, yet another side of Amazon is racing ahead at a pace that rivals Microsoft and Google can't ignore.\nOne bet could decide whether today's premium multiple holds up, and the risks are bigger than most investors realize.\nBy Vandita Jadeja Published December 21, 2026, 7:47am ET · 3 min read Price Targets desk.\nEditor: Vandita Jadeja .\nPublished December 21, 2026, 7:47am ET · 3 min read",
+      "image": "https://247wallst.com/wp-content/uploads/2020/08/imageForEntry8-R8z.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://investorshub.advfn.com/market-news/article/42259/microsoft-ceo-satya-nadella-calls-for-earlier-and-lower-cost-access-to-ai-cybersecurity-tools-as-threats-increase?.tsrc=rss"
+      "url": "https://247wallst.com/investing/2026/12/21/amazons-retail-business-could-be-hiding-a-much-more-valuable-stock-story/?.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6280,6 +6276,54 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "09",
+      "badgeTag": "Google",
+      "category": "거시·정책",
+      "title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
+      "summary": "Stock futures (ES=F, NQ=F, YM=F) tick higher Monday morning, following last week's close in the green after a turbulent December.",
+      "keyPoints": [
+        "Stock futures (ES=F, NQ=F, YM=F) tick higher Monday morning, following last week's close in the green after a turbulent December.",
+        "The 8:30 hosts, Julie Hyman and Jake Conley, break down the market's renewed momentum, focusing on two tech heavyweights powering the rally: Alphabet (GOOGL, GOOG) and Nvidia (NVDA).",
+        "Futures rise as Nvidia and Alphabet fuel Tech rally Yahoo Finance Video Mon, December 21, 2026 at 8:55 AM EST",
+        "Yahoo Finance Video Mon, December 21, 2026 at 8:55 AM EST"
+      ],
+      "fullContent": "Stock futures (ES=F, NQ=F, YM=F) tick higher Monday morning, following last week's close in the green after a turbulent December.\nThe 8:30 hosts, Julie Hyman and Jake Conley, break down the market's renewed momentum, focusing on two tech heavyweights powering the rally: Alphabet (GOOGL, GOOG) and Nvidia (NVDA).\nFutures rise as Nvidia and Alphabet fuel Tech rally Yahoo Finance Video Mon, December 21, 2026 at 8:55 AM EST\nYahoo Finance Video Mon, December 21, 2026 at 8:55 AM EST",
+      "image": "https://s.yimg.com/lo/mysterio/api/1bc0160ada82bf06bf05c98c74dd34c4320b49ac6832f2c4ac3dcd52cbf586ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797861230600_4985.jpg_8e85a3b34640d9a3fe3dd7a16fcdc07788eed6788a71039871acb721f1daa6f5.jpg",
+      "keywords": [
+        "BigTech",
+        "거시·정책",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/video/futures-rise-as-nvidia-and-alphabet-fuel-tech-rally-135543929.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-10",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "10",
+      "badgeTag": "NVIDIA",
+      "category": "거시·정책",
+      "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+      "summary": "From Nvidia to newcomer SpaceX, 2026's biggest stocks swung by record amounts in a single day.",
+      "keyPoints": [
+        "From Nvidia to newcomer SpaceX, 2026's biggest stocks swung by record amounts in a single day.",
+        "Topic: Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day."
+      ],
+      "fullContent": "From Nvidia to newcomer SpaceX, 2026's biggest stocks swung by record amounts in a single day.\nTopic: Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day.",
+      "image": "https://s.yimg.com/lo/mysterio/api/5786870e44cc8f7cdfe7d1da9551b21c10c16b2934dc786be70f47ed111d50e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb8057b57-8d9b-4630-8d24-658cf2030f2b",
+      "keywords": [
+        "BigTech",
+        "거시·정책",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-11",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "11",
       "badgeTag": "OpenAI",
       "category": "반도체·AI",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -6302,10 +6346,10 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
     },
     {
-      "id": "bt-10",
+      "id": "bt-12",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "10",
+      "badgeNum": "12",
       "badgeTag": "OpenAI",
       "category": "반도체·AI",
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
@@ -6325,158 +6369,61 @@
       "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
     },
     {
-      "id": "bt-11",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "11",
-      "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
-      "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S.",
-      "keyPoints": [
-        "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S.",
-        "blacklisted its Indonesian unit over chip diversion risks.",
-        "Topic: Nvidia customer Megaspeed could face further action in Singapore."
-      ],
-      "fullContent": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S.\nblacklisted its Indonesian unit over chip diversion risks.\nTopic: Nvidia customer Megaspeed could face further action in Singapore.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108557352-1795441644995-gettyimages-2304467664-boivin-illustra261113_npoNv.jpeg?v=1795441697&w=1920&h=1080",
-      "keywords": [
-        "CNBC Tech",
-        "증시·금융",
-        "CNBC Tech"
-      ],
-      "source": "CNBC Tech",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
-    },
-    {
-      "id": "bt-12",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "12",
-      "badgeTag": "NVIDIA",
-      "category": "거시·정책",
-      "title": "Market Chatter: Nvidia Boosted Sales in Southeast Asia Through Customers With Ties to China",
-      "summary": "Nvidia (NVDA) boosted sales in Southeast Asia to customers involved in providing computing power to",
-      "keyPoints": [
-        "Nvidia (NVDA) boosted sales in Southeast Asia to customers involved in providing computing power to",
-        "Source: Yahoo Finance · Semi/AI (거시·정책).",
-        "Topic: Market Chatter: Nvidia Boosted Sales in Southeast Asia Through Customers With Ties to China."
-      ],
-      "fullContent": "Nvidia (NVDA) boosted sales in Southeast Asia to customers involved in providing computing power to\nSource: Yahoo Finance · Semi/AI (거시·정책).\nTopic: Market Chatter: Nvidia Boosted Sales in Southeast Asia Through Customers With Ties to China.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "거시·정책",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-boosted-sales-123239681.html?.tsrc=rss"
-    },
-    {
       "id": "bt-13",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "13",
-      "badgeTag": "NVIDIA",
-      "category": "환율·채권",
-      "title": "There's More to Nvidia Than Just Its Numbers, and That's the Real Problem",
-      "summary": "It can take a long time for a company to rebuild its reputation with investors.",
+      "badgeTag": "Amazon",
+      "category": "반도체·AI",
+      "title": "Jim Cramer: Jassy Sees Inference Costs Falling “at Least Another 90%.” That Plays to Amazon’s Trainium",
+      "summary": "Key TakeawaysOn Mad Money on Dec.",
       "keyPoints": [
-        "It can take a long time for a company to rebuild its reputation with investors.",
-        "Free Article Explore Premium Services",
-        "By Sean Williams – Dec 21, 2026 at 7:01AM EST",
-        "Nvidia is at the center of the artificial intelligence (AI) infrastructure build-out, with its graphics processing units (GPUs) driving Data Center segment sales up 110% in the fiscal third quarter.",
-        "Nvidia stock has been halved in just 10 weeks because investor trust is paramount."
+        "Key TakeawaysOn Mad Money on Dec.",
+        "17, Jim Cramer said Amazon (AMZN:NASDAQ) CEO Andy Jassy expects AI inference costs to fall “at least another 90%.",
+        "Amazon CEO Andy Jassy thinks AI still costs far too much to run.",
+        "That’s good news for Amazon.",
+        "17 episode of Mad Money , Jim Cramer said Jassy told Stratechery’s Ben Thompson that “the single biggest obstacle to corporate America making greater use of artificial intelligence is the cost of what’s known as inference.”"
       ],
-      "fullContent": "It can take a long time for a company to rebuild its reputation with investors.\nFree Article Explore Premium Services\nBy Sean Williams – Dec 21, 2026 at 7:01AM EST\nNvidia is at the center of the artificial intelligence (AI) infrastructure build-out, with its graphics processing units (GPUs) driving Data Center segment sales up 110% in the fiscal third quarter.\nNvidia stock has been halved in just 10 weeks because investor trust is paramount.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F94a7bf78bd496afacc9c4090ca0df365d3d084ee-2125x1411.jpg&w=1200&op=resize",
+      "fullContent": "Key TakeawaysOn Mad Money on Dec.\n17, Jim Cramer said Amazon (AMZN:NASDAQ) CEO Andy Jassy expects AI inference costs to fall “at least another 90%.\nAmazon CEO Andy Jassy thinks AI still costs far too much to run.\nThat’s good news for Amazon.\n17 episode of Mad Money , Jim Cramer said Jassy told Stratechery’s Ben Thompson that “the single biggest obstacle to corporate America making greater use of artificial intelligence is the cost of what’s known as inference.”",
+      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1792522553/images/Cloudflare/Cloudflare.png?_i=AA",
       "keywords": [
         "BigTech",
-        "환율·채권",
+        "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/21/theres-more-to-nvidia-than-just-its-numbers-and-thats-the-real-problem/?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/amazon-trainium-jassy-inference-costs-fall-90-percent-cramer?ref=yahoofinance&tlnk=yf-261221-v5mrcfx6&.tsrc=rss"
     },
     {
       "id": "bt-14",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "14",
-      "badgeTag": "Apple",
+      "badgeTag": "NVIDIA",
       "category": "반도체·AI",
-      "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement",
-      "summary": "An estimated 36 million people are eligible for a share of the settlement from Apple’s class action lawsuit",
+      "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+      "summary": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two c...",
       "keyPoints": [
-        "An estimated 36 million people are eligible for a share of the settlement from Apple’s class action lawsuit",
-        "Become an Independent member to bookmark this article Want to bookmark your favourite articles and stories to read or reference later?",
-        "Start your Independent Membership today.",
-        "Join today Already a member?",
-        "Want to bookmark your favourite articles and stories to read or reference later?"
+        "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec.",
+        "21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc.",
+        "(“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform and related AI infrastructure solutions, today announced a collaboration with Sun",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI)."
       ],
-      "fullContent": "An estimated 36 million people are eligible for a share of the settlement from Apple’s class action lawsuit\nBecome an Independent member to bookmark this article Want to bookmark your favourite articles and stories to read or reference later?\nStart your Independent Membership today.\nJoin today Already a member?\nWant to bookmark your favourite articles and stories to read or reference later?",
-      "image": "https://static.the-independent.com/2026/01/26/9/24/apple-intelligence-siri.jpeg?width=1200&height=800&crop=1200:800",
+      "fullContent": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc.\n(“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform and related AI infrastructure solutions, today announced a collaboration with Sun\nSource: Yahoo Finance · Semi/AI (반도체·AI).",
+      "image": "https://s.yimg.com/lo/mysterio/api/5185186d9fd70b39033ac3f36ec8af896a59d232b8b98d59144b7f8096a76abf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fd7199f9a5f6bd83f353e286a40c0c560.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.independent.co.uk/tech/apple-lawsuit-iphone-settlement-claim-form-b3106204.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss"
     },
     {
       "id": "bt-15",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "15",
-      "badgeTag": "Broadcom",
-      "category": "반도체·AI",
-      "title": "Why Broadcom Is Stepping In as Lenders Tighten the Leash on OpenAI",
-      "summary": "Lenders want shorter terms on chip-backed loans, and a supplier is reportedly absorbing the risk.",
-      "keyPoints": [
-        "Lenders want shorter terms on chip-backed loans, and a supplier is reportedly absorbing the risk.",
-        "Broadcom's stock barely flinched, but the fine print on its guarantees raises a harder question about who really carries OpenAI's debt.",
-        "By Trey Thoelcke Published December 21, 2026, 7:18am ET · 3 min read 𝕏 f",
-        "Published December 21, 2026, 7:18am ET · 3 min read"
-      ],
-      "fullContent": "Lenders want shorter terms on chip-backed loans, and a supplier is reportedly absorbing the risk.\nBroadcom's stock barely flinched, but the fine print on its guarantees raises a harder question about who really carries OpenAI's debt.\nBy Trey Thoelcke Published December 21, 2026, 7:18am ET · 3 min read 𝕏 f\nPublished December 21, 2026, 7:18am ET · 3 min read",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai-broa-9e068500.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/?.tsrc=rss"
-    },
-    {
-      "id": "bt-16",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "16",
-      "badgeTag": "BigTech",
-      "category": "반도체·AI",
-      "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
-      "summary": "The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power ma...",
-      "keyPoints": [
-        "The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.",
-        "Topic: AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs."
-      ],
-      "fullContent": "The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.\nTopic: AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs.",
-      "image": "https://s.yimg.com/lo/mysterio/api/986beb2e714f9f9c5f4a9b4c01d4075c3ad3a963a02b8f18b1a4647428a11f77/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F7108ac1c35693676e1db662fef976bec.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/ai-giants-rushing-recruit-energy-113013544.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-17",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "17",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -6499,10 +6446,10 @@
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
     },
     {
-      "id": "bt-18",
+      "id": "bt-16",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "18",
+      "badgeNum": "16",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -6525,10 +6472,10 @@
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
     },
     {
-      "id": "bt-19",
+      "id": "bt-17",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "19",
+      "badgeNum": "17",
       "badgeTag": "BigTech",
       "category": "글로벌·산업",
       "title": "US Senate passes new chip export controls",
@@ -6551,10 +6498,10 @@
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     },
     {
-      "id": "bt-20",
+      "id": "bt-18",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "20",
+      "badgeNum": "18",
       "badgeTag": "BigTech",
       "category": "증시·금융",
       "title": "The underrated pleasures of an internet radio",
@@ -6575,6 +6522,58 @@
       ],
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
+    },
+    {
+      "id": "bt-19",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "19",
+      "badgeTag": "BigTech",
+      "category": "글로벌·산업",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "summary": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers.",
+      "keyPoints": [
+        "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers.",
+        "After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities.",
+        "“The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said.",
+        "Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs.",
+        "“Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said."
+      ],
+      "fullContent": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers.\nAfter the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities.\n“The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said.\nRather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs.\n“Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+      "keywords": [
+        "Ars Technica",
+        "글로벌·산업",
+        "Ars Technica"
+      ],
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+    },
+    {
+      "id": "bt-20",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "20",
+      "badgeTag": "BigTech",
+      "category": "증시·금융",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world.",
+      "keyPoints": [
+        "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world.",
+        "For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era.",
+        "Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life.",
+        "Read full article Comments",
+        "Higher temperatures contribute to more frequent and intense heat waves , heavier rainfall and flooding in many regions, greater risks of drought and wildfire , accelerating glacier and ice-sheet loss , and rising sea levels that threaten coastal communities ."
+      ],
+      "fullContent": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world.\nFor the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era.\nTwo degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life.\nRead full article Comments\nHigher temperatures contribute to more frequent and intense heat waves , heavier rainfall and flooding in many regions, greater risks of drought and wildfire , accelerating glacier and ice-sheet loss , and rising sea levels that threaten coastal communities .",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "keywords": [
+        "Ars Technica",
+        "증시·금융",
+        "Ars Technica"
+      ],
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
     }
   ],
   "economyNews": [
@@ -6683,24 +6682,24 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "부산관광, 연초 경기 소폭 하락 전망...외국인 유입 기대감은 지속",
-      "summary": "부산 관광업계가 겨울철 비수기를 앞두고 내년 1분기 수익성과 내국인 관광객 수요 등 관광경기가 소폭 하락할 것이라는 전망을 내놨다.",
+      "title": "섬마을까지 넓힌 배움의 기회…상명대 유재필 교수 '교육부장관상'",
+      "summary": "지역별 교육 인프라 불균형이 학생들의 학습 기회 격차로 이어지는 가운데 대학의 인적·물적 자원을 지역사회에 개방하는 교육 모델이 주목받고 있다.",
       "keyPoints": [
-        "부산 관광업계가 겨울철 비수기를 앞두고 내년 1분기 수익성과 내국인 관광객 수요 등 관광경기가 소폭 하락할 것이라는 전망을 내놨다.",
-        "다만 외국인 관광객 유입에 대한 기대감은 여전히 높은 것으로 나타났다.",
-        "부산관광공사는 21일 지역 관광업계 관계자 425명을 대상으로 시행한 '2026년도 4분기 부산 관광업계 경기조사'에 대한 결과를 발표하고 이같이 밝혔다.",
-        "조사 결과 분야별 내년 1분기 기업경기실사지수(BSI) 전망치는 '매출 109.4' '수익성 93.6' '내국인 관광객 88.9' '외국인 관광객 139.5'로 집계됐다.",
-        "BSI는 기준치인 100을 넘으면 긍정적인 전망이, 100을 밑돌면 부정적인 전망이 우세하다는 의미다."
+        "지역별 교육 인프라 불균형이 학생들의 학습 기회 격차로 이어지는 가운데 대학의 인적·물적 자원을 지역사회에 개방하는 교육 모델이 주목받고 있다.",
+        "상명대학교가 충남지역에서 추진하는 연계 교육사업의 지원 대상 학교는 1년 새 두 배 가까이 늘었다.",
+        "농산어촌은 물론 섬마을까지 교육 지원 범위를 넓힌 유재필 상명대 경영공학과 교수는 이 같은 공로를 인정받아 교육부장관상을 받았다.",
+        "21일 상명대에 따르면 유 교수는 대학 연계 교육 활성화에 기여한 공로로 지난 17일 일산 킨텍스에서 열린 '2026년 전국 진로교육 성과공유회'에서 교육부장관상을 받았다.",
+        "유 교수가 이끄는 초중고미리배움연구소의 교육사업 참여 학생은 올해 11월까지 누적 4927명에 달한다."
       ],
-      "fullContent": "부산 관광업계가 겨울철 비수기를 앞두고 내년 1분기 수익성과 내국인 관광객 수요 등 관광경기가 소폭 하락할 것이라는 전망을 내놨다.\n다만 외국인 관광객 유입에 대한 기대감은 여전히 높은 것으로 나타났다.\n부산관광공사는 21일 지역 관광업계 관계자 425명을 대상으로 시행한 '2026년도 4분기 부산 관광업계 경기조사'에 대한 결과를 발표하고 이같이 밝혔다.\n조사 결과 분야별 내년 1분기 기업경기실사지수(BSI) 전망치는 '매출 109.4' '수익성 93.6' '내국인 관광객 88.9' '외국인 관광객 139.5'로 집계됐다.\nBSI는 기준치인 100을 넘으면 긍정적인 전망이, 100을 밑돌면 부정적인 전망이 우세하다는 의미다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612210945421310_e.jpg",
+      "fullContent": "지역별 교육 인프라 불균형이 학생들의 학습 기회 격차로 이어지는 가운데 대학의 인적·물적 자원을 지역사회에 개방하는 교육 모델이 주목받고 있다.\n상명대학교가 충남지역에서 추진하는 연계 교육사업의 지원 대상 학교는 1년 새 두 배 가까이 늘었다.\n농산어촌은 물론 섬마을까지 교육 지원 범위를 넓힌 유재필 상명대 경영공학과 교수는 이 같은 공로를 인정받아 교육부장관상을 받았다.\n21일 상명대에 따르면 유 교수는 대학 연계 교육 활성화에 기여한 공로로 지난 17일 일산 킨텍스에서 열린 '2026년 전국 진로교육 성과공유회'에서 교육부장관상을 받았다.\n유 교수가 이끄는 초중고미리배움연구소의 교육사업 참여 학생은 올해 11월까지 누적 4927명에 달한다.",
+      "image": "https://image.fnnews.com/resource/media/image/2023/01/11/202301110936351841_e.jpg",
       "keywords": [
         "증시·금융",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612210943229419"
+      "url": "https://www.fnnews.com/news/202612211036440805"
     },
     {
       "id": "kr-06",
@@ -6709,24 +6708,24 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "알보젠코리아, 이욱세 대표 취임 1주년...포트폴리오 확대·현장 경영 강화",
-      "summary": "알보젠코리아가 이욱세 대표 취임 1주년을 맞아 현장 중심 경영과 전문의약품 포트폴리오 확대를 통한 성장 전략을 제시했다.",
+      "title": "부산진해경자청, 올해 건축인허가 실적 46.5% 증가",
+      "summary": "부산진해경제자유구역청이 글로벌 고금리와 건설 경기 침체 속에서도 대규모 기업 투자와 신속한 행정 지원을 통해 건축인허가 실적을 크게 늘린 것으로 나타났다.",
       "keyPoints": [
-        "알보젠코리아가 이욱세 대표 취임 1주년을 맞아 현장 중심 경영과 전문의약품 포트폴리오 확대를 통한 성장 전략을 제시했다.",
-        "기존 비만·대사, 여성 건강, 비뇨기·신장 분야의 사업 기반을 바탕으로 중추신경계와 안과, 심혈관 질환까지 치료 영역을 넓힌다는 계획이다.",
-        "알보젠코리아는 이욱세 대표가 취임 1주년을 맞아 회사의 주요 경영 방향과 사업 전략을 공개했다고 21일 밝혔다.",
-        "알보젠코리아는 국내 제약사 근화제약과 드림파마의 사업 기반을 바탕으로 성장해 왔다.",
-        "현재 글로벌 제약그룹 로터스의 주요 자회사로, 그룹의 글로벌 네트워크와 국내 영업·학술 역량을 결합해 사업 경쟁력을 강화하고 있다."
+        "부산진해경제자유구역청이 글로벌 고금리와 건설 경기 침체 속에서도 대규모 기업 투자와 신속한 행정 지원을 통해 건축인허가 실적을 크게 늘린 것으로 나타났다.",
+        "부산진해경자청은 2026년 건축허가·신고 건수가 145건으로 전년(99건)보다 46.5% 증가했다고 21일 밝혔다.",
+        "인허가 면적도 28만978㎡로 전년보다 61.6% 늘었으며, 허가·신고·착공·사용승인을 합친 전체 건축인허가 활동 건수는 313건으로 전년 대비 25.2% 증가했다.",
+        "실적 증가를 이끈 것은 데이터센터와 대형 물류센터 등 주요 투자시설이다.",
+        "MS·원아시아 데이터센터의 추가 건축허가를 비롯해 포스트플라스틱 클러스터, 세진벨브공업 연구소, 린우드·고모텍 공장, SK에너지 화물자동차 휴게소 등 첨단산업 및 지역 특화시설의 건축이 추진됐다."
       ],
-      "fullContent": "알보젠코리아가 이욱세 대표 취임 1주년을 맞아 현장 중심 경영과 전문의약품 포트폴리오 확대를 통한 성장 전략을 제시했다.\n기존 비만·대사, 여성 건강, 비뇨기·신장 분야의 사업 기반을 바탕으로 중추신경계와 안과, 심혈관 질환까지 치료 영역을 넓힌다는 계획이다.\n알보젠코리아는 이욱세 대표가 취임 1주년을 맞아 회사의 주요 경영 방향과 사업 전략을 공개했다고 21일 밝혔다.\n알보젠코리아는 국내 제약사 근화제약과 드림파마의 사업 기반을 바탕으로 성장해 왔다.\n현재 글로벌 제약그룹 로터스의 주요 자회사로, 그룹의 글로벌 네트워크와 국내 영업·학술 역량을 결합해 사업 경쟁력을 강화하고 있다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612210952597002_e.jpg",
+      "fullContent": "부산진해경제자유구역청이 글로벌 고금리와 건설 경기 침체 속에서도 대규모 기업 투자와 신속한 행정 지원을 통해 건축인허가 실적을 크게 늘린 것으로 나타났다.\n부산진해경자청은 2026년 건축허가·신고 건수가 145건으로 전년(99건)보다 46.5% 증가했다고 21일 밝혔다.\n인허가 면적도 28만978㎡로 전년보다 61.6% 늘었으며, 허가·신고·착공·사용승인을 합친 전체 건축인허가 활동 건수는 313건으로 전년 대비 25.2% 증가했다.\n실적 증가를 이끈 것은 데이터센터와 대형 물류센터 등 주요 투자시설이다.\nMS·원아시아 데이터센터의 추가 건축허가를 비롯해 포스트플라스틱 클러스터, 세진벨브공업 연구소, 린우드·고모텍 공장, SK에너지 화물자동차 휴게소 등 첨단산업 및 지역 특화시설의 건축이 추진됐다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612211055255254_e.png",
       "keywords": [
         "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612210951179544"
+      "url": "https://www.fnnews.com/news/202612211048219108"
     },
     {
       "id": "kr-07",
@@ -6767,10 +6766,10 @@
         "서울 동대문구 소재 3개 대학 총학생회가 조희대 대법원장 탄핵소추안 가결을 규탄하기 위해 연합 행동에 나선다.",
         "이들 대학 학생 5000여명이 탄핵소추안 가결에 반대한다는 뜻을 밝힌 가운데 대학 캠퍼스를 넘어 서울 도심에서 거리 행진을 진행하며 사법부 독립과 권력분립 수호를 촉구할 예정이다.",
         "21일 경희대·한국외대·서울시립대 총학생회에 따르면 3개 대학 총학생회는 22일 서울 동대문구 경희대 청운관 앞에서 연합 시국대회를 열고, 오는 23일에는 동대문구 청량리역에서 서대문구 신촌 연세로 스타광장까지 약 11.4㎞ 구간을 공동 행진한다",
-        "동대문구 3개 대학 총학생회 연합 대응 22일 경희대서 시국대회…23일 11㎞ 행진",
-        "한국외대·경희대·서울시립대 총학생회가 제작한 조희대 대법원장 탄핵소추 규탄 연합 거리행진 안내 이미지."
+        "숏 뉴스 AI 요약 기술은 핵심만 전달합니다.",
+        "전체 내용의 이해를 위해 기사 본문을 확인해주세요."
       ],
-      "fullContent": "서울 동대문구 소재 3개 대학 총학생회가 조희대 대법원장 탄핵소추안 가결을 규탄하기 위해 연합 행동에 나선다.\n이들 대학 학생 5000여명이 탄핵소추안 가결에 반대한다는 뜻을 밝힌 가운데 대학 캠퍼스를 넘어 서울 도심에서 거리 행진을 진행하며 사법부 독립과 권력분립 수호를 촉구할 예정이다.\n21일 경희대·한국외대·서울시립대 총학생회에 따르면 3개 대학 총학생회는 22일 서울 동대문구 경희대 청운관 앞에서 연합 시국대회를 열고, 오는 23일에는 동대문구 청량리역에서 서대문구 신촌 연세로 스타광장까지 약 11.4㎞ 구간을 공동 행진한다\n동대문구 3개 대학 총학생회 연합 대응 22일 경희대서 시국대회…23일 11㎞ 행진\n한국외대·경희대·서울시립대 총학생회가 제작한 조희대 대법원장 탄핵소추 규탄 연합 거리행진 안내 이미지.",
+      "fullContent": "서울 동대문구 소재 3개 대학 총학생회가 조희대 대법원장 탄핵소추안 가결을 규탄하기 위해 연합 행동에 나선다.\n이들 대학 학생 5000여명이 탄핵소추안 가결에 반대한다는 뜻을 밝힌 가운데 대학 캠퍼스를 넘어 서울 도심에서 거리 행진을 진행하며 사법부 독립과 권력분립 수호를 촉구할 예정이다.\n21일 경희대·한국외대·서울시립대 총학생회에 따르면 3개 대학 총학생회는 22일 서울 동대문구 경희대 청운관 앞에서 연합 시국대회를 열고, 오는 23일에는 동대문구 청량리역에서 서대문구 신촌 연세로 스타광장까지 약 11.4㎞ 구간을 공동 행진한다\n숏 뉴스 AI 요약 기술은 핵심만 전달합니다.\n전체 내용의 이해를 위해 기사 본문을 확인해주세요.",
       "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122120360454067_1797852964.png",
       "keywords": [
         "환율·채권",
@@ -6839,6 +6838,29 @@
       "badgeNum": "11",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
+      "title": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
+      "summary": "“거래급감에 상장유지 의미없어져” 내년 1월 금융지주 승계절차 검증금융당국이 소규모 단일종목 레버리지 상장지수펀드(ETF)의 상장폐지 절차를 간소화하는 방안을 논의하고 있다.",
+      "keyPoints": [
+        "“거래급감에 상장유지 의미없어져” 내년 1월 금융지주 승계절차 검증금융당국이 소규모 단일종목 레버리지 상장지수펀드(ETF)의 상장폐지 절차를 간소화하는 방안을 논의하고 있다.",
+        "입력 : 2026.12.21 21:57 업데이트 : 2026.12.21 22:52 닫기"
+      ],
+      "fullContent": "“거래급감에 상장유지 의미없어져” 내년 1월 금융지주 승계절차 검증금융당국이 소규모 단일종목 레버리지 상장지수펀드(ETF)의 상장폐지 절차를 간소화하는 방안을 논의하고 있다.\n입력 : 2026.12.21 21:57 업데이트 : 2026.12.21 22:52 닫기",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.db1beaa13f584f03926fc5cc33a743ff_R.jpg",
+      "keywords": [
+        "거시·정책",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12239753"
+    },
+    {
+      "id": "kr-12",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "12",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
       "summary": "거래량 추락한 단종레 상폐 가능성 언급 “삼전닉스 변동성, 6~7월보다 더 심해” 가계대출 규제엔 “내년도 총량관리 필요”이찬진 금융감독원장이 삼성전자와 SK하이닉스 단일종목 레버..",
       "keyPoints": [
@@ -6848,37 +6870,12 @@
       "fullContent": "거래량 추락한 단종레 상폐 가능성 언급 “삼전닉스 변동성, 6~7월보다 더 심해” 가계대출 규제엔 “내년도 총량관리 필요”이찬진 금융감독원장이 삼성전자와 SK하이닉스 단일종목 레버..\n입력 : 2026.12.21 17:57 업데이트 : 2026.12.21 19:52 닫기",
       "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.2cbf6345ce7240218b7f160abc357213_R.png",
       "keywords": [
-        "거시·정책",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12239598"
-    },
-    {
-      "id": "kr-12",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "25년동안 쉬지않고 샀다…韓, 美주식 1천조원 보유",
-      "summary": "한국 투자자들이 올해까지 25년 연속으로 미국 주식을 순매수하는 대기록을 세우게 됐다.",
-      "keyPoints": [
-        "한국 투자자들이 올해까지 25년 연속으로 미국 주식을 순매수하는 대기록을 세우게 됐다.",
-        "2002년 시작한 순매수 행렬은 글로벌 금융위기나 코로나19 팬데믹이 발생했을 때도 멈추지 ..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문"
-      ],
-      "fullContent": "한국 투자자들이 올해까지 25년 연속으로 미국 주식을 순매수하는 대기록을 세우게 됐다.\n2002년 시작한 순매수 행렬은 글로벌 금융위기나 코로나19 팬데믹이 발생했을 때도 멈추지 ..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/22/20261222_01110101000007_L00.jpg",
-      "keywords": [
         "반도체·AI",
         "매일경제 증권",
         "DailyBriefing"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12239591"
+      "url": "https://www.mk.co.kr/news/stock/12239598"
     },
     {
       "id": "kr-13",
@@ -7012,9 +7009,9 @@
       "summary": "올해 반도체 호황에도 채무상환 능력이 악화하며 구조조정이 필요해진 부실 징후 기업들이 2009년 글로벌 금융위기 국면 이후 가장 많이 늘어난 것으로 분석됐다.",
       "keyPoints": [
         "올해 반도체 호황에도 채무상환 능력이 악화하며 구조조정이 필요해진 부실 징후 기업들이 2009년 글로벌 금융위기 국면 이후 가장 많이 늘어난 것으로 분석됐다.",
-        "입력 : 2026.12.21 17:42 업데이트 : 2026.12.21 19:41 닫기"
+        "입력 : 2026.12.21 17:42 업데이트 : 2026.12.21 22:32 닫기"
       ],
-      "fullContent": "올해 반도체 호황에도 채무상환 능력이 악화하며 구조조정이 필요해진 부실 징후 기업들이 2009년 글로벌 금융위기 국면 이후 가장 많이 늘어난 것으로 분석됐다.\n입력 : 2026.12.21 17:42 업데이트 : 2026.12.21 19:41 닫기",
+      "fullContent": "올해 반도체 호황에도 채무상환 능력이 악화하며 구조조정이 필요해진 부실 징후 기업들이 2009년 글로벌 금융위기 국면 이후 가장 많이 늘어난 것으로 분석됐다.\n입력 : 2026.12.21 17:42 업데이트 : 2026.12.21 22:32 닫기",
       "image": "https://static.mk.co.kr/facebook_mknews.jpg",
       "keywords": [
         "거시·정책",
@@ -7082,10 +7079,10 @@
       "keyPoints": [
         "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
         "By Osmond Chia and Dearbail Jordan , Business reporters",
-        "Published 21 December 2026, 11:21 GMT Updated 13 minutes ago",
+        "Published 21 December 2026, 11:21 GMT Updated 45 minutes ago",
         "Topic: China threatens 'measures' against US laws to restrict AI chip exports."
       ],
-      "fullContent": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.\nBy Osmond Chia and Dearbail Jordan , Business reporters\nPublished 21 December 2026, 11:21 GMT Updated 13 minutes ago\nTopic: China threatens 'measures' against US laws to restrict AI chip exports.",
+      "fullContent": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.\nBy Osmond Chia and Dearbail Jordan , Business reporters\nPublished 21 December 2026, 11:21 GMT Updated 45 minutes ago\nTopic: China threatens 'measures' against US laws to restrict AI chip exports.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
       "keywords": [
         "반도체·AI",
@@ -7366,6 +7363,29 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "13",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+      "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
+      "keyPoints": [
+        "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
+        "Topic: SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize."
+      ],
+      "fullContent": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.\nTopic: SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize.",
+      "image": "https://images.mktw.net/im-10297382",
+      "keywords": [
+        "환율·채권",
+        "MarketWatch",
+        "DailyBriefing"
+      ],
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories"
+    },
+    {
+      "id": "gl-14",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "14",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
       "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
@@ -7385,10 +7405,10 @@
       "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
     },
     {
-      "id": "gl-14",
+      "id": "gl-15",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "14",
+      "badgeNum": "15",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
@@ -7408,75 +7428,50 @@
       "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories"
     },
     {
-      "id": "gl-15",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "15",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "keyPoints": [
-        "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-        "Topic: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?."
-      ],
-      "fullContent": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\nTopic: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?.",
-      "image": "https://images.mktw.net/im-88436405",
-      "keywords": [
-        "반도체·AI",
-        "MarketWatch",
-        "DailyBriefing"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-    },
-    {
       "id": "gl-16",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "16",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
-      "summary": "Copper extended its rebound from a one-year low as a weaker dollar and rallying stock markets lent support, and the shutdown at an Anglo American P...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes",
+      "summary": "US equity futures drifted higher Monday in thin trading at the start of a holiday-shortened week as gains in megacap technology companies put major...",
       "keyPoints": [
-        "Copper extended its rebound from a one-year low as a weaker dollar and rallying stock markets lent support, and the shutdown at an Anglo American Plc mine in Chile added to global supply concerns.",
-        "Source: Bloomberg Markets (거시·정책).",
-        "Topic: Copper Extends Rebound on Weaker Dollar and Supply Disruptions."
+        "US equity futures drifted higher Monday in thin trading at the start of a holiday-shortened week as gains in megacap technology companies put major indexes on track for a fourth consecutive session of gains.",
+        "Topic: US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes."
       ],
-      "fullContent": "Copper extended its rebound from a one-year low as a weaker dollar and rallying stock markets lent support, and the shutdown at an Anglo American Plc mine in Chile added to global supply concerns.\nSource: Bloomberg Markets (거시·정책).\nTopic: Copper Extends Rebound on Weaker Dollar and Supply Disruptions.",
+      "fullContent": "US equity futures drifted higher Monday in thin trading at the start of a holiday-shortened week as gains in megacap technology companies put major indexes on track for a fourth consecutive session of gains.\nTopic: US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes.",
       "image": "",
       "keywords": [
-        "거시·정책",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes"
     },
     {
       "id": "gl-17",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "17",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Adler Seeks Debt Extension as Berlin Politics Clouds Asset Sales",
-      "summary": "German property firm Adler Group SA is seeking more time to repay debts as its plans to dispose of assets come under threat from potential politica...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "Stocks Rise as Optimism for Year-End Rally Grows: Markets Wrap",
+      "summary": "US equity futures rose at the start of a holiday-shortened week, building on a recovery in stocks and fueling anticipation of a year-end rally.",
       "keyPoints": [
-        "German property firm Adler Group SA is seeking more time to repay debts as its plans to dispose of assets come under threat from potential political reforms in Berlin.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Adler Seeks Debt Extension as Berlin Politics Clouds Asset Sales."
+        "US equity futures rose at the start of a holiday-shortened week, building on a recovery in stocks and fueling anticipation of a year-end rally.",
+        "Topic: Stocks Rise as Optimism for Year-End Rally Grows: Markets Wrap."
       ],
-      "fullContent": "German property firm Adler Group SA is seeking more time to repay debts as its plans to dispose of assets come under threat from potential political reforms in Berlin.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Adler Seeks Debt Extension as Berlin Politics Clouds Asset Sales.",
+      "fullContent": "US equity futures rose at the start of a holiday-shortened week, building on a recovery in stocks and fueling anticipation of a year-end rally.\nTopic: Stocks Rise as Optimism for Year-End Rally Grows: Markets Wrap.",
       "image": "",
       "keywords": [
-        "반도체·AI",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/adler-seeks-debt-extension-as-berlin-politics-clouds-asset-sales"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
     },
     {
       "id": "gl-18",
@@ -7539,10 +7534,10 @@
       "keyPoints": [
         "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
         "By Asha Patel East Midlands",
-        "Published 6 hours ago",
+        "Published 7 hours ago",
         "Topic: Controversial park homes fee could be scrapped."
       ],
-      "fullContent": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.\nBy Asha Patel East Midlands\nPublished 6 hours ago\nTopic: Controversial park homes fee could be scrapped.",
+      "fullContent": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.\nBy Asha Patel East Midlands\nPublished 7 hours ago\nTopic: Controversial park homes fee could be scrapped.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
       "keywords": [
         "글로벌·산업",
