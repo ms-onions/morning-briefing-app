@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026년 12월 21일(Mon) 23:00 KST",
-  "dateStr": "2026-12-21",
+  "updatedAt": "2026년 12월 22일(Tue) 00:00 KST",
+  "dateStr": "2026-12-22",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7338.05,
-      "diff": 36.72,
-      "pct": 0.5,
+      "price": 7349.02,
+      "diff": 47.69,
+      "pct": 0.65,
       "history": {
         "daily": [
           {
@@ -89,7 +89,7 @@
           },
           {
             "date": "12-21",
-            "value": 7338.33
+            "value": 7349.02
           }
         ],
         "weekly": [
@@ -199,7 +199,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 7338.05
+            "value": 7349.02
           }
         ],
         "monthly": [
@@ -297,7 +297,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7337.88
+            "value": 7349.02
           }
         ]
       }
@@ -306,9 +306,9 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24973.7,
-      "diff": 85.52,
-      "pct": 0.34,
+      "price": 24991.08,
+      "diff": 102.9,
+      "pct": 0.41,
       "history": {
         "daily": [
           {
@@ -389,7 +389,7 @@
           },
           {
             "date": "12-21",
-            "value": 24982.05
+            "value": 24991.08
           }
         ],
         "weekly": [
@@ -499,7 +499,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 24982.05
+            "value": 24991.08
           }
         ],
         "monthly": [
@@ -597,7 +597,7 @@
           },
           {
             "date": "2026-12",
-            "value": 24982.05
+            "value": 24991.08
           }
         ]
       }
@@ -606,9 +606,9 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 49776.42,
-      "diff": 201.79,
-      "pct": 0.41,
+      "price": 49825.82,
+      "diff": 251.19,
+      "pct": 0.51,
       "history": {
         "daily": [
           {
@@ -689,7 +689,7 @@
           },
           {
             "date": "12-21",
-            "value": 49776.87
+            "value": 49825.82
           }
         ],
         "weekly": [
@@ -799,7 +799,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 49776.87
+            "value": 49825.82
           }
         ],
         "monthly": [
@@ -897,7 +897,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49776.87
+            "value": 49825.82
           }
         ]
       }
@@ -906,9 +906,9 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2699.63,
-      "diff": 12.46,
-      "pct": 0.46,
+      "price": 2686.32,
+      "diff": -0.85,
+      "pct": -0.03,
       "history": {
         "daily": [
           {
@@ -989,7 +989,7 @@
           },
           {
             "date": "12-21",
-            "value": 2699.63
+            "value": 2686.32
           }
         ],
         "weekly": [
@@ -1099,7 +1099,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 2699.63
+            "value": 2686.32
           }
         ],
         "monthly": [
@@ -1197,7 +1197,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2699.63
+            "value": 2686.32
           }
         ]
       }
@@ -1205,10 +1205,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 44.9,
+      "score": 40.5,
       "prev": 38.6,
-      "diff": 6.3,
-      "pct": 16.32,
+      "diff": 1.9,
+      "pct": 4.92,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
@@ -1326,11 +1326,11 @@
           },
           {
             "date": "12-21",
-            "value": 43.6
+            "value": 40.5
           },
           {
-            "date": "12-21",
-            "value": 44.9
+            "date": "12-22",
+            "value": 40.5
           }
         ],
         "weekly": [
@@ -1532,9 +1532,9 @@
       }
     },
     "vix": {
-      "price": 17.3,
-      "diff": -0.09,
-      "pct": -0.52,
+      "price": 17.43,
+      "diff": 0.04,
+      "pct": 0.23,
       "history": {
         "daily": [
           {
@@ -1619,7 +1619,7 @@
           },
           {
             "date": "12-21",
-            "value": 17.3
+            "value": 17.43
           }
         ],
         "weekly": [
@@ -1729,7 +1729,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 17.3
+            "value": 17.43
           }
         ],
         "monthly": [
@@ -1827,15 +1827,15 @@
           },
           {
             "date": "2026-12",
-            "value": 17.3
+            "value": 17.43
           }
         ]
       }
     },
     "us10y": {
-      "price": 5.024,
-      "diff": 0.045,
-      "pct": 0.9,
+      "price": 5.022,
+      "diff": 0.043,
+      "pct": 0.86,
       "history": {
         "daily": [
           {
@@ -2124,15 +2124,15 @@
           },
           {
             "date": "2026-12",
-            "value": 5.024
+            "value": 5.022
           }
         ]
       }
     },
     "wti": {
-      "price": 81.62,
-      "diff": 0.37,
-      "pct": 0.46,
+      "price": 81.65,
+      "diff": 0.4,
+      "pct": 0.49,
       "history": {
         "daily": [
           {
@@ -2213,7 +2213,7 @@
           },
           {
             "date": "12-21",
-            "value": 81.62
+            "value": 81.65
           }
         ],
         "weekly": [
@@ -2323,7 +2323,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 81.62
+            "value": 81.65
           }
         ],
         "monthly": [
@@ -2405,15 +2405,15 @@
           },
           {
             "date": "2026-12",
-            "value": 81.62
+            "value": 81.65
           }
         ]
       }
     },
     "gold": {
-      "price": 3643.7,
-      "diff": -34.2,
-      "pct": -0.93,
+      "price": 3638.0,
+      "diff": -39.9,
+      "pct": -1.08,
       "history": {
         "daily": [
           {
@@ -2494,7 +2494,7 @@
           },
           {
             "date": "12-21",
-            "value": 3643.7
+            "value": 3638.0
           }
         ],
         "weekly": [
@@ -2604,7 +2604,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 3643.7
+            "value": 3638.0
           }
         ],
         "monthly": [
@@ -2686,15 +2686,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3643.7
+            "value": 3638.0
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1334.38,
-      "diff": -4.42,
-      "pct": -0.33,
+      "price": 1333.68,
+      "diff": -5.12,
+      "pct": -0.38,
       "history": {
         "daily": [
           {
@@ -2779,7 +2779,7 @@
           },
           {
             "date": "12-21",
-            "value": 1334.38
+            "value": 1333.68
           }
         ],
         "weekly": [
@@ -2893,7 +2893,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 1334.38
+            "value": 1333.68
           }
         ],
         "monthly": [
@@ -2991,7 +2991,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1334.38
+            "value": 1333.68
           }
         ]
       }
@@ -3000,11 +3000,11 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 462.3,
-      "diff": 10.15,
-      "pct": 2.25,
-      "per": 24.13,
-      "pbr": 7.3,
+      "price": 463.47,
+      "diff": 11.32,
+      "pct": 2.5,
+      "per": 24.19,
+      "pbr": 7.32,
       "roe": 34.22,
       "history": {
         "daily": [
@@ -3086,7 +3086,7 @@
           },
           {
             "date": "12-21",
-            "value": 462.29
+            "value": 463.47
           }
         ],
         "weekly": [
@@ -3196,7 +3196,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 462.3
+            "value": 463.47
           }
         ],
         "monthly": [
@@ -3294,18 +3294,18 @@
           },
           {
             "date": "2026-12",
-            "value": 462.29
+            "value": 463.48
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 293.22,
-      "diff": 10.73,
-      "pct": 3.8,
-      "per": 15.17,
-      "pbr": 5.47,
+      "price": 295.54,
+      "diff": 13.05,
+      "pct": 4.62,
+      "per": 15.29,
+      "pbr": 5.51,
       "roe": 44.29,
       "history": {
         "daily": [
@@ -3387,7 +3387,7 @@
           },
           {
             "date": "12-21",
-            "value": 293.22
+            "value": 295.53
           }
         ],
         "weekly": [
@@ -3497,7 +3497,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 293.22
+            "value": 295.53
           }
         ],
         "monthly": [
@@ -3595,18 +3595,18 @@
           },
           {
             "date": "2026-12",
-            "value": 293.22
+            "value": 295.53
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 395.62,
-      "diff": 2.3,
-      "pct": 0.58,
-      "per": 416.48,
-      "pbr": 17.52,
+      "price": 396.4,
+      "diff": 3.08,
+      "pct": 0.78,
+      "per": 417.27,
+      "pbr": 17.55,
       "roe": 3.84,
       "history": {
         "daily": [
@@ -3688,7 +3688,7 @@
           },
           {
             "date": "12-21",
-            "value": 395.62
+            "value": 396.4
           }
         ],
         "weekly": [
@@ -3798,7 +3798,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 395.62
+            "value": 396.41
           }
         ],
         "monthly": [
@@ -3896,18 +3896,18 @@
           },
           {
             "date": "2026-12",
-            "value": 395.66
+            "value": 396.41
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 339.76,
-      "diff": 2.0,
-      "pct": 0.59,
-      "per": 36.81,
-      "pbr": 44.05,
+      "price": 340.54,
+      "diff": 2.78,
+      "pct": 0.82,
+      "per": 36.89,
+      "pbr": 44.15,
       "roe": 142.26,
       "history": {
         "daily": [
@@ -3989,7 +3989,7 @@
           },
           {
             "date": "12-21",
-            "value": 339.76
+            "value": 340.54
           }
         ],
         "weekly": [
@@ -4099,7 +4099,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 339.76
+            "value": 340.61
           }
         ],
         "monthly": [
@@ -4197,18 +4197,18 @@
           },
           {
             "date": "2026-12",
-            "value": 339.76
+            "value": 340.61
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 141.4,
-      "diff": 0.18,
-      "pct": 0.12,
-      "per": 14.83,
-      "pbr": 12.76,
+      "price": 143.01,
+      "diff": 1.79,
+      "pct": 1.27,
+      "per": 14.99,
+      "pbr": 12.91,
       "roe": 117.36,
       "history": {
         "daily": [
@@ -4290,7 +4290,7 @@
           },
           {
             "date": "12-21",
-            "value": 141.44
+            "value": 143.01
           }
         ],
         "weekly": [
@@ -4400,7 +4400,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 141.46
+            "value": 143.04
           }
         ],
         "monthly": [
@@ -4498,18 +4498,18 @@
           },
           {
             "date": "2026-12",
-            "value": 141.4
+            "value": 143.04
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 268.88,
-      "diff": 4.5,
-      "pct": 1.7,
-      "per": 21.74,
-      "pbr": 4.74,
+      "price": 268.14,
+      "diff": 3.76,
+      "pct": 1.42,
+      "per": 21.68,
+      "pbr": 4.72,
       "roe": 27.42,
       "history": {
         "daily": [
@@ -4591,7 +4591,7 @@
           },
           {
             "date": "12-21",
-            "value": 268.88
+            "value": 268.14
           }
         ],
         "weekly": [
@@ -4701,7 +4701,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 268.84
+            "value": 268.14
           }
         ],
         "monthly": [
@@ -4799,18 +4799,18 @@
           },
           {
             "date": "2026-12",
-            "value": 268.88
+            "value": 268.14
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 730.77,
-      "diff": 18.31,
-      "pct": 2.57,
-      "per": 24.93,
-      "pbr": 6.86,
+      "price": 729.92,
+      "diff": 17.46,
+      "pct": 2.45,
+      "per": 24.9,
+      "pbr": 6.85,
       "roe": 32.26,
       "history": {
         "daily": [
@@ -4892,7 +4892,7 @@
           },
           {
             "date": "12-21",
-            "value": 730.6
+            "value": 729.92
           }
         ],
         "weekly": [
@@ -5002,7 +5002,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 730.6
+            "value": 729.92
           }
         ],
         "monthly": [
@@ -5100,18 +5100,18 @@
           },
           {
             "date": "2026-12",
-            "value": 730.6
+            "value": 729.92
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 396.19,
-      "diff": 5.14,
-      "pct": 1.31,
-      "per": 42.33,
-      "pbr": 16.83,
+      "price": 393.33,
+      "diff": 2.28,
+      "pct": 0.58,
+      "per": 42.02,
+      "pbr": 16.71,
       "roe": 46.92,
       "history": {
         "daily": [
@@ -5193,7 +5193,7 @@
           },
           {
             "date": "12-21",
-            "value": 396.19
+            "value": 393.33
           }
         ],
         "weekly": [
@@ -5303,7 +5303,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 396.19
+            "value": 393.33
           }
         ],
         "monthly": [
@@ -5401,18 +5401,18 @@
           },
           {
             "date": "2026-12",
-            "value": 396.19
+            "value": 393.33
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 798.96,
-      "diff": -7.41,
-      "pct": -0.92,
-      "per": 7.68,
-      "pbr": 4.92,
+      "price": 792.6,
+      "diff": -13.77,
+      "pct": -1.71,
+      "per": 7.62,
+      "pbr": 4.88,
       "roe": 104.48,
       "history": {
         "daily": [
@@ -5494,7 +5494,7 @@
           },
           {
             "date": "12-21",
-            "value": 798.96
+            "value": 792.54
           }
         ],
         "weekly": [
@@ -5604,7 +5604,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 798.96
+            "value": 792.54
           }
         ],
         "monthly": [
@@ -5702,18 +5702,18 @@
           },
           {
             "date": "2026-12",
-            "value": 798.96
+            "value": 792.44
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 502.02,
-      "diff": -10.82,
-      "pct": -2.11,
-      "per": 107.27,
-      "pbr": 12.04,
+      "price": 499.39,
+      "diff": -13.45,
+      "pct": -2.62,
+      "per": 106.71,
+      "pbr": 11.98,
       "roe": 11.96,
       "history": {
         "daily": [
@@ -5795,7 +5795,7 @@
           },
           {
             "date": "12-21",
-            "value": 502.02
+            "value": 499.39
           }
         ],
         "weekly": [
@@ -5905,7 +5905,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 501.92
+            "value": 499.39
           }
         ],
         "monthly": [
@@ -6003,7 +6003,7 @@
           },
           {
             "date": "2026-12",
-            "value": 501.92
+            "value": 499.39
           }
         ]
       }
@@ -6015,17 +6015,17 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "01",
-      "badgeTag": "Microsoft",
+      "badgeTag": "Google",
       "category": "반도체·AI",
-      "title": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
-      "summary": "Cloud-based AI adoption, intelligent workflow automation, virtual workplace assistants and predictive workforce analytics drive growth, with North ...",
+      "title": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
+      "summary": "Remote and hybrid work, AI-powered workplace assistants, real-time collaboration and workflow automation drive demand, with North America the large...",
       "keyPoints": [
-        "Cloud-based AI adoption, intelligent workflow automation, virtual workplace assistants and predictive workforce analytics drive growth, with North America the largest region in 2025.Dublin, Dec.",
-        "21, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence (AI) in Workplace Automation Market Report 2026\" has been added to ResearchAndMarkets.com's offering.",
-        "Artificial Intelligence in Workplace Automation Market to Reach $932.86 Billion by 2030 The global artificial intelligence (AI) in workplace automati",
-        "Topic: AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players."
+        "Remote and hybrid work, AI-powered workplace assistants, real-time collaboration and workflow automation drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec.",
+        "21, 2026 (GLOBE NEWSWIRE) -- \"Office Productivity Applications Market Report 2026\" has been added to ResearchAndMarkets.com's offering.",
+        "Office Productivity Applications Market to Reach $92.64 Billion by 2030 as AI and Hybrid Work Accelerate Growth The global office productivity a",
+        "Topic: Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players."
       ],
-      "fullContent": "Cloud-based AI adoption, intelligent workflow automation, virtual workplace assistants and predictive workforce analytics drive growth, with North America the largest region in 2025.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence (AI) in Workplace Automation Market Report 2026\" has been added to ResearchAndMarkets.com's offering.\nArtificial Intelligence in Workplace Automation Market to Reach $932.86 Billion by 2030 The global artificial intelligence (AI) in workplace automati\nTopic: AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players.",
+      "fullContent": "Remote and hybrid work, AI-powered workplace assistants, real-time collaboration and workflow automation drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Office Productivity Applications Market Report 2026\" has been added to ResearchAndMarkets.com's offering.\nOffice Productivity Applications Market to Reach $92.64 Billion by 2030 as AI and Hybrid Work Accelerate Growth The global office productivity a\nTopic: Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players.",
       "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
       "keywords": [
         "BigTech",
@@ -6033,24 +6033,24 @@
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/articles/office-productivity-applications-market-forecast-152400986.html?.tsrc=rss"
     },
     {
       "id": "bt-02",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "02",
-      "badgeTag": "Microsoft",
+      "badgeTag": "Google",
       "category": "반도체·AI",
-      "title": "Artificial Intelligence, Digital and Advanced Computing Market Forecast to Grow from $214.99 Billion (2026) to $553.43 Billion by 2030, Profiling AWS, Microsoft, NVIDIA & 17 Other Key Players",
-      "summary": "Generative AI and foundation models, edge computing, real-time decision systems and energy-efficient computing architectures drive growth, with Nor...",
+      "title": "Software Infrastructure Market Forecast to Grow from $21.84 Billion (2026) to $34.65 Billion by 2030, Profiling AWS, Microsoft, Google & 22 Other Key Players",
+      "summary": "Multi-cloud strategies, automated infrastructure orchestration, edge computing and AI-powered operations drive demand, with North America the large...",
       "keyPoints": [
-        "Generative AI and foundation models, edge computing, real-time decision systems and energy-efficient computing architectures drive growth, with North America the largest region in 2025.Dublin, Dec.",
-        "21, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence, Digital and Advanced Computing Market Report 2026\" has been added to ResearchAndMarkets.com's offering.",
-        "Artificial Intelligence, Digital and Advanced Computing Market to Reach $553.43 Billion by 2030 The global artificial intelligence, digital and",
-        "Topic: Artificial Intelligence, Digital and Advanced Computing Market Forecast to Grow from $214.99 Billion (2026) to $553.43 Billion by 2030, Profiling AWS, Microsoft, NVIDIA & 17 Other Key Players."
+        "Multi-cloud strategies, automated infrastructure orchestration, edge computing and AI-powered operations drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec.",
+        "21, 2026 (GLOBE NEWSWIRE) -- \"Software Infrastructure Market Report 2026\" has been added to ResearchAndMarkets.com's offering.",
+        "Software Infrastructure Market to Reach $34.65 Billion by 2030 as Cloud Adoption and AI-Powered Automation Accelerate The global software infrastructure",
+        "Topic: Software Infrastructure Market Forecast to Grow from $21.84 Billion (2026) to $34.65 Billion by 2030, Profiling AWS, Microsoft, Google & 22 Other Key Players."
       ],
-      "fullContent": "Generative AI and foundation models, edge computing, real-time decision systems and energy-efficient computing architectures drive growth, with North America the largest region in 2025.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence, Digital and Advanced Computing Market Report 2026\" has been added to ResearchAndMarkets.com's offering.\nArtificial Intelligence, Digital and Advanced Computing Market to Reach $553.43 Billion by 2030 The global artificial intelligence, digital and\nTopic: Artificial Intelligence, Digital and Advanced Computing Market Forecast to Grow from $214.99 Billion (2026) to $553.43 Billion by 2030, Profiling AWS, Microsoft, NVIDIA & 17 Other Key Players.",
+      "fullContent": "Multi-cloud strategies, automated infrastructure orchestration, edge computing and AI-powered operations drive demand, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Software Infrastructure Market Report 2026\" has been added to ResearchAndMarkets.com's offering.\nSoftware Infrastructure Market to Reach $34.65 Billion by 2030 as Cloud Adoption and AI-Powered Automation Accelerate The global software infrastructure\nTopic: Software Infrastructure Market Forecast to Grow from $21.84 Billion (2026) to $34.65 Billion by 2030, Profiling AWS, Microsoft, Google & 22 Other Key Players.",
       "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
       "keywords": [
         "BigTech",
@@ -6058,7 +6058,7 @@
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-digital-advanced-computing-144900952.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/articles/software-infrastructure-market-forecast-grow-152200974.html?.tsrc=rss"
     },
     {
       "id": "bt-03",
@@ -6067,61 +6067,15 @@
       "badgeNum": "03",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
-      "summary": "Satya Nadella calls for cheaper cybersecurity tools as AI threats grow.",
+      "title": "AI-Powered Demand Forecasting Market Forecast to Grow from $6.95 Billion (2026) to $15.89 Billion by 2030, Profiling Microsoft, SAP, Blue Yonder & 18 Other Key Players",
+      "summary": "E-commerce growth, real-time demand sensing and omnichannel retail drive adoption of machine learning forecasting, with North America the largest r...",
       "keyPoints": [
-        "Satya Nadella calls for cheaper cybersecurity tools as AI threats grow.",
-        "Topic: Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks."
+        "E-commerce growth, real-time demand sensing and omnichannel retail drive adoption of machine learning forecasting, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec.",
+        "21, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence-Powered Demand Forecasting Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering.",
+        "Artificial Intelligence-Powered Demand Forecasting Market to Reach $15.89 Billion by 2030 The global artificial intelligenc",
+        "Topic: AI-Powered Demand Forecasting Market Forecast to Grow from $6.95 Billion (2026) to $15.89 Billion by 2030, Profiling Microsoft, SAP, Blue Yonder & 18 Other Key Players."
       ],
-      "fullContent": "Satya Nadella calls for cheaper cybersecurity tools as AI threats grow.\nTopic: Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-permanent-tax-143048456.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-04",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN",
-      "summary": "Apple’s AI vision and monetization could add $75 per share to its valuation, while AI-influenced revenue could comprise an additional 15%+ of Servi...",
-      "keyPoints": [
-        "Apple’s AI vision and monetization could add $75 per share to its valuation, while AI-influenced revenue could comprise an additional 15%+ of Services revenue over the next few years, according to Ives.",
-        "Topic: Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN."
-      ],
-      "fullContent": "Apple’s AI vision and monetization could add $75 per share to its valuation, while AI-influenced revenue could comprise an additional 15%+ of Services revenue over the next few years, according to Ives.\nTopic: Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN.",
-      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2299351377_087162cc06.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36?.tsrc=rss"
-    },
-    {
-      "id": "bt-05",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "05",
-      "badgeTag": "Tesla",
-      "category": "반도체·AI",
-      "title": "Global Secondary Battery Fast Charging Market Report 2027-2037 Covers Next-Generation Chemistries and Megawatt Charging, Profiling CATL, BYD, Tesla & 81 Other Key Players",
-      "summary": "Forecasts span fast-charge batteries by application, C-rate, chemistry and region, from EVs and two-wheelers to eVTOL, ferries and mining vehicles,...",
-      "keyPoints": [
-        "Forecasts span fast-charge batteries by application, C-rate, chemistry and region, from EVs and two-wheelers to eVTOL, ferries and mining vehicles, alongside DC fast-charging infrastructure.Dublin, Dec.",
-        "21, 2026 (GLOBE NEWSWIRE) -- \"The Global Secondary Battery Fast Charging Market 2027-2037\" has been added to ResearchAndMarkets.com's offering.",
-        "Global Secondary Battery Fast Charging Market Analysis Highlights Technology, Infrastructure and Growth Opportunities Through 2037 The report provides a",
-        "Topic: Global Secondary Battery Fast Charging Market Report 2027-2037 Covers Next-Generation Chemistries and Megawatt Charging, Profiling CATL, BYD, Tesla & 81 Other Key Players."
-      ],
-      "fullContent": "Forecasts span fast-charge batteries by application, C-rate, chemistry and region, from EVs and two-wheelers to eVTOL, ferries and mining vehicles, alongside DC fast-charging infrastructure.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"The Global Secondary Battery Fast Charging Market 2027-2037\" has been added to ResearchAndMarkets.com's offering.\nGlobal Secondary Battery Fast Charging Market Analysis Highlights Technology, Infrastructure and Growth Opportunities Through 2037 The report provides a\nTopic: Global Secondary Battery Fast Charging Market Report 2027-2037 Covers Next-Generation Chemistries and Megawatt Charging, Profiling CATL, BYD, Tesla & 81 Other Key Players.",
+      "fullContent": "E-commerce growth, real-time demand sensing and omnichannel retail drive adoption of machine learning forecasting, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence-Powered Demand Forecasting Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering.\nArtificial Intelligence-Powered Demand Forecasting Market to Reach $15.89 Billion by 2030 The global artificial intelligenc\nTopic: AI-Powered Demand Forecasting Market Forecast to Grow from $6.95 Billion (2026) to $15.89 Billion by 2030, Profiling Microsoft, SAP, Blue Yonder & 18 Other Key Players.",
       "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
       "keywords": [
         "BigTech",
@@ -6129,13 +6083,89 @@
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/global-secondary-battery-fast-charging-141000903.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-powered-demand-forecasting-market-150000560.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-04",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "04",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
+      "title": "Embodied AI Market Forecast to Grow from $3.02 Billion (2025) to $11.95 Billion by 2035, Profiling NVIDIA, Tesla, Boston Dynamics & Other Key Players",
+      "summary": "Robots held 41.9% of the market in 2025, while exoskeletons, natural language processing and logistics applications are forecast to grow fastest th...",
+      "keyPoints": [
+        "Robots held 41.9% of the market in 2025, while exoskeletons, natural language processing and logistics applications are forecast to grow fastest through 2030 as labor shortages drive automation.Dublin, Dec.",
+        "21, 2026 (GLOBE NEWSWIRE) -- \"Embodied AI Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering.",
+        "Embodied Artificial Intelligence (AI) Market Set to Reach $11.95 Billion by 2035 The global embodied artificial intelligence (AI) market is positi",
+        "Topic: Embodied AI Market Forecast to Grow from $3.02 Billion (2025) to $11.95 Billion by 2035, Profiling NVIDIA, Tesla, Boston Dynamics & Other Key Players."
+      ],
+      "fullContent": "Robots held 41.9% of the market in 2025, while exoskeletons, natural language processing and logistics applications are forecast to grow fastest through 2030 as labor shortages drive automation.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Embodied AI Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering.\nEmbodied Artificial Intelligence (AI) Market Set to Reach $11.95 Billion by 2035 The global embodied artificial intelligence (AI) market is positi\nTopic: Embodied AI Market Forecast to Grow from $3.02 Billion (2025) to $11.95 Billion by 2035, Profiling NVIDIA, Tesla, Boston Dynamics & Other Key Players.",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/embodied-ai-market-forecast-grow-145500526.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-05",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "05",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "Generative AI in BFSI Market Forecast to Grow from $2.36 Billion (2025) to $26.67 Billion by 2035, Profiling Microsoft, AWS, IBM & Other Key Players",
+      "summary": "Fraud detection led 2025 applications with a 36.6% share, while cloud-based deployment, algorithmic trading and financial service providers are for...",
+      "keyPoints": [
+        "Fraud detection led 2025 applications with a 36.6% share, while cloud-based deployment, algorithmic trading and financial service providers are forecast to grow fastest through 2030.Dublin, Dec.",
+        "21, 2026 (GLOBE NEWSWIRE) -- \"Generative AI in Banking, Financial Services and Insurance (BFSI) Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering.",
+        "Generative AI in BFSI Market Projected to Reach $26.67 Billion by 2035 The global generative artificial",
+        "Topic: Generative AI in BFSI Market Forecast to Grow from $2.36 Billion (2025) to $26.67 Billion by 2035, Profiling Microsoft, AWS, IBM & Other Key Players."
+      ],
+      "fullContent": "Fraud detection led 2025 applications with a 36.6% share, while cloud-based deployment, algorithmic trading and financial service providers are forecast to grow fastest through 2030.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"Generative AI in Banking, Financial Services and Insurance (BFSI) Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering.\nGenerative AI in BFSI Market Projected to Reach $26.67 Billion by 2035 The global generative artificial\nTopic: Generative AI in BFSI Market Forecast to Grow from $2.36 Billion (2025) to $26.67 Billion by 2035, Profiling Microsoft, AWS, IBM & Other Key Players.",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-bfsi-market-forecast-145400637.html?.tsrc=rss"
     },
     {
       "id": "bt-06",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "06",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity.",
+      "keyPoints": [
+        "This interview has been lightly edited by length and clarity.",
+        "Greg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems.",
+        "I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program.",
+        "Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here.",
+        "Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper."
+      ],
+      "fullContent": "This interview has been lightly edited by length and clarity.\nGreg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems.\nI’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program.\nNilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here.\nNilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "keywords": [
+        "The Verge",
+        "반도체·AI",
+        "The Verge"
+      ],
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+    },
+    {
+      "id": "bt-07",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "07",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "When we look at AI all we see is ourselves",
@@ -6156,32 +6186,6 @@
       ],
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-    },
-    {
-      "id": "bt-07",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "07",
-      "badgeTag": "Microsoft",
-      "category": "환율·채권",
-      "title": "We’re getting a Halo movie and Warcraft TV series",
-      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership betwe...",
-      "keyPoints": [
-        "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance .",
-        "The currently untitled Warcraft TV series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham - the same team that produced HBO's Westwo … Read the full story at The Verge.",
-        "We’re getting a Halo movie and Warcraft TV series Microsoft is partnering with Skydance to adapt more video game franchises for the screen.",
-        "Microsoft is partnering with Skydance to adapt more video game franchises for the screen.",
-        "by Jess Weatherbed Dec 21, 2026, 11:53 AM UTC Image: 343 Industries"
-      ],
-      "fullContent": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance .\nThe currently untitled Warcraft TV series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham - the same team that produced HBO's Westwo … Read the full story at The Verge.\nWe’re getting a Halo movie and Warcraft TV series Microsoft is partnering with Skydance to adapt more video game franchises for the screen.\nMicrosoft is partnering with Skydance to adapt more video game franchises for the screen.\nby Jess Weatherbed Dec 21, 2026, 11:53 AM UTC Image: 343 Industries",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "keywords": [
-        "The Verge",
-        "환율·채권",
-        "The Verge"
-      ],
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"
     },
     {
       "id": "bt-08",
@@ -6337,80 +6341,124 @@
       "badgeNum": "14",
       "badgeTag": "NVIDIA",
       "category": "거시·정책",
-      "title": "Six catalysts contributing to Nvidia's latest stock rally",
-      "summary": "Nvidia stock (NVDA) is on the move and has rallied over the past trading week, adding $700 billion in market value since December 15.",
+      "title": "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds'",
+      "summary": "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds' Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:57 AM EST",
       "keyPoints": [
-        "Nvidia stock (NVDA) is on the move and has rallied over the past trading week, adding $700 billion in market value since December 15.",
-        "Yahoo Finance Executive Editor Brian Sozzi breaks down six of the biggest motivators for this recent stock jump.",
-        "Six catalysts contributing to Nvidia's latest stock rally Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:45 AM EST",
-        "Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:45 AM EST"
+        "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds' Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:57 AM EST",
+        "Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:57 AM EST",
+        "Source: Yahoo Finance · Semi/AI (거시·정책).",
+        "Topic: Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds'."
       ],
-      "fullContent": "Nvidia stock (NVDA) is on the move and has rallied over the past trading week, adding $700 billion in market value since December 15.\nYahoo Finance Executive Editor Brian Sozzi breaks down six of the biggest motivators for this recent stock jump.\nSix catalysts contributing to Nvidia's latest stock rally Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:45 AM EST\nYahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:45 AM EST",
-      "image": "https://s.yimg.com/lo/mysterio/api/4aaafc229342b2a2981d63df9551edcd6edd73237f1e509a235e5d6d7400f280/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797864254371_5675.jpg_8c552914da2fcf2e6c7e89d090016ebeb6acbf7ad34977538542e6ceabc7ef09.jpg",
+      "fullContent": "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds' Yahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:57 AM EST\nYahoo Finance Video and Brian Sozzi Mon, December 21, 2026 at 9:57 AM EST\nSource: Yahoo Finance · Semi/AI (거시·정책).\nTopic: Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds'.",
+      "image": "https://s.yimg.com/lo/mysterio/api/d66d0bb4c870dc03321028e60df3e5898c81edcf33734ffe1c0b4ace716d8dad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797865041917_1506.jpg_ae7f30c5ccb3bd72c6e26e896b3d82749ab00e09609da034fda3d0853b0ac792.jpg",
       "keywords": [
         "BigTech",
         "거시·정책",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/video/six-catalysts-contributing-to-nvidias-latest-stock-rally-144510412.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/video/dan-niles-is-skipping-nvidia-for-2027-i-dont-want-headwinds-145758501.html?.tsrc=rss"
     },
     {
       "id": "bt-15",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "15",
-      "badgeTag": "NVIDIA",
+      "badgeTag": "Amazon",
       "category": "반도체·AI",
-      "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips",
-      "summary": "While Wall Street focuses on AI demand, this chip giant's real issue might be fading pricing power.",
+      "title": "Why nuclear power is the next frontier of the AI boom",
+      "summary": "Small modular reactors (SMRs) — compact nuclear reactors designed for factory fabrication and on-site assembly — are gaining attention as Amazon (A...",
       "keyPoints": [
-        "While Wall Street focuses on AI demand, this chip giant's real issue might be fading pricing power.",
-        "Free Article Explore Premium Services",
-        "By Neil Patel – Dec 21, 2026 at 9:22AM EST",
-        "Nvidia's hyperscaler revenue grew by 71%, far slower than its sales to other data center customers.",
-        "Alphabet could ship 8 million TPUs next year, closing in on Nvidia's GPU volume."
+        "Small modular reactors (SMRs) — compact nuclear reactors designed for factory fabrication and on-site assembly — are gaining attention as Amazon (AMZN) looks to back a nuclear project with Vistra (VST).",
+        "\"The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss why nuclear energy could power the next phase of the AI boom as the industry grapples with growing electricity demand and power supply constraints.",
+        "Topic: Why nuclear power is the next frontier of the AI boom."
       ],
-      "fullContent": "While Wall Street focuses on AI demand, this chip giant's real issue might be fading pricing power.\nFree Article Explore Premium Services\nBy Neil Patel – Dec 21, 2026 at 9:22AM EST\nNvidia's hyperscaler revenue grew by 71%, far slower than its sales to other data center customers.\nAlphabet could ship 8 million TPUs next year, closing in on Nvidia's GPU volume.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+      "fullContent": "Small modular reactors (SMRs) — compact nuclear reactors designed for factory fabrication and on-site assembly — are gaining attention as Amazon (AMZN) looks to back a nuclear project with Vistra (VST).\n\"The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss why nuclear energy could power the next phase of the AI boom as the industry grapples with growing electricity demand and power supply constraints.\nTopic: Why nuclear power is the next frontier of the AI boom.",
+      "image": "https://s.yimg.com/lo/mysterio/api/e0368179909e90d835f5821ba9cba6ec5fb83d937583540ae969748fb9b79e34/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797864958770_0038.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/21/nvidia-stock-s-biggest-risk-in-2027-its-top-customers-are-building-their-own-ai-chips/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html?.tsrc=rss"
     },
     {
       "id": "bt-16",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "16",
-      "badgeTag": "BigTech",
-      "category": "증시·금융",
-      "title": "Automotive 48V Low-Voltage Power Distribution Network Report 2026: Large-Scale Adoption Expected to Reach Inflection Point Between 2028 and 2030, Profiling Bosch, NXP, Infineon & 44 Other Key Players",
-      "summary": "Brake-by-wire, steer-by-wire, full active suspension and zonal power distribution lead 48V deployment, with zonal designs cutting wiring harness we...",
+      "badgeTag": "NVIDIA",
+      "category": "반도체·AI",
+      "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
+      "summary": "Dan Niles Sees a Dot-Com Crash Risk for Nvidia as AI Spending Faces a Reality Check",
       "keyPoints": [
-        "Brake-by-wire, steer-by-wire, full active suspension and zonal power distribution lead 48V deployment, with zonal designs cutting wiring harness weight and cost by about 85% compared with 12V.Dublin, Dec.",
-        "21, 2026 (GLOBE NEWSWIRE) -- \"48V Low-voltage Power Distribution Network (PDN) Architecture and Supply Chain Panorama Research Report, 2026\" has been added to ResearchAndMarkets.com's offering.",
-        "48V Automotive Power Distribution Accelerates Across High-Power Intelligent Vehicle Systems The autom",
-        "Topic: Automotive 48V Low-Voltage Power Distribution Network Report 2026: Large-Scale Adoption Expected to Reach Inflection Point Between 2028 and 2030, Profiling Bosch, NXP, Infineon & 44 Other Key Players."
+        "Dan Niles Sees a Dot-Com Crash Risk for Nvidia as AI Spending Faces a Reality Check",
+        "Topic: Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses."
       ],
-      "fullContent": "Brake-by-wire, steer-by-wire, full active suspension and zonal power distribution lead 48V deployment, with zonal designs cutting wiring harness weight and cost by about 85% compared with 12V.Dublin, Dec.\n21, 2026 (GLOBE NEWSWIRE) -- \"48V Low-voltage Power Distribution Network (PDN) Architecture and Supply Chain Panorama Research Report, 2026\" has been added to ResearchAndMarkets.com's offering.\n48V Automotive Power Distribution Accelerates Across High-Power Intelligent Vehicle Systems The autom\nTopic: Automotive 48V Low-Voltage Power Distribution Network Report 2026: Large-Scale Adoption Expected to Reach Inflection Point Between 2028 and 2030, Profiling Bosch, NXP, Infineon & 44 Other Key Players.",
-      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "fullContent": "Dan Niles Sees a Dot-Com Crash Risk for Nvidia as AI Spending Faces a Reality Check\nTopic: Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses.",
+      "image": "",
       "keywords": [
         "BigTech",
-        "증시·금융",
-        "Yahoo Finance"
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
       ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/automotive-48v-low-voltage-power-141700037.html?.tsrc=rss"
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dan-niles-dumps-nvidia-stock-153806580.html?.tsrc=rss"
     },
     {
       "id": "bt-17",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "17",
+      "badgeTag": "BigTech",
+      "category": "환율·채권",
+      "title": "CoreStack Recognized as a 'Emerging Leaders' in the Cloud FinOps Market by MarketsandMarkets™ 360Quadrants Platform",
+      "summary": "Topic: CoreStack Recognized as a 'Emerging Leaders' in the Cloud FinOps Market by MarketsandMarkets™ 360Quadrants Platform.",
+      "keyPoints": [
+        "Topic: CoreStack Recognized as a 'Emerging Leaders' in the Cloud FinOps Market by MarketsandMarkets™ 360Quadrants Platform."
+      ],
+      "fullContent": "Topic: CoreStack Recognized as a 'Emerging Leaders' in the Cloud FinOps Market by MarketsandMarkets™ 360Quadrants Platform.",
+      "image": "https://s.yimg.com/lo/mysterio/api/1e59fc51b541236fb9c3b6ad51a76be6c09dcb68df186bc2ae7d9e135b6ba5de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F849070354190297ae54e3eff5ed0ceca.jpg",
+      "keywords": [
+        "BigTech",
+        "환율·채권",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/corestack-recognized-emerging-leaders-cloud-150100041.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-18",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "18",
+      "badgeTag": "BigTech",
+      "category": "반도체·AI",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "summary": "attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "keyPoints": [
+        "attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+        "Phone and internet giant AT&T will pay dozens of U.S.",
+        "states millions of dollars to settle allegations that the company failed to protect its customers’ data following two historical data breaches involving personal information and phone logs.",
+        "In a statement , New York Attorney General Letitia James said a coalition of 42 other U.S.",
+        "states had secured $59 million from the phone giant, along with commitments that the company will update and strengthen its cybersecurity practices."
+      ],
+      "fullContent": "attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.\nPhone and internet giant AT&T will pay dozens of U.S.\nstates millions of dollars to settle allegations that the company failed to protect its customers’ data following two historical data breaches involving personal information and phone logs.\nIn a statement , New York Attorney General Letitia James said a coalition of 42 other U.S.\nstates had secured $59 million from the phone giant, along with commitments that the company will update and strengthen its cybersecurity practices.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
+      "keywords": [
+        "TechCrunch",
+        "반도체·AI",
+        "TechCrunch"
+      ],
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+    },
+    {
+      "id": "bt-19",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "19",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -6433,82 +6481,30 @@
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
     },
     {
-      "id": "bt-18",
+      "id": "bt-20",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "18",
-      "badgeTag": "BigTech",
-      "category": "반도체·AI",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "keyPoints": [
-        "\"If it replaces human creativity, then there's a problem.\"",
-        "In Brief Posted: 1:48 PM PST · December 20, 2026",
-        "Posted: 1:48 PM PST · December 20, 2026",
-        "1:48 PM PST · December 20, 2026",
-        "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”"
-      ],
-      "fullContent": "\"If it replaces human creativity, then there's a problem.\"\nIn Brief Posted: 1:48 PM PST · December 20, 2026\nPosted: 1:48 PM PST · December 20, 2026\n1:48 PM PST · December 20, 2026\nFilmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
-      "keywords": [
-        "TechCrunch",
-        "반도체·AI",
-        "TechCrunch"
-      ],
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
-    },
-    {
-      "id": "bt-19",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "19",
+      "badgeNum": "20",
       "badgeTag": "BigTech",
       "category": "글로벌·산업",
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "summary": "Although 80 percent of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States.",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "summary": "Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy.",
       "keyPoints": [
-        "Although 80 percent of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States.",
-        "On December 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovascular disease , updating their recommendations for the first time since 2019.",
-        "The guidelines focus on preventing atherosclerosis , a process in which cholesterol-containing deposits called plaque build up in the walls of arteries.",
-        "Atherosclerosis is the underlying cause of most heart attacks and many strokes.",
-        "While many familiar recommendations remain, the new guidelines place greater emphasis on preventing cardiovascular disease throughout life, beginning in childhood, primarily through heart-healthy lifestyle strategies."
+        "Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy.",
+        "And since its F1 car can't do the job, the company has teamed up with Prodrive to build him an off-road racer so he can try to win the Dakar Rally this January.",
+        "An F1 star stepping out of their comfort zone to race in a different category is notable these days.",
+        "Back when motorsport was simpler and far more dangerous, the stars of the day didn’t limit themselves to one category.",
+        "They got paid a lot less, for one thing; many racers had to compete in multiple series to make ends meet, and the big prize purses in the US tempted plenty of Formula 1 stars to try something new."
       ],
-      "fullContent": "Although 80 percent of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States.\nOn December 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovascular disease , updating their recommendations for the first time since 2019.\nThe guidelines focus on preventing atherosclerosis , a process in which cholesterol-containing deposits called plaque build up in the walls of arteries.\nAtherosclerosis is the underlying cause of most heart attacks and many strokes.\nWhile many familiar recommendations remain, the new guidelines place greater emphasis on preventing cardiovascular disease throughout life, beginning in childhood, primarily through heart-healthy lifestyle strategies.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
+      "fullContent": "Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy.\nAnd since its F1 car can't do the job, the company has teamed up with Prodrive to build him an off-road racer so he can try to win the Dakar Rally this January.\nAn F1 star stepping out of their comfort zone to race in a different category is notable these days.\nBack when motorsport was simpler and far more dangerous, the stars of the day didn’t limit themselves to one category.\nThey got paid a lot less, for one thing; many racers had to compete in multiple series to make ends meet, and the big prize purses in the US tempted plenty of Formula 1 stars to try something new.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
       "keywords": [
         "Ars Technica",
         "글로벌·산업",
         "Ars Technica"
       ],
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
-    },
-    {
-      "id": "bt-20",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "20",
-      "badgeTag": "BigTech",
-      "category": "증시·금융",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "summary": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers.",
-      "keyPoints": [
-        "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers.",
-        "After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities.",
-        "“The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said.",
-        "Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs.",
-        "“Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said."
-      ],
-      "fullContent": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers.\nAfter the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities.\n“The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said.\nRather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs.\n“Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-      "keywords": [
-        "Ars Technica",
-        "증시·금융",
-        "Ars Technica"
-      ],
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/"
     }
   ],
   "economyNews": [
@@ -6615,26 +6611,26 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "05",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "실종신고 경찰서장이 챙기고 종결은 과장 승인…3시간 내 발견율 72%로 상승",
-      "summary": "제주 실종사건 허위종결 사태를 계기로 경찰이 실종수사 체계를 개선한 이후 신고 접수 3시간 이내 실종자를 발견한 비율이 5.7%p(포인트) 상승한 것으로 나타났다.",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "신상진 성남시장, 내년 예산안 '재의 요구'…4년 만의 '준예산 위기'",
+      "summary": "신상진 경기 성남시장이 시의회의 대규모 예산 삭감 의결에 맞서 내년도 본예산안 전체에 대한 '재의 요구'라는 초강수를 뒀다.",
       "keyPoints": [
-        "제주 실종사건 허위종결 사태를 계기로 경찰이 실종수사 체계를 개선한 이후 신고 접수 3시간 이내 실종자를 발견한 비율이 5.7%p(포인트) 상승한 것으로 나타났다.",
-        "경찰은 최근 3년간 종결한 실종사건 33만여건을 전수점검한 결과 부적정 사례는 없었다고 밝혔으나 비대면 종결 사건 중 2500여건은 실종자의 안전 여부를 재확인하지 못한 것으로 파악됐다.",
-        "21일 경찰청에 따르면 실종자 신속발견율(3시간 이내 발견율)은 실종수사 개선대책 시행 전인 올해 6~8월 66.3%에서 시행 이후인 9~11월 72.0%로 높아졌다.",
-        "경찰청은 지난 8월 제주 실종사건 허위종결 사태가 발생하자 실종자의 안전 확인 과정에서 상급자의 관리·감독을 강화하는 내용의 개선대책을 시행했다.",
-        "경찰서장이 전날 접수된 모든 실종신고를 이튿날 점검하도록 하고 형사과장"
+        "신상진 경기 성남시장이 시의회의 대규모 예산 삭감 의결에 맞서 내년도 본예산안 전체에 대한 '재의 요구'라는 초강수를 뒀다.",
+        "집행부와 시의회 다수당인 더불어민주당의 갈등이 최고조에 달하면서 성남시는 4년 만에 다시 '준예산' 사태에 직면할 위기에 놓였다.",
+        "신상진 시장은 21일 시청 한누리실에서 기자회견을 열고 지난 18일 성남시의회가 의결한 4조2200억여원 규모의 '2027년도 일반 및 특별회계 세입·세출 예산안' 전체에 대해 지방자치법 제120조 제1항에 따라 재의를 요구했다고 밝혔다.",
+        "신 시장은 \"예산안 전체에 대한 재의 요구의 부담과 책임을 잘 알고 있지만, 시의회 의결이 시민 삶에 심각한 영향을 미치고 공익을 현저히 해친다고 판단했다\"고 설명했다.",
+        "또 올해 제5회 추가경정예산안에서 전액"
       ],
-      "fullContent": "제주 실종사건 허위종결 사태를 계기로 경찰이 실종수사 체계를 개선한 이후 신고 접수 3시간 이내 실종자를 발견한 비율이 5.7%p(포인트) 상승한 것으로 나타났다.\n경찰은 최근 3년간 종결한 실종사건 33만여건을 전수점검한 결과 부적정 사례는 없었다고 밝혔으나 비대면 종결 사건 중 2500여건은 실종자의 안전 여부를 재확인하지 못한 것으로 파악됐다.\n21일 경찰청에 따르면 실종자 신속발견율(3시간 이내 발견율)은 실종수사 개선대책 시행 전인 올해 6~8월 66.3%에서 시행 이후인 9~11월 72.0%로 높아졌다.\n경찰청은 지난 8월 제주 실종사건 허위종결 사태가 발생하자 실종자의 안전 확인 과정에서 상급자의 관리·감독을 강화하는 내용의 개선대책을 시행했다.\n경찰서장이 전날 접수된 모든 실종신고를 이튿날 점검하도록 하고 형사과장",
-      "image": "https://image.fnnews.com/resource/media/image/2026/09/23/202609231041078182_e.jpg",
+      "fullContent": "신상진 경기 성남시장이 시의회의 대규모 예산 삭감 의결에 맞서 내년도 본예산안 전체에 대한 '재의 요구'라는 초강수를 뒀다.\n집행부와 시의회 다수당인 더불어민주당의 갈등이 최고조에 달하면서 성남시는 4년 만에 다시 '준예산' 사태에 직면할 위기에 놓였다.\n신상진 시장은 21일 시청 한누리실에서 기자회견을 열고 지난 18일 성남시의회가 의결한 4조2200억여원 규모의 '2027년도 일반 및 특별회계 세입·세출 예산안' 전체에 대해 지방자치법 제120조 제1항에 따라 재의를 요구했다고 밝혔다.\n신 시장은 \"예산안 전체에 대한 재의 요구의 부담과 책임을 잘 알고 있지만, 시의회 의결이 시민 삶에 심각한 영향을 미치고 공익을 현저히 해친다고 판단했다\"고 설명했다.\n또 올해 제5회 추가경정예산안에서 전액",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612211421117545_e.jpg",
       "keywords": [
-        "증시·금융",
+        "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612201554225733"
+      "url": "https://www.fnnews.com/news/202612211246458708"
     },
     {
       "id": "kr-06",
@@ -6643,24 +6639,24 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "\"애들이 도박에 9000만원 쓰고 사채까지?\"... 초등생도 빠진 10대 도박 실태",
-      "summary": "충남 당진에 사는 15세 남학생 A군은 금전 문제로 협박받는 것 같다는 부모의 112신고를 계기로 학교전담경찰관(SPO)과 면담하던 중 도박 사실을 털어놨다.",
+      "title": "RPS 체제 마지막 육상풍력 입찰…300MW 공고, 공공트랙 첫 도입",
+      "summary": "현행 재생에너지 공급의무화(RPS) 제도에서 치르는 마지막 육상풍력 경쟁입찰이 시작됐다.",
       "keyPoints": [
-        "충남 당진에 사는 15세 남학생 A군은 금전 문제로 협박받는 것 같다는 부모의 112신고를 계기로 학교전담경찰관(SPO)과 면담하던 중 도박 사실을 털어놨다.",
-        "학교 밖 청소년들은 A군의 부모에게 아들이 빌려 간 도박 빚을 대신 갚으라고 속여 500만원을 가로챈 혐의를 받는다.",
-        "경찰은 사기 등 혐의로 수사를 진행하는 한편 A군에 대한 일대일 집중 사후관리에 나섰다.",
-        "경기 성남에 사는 16세 남학생 B군은 학교전담경찰관의 면담을 받아오던 중 청소년 중독성 범죄 자진신고 기간에 도박 사실을 고백했다.",
-        "B군이 도박에 사용한 금액은 100만원이었다."
+        "현행 재생에너지 공급의무화(RPS) 제도에서 치르는 마지막 육상풍력 경쟁입찰이 시작됐다.",
+        "올해 처음 공공기관 주도 사업만 따로 경쟁하는 '공공트랙'이 생겼다.",
+        "기후에너지환경부는 2026년 하반기 육상풍력 고정가격계약 경쟁입찰을 21일 한국에너지공단 누리집에 공고했다고 밝혔다.",
+        "공고용량은 300MW 안팎으로, 공공트랙 70MW와 일반트랙 230MW로 나뉜다.",
+        "공공트랙 접수량이 공고용량에 못 미치면 남은 물량은 일반트랙에 합산한다."
       ],
-      "fullContent": "충남 당진에 사는 15세 남학생 A군은 금전 문제로 협박받는 것 같다는 부모의 112신고를 계기로 학교전담경찰관(SPO)과 면담하던 중 도박 사실을 털어놨다.\n학교 밖 청소년들은 A군의 부모에게 아들이 빌려 간 도박 빚을 대신 갚으라고 속여 500만원을 가로챈 혐의를 받는다.\n경찰은 사기 등 혐의로 수사를 진행하는 한편 A군에 대한 일대일 집중 사후관리에 나섰다.\n경기 성남에 사는 16세 남학생 B군은 학교전담경찰관의 면담을 받아오던 중 청소년 중독성 범죄 자진신고 기간에 도박 사실을 고백했다.\nB군이 도박에 사용한 금액은 100만원이었다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/09/09/202609091621493206_e.jpg",
+      "fullContent": "현행 재생에너지 공급의무화(RPS) 제도에서 치르는 마지막 육상풍력 경쟁입찰이 시작됐다.\n올해 처음 공공기관 주도 사업만 따로 경쟁하는 '공공트랙'이 생겼다.\n기후에너지환경부는 2026년 하반기 육상풍력 고정가격계약 경쟁입찰을 21일 한국에너지공단 누리집에 공고했다고 밝혔다.\n공고용량은 300MW 안팎으로, 공공트랙 70MW와 일반트랙 230MW로 나뉜다.\n공공트랙 접수량이 공고용량에 못 미치면 남은 물량은 일반트랙에 합산한다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/10/25/202610251547104968_e.jpg",
       "keywords": [
         "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612201608451653"
+      "url": "https://www.fnnews.com/news/202612211252548231"
     },
     {
       "id": "kr-07",
@@ -6669,50 +6665,50 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "박완수 경남지사, 은퇴 전문인력 활용 '일자리 주식회사' 설립 제안",
-      "summary": "박완수 경남도지사가 도 산하 '일자리 주식회사' 설립 등 내년도 도정 혁신 방안을 제안했다.",
+      "title": "'기술주 반등했지만'…채권시장은 AI 회사채 스프레드 두 배",
+      "summary": "미 증시에서 기술주가 반등하고 있지만 회사채 시장에서는 인공지능(AI) 투자 열풍에 대한 경계감이 좀처럼 해소되지 않고 있다.",
       "keyPoints": [
-        "박완수 경남도지사가 도 산하 '일자리 주식회사' 설립 등 내년도 도정 혁신 방안을 제안했다.",
-        "박 도지사는 21일 도청 실·국 본부장 회의에서 중장년 전문인력을 활용한 공공일자리 주식회사 설립 추진을 말했다.",
-        "조경, 용접, 토목, 복지 등 분야별 전문 기술과 역량을 갖춘 조기 퇴직한 50~60대 중장년층을 인력으로 등록하고 도와 시·군, 각급 공공기관의 공공서비스 수요가 있을 때 필요한 인력을 투입해 일정 보수를 지급하는 방식이다.",
-        "박 지사는 \"지난 10일 중앙지방협력회의에서 대통령이 지방정부에 공공일자리 사업 발굴을 요청했고, 17",
-        "박완수 경남도지사가 실·국 본부장 회의를 이끌고 있다."
+        "미 증시에서 기술주가 반등하고 있지만 회사채 시장에서는 인공지능(AI) 투자 열풍에 대한 경계감이 좀처럼 해소되지 않고 있다.",
+        "AI 인프라 기업의 신용 위험이 커지면서 자금 조달 비용 상승이 데이터센터 투자 위축과 반도체 수요 감소로 이어질 수 있다는 우려가 제기된다.",
+        "이는 일주일 전 3.89%포인트보다 축소됐지만 지난 6월 1.6%포인트와 비교하면 두 배 이상 확대된 수치다",
+        "오라클 회사채 스프레드 6개월 만에 두 배로 조달 비용 상승에 반도체 수요 위축 가능성",
+        "비슷한 투자적격 신용등급을 보유한 다른 기업들의 회사채 스프레드도 크게 웃돌고 있다."
       ],
-      "fullContent": "박완수 경남도지사가 도 산하 '일자리 주식회사' 설립 등 내년도 도정 혁신 방안을 제안했다.\n박 도지사는 21일 도청 실·국 본부장 회의에서 중장년 전문인력을 활용한 공공일자리 주식회사 설립 추진을 말했다.\n조경, 용접, 토목, 복지 등 분야별 전문 기술과 역량을 갖춘 조기 퇴직한 50~60대 중장년층을 인력으로 등록하고 도와 시·군, 각급 공공기관의 공공서비스 수요가 있을 때 필요한 인력을 투입해 일정 보수를 지급하는 방식이다.\n박 지사는 \"지난 10일 중앙지방협력회의에서 대통령이 지방정부에 공공일자리 사업 발굴을 요청했고, 17\n박완수 경남도지사가 실·국 본부장 회의를 이끌고 있다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122121591354133_1797857954.jpg",
+      "fullContent": "미 증시에서 기술주가 반등하고 있지만 회사채 시장에서는 인공지능(AI) 투자 열풍에 대한 경계감이 좀처럼 해소되지 않고 있다.\nAI 인프라 기업의 신용 위험이 커지면서 자금 조달 비용 상승이 데이터센터 투자 위축과 반도체 수요 감소로 이어질 수 있다는 우려가 제기된다.\n이는 일주일 전 3.89%포인트보다 축소됐지만 지난 6월 1.6%포인트와 비교하면 두 배 이상 확대된 수치다\n오라클 회사채 스프레드 6개월 만에 두 배로 조달 비용 상승에 반도체 수요 위축 가능성\n비슷한 투자적격 신용등급을 보유한 다른 기업들의 회사채 스프레드도 크게 웃돌고 있다.",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122109261852925_1797812778.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122122070787602"
+      "url": "https://view.asiae.co.kr/article/2026122200384054836"
     },
     {
       "id": "kr-08",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "08",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "호남·충청 시·도의회, 고흥~세종 고속도로 예타 면제 촉구",
-      "summary": "전남 고흥에서 광주와 전주를 거쳐 세종까지 이어지는 고속도로 건설사업이 국가계획에 반영된 가운데 호남·충청권 지방의회가 예비타당성조사(예타) 면제와 사업 조기 착수를 요구하고 나섰다.김희수 전북특별자치도의회 의장(전주6)은 21일 열린 '2026년 제8차 대한민국...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "[뉴욕증시]기술주 강세에 3대 지수 일제히 상승",
+      "summary": "21일(현지시간) 미국의 3대 지수는 장 초반 일제히 상승세다.",
       "keyPoints": [
-        "전남 고흥에서 광주와 전주를 거쳐 세종까지 이어지는 고속도로 건설사업이 국가계획에 반영된 가운데 호남·충청권 지방의회가 예비타당성조사(예타) 면제와 사업 조기 착수를 요구하고 나섰다.김희수 전북특별자치도의회 의장(전주6)은 21일 열린 '2026년 제8차 대한민국시도의회의장협의회 임시회'에서 '고흥~세종 고속도로 예비타당성조사 면제 등 조속 추진 건의안'을 대표 제안했다.",
-        "건의안은 전북과 전남광주, 세종, 충남 등 4개 시·도의회가 공동 제출한 것이다.",
-        "고흥~세종 고속도로는 고흥과 광주, 전주, 세종을 연결하는 총연장 210.7㎞의",
-        "김희수 전북도의회 의장, 전국시도의회의장협서 대표 제안 총연장 210.7㎞…호남·충청권 연결 새 남북 교통축 구축 완주~세종 통행시간 15분 단축…산업·물류 경쟁력 강화",
-        "대한민국시도의회의장협의회 2026년 제8차 임시회가 21일 강원 원주에서 열렸다."
+        "21일(현지시간) 미국의 3대 지수는 장 초반 일제히 상승세다.",
+        "인공지능(AI) 투자 과잉과 미 연방준비제도(Fed)의 추가 금리 인상 우려에도 기술주를 중심으로 매수세가 유입되며 지난주 후반의 반등 흐름을 이어가는 모습이다.",
+        "뉴욕증시에서 오전 9시45분 현재 다우지수는 전 거래일보다 164.62포인트(0.33%) 뛴 4만9739.25에 거래 중이다.",
+        "대형주 중심의 S&P500지수는 36.84포인트(0.50%) 상승한 7338.17, 기술주 중심의 나스닥지수는 125.59포인트(0.51%) 오른 2만5013.77을 나타내고",
+        "알파벳 4% ↑…대형 기술주 동반 강세 1월 Fed 금리 인상 가능성 83% 반영"
       ],
-      "fullContent": "전남 고흥에서 광주와 전주를 거쳐 세종까지 이어지는 고속도로 건설사업이 국가계획에 반영된 가운데 호남·충청권 지방의회가 예비타당성조사(예타) 면제와 사업 조기 착수를 요구하고 나섰다.김희수 전북특별자치도의회 의장(전주6)은 21일 열린 '2026년 제8차 대한민국시도의회의장협의회 임시회'에서 '고흥~세종 고속도로 예비타당성조사 면제 등 조속 추진 건의안'을 대표 제안했다.\n건의안은 전북과 전남광주, 세종, 충남 등 4개 시·도의회가 공동 제출한 것이다.\n고흥~세종 고속도로는 고흥과 광주, 전주, 세종을 연결하는 총연장 210.7㎞의\n김희수 전북도의회 의장, 전국시도의회의장협서 대표 제안 총연장 210.7㎞…호남·충청권 연결 새 남북 교통축 구축 완주~세종 통행시간 15분 단축…산업·물류 경쟁력 강화\n대한민국시도의회의장협의회 2026년 제8차 임시회가 21일 강원 원주에서 열렸다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122119515654050_1797850316.jpg",
+      "fullContent": "21일(현지시간) 미국의 3대 지수는 장 초반 일제히 상승세다.\n인공지능(AI) 투자 과잉과 미 연방준비제도(Fed)의 추가 금리 인상 우려에도 기술주를 중심으로 매수세가 유입되며 지난주 후반의 반등 흐름을 이어가는 모습이다.\n뉴욕증시에서 오전 9시45분 현재 다우지수는 전 거래일보다 164.62포인트(0.33%) 뛴 4만9739.25에 거래 중이다.\n대형주 중심의 S&P500지수는 36.84포인트(0.50%) 상승한 7338.17, 기술주 중심의 나스닥지수는 125.59포인트(0.51%) 오른 2만5013.77을 나타내고\n알파벳 4% ↑…대형 기술주 동반 강세 1월 Fed 금리 인상 가능성 83% 반영",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122123434654168_1797864227.jpg",
       "keywords": [
-        "환율·채권",
+        "증시·금융",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122119560094520"
+      "url": "https://view.asiae.co.kr/article/2026122200031147824"
     },
     {
       "id": "kr-09",
@@ -7009,15 +7005,15 @@
       "badgeNum": "01",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "title": "China vows measures against US laws to restrict AI chip exports",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "keyPoints": [
         "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
         "By Dearbail Jordan and Osmond Chia , Business reporters",
-        "Published 21 December 2026, 11:21 GMT Updated 21 minutes ago",
-        "Topic: China threatens measures against US laws to restrict AI chip exports."
+        "Published 21 December 2026, 11:21 GMT Updated 1 hour ago",
+        "Topic: China vows measures against US laws to restrict AI chip exports."
       ],
-      "fullContent": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.\nBy Dearbail Jordan and Osmond Chia , Business reporters\nPublished 21 December 2026, 11:21 GMT Updated 21 minutes ago\nTopic: China threatens measures against US laws to restrict AI chip exports.",
+      "fullContent": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.\nBy Dearbail Jordan and Osmond Chia , Business reporters\nPublished 21 December 2026, 11:21 GMT Updated 1 hour ago\nTopic: China vows measures against US laws to restrict AI chip exports.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
       "keywords": [
         "반도체·AI",
@@ -7063,10 +7059,12 @@
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "keyPoints": [
         "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-        "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
-        "The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\"."
+        "Published 21 December 2026, 10:22 GMT Updated 52 minutes ago",
+        "21 December 2026, 10:22 GMT",
+        "Updated 52 minutes ago",
+        "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee."
       ],
-      "fullContent": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\nOpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.\nThe project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".",
+      "fullContent": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\nPublished 21 December 2026, 10:22 GMT Updated 52 minutes ago\n21 December 2026, 10:22 GMT\nUpdated 52 minutes ago\nOpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "keywords": [
         "반도체·AI",
@@ -7109,14 +7107,14 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live",
+      "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
       "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cos...",
       "keyPoints": [
         "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.",
         "The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.",
-        "Topic: Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live."
+        "Topic: Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live."
       ],
-      "fullContent": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.\nThe latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.\nTopic: Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live.",
+      "fullContent": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.\nThe latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.\nTopic: Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live.",
       "image": "https://i.guim.co.uk/img/media/9f7788d608195ad47f68a4a87b205f4f647b35d3/160_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=6409e21974c6f4afe74f87325d8a23fd",
       "keywords": [
         "증시·금융",
@@ -7133,21 +7131,21 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
-      "summary": "The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, has already rebuffed three earlier offers as part of an escalating hostile takeov...",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "summary": "A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit t...",
       "keyPoints": [
-        "The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, has already rebuffed three earlier offers as part of an escalating hostile takeover campaign from the two companies.",
-        "Topic: Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals."
+        "A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.",
+        "Topic: EU and UK agree to suspend tariffs on each other’s EV exports."
       ],
-      "fullContent": "The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, has already rebuffed three earlier offers as part of an escalating hostile takeover campaign from the two companies.\nTopic: Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals.",
-      "image": "https://i.guim.co.uk/img/media/b206a5f973dbbecbd2d68738be937d6dd3c25219/1110_1_2196_1758/master/2196.jpg?width=140&quality=85&auto=format&fit=max&s=2dbc0b9e637d745a1987f9fab0ba7e01",
+      "fullContent": "A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.\nTopic: EU and UK agree to suspend tariffs on each other’s EV exports.",
+      "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
       "keywords": [
         "거시·정책",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco"
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
     },
     {
       "id": "gl-07",
@@ -7206,6 +7204,29 @@
       "badgeNum": "09",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "keyPoints": [
+        "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+        "Topic: Capital One to buy Cars.com for about $993 million."
+      ],
+      "fullContent": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.\nTopic: Capital One to buy Cars.com for about $993 million.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&w=1920&h=1080",
+      "keywords": [
+        "글로벌·산업",
+        "CNBC Finance",
+        "DailyBriefing"
+      ],
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+    },
+    {
+      "id": "gl-10",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "10",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "keyPoints": [
@@ -7215,7 +7236,7 @@
       "fullContent": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.\nTopic: U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid.",
       "image": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&w=1920&h=1080",
       "keywords": [
-        "글로벌·산업",
+        "증시·금융",
         "CNBC Finance",
         "DailyBriefing"
       ],
@@ -7223,12 +7244,12 @@
       "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
     },
     {
-      "id": "gl-10",
+      "id": "gl-11",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "10",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
+      "badgeNum": "11",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S.",
       "keyPoints": [
@@ -7240,7 +7261,7 @@
       "fullContent": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S.\nchip export controls.\nPresident Donald Trump said Lutnick defended himself well.\nTopic: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing.",
       "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&w=1920&h=1080",
       "keywords": [
-        "증시·금융",
+        "거시·정책",
         "CNBC Finance",
         "DailyBriefing"
       ],
@@ -7248,10 +7269,10 @@
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     },
     {
-      "id": "gl-11",
+      "id": "gl-12",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "11",
+      "badgeNum": "12",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -7271,73 +7292,51 @@
       "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
     },
     {
-      "id": "gl-12",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "keyPoints": [
-        "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-        "Topic: New York Fed President Williams says AI-driven inflation likely will require higher interest rates."
-      ],
-      "fullContent": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.\nTopic: New York Fed President Williams says AI-driven inflation likely will require higher interest rates.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
-      "keywords": [
-        "반도체·AI",
-        "CNBC Finance",
-        "DailyBriefing"
-      ],
-      "source": "CNBC Finance",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-    },
-    {
       "id": "gl-13",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "summary": "For decades, the paycheck got you out of bed.",
       "keyPoints": [
-        "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-        "Topic: How Micron morphed into one of America’s biggest moneymakers — in three charts."
+        "For decades, the paycheck got you out of bed.",
+        "Now, you need a new reason.",
+        "Topic: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.."
       ],
-      "fullContent": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.\nTopic: How Micron morphed into one of America’s biggest moneymakers — in three charts.",
-      "image": "https://images.mktw.net/im-37186273",
+      "fullContent": "For decades, the paycheck got you out of bed.\nNow, you need a new reason.\nTopic: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one..",
+      "image": "https://images.mktw.net/im-29492890",
       "keywords": [
         "환율·채권",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
     },
     {
       "id": "gl-14",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-      "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
       "keyPoints": [
-        "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
-        "Topic: SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize."
+        "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
+        "Topic: Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift."
       ],
-      "fullContent": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.\nTopic: SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize.",
-      "image": "https://images.mktw.net/im-10297382",
+      "fullContent": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.\nTopic: Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift.",
+      "image": "https://images.mktw.net/im-67489996",
       "keywords": [
-        "글로벌·산업",
+        "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
     },
     {
       "id": "gl-15",
@@ -7346,21 +7345,21 @@
       "badgeNum": "15",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-      "summary": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
       "keyPoints": [
-        "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
-        "Topic: Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.."
+        "“I participate in a 12-step program and enabling is something we don’t do.”",
+        "Topic: Is it fair to ask a family member for a loan right before Christmas?."
       ],
-      "fullContent": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.\nTopic: Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027..",
-      "image": "https://images.mktw.net/im-59909071",
+      "fullContent": "“I participate in a 12-step program and enabling is something we don’t do.”\nTopic: Is it fair to ask a family member for a loan right before Christmas?.",
+      "image": "https://images.mktw.net/im-83833120",
       "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7369,15 +7368,15 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
-      "summary": "Lori Calvasina, RBC Capital Markets head of US equity strategy, says the path for markets is higher in 2027, but the volatility will continue.",
+      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
+      "summary": "Anthropic PBC shares fell sharply Monday, with the artificial intelligence lab retreating in its first session as a member of the Nasdaq 100 Index.",
       "keyPoints": [
-        "Lori Calvasina, RBC Capital Markets head of US equity strategy, says the path for markets is higher in 2027, but the volatility will continue.",
-        "She also talks about the outlook for AI, dealmaking and Federal Reserve monetary policy on \"Bloomberg Markets.\" (Source: Bloomberg)",
+        "Anthropic PBC shares fell sharply Monday, with the artificial intelligence lab retreating in its first session as a member of the Nasdaq 100 Index.",
+        "The drop follows a six-day rally for the stock.",
         "Source: Bloomberg Markets (거시·정책).",
-        "Topic: The Path for Markets Is Higher in 2027, Says RBC's Calvasina."
+        "Topic: Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak."
       ],
-      "fullContent": "Lori Calvasina, RBC Capital Markets head of US equity strategy, says the path for markets is higher in 2027, but the volatility will continue.\nShe also talks about the outlook for AI, dealmaking and Federal Reserve monetary policy on \"Bloomberg Markets.\" (Source: Bloomberg)\nSource: Bloomberg Markets (거시·정책).\nTopic: The Path for Markets Is Higher in 2027, Says RBC's Calvasina.",
+      "fullContent": "Anthropic PBC shares fell sharply Monday, with the artificial intelligence lab retreating in its first session as a member of the Nasdaq 100 Index.\nThe drop follows a six-day rally for the stock.\nSource: Bloomberg Markets (거시·정책).\nTopic: Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7385,7 +7384,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak"
     },
     {
       "id": "gl-17",
@@ -7423,9 +7422,10 @@
       "keyPoints": [
         "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
         "By Josh McLaughlin , Cash Murphy , South East and Fiona Irving , South East environment correspondent",
+        "Published 4 hours ago",
         "Topic: South East Water shareholders exploring possible sale."
       ],
-      "fullContent": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".\nBy Josh McLaughlin , Cash Murphy , South East and Fiona Irving , South East environment correspondent\nTopic: South East Water shareholders exploring possible sale.",
+      "fullContent": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".\nBy Josh McLaughlin , Cash Murphy , South East and Fiona Irving , South East environment correspondent\nPublished 4 hours ago\nTopic: South East Water shareholders exploring possible sale.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
       "keywords": [
         "반도체·AI",
@@ -7472,10 +7472,10 @@
       "keyPoints": [
         "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
         "By Asha Patel East Midlands",
-        "Published 8 hours ago",
+        "Published 9 hours ago",
         "Topic: Controversial park homes fee could be scrapped."
       ],
-      "fullContent": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.\nBy Asha Patel East Midlands\nPublished 8 hours ago\nTopic: Controversial park homes fee could be scrapped.",
+      "fullContent": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.\nBy Asha Patel East Midlands\nPublished 9 hours ago\nTopic: Controversial park homes fee could be scrapped.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
       "keywords": [
         "글로벌·산업",
@@ -7487,11 +7487,6 @@
     }
   ],
   "schedule": [
-    {
-      "date": "2026-12-21 (월)",
-      "category": "증시·수급",
-      "desc": "미국 주간 증시 개장(23:30 KST) 및 주간 글로벌 수급·연준 인사 발언 점검"
-    },
     {
       "date": "2026-12-22 (화)",
       "category": "정규장",
@@ -7556,6 +7551,11 @@
       "date": "2027-01-03 (일)",
       "category": "휴장",
       "desc": "주말 (미국·한국 증시 정규장 휴장)"
+    },
+    {
+      "date": "2027-01-04 (월)",
+      "category": "증시·수급",
+      "desc": "미국 주간 증시 개장(23:30 KST) 및 주간 글로벌 수급·연준 인사 발언 점검"
     }
   ]
 }
