@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026년 12월 22일(Tue) 23:00 KST",
-  "dateStr": "2026-12-22",
+  "updatedAt": "2026년 12월 23일(Wed) 00:00 KST",
+  "dateStr": "2026-12-23",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7303.7,
-      "diff": -45.46,
-      "pct": -0.62,
+      "price": 7306.9,
+      "diff": -42.26,
+      "pct": -0.58,
       "history": {
         "daily": [
           {
@@ -93,7 +93,7 @@
           },
           {
             "date": "12-22",
-            "value": 7303.7
+            "value": 7307.01
           }
         ],
         "weekly": [
@@ -203,7 +203,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 7303.7
+            "value": 7306.9
           }
         ],
         "monthly": [
@@ -301,7 +301,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7303.7
+            "value": 7307.01
           }
         ]
       }
@@ -310,9 +310,9 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24686.4,
-      "diff": -330.88,
-      "pct": -1.32,
+      "price": 24714.03,
+      "diff": -303.25,
+      "pct": -1.21,
       "history": {
         "daily": [
           {
@@ -397,7 +397,7 @@
           },
           {
             "date": "12-22",
-            "value": 24686.4
+            "value": 24714.03
           }
         ],
         "weekly": [
@@ -507,7 +507,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 24686.4
+            "value": 24714.03
           }
         ],
         "monthly": [
@@ -605,7 +605,7 @@
           },
           {
             "date": "2026-12",
-            "value": 24686.4
+            "value": 24714.03
           }
         ]
       }
@@ -614,9 +614,9 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 49814.01,
-      "diff": 14.18,
-      "pct": 0.03,
+      "price": 49769.2,
+      "diff": -30.63,
+      "pct": -0.06,
       "history": {
         "daily": [
           {
@@ -701,7 +701,7 @@
           },
           {
             "date": "12-22",
-            "value": 49814.01
+            "value": 49769.2
           }
         ],
         "weekly": [
@@ -811,7 +811,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 49818.51
+            "value": 49769.2
           }
         ],
         "monthly": [
@@ -909,7 +909,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49818.51
+            "value": 49769.2
           }
         ]
       }
@@ -918,9 +918,9 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2687.06,
-      "diff": -8.6,
-      "pct": -0.32,
+      "price": 2684.99,
+      "diff": -10.67,
+      "pct": -0.4,
       "history": {
         "daily": [
           {
@@ -1005,7 +1005,7 @@
           },
           {
             "date": "12-22",
-            "value": 2687.06
+            "value": 2684.99
           }
         ],
         "weekly": [
@@ -1115,7 +1115,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 2687.06
+            "value": 2684.99
           }
         ],
         "monthly": [
@@ -1213,7 +1213,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2687.06
+            "value": 2684.99
           }
         ]
       }
@@ -1221,11 +1221,11 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 45.3,
+      "score": 44.3,
       "prev": 40.1,
-      "diff": 5.2,
-      "pct": 12.97,
-      "label": "중립 (Neutral)",
+      "diff": 4.2,
+      "pct": 10.47,
+      "label": "공포 (Fear)",
       "history": {
         "daily": [
           {
@@ -1342,11 +1342,11 @@
           },
           {
             "date": "12-22",
-            "value": 44.9
+            "value": 44.5
           },
           {
-            "date": "12-22",
-            "value": 45.3
+            "date": "12-23",
+            "value": 44.3
           }
         ],
         "weekly": [
@@ -1548,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 17.75,
-      "diff": 0.75,
-      "pct": 4.41,
+      "price": 17.29,
+      "diff": 0.29,
+      "pct": 1.71,
       "history": {
         "daily": [
           {
@@ -1639,7 +1639,7 @@
           },
           {
             "date": "12-22",
-            "value": 17.75
+            "value": 17.29
           }
         ],
         "weekly": [
@@ -1749,7 +1749,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 17.75
+            "value": 17.29
           }
         ],
         "monthly": [
@@ -1847,15 +1847,15 @@
           },
           {
             "date": "2026-12",
-            "value": 17.75
+            "value": 17.29
           }
         ]
       }
     },
     "us10y": {
-      "price": 5.009,
-      "diff": -0.001,
-      "pct": -0.02,
+      "price": 5.011,
+      "diff": 0.001,
+      "pct": 0.02,
       "history": {
         "daily": [
           {
@@ -1940,7 +1940,7 @@
           },
           {
             "date": "12-22",
-            "value": 5.009
+            "value": 5.011
           }
         ],
         "weekly": [
@@ -2050,7 +2050,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 5.009
+            "value": 5.011
           }
         ],
         "monthly": [
@@ -2148,15 +2148,15 @@
           },
           {
             "date": "2026-12",
-            "value": 5.009
+            "value": 5.011
           }
         ]
       }
     },
     "wti": {
-      "price": 83.87,
-      "diff": 1.93,
-      "pct": 2.36,
+      "price": 84.5,
+      "diff": 2.56,
+      "pct": 3.12,
       "history": {
         "daily": [
           {
@@ -2241,7 +2241,7 @@
           },
           {
             "date": "12-22",
-            "value": 83.87
+            "value": 84.5
           }
         ],
         "weekly": [
@@ -2351,7 +2351,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 83.87
+            "value": 84.5
           }
         ],
         "monthly": [
@@ -2433,15 +2433,15 @@
           },
           {
             "date": "2026-12",
-            "value": 83.87
+            "value": 84.5
           }
         ]
       }
     },
     "gold": {
-      "price": 3613.5,
-      "diff": -22.4,
-      "pct": -0.62,
+      "price": 3626.7,
+      "diff": -9.2,
+      "pct": -0.25,
       "history": {
         "daily": [
           {
@@ -2526,7 +2526,7 @@
           },
           {
             "date": "12-22",
-            "value": 3613.5
+            "value": 3626.7
           }
         ],
         "weekly": [
@@ -2636,7 +2636,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 3613.5
+            "value": 3626.7
           }
         ],
         "monthly": [
@@ -2718,15 +2718,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3613.5
+            "value": 3626.7
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1337.8,
-      "diff": -4.6,
-      "pct": -0.34,
+      "price": 1336.52,
+      "diff": -5.88,
+      "pct": -0.44,
       "history": {
         "daily": [
           {
@@ -2815,7 +2815,7 @@
           },
           {
             "date": "12-22",
-            "value": 1337.8
+            "value": 1336.52
           }
         ],
         "weekly": [
@@ -2925,7 +2925,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 1337.8
+            "value": 1336.52
           }
         ],
         "monthly": [
@@ -3023,7 +3023,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1337.8
+            "value": 1336.52
           }
         ]
       }
@@ -3032,11 +3032,11 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 458.53,
-      "diff": -0.23,
-      "pct": -0.05,
-      "per": 23.94,
-      "pbr": 7.24,
+      "price": 459.94,
+      "diff": 1.18,
+      "pct": 0.26,
+      "per": 24.0,
+      "pbr": 7.26,
       "roe": 34.22,
       "history": {
         "daily": [
@@ -3122,7 +3122,7 @@
           },
           {
             "date": "12-22",
-            "value": 458.61
+            "value": 459.94
           }
         ],
         "weekly": [
@@ -3232,7 +3232,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 458.51
+            "value": 459.94
           }
         ],
         "monthly": [
@@ -3330,18 +3330,18 @@
           },
           {
             "date": "2026-12",
-            "value": 458.51
+            "value": 459.94
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 287.66,
-      "diff": -2.5,
-      "pct": -0.86,
-      "per": 14.88,
-      "pbr": 5.36,
+      "price": 289.1,
+      "diff": -1.06,
+      "pct": -0.37,
+      "per": 14.96,
+      "pbr": 5.39,
       "roe": 44.29,
       "history": {
         "daily": [
@@ -3427,7 +3427,7 @@
           },
           {
             "date": "12-22",
-            "value": 287.66
+            "value": 289.1
           }
         ],
         "weekly": [
@@ -3537,7 +3537,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 287.66
+            "value": 289.09
           }
         ],
         "monthly": [
@@ -3635,18 +3635,18 @@
           },
           {
             "date": "2026-12",
-            "value": 287.73
+            "value": 289.09
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 388.23,
-      "diff": -3.31,
-      "pct": -0.85,
-      "per": 408.63,
-      "pbr": 17.19,
+      "price": 389.39,
+      "diff": -2.15,
+      "pct": -0.55,
+      "per": 409.88,
+      "pbr": 17.24,
       "roe": 3.84,
       "history": {
         "daily": [
@@ -3732,7 +3732,7 @@
           },
           {
             "date": "12-22",
-            "value": 388.29
+            "value": 389.34
           }
         ],
         "weekly": [
@@ -3842,7 +3842,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 388.2
+            "value": 389.34
           }
         ],
         "monthly": [
@@ -3940,18 +3940,18 @@
           },
           {
             "date": "2026-12",
-            "value": 388.2
+            "value": 389.42
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 343.65,
-      "diff": 1.64,
-      "pct": 0.48,
-      "per": 38.27,
-      "pbr": 44.55,
+      "price": 343.05,
+      "diff": 1.04,
+      "pct": 0.31,
+      "per": 38.2,
+      "pbr": 44.48,
       "roe": 142.26,
       "history": {
         "daily": [
@@ -4037,7 +4037,7 @@
           },
           {
             "date": "12-22",
-            "value": 343.65
+            "value": 343.05
           }
         ],
         "weekly": [
@@ -4147,7 +4147,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 343.65
+            "value": 343.05
           }
         ],
         "monthly": [
@@ -4245,18 +4245,18 @@
           },
           {
             "date": "2026-12",
-            "value": 343.65
+            "value": 343.05
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 135.2,
-      "diff": -6.24,
-      "pct": -4.41,
-      "per": 14.53,
-      "pbr": 12.2,
+      "price": 135.86,
+      "diff": -5.58,
+      "pct": -3.95,
+      "per": 14.59,
+      "pbr": 12.26,
       "roe": 117.36,
       "history": {
         "daily": [
@@ -4342,7 +4342,7 @@
           },
           {
             "date": "12-22",
-            "value": 135.24
+            "value": 135.86
           }
         ],
         "weekly": [
@@ -4452,7 +4452,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 135.24
+            "value": 135.87
           }
         ],
         "monthly": [
@@ -4550,18 +4550,18 @@
           },
           {
             "date": "2026-12",
-            "value": 135.24
+            "value": 135.86
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 270.75,
-      "diff": 1.13,
-      "pct": 0.42,
-      "per": 21.89,
-      "pbr": 4.77,
+      "price": 271.47,
+      "diff": 1.85,
+      "pct": 0.69,
+      "per": 21.95,
+      "pbr": 4.78,
       "roe": 27.42,
       "history": {
         "daily": [
@@ -4647,7 +4647,7 @@
           },
           {
             "date": "12-22",
-            "value": 270.75
+            "value": 271.47
           }
         ],
         "weekly": [
@@ -4757,7 +4757,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 270.76
+            "value": 271.47
           }
         ],
         "monthly": [
@@ -4855,18 +4855,18 @@
           },
           {
             "date": "2026-12",
-            "value": 270.75
+            "value": 271.47
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 726.02,
-      "diff": 3.53,
-      "pct": 0.49,
-      "per": 24.77,
-      "pbr": 6.81,
+      "price": 731.98,
+      "diff": 9.49,
+      "pct": 1.31,
+      "per": 24.97,
+      "pbr": 6.87,
       "roe": 32.26,
       "history": {
         "daily": [
@@ -4952,7 +4952,7 @@
           },
           {
             "date": "12-22",
-            "value": 726.09
+            "value": 731.98
           }
         ],
         "weekly": [
@@ -5062,7 +5062,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 726.09
+            "value": 731.98
           }
         ],
         "monthly": [
@@ -5160,18 +5160,18 @@
           },
           {
             "date": "2026-12",
-            "value": 726.09
+            "value": 731.98
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 383.61,
-      "diff": -16.18,
-      "pct": -4.05,
-      "per": 41.2,
-      "pbr": 16.31,
+      "price": 383.1,
+      "diff": -16.69,
+      "pct": -4.17,
+      "per": 41.15,
+      "pbr": 16.29,
       "roe": 46.92,
       "history": {
         "daily": [
@@ -5257,7 +5257,7 @@
           },
           {
             "date": "12-22",
-            "value": 383.57
+            "value": 383.1
           }
         ],
         "weekly": [
@@ -5367,7 +5367,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 383.57
+            "value": 383.1
           }
         ],
         "monthly": [
@@ -5465,18 +5465,18 @@
           },
           {
             "date": "2026-12",
-            "value": 383.57
+            "value": 383.1
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 761.5,
-      "diff": -38.5,
-      "pct": -4.81,
-      "per": 6.87,
-      "pbr": 4.69,
+      "price": 772.26,
+      "diff": -27.74,
+      "pct": -3.47,
+      "per": 6.97,
+      "pbr": 4.76,
       "roe": 104.48,
       "history": {
         "daily": [
@@ -5562,7 +5562,7 @@
           },
           {
             "date": "12-22",
-            "value": 761.5
+            "value": 772.18
           }
         ],
         "weekly": [
@@ -5672,7 +5672,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 761.41
+            "value": 772.18
           }
         ],
         "monthly": [
@@ -5770,18 +5770,18 @@
           },
           {
             "date": "2026-12",
-            "value": 761.41
+            "value": 772.26
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 466.3,
-      "diff": -38.64,
-      "pct": -7.65,
-      "per": 99.59,
-      "pbr": 11.18,
+      "price": 468.9,
+      "diff": -36.04,
+      "pct": -7.14,
+      "per": 100.16,
+      "pbr": 11.24,
       "roe": 11.96,
       "history": {
         "daily": [
@@ -5867,7 +5867,7 @@
           },
           {
             "date": "12-22",
-            "value": 466.32
+            "value": 468.75
           }
         ],
         "weekly": [
@@ -5977,7 +5977,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 466.09
+            "value": 468.9
           }
         ],
         "monthly": [
@@ -6075,7 +6075,7 @@
           },
           {
             "date": "2026-12",
-            "value": 466.32
+            "value": 468.68
           }
         ]
       }
@@ -6089,22 +6089,22 @@
       "badgeNum": "01",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
-      "title": "The 3 events that shaped Tesla in 2026",
-      "summary": "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.",
+      "title": "Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness",
+      "summary": "Piper Sandler believes Tesla’s growing market share in the U.S.",
       "keyPoints": [
-        "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.",
-        "The 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian assess the three biggest events for Elon Musk's EV maker this year.",
-        "Topic: The 3 events that shaped Tesla in 2026."
+        "Piper Sandler believes Tesla’s growing market share in the U.S.",
+        "and Europe, where the company brings in higher margins, could help offset weakness in China.",
+        "Topic: Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness."
       ],
-      "fullContent": "It's been a bumpy road for Tesla shares (TSLA) in 2026, with the stock down 10% as it approaches the end of the year.\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian assess the three biggest events for Elon Musk's EV maker this year.\nTopic: The 3 events that shaped Tesla in 2026.",
-      "image": "https://s.yimg.com/lo/mysterio/api/64d93afba3ab171302f70505cab8923255d9e6d5d0c4e077c3ffeba454a482a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F9020d1d1-3aff-47f0-a6b8-4720de8cac16_dc76c1f554bd8b582d4ee681f9d881de75e4e167a1643adbff8bac69774a2de0.jpg",
+      "fullContent": "Piper Sandler believes Tesla’s growing market share in the U.S.\nand Europe, where the company brings in higher margins, could help offset weakness in China.\nTopic: Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness.",
+      "image": "https://news.stocktwits-cdn.com/large_tesla_model_yl_jpg_9d6fcde81d.webp",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html?.tsrc=rss"
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-eu-registrations-soar-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/cNdhjMWRaIb?.tsrc=rss"
     },
     {
       "id": "bt-02",
@@ -6113,14 +6113,63 @@
       "badgeNum": "02",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
-      "title": "Rivian’s $2,500 self-driving offer puts Elon Musk on notice",
-      "summary": "Tesla stopped selling its driver-assist software outright in February.",
+      "title": "Mobile Energy Storage Systems Market Forecast to Grow from $30.67 Billion (2026) to $56.65 Billion by 2030, Profiling Tesla, BYD, EcoFlow & 17 Other Key Players",
+      "summary": "Renewable integration, EV charging networks and the shift from diesel generators to transportable battery systems on construction, event and emerge...",
       "keyPoints": [
-        "Tesla stopped selling its driver-assist software outright in February.",
-        "Rivian still sells its own, and the math favors buyers within about two years.",
-        "Topic: Rivian’s $2,500 self-driving offer puts Elon Musk on notice."
+        "Renewable integration, EV charging networks and the shift from diesel generators to transportable battery systems on construction, event and emergency sites are driving demand.Dublin, Dec.",
+        "22, 2026 (GLOBE NEWSWIRE) -- \"Mobile Energy Storage Systems Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering.",
+        "The global mobile energy storage systems market is experiencing rapid expansion as industries, utilities, construction companies, and emergency response organizations seek",
+        "Topic: Mobile Energy Storage Systems Market Forecast to Grow from $30.67 Billion (2026) to $56.65 Billion by 2030, Profiling Tesla, BYD, EcoFlow & 17 Other Key Players."
       ],
-      "fullContent": "Tesla stopped selling its driver-assist software outright in February.\nRivian still sells its own, and the math favors buyers within about two years.\nTopic: Rivian’s $2,500 self-driving offer puts Elon Musk on notice.",
+      "fullContent": "Renewable integration, EV charging networks and the shift from diesel generators to transportable battery systems on construction, event and emergency sites are driving demand.Dublin, Dec.\n22, 2026 (GLOBE NEWSWIRE) -- \"Mobile Energy Storage Systems Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering.\nThe global mobile energy storage systems market is experiencing rapid expansion as industries, utilities, construction companies, and emergency response organizations seek\nTopic: Mobile Energy Storage Systems Market Forecast to Grow from $30.67 Billion (2026) to $56.65 Billion by 2030, Profiling Tesla, BYD, EcoFlow & 17 Other Key Players.",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/mobile-energy-storage-systems-market-151000212.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-03",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "03",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
+      "title": "Energy Storage Systems Market Forecast to Grow from $266.84 Billion (2025) to $533.93 Billion by 2035, Profiling Tesla, CATL, BYD & Other Key Players",
+      "summary": "Pumped hydro held 57.4% of the market in 2025, while battery storage is the fastest-growing technology at 11.3% a year through 2030 and Asia-Pacifi...",
+      "keyPoints": [
+        "Pumped hydro held 57.4% of the market in 2025, while battery storage is the fastest-growing technology at 11.3% a year through 2030 and Asia-Pacific accounts for 44.1% of revenue.Dublin, Dec.",
+        "22, 2026 (GLOBE NEWSWIRE) -- \"Energy Storage Systems Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering.",
+        "The global energy storage systems market is positioned for sustained growth as renewable energy deployment, electricity demand and the need for reliab",
+        "Topic: Energy Storage Systems Market Forecast to Grow from $266.84 Billion (2025) to $533.93 Billion by 2035, Profiling Tesla, CATL, BYD & Other Key Players."
+      ],
+      "fullContent": "Pumped hydro held 57.4% of the market in 2025, while battery storage is the fastest-growing technology at 11.3% a year through 2030 and Asia-Pacific accounts for 44.1% of revenue.Dublin, Dec.\n22, 2026 (GLOBE NEWSWIRE) -- \"Energy Storage Systems Global Market Opportunities and Strategies to 2035\" has been added to ResearchAndMarkets.com's offering.\nThe global energy storage systems market is positioned for sustained growth as renewable energy deployment, electricity demand and the need for reliab\nTopic: Energy Storage Systems Market Forecast to Grow from $266.84 Billion (2025) to $533.93 Billion by 2035, Profiling Tesla, CATL, BYD & Other Key Players.",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/energy-storage-systems-market-forecast-150700735.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-04",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "04",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
+      "title": "Morgan Stanley Sends Bullish Message for Tesla and SpaceX Investors",
+      "summary": "Morgan Stanley Sees SpaceX, Tesla at the Center of a Major AI and Robotics Shift",
+      "keyPoints": [
+        "Morgan Stanley Sees SpaceX, Tesla at the Center of a Major AI and Robotics Shift",
+        "Topic: Morgan Stanley Sends Bullish Message for Tesla and SpaceX Investors."
+      ],
+      "fullContent": "Morgan Stanley Sees SpaceX, Tesla at the Center of a Major AI and Robotics Shift\nTopic: Morgan Stanley Sends Bullish Message for Tesla and SpaceX Investors.",
       "image": "",
       "keywords": [
         "BigTech",
@@ -6128,115 +6177,39 @@
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://www.thestreet.com/automotive/rivians-2500-self-driving-offer-puts-elon-musk-on-notice?.tsrc=rss"
-    },
-    {
-      "id": "bt-03",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "03",
-      "badgeTag": "Microsoft",
-      "category": "증시·금융",
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5.",
-      "summary": "Microsoft is spending tens of billions on AI data centers every quarter and still generating free cash flow.",
-      "keyPoints": [
-        "Microsoft is spending tens of billions on AI data centers every quarter and still generating free cash flow.",
-        "By Patrick Sanders – Dec 22, 2026 at 8:35AM EST",
-        "Azure revenue rose 48% year over year in its fiscal first quarter, and Microsoft's commercial remaining performance obligations jumped by 73% to $677 billion.",
-        "Copilot is built into Word, Excel, Outlook, and PowerPoint, so Microsoft can earn more per customer without gaining market share."
-      ],
-      "fullContent": "Microsoft is spending tens of billions on AI data centers every quarter and still generating free cash flow.\nBy Patrick Sanders – Dec 22, 2026 at 8:35AM EST\nAzure revenue rose 48% year over year in its fiscal first quarter, and Microsoft's commercial remaining performance obligations jumped by 73% to $677 billion.\nCopilot is built into Word, Excel, Outlook, and PowerPoint, so Microsoft can earn more per customer without gaining market share.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F55612b6ddc79291c578f3216ff097f7012522c67-1290x860.jpg&w=1200&op=resize",
-      "keywords": [
-        "BigTech",
-        "증시·금융",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/22/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-5/?.tsrc=rss"
-    },
-    {
-      "id": "bt-04",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Brokers Suggest Investing in Microsoft (MSFT): Read This Before Placing a Bet",
-      "summary": "According to the average brokerage recommendation (ABR), one should invest in Microsoft (MSFT).",
-      "keyPoints": [
-        "According to the average brokerage recommendation (ABR), one should invest in Microsoft (MSFT).",
-        "It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic.",
-        "Would it be worth investing in the stock?",
-        "Topic: Brokers Suggest Investing in Microsoft (MSFT): Read This Before Placing a Bet."
-      ],
-      "fullContent": "According to the average brokerage recommendation (ABR), one should invest in Microsoft (MSFT).\nIt is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic.\nWould it be worth investing in the stock?\nTopic: Brokers Suggest Investing in Microsoft (MSFT): Read This Before Placing a Bet.",
-      "image": "https://s.yimg.com/lo/mysterio/api/dfc153e42fd455420cb6110029be1362c0af7abdb3372deea86e5956ba7847fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F1154d43aaeb65735a640003549116295.jpg_up.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-microsoft-msft-133002634.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sends-bullish-message-150205977.html?.tsrc=rss"
     },
     {
       "id": "bt-05",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "05",
-      "badgeTag": "Microsoft",
+      "badgeTag": "Tesla",
       "category": "반도체·AI",
-      "title": "Nadella Warns AI Cyberattacks Could Be a “Permanent Tax on the World.” Palo Alto Is First in Line to Collect",
-      "summary": "Key TakeawaysMicrosoft CEO Satya Nadella warned that each advance in AI raises what businesses spend on cyber defense, “imposing a permanent tax on...",
+      "title": "Lyft Is the Real Loser in Wells Fargo’s Tesla Robotaxi Math",
+      "summary": "Key TakeawaysWells Fargo downgraded Lyft to Underweight and cut its 2028 EBITDA estimate for the company by 31%, against 8% for Uber.",
       "keyPoints": [
-        "Key TakeawaysMicrosoft CEO Satya Nadella warned that each advance in AI raises what businesses spend on cyber defense, “imposing a permanent tax on the world.",
-        "”Palo Alto Networks is first in line to collect that tax, with revenue up 39% last quarter, acquisitions included.",
-        "Microsoft ( MSFT ) CEO Satya Nadella has bad news for every company that runs software: staying safe will cost more every year.",
-        "In an essay posted on X on Sunday, Nadella wrote that “the floor for cyberattacks has fallen” and that “someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.”",
-        "Then came the line that matters for investors:"
+        "Key TakeawaysWells Fargo downgraded Lyft to Underweight and cut its 2028 EBITDA estimate for the company by 31%, against 8% for Uber.",
+        "The bank expects Tesla and Alphabet’s Waymo to reach 13% of US rideshare trips in 2028.",
+        "Most coverage has treated Wells Fargo’s robotaxi warning as an Uber story.",
+        "But the bank’s numbers hit Lyft ( LYFT ) the hardest.",
+        "Here’s how Wells Fargo sees it:"
       ],
-      "fullContent": "Key TakeawaysMicrosoft CEO Satya Nadella warned that each advance in AI raises what businesses spend on cyber defense, “imposing a permanent tax on the world.\n”Palo Alto Networks is first in line to collect that tax, with revenue up 39% last quarter, acquisitions included.\nMicrosoft ( MSFT ) CEO Satya Nadella has bad news for every company that runs software: staying safe will cost more every year.\nIn an essay posted on X on Sunday, Nadella wrote that “the floor for cyberattacks has fallen” and that “someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.”\nThen came the line that matters for investors:",
-      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1794942089/images/@可画上新啦-with-AI-via-Canva-2/@可画上新啦-with-AI-via-Canva-2.png?_i=AA",
+      "fullContent": "Key TakeawaysWells Fargo downgraded Lyft to Underweight and cut its 2028 EBITDA estimate for the company by 31%, against 8% for Uber.\nThe bank expects Tesla and Alphabet’s Waymo to reach 13% of US rideshare trips in 2028.\nMost coverage has treated Wells Fargo’s robotaxi warning as an Uber story.\nBut the bank’s numbers hit Lyft ( LYFT ) the hardest.\nHere’s how Wells Fargo sees it:",
+      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1786328889/images/@MikeFeraco-from-Getty-Images-via-Canva/@MikeFeraco-from-Getty-Images-via-Canva.png?_i=AA",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/nadella-warns-ai-cyberattacks-could-be-a-permanent-tax-on-the-world-palo-alto-is-first-in-line-to-collect?ref=yahoofinance&tlnk=yf-261222-6pp22g32&.tsrc=rss"
+      "url": "https://www.tikr.com/blog/lyft-is-the-real-loser-in-wells-fargos-tesla-robotaxi-math?ref=yahoofinance&tlnk=yf-261222-7m4pwf79&.tsrc=rss"
     },
     {
       "id": "bt-06",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "06",
-      "badgeTag": "Tesla",
-      "category": "거시·정책",
-      "title": "SpaceX Just Gained 19% in a Month: Take Profits, or Buy More?",
-      "summary": "Key TakeawaysSpaceX stock is up 19% in the past month, ahead of the Nasdaq-100’s 11%, as AI stocks rebounded and its merger talks with Tesla ended.",
-      "keyPoints": [
-        "Key TakeawaysSpaceX stock is up 19% in the past month, ahead of the Nasdaq-100’s 11%, as AI stocks rebounded and its merger talks with Tesla ended.",
-        "SpaceX cleared three overhangs in the month: the Tesla talks, a $102 billion lockup expiry, and a share gift to children that would cost holders about 0.",
-        "What’s left is the hard part: Starship.",
-        "Starlink’s growth depends on how often it flies, and so does how long Rocket Lab ( RKLB ) can keep charging more for launches while capacity is tight.",
-        "TIKR tracks 42 analysts on SpaceX."
-      ],
-      "fullContent": "Key TakeawaysSpaceX stock is up 19% in the past month, ahead of the Nasdaq-100’s 11%, as AI stocks rebounded and its merger talks with Tesla ended.\nSpaceX cleared three overhangs in the month: the Tesla talks, a $102 billion lockup expiry, and a share gift to children that would cost holders about 0.\nWhat’s left is the hard part: Starship.\nStarlink’s growth depends on how often it flies, and so does how long Rocket Lab ( RKLB ) can keep charging more for launches while capacity is tight.\nTIKR tracks 42 analysts on SpaceX.",
-      "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1796670187/images/elon-musk-rocket-launch-1/elon-musk-rocket-launch-1.png?_i=AA",
-      "keywords": [
-        "BigTech",
-        "거시·정책",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/spacex-just-gained-19-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-mxpcjh75&.tsrc=rss"
-    },
-    {
-      "id": "bt-07",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "07",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -6259,63 +6232,38 @@
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
     {
+      "id": "bt-07",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "07",
+      "badgeTag": "Google",
+      "category": "반도체·AI",
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "summary": "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck.",
+      "keyPoints": [
+        "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck.",
+        "It’s actually quite good for $30.",
+        "| Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive goods.",
+        "Much of it is bad, but some of it isn’t.",
+        "In fact, some of it is just fantastic."
+      ],
+      "fullContent": "The CRKD Atom Plus is a cheap mobile controller that doesn’t suck.\nIt’s actually quite good for $30.\n| Photo: Andrew Liszewski / The Verge We live in a world where there’s no shortage of inexpensive goods.\nMuch of it is bad, but some of it isn’t.\nIn fact, some of it is just fantastic.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "keywords": [
+        "The Verge",
+        "반도체·AI",
+        "The Verge"
+      ],
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers"
+    },
+    {
       "id": "bt-08",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "08",
       "badgeTag": "Google",
-      "category": "반도체·AI",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
-      "keyPoints": [
-        "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
-        "Here's what it said: For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu … Read the full story at The Verge.",
-        "Google admits AI search is making ‘far fewer people’ visit websites In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’",
-        "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’"
-      ],
-      "fullContent": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.\nHere's what it said: For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu … Read the full story at The Verge.\nGoogle admits AI search is making ‘far fewer people’ visit websites In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "keywords": [
-        "The Verge",
-        "반도체·AI",
-        "The Verge"
-      ],
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-    },
-    {
-      "id": "bt-09",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "09",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games.",
-      "keyPoints": [
-        "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games.",
-        "The issue was first reported at around 5:30AM ET according to the Xbox support page , with reports on Downdetector suggesting the issue is impacting users globally.",
-        "According to Xbox's most recent update, engineers are currently working to bring systems back online.",
-        "\"We're aware some players may be having trouble with signing in to XBOX Live.",
-        "Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account said on X ."
-      ],
-      "fullContent": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games.\nThe issue was first reported at around 5:30AM ET according to the Xbox support page , with reports on Downdetector suggesting the issue is impacting users globally.\nAccording to Xbox's most recent update, engineers are currently working to bring systems back online.\n\"We're aware some players may be having trouble with signing in to XBOX Live.\nOur team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account said on X .",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "keywords": [
-        "The Verge",
-        "반도체·AI",
-        "The Verge"
-      ],
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
-    },
-    {
-      "id": "bt-10",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "10",
-      "badgeTag": "Google",
-      "category": "글로벌·산업",
+      "category": "증시·금융",
       "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
       "summary": "Twenty twenty-six was the year smart glasses broke into the zeitgeist.",
       "keyPoints": [
@@ -6329,43 +6277,17 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
       "keywords": [
         "Ars Technica",
-        "글로벌·산업",
+        "증시·금융",
         "Ars Technica"
       ],
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
     },
     {
-      "id": "bt-11",
+      "id": "bt-09",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "11",
-      "badgeTag": "Google",
-      "category": "반도체·AI",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "summary": "The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage lin...",
-      "keyPoints": [
-        "The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top.",
-        "The extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo.",
-        "The extension is free and open source, and it's available now from EFF's GitHub .",
-        "With the extension activated, AI search summaries and answers are automatically filtered out of your search results.",
-        "The extension can't filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides."
-      ],
-      "fullContent": "The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top.\nThe extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo.\nThe extension is free and open source, and it's available now from EFF's GitHub .\nWith the extension activated, AI search summaries and answers are automatically filtered out of your search results.\nThe extension can't filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-      "keywords": [
-        "Ars Technica",
-        "반도체·AI",
-        "Ars Technica"
-      ],
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
-    },
-    {
-      "id": "bt-12",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "12",
+      "badgeNum": "09",
       "badgeTag": "Meta",
       "category": "반도체·AI",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -6388,10 +6310,10 @@
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     },
     {
-      "id": "bt-13",
+      "id": "bt-10",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "13",
+      "badgeNum": "10",
       "badgeTag": "Amazon",
       "category": "반도체·AI",
       "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
@@ -6411,10 +6333,10 @@
       "url": "https://www.wired.com/story/the-best-android-tablets/"
     },
     {
-      "id": "bt-14",
+      "id": "bt-11",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "14",
+      "badgeNum": "11",
       "badgeTag": "OpenAI",
       "category": "반도체·AI",
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -6434,55 +6356,126 @@
       "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
     },
     {
+      "id": "bt-12",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "12",
+      "badgeTag": "NVIDIA",
+      "category": "거시·정책",
+      "title": "Will the buy-the-dip strategy still work in 2027?",
+      "summary": "Source: Yahoo Finance · Semi/AI (거시·정책).",
+      "keyPoints": [
+        "Source: Yahoo Finance · Semi/AI (거시·정책).",
+        "Topic: Will the buy-the-dip strategy still work in 2027?."
+      ],
+      "fullContent": "Source: Yahoo Finance · Semi/AI (거시·정책).\nTopic: Will the buy-the-dip strategy still work in 2027?.",
+      "image": "https://s.yimg.com/lo/mysterio/api/188564ba87dcbf4f23d6c66bacec6dcf9aef8f69da1fe39368d34ae4d5f608c4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797952281904_1976.jpg_32864aaa0b6c0c0bd3727e526910336c01e5984bddcfb12bd0ecdbc524757ed9.jpg",
+      "keywords": [
+        "BigTech",
+        "거시·정책",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/video/will-the-buy-the-dip-strategy-still-work-in-2027-151216175.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-13",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "13",
+      "badgeTag": "NVIDIA",
+      "category": "반도체·AI",
+      "title": "Takeaways from Jensen Haung's first podcast interview since returning",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi questioned much of Nvidia (NVDA) CEO Jensen Huang's appearance on the \"No Priors\" podcast and his first ...",
+      "keyPoints": [
+        "Yahoo Finance Executive Editor Brian Sozzi questioned much of Nvidia (NVDA) CEO Jensen Huang's appearance on the \"No Priors\" podcast and his first interview since returning to the role.",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
+        "Topic: Takeaways from Jensen Haung's first podcast interview since returning."
+      ],
+      "fullContent": "Yahoo Finance Executive Editor Brian Sozzi questioned much of Nvidia (NVDA) CEO Jensen Huang's appearance on the \"No Priors\" podcast and his first interview since returning to the role.\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: Takeaways from Jensen Haung's first podcast interview since returning.",
+      "image": "https://s.yimg.com/lo/mysterio/api/3cee66ea992ec57cf52b01a2c321a55270cac751cdf4b3350eaa436c8dcf681a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797951819135_4853.jpg_fd5dbd9e24a0e8f5de2c40b52e3c1ec2ab8763f6a88c93dfd4767ef1e15226da.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/video/takeaways-from-jensen-haungs-first-podcast-interview-since-returning-150418841.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-14",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "14",
+      "badgeTag": "Apple",
+      "category": "반도체·AI",
+      "title": "$10,000 in Apple Stock vs. $10,000 in Spotify: Which Could Be Worth More by 2030?",
+      "summary": "One stock is a record-setting ecosystem squeezed by soaring memory costs.",
+      "keyPoints": [
+        "One stock is a record-setting ecosystem squeezed by soaring memory costs.",
+        "The other is a streaming giant with rich valuation and label contracts on the horizon.",
+        "A $10,000 bet on either could land very differently by 2030.",
+        "By Vandita Jadeja Published December 22, 2026, 10:33am ET · 3 min read Price Targets desk.",
+        "Editor: Vandita Jadeja ."
+      ],
+      "fullContent": "One stock is a record-setting ecosystem squeezed by soaring memory costs.\nThe other is a streaming giant with rich valuation and label contracts on the horizon.\nA $10,000 bet on either could land very differently by 2030.\nBy Vandita Jadeja Published December 22, 2026, 10:33am ET · 3 min read Price Targets desk.\nEditor: Vandita Jadeja .",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/10-000-in-apple-stock-vs-10-000-in-spotify-which-c-featured-1797874177349-scaled.webp",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://247wallst.com/investing/2026/12/22/10000-in-apple-stock-vs-10000-in-spotify-which-could-be-worth-more-by-2030/?.tsrc=rss"
+    },
+    {
       "id": "bt-15",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "15",
-      "badgeTag": "Amazon",
-      "category": "증시·금융",
-      "title": "What Moved X-Energy Stock Higher?",
-      "summary": "X-Energy stock rose 9.3% on Monday, December 21.",
+      "badgeTag": "BigTech",
+      "category": "반도체·AI",
+      "title": "Cybersecurity Vendors Positioned to Win as AI-Fueled Attacks Grow",
+      "summary": "Cybersecurity demand is expected to grow in 2027 and beyond as rapid advances in artificial intellig",
       "keyPoints": [
-        "X-Energy stock rose 9.3% on Monday, December 21.",
-        "The broader market was far calmer, with the S&P 500 up 0.7%.",
-        "The stock jumped on X-Energy's new deal with Vistra and Amazon for a proposed nuclear project in Pennsylvania, its third project with Amazon.",
-        "X-Energy expects its first project to be running only in the early 2030s, so the question for an owner is what one more partner changes.",
-        "XE YTD +6.7% SPY YTD +8.5% XLI YTD +8.4% Analyze XE →"
+        "Cybersecurity demand is expected to grow in 2027 and beyond as rapid advances in artificial intellig",
+        "Topic: Cybersecurity Vendors Positioned to Win as AI-Fueled Attacks Grow."
       ],
-      "fullContent": "X-Energy stock rose 9.3% on Monday, December 21.\nThe broader market was far calmer, with the S&P 500 up 0.7%.\nThe stock jumped on X-Energy's new deal with Vistra and Amazon for a proposed nuclear project in Pennsylvania, its third project with Amazon.\nX-Energy expects its first project to be running only in the early 2030s, so the question for an owner is what one more partner changes.\nXE YTD +6.7% SPY YTD +8.5% XLI YTD +8.4% Analyze XE →",
-      "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/05/13013052/iceland-power-plant-geothermal-energy-geothermal-steam-energy-energy-generation-regenerative-renewable-energy-source-renewable-energy-stockpack-pixabay.jpg",
+      "fullContent": "Cybersecurity demand is expected to grow in 2027 and beyond as rapid advances in artificial intellig\nTopic: Cybersecurity Vendors Positioned to Win as AI-Fueled Attacks Grow.",
+      "image": "https://s.yimg.com/lo/mysterio/api/2dde2dc757a6536e5761755f65fbd5c04a8de7bded9e9b943dc3f0e841e6d8b1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmt_newswires_premium_news_706%2F1d28a9aa1b92c8ad461f79756bae30cc.jpg_up.jpg",
       "keywords": [
         "BigTech",
-        "증시·금융",
-        "Yahoo Finance · Semi/AI"
+        "반도체·AI",
+        "Yahoo Finance"
       ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.trefis.com/stock/xe/articles/637681/what-moved-x-energy-stock-higher/2026-12-22?.tsrc=rss"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-vendors-positioned-win-ai-151731217.html?.tsrc=rss"
     },
     {
       "id": "bt-16",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "16",
-      "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low?",
-      "summary": "A closer look at the AI chipmaker's most recent quarter helps put last week's $22 rebound in perspective.",
+      "badgeTag": "BigTech",
+      "category": "반도체·AI",
+      "title": "Are we in the middle of the next crypto war?",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
       "keyPoints": [
-        "A closer look at the AI chipmaker's most recent quarter helps put last week's $22 rebound in perspective.",
-        "By Daniel Sparks – Dec 22, 2026 at 9:17AM EST",
-        "Even after last week's rebound, Nvidia's price-to-earnings ratio is well below the S&P 500's.",
-        "Nvidia's earnings per share more than doubled year over year in its fiscal third quarter."
+        "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
+        "Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+        "Much of the recent drama erupted following an alert published by the National Security Agency on Dec.",
+        "2 that warned of recent advances in AI algorithms that could “solve some of the most complex and previously unsolved problems in the field of mathematics.”",
+        "One signatories of that letter is Paul Grubbs, an assistant professor of computer science at the University of Michigan."
       ],
-      "fullContent": "A closer look at the AI chipmaker's most recent quarter helps put last week's $22 rebound in perspective.\nBy Daniel Sparks – Dec 22, 2026 at 9:17AM EST\nEven after last week's rebound, Nvidia's price-to-earnings ratio is well below the S&P 500's.\nNvidia's earnings per share more than doubled year over year in its fiscal third quarter.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5ed4bd6257677b182fd059471243a52431be2ef0-2560x1708.jpg&w=1200&op=resize",
+      "fullContent": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.\nMany see it as the latest iteration in a longstanding fight over who controls encryption.\nMuch of the recent drama erupted following an alert published by the National Security Agency on Dec.\n2 that warned of recent advances in AI algorithms that could “solve some of the most complex and previously unsolved problems in the field of mathematics.”\nOne signatories of that letter is Paul Grubbs, an assistant professor of computer science at the University of Michigan.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
       "keywords": [
-        "BigTech",
-        "증시·금융",
-        "Yahoo Finance · Semi/AI"
+        "TechCrunch",
+        "반도체·AI",
+        "TechCrunch"
       ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/22/is-nvidia-stock-a-buy-after-its-18-rebound-from-a-19-month-low/?.tsrc=rss"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
     },
     {
       "id": "bt-17",
@@ -6490,7 +6483,7 @@
       "regionLabel": "빅테크",
       "badgeNum": "17",
       "badgeTag": "BigTech",
-      "category": "글로벌·산업",
+      "category": "증시·금융",
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
       "keyPoints": [
@@ -6504,7 +6497,7 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
       "keywords": [
         "TechCrunch",
-        "글로벌·산업",
+        "증시·금융",
         "TechCrunch"
       ],
       "source": "TechCrunch",
@@ -6516,25 +6509,23 @@
       "regionLabel": "빅테크",
       "badgeNum": "18",
       "badgeTag": "BigTech",
-      "category": "증시·금융",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a s...",
+      "category": "거시·정책",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "summary": "FTC sues Roblox for allegedly misleading parents about child safety The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿",
       "keyPoints": [
-        "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-        "In Brief Posted: 1:41 PM PST · December 21, 2026",
-        "Posted: 1:41 PM PST · December 21, 2026",
-        "1:41 PM PST · December 21, 2026",
-        "You’re aware that the world of venture capital is evolving, sure."
+        "FTC sues Roblox for allegedly misleading parents about child safety The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿",
+        "The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿",
+        "Topic: FTC sues Roblox for allegedly misleading parents about child safety."
       ],
-      "fullContent": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.\nIn Brief Posted: 1:41 PM PST · December 21, 2026\nPosted: 1:41 PM PST · December 21, 2026\n1:41 PM PST · December 21, 2026\nYou’re aware that the world of venture capital is evolving, sure.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+      "fullContent": "FTC sues Roblox for allegedly misleading parents about child safety The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿\nThe FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿\nTopic: FTC sues Roblox for allegedly misleading parents about child safety.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
-        "TechCrunch",
-        "증시·금융",
-        "TechCrunch"
+        "The Verge",
+        "거시·정책",
+        "The Verge"
       ],
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
     },
     {
       "id": "bt-19",
@@ -6543,24 +6534,24 @@
       "badgeNum": "19",
       "badgeTag": "BigTech",
       "category": "환율·채권",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five year...",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming l...",
       "keyPoints": [
-        "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development.",
-        "First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it.",
-        "Second, there weren't many of those people, and there probably never would be.",
-        "At its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO.",
-        "The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product , another browser called Dia , and putting … Read the full story at The Verge."
+        "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.",
+        "The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music.",
+        "Unfortunately, Link did not speak, so we still don't know what his voice sounds like.",
+        "The Zelda movie was first announced in 2023 , and since then Nintendo has been relatively quiet in terms of details.",
+        "We know that Bo Bragason and Benjamin Evan Ainsworth have been cast as the main duo of Princess Zelda and Lin … Read the full story at The Verge."
       ],
-      "fullContent": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development.\nFirst, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it.\nSecond, there weren't many of those people, and there probably never would be.\nAt its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO.\nThe numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product , another browser called Dia , and putting … Read the full story at The Verge.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "fullContent": "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.\nThe trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the iconic music.\nUnfortunately, Link did not speak, so we still don't know what his voice sounds like.\nThe Zelda movie was first announced in 2023 , and since then Nintendo has been relatively quiet in terms of details.\nWe know that Bo Bragason and Benjamin Evan Ainsworth have been cast as the main duo of Princess Zelda and Lin … Read the full story at The Verge.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
         "환율·채권",
         "The Verge"
       ],
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
     },
     {
       "id": "bt-20",
@@ -6568,25 +6559,25 @@
       "regionLabel": "빅테크",
       "badgeNum": "20",
       "badgeTag": "BigTech",
-      "category": "증시·금융",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "summary": "The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Sta...",
+      "category": "글로벌·산업",
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "summary": "In a world of ceaseless change, one of the immutable bedrocks of US policy over the past decade and a half has been the unwavering support of Congr...",
       "keyPoints": [
-        "The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday.",
-        "Kiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida.",
-        "Behind him, a stainless steel Super Heavy booster stood in the starting blocks undergoing tests ahead of the Starship program's first flight from Florida's Space Coast early next year.",
-        "The rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks.",
-        "A thousand miles to the west, SpaceX counted down to launch of Starship's last flight of 2026 from Starbase, Texas, the company's privately owned spaceport just north of the US-Mexico border."
+        "In a world of ceaseless change, one of the immutable bedrocks of US policy over the past decade and a half has been the unwavering support of Congress for NASA's Space Launch System rocket.",
+        "Maybe it's because the rocket is bright orange.",
+        "Maybe it's because it's super big.",
+        "OK, in reality it's because, for a long time, the SLS rocket had a ferocious lobby behind it—particularly from aerospace giants Boeing and Northrop Grumman—and the program boasted of creating good-paying jobs in every state in the Union .",
+        "Congress expressed its formerly undying love in periodic legislation."
       ],
-      "fullContent": "The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday.\nKiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida.\nBehind him, a stainless steel Super Heavy booster stood in the starting blocks undergoing tests ahead of the Starship program's first flight from Florida's Space Coast early next year.\nThe rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks.\nA thousand miles to the west, SpaceX counted down to launch of Starship's last flight of 2026 from Starbase, Texas, the company's privately owned spaceport just north of the US-Mexico border.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+      "fullContent": "In a world of ceaseless change, one of the immutable bedrocks of US policy over the past decade and a half has been the unwavering support of Congress for NASA's Space Launch System rocket.\nMaybe it's because the rocket is bright orange.\nMaybe it's because it's super big.\nOK, in reality it's because, for a long time, the SLS rocket had a ferocious lobby behind it—particularly from aerospace giants Boeing and Northrop Grumman—and the program boasted of creating good-paying jobs in every state in the Union .\nCongress expressed its formerly undying love in periodic legislation.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
       "keywords": [
         "Ars Technica",
-        "증시·금융",
+        "글로벌·산업",
         "Ars Technica"
       ],
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
     }
   ],
   "economyNews": [
@@ -6597,6 +6588,52 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
+      "title": "美, 한국 등 동맹국에 방산 기술이전 문턱 낮춘다…내년 2월 시행",
+      "summary": "美 국무부, 국제무기거래규정 개정 사전 승인 면제 대상 부품까지 확대 한화 필리조선소도 수혜 기대미국이 한국을 비롯한 주요 동맹국에 대한 방산 수출 규제를 완화한다.",
+      "keyPoints": [
+        "美 국무부, 국제무기거래규정 개정 사전 승인 면제 대상 부품까지 확대 한화 필리조선소도 수혜 기대미국이 한국을 비롯한 주요 동맹국에 대한 방산 수출 규제를 완화한다.",
+        "입력 : 2026.12.22 22:02"
+      ],
+      "fullContent": "美 국무부, 국제무기거래규정 개정 사전 승인 면제 대상 부품까지 확대 한화 필리조선소도 수혜 기대미국이 한국을 비롯한 주요 동맹국에 대한 방산 수출 규제를 완화한다.\n입력 : 2026.12.22 22:02",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20250503.eb8172af8dae43c69352ff250c8ae86b_R.jpg",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12240747"
+    },
+    {
+      "id": "kr-02",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "02",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "\"석유 최고가격 할수만 있다면 빨리 종료할 것\"",
+      "summary": "김정관 산업통상부 장관이 올 초 중동전쟁 발발 이후 정부가 시행해온 석유 최고가격제와 관련해 \"할 수만 있다면 빨리 종료하겠다는 생각\"이라고 설명했다.",
+      "keyPoints": [
+        "김정관 산업통상부 장관이 올 초 중동전쟁 발발 이후 정부가 시행해온 석유 최고가격제와 관련해 \"할 수만 있다면 빨리 종료하겠다는 생각\"이라고 설명했다.",
+        "지난달까지만 해도 민생 안정.."
+      ],
+      "fullContent": "김정관 산업통상부 장관이 올 초 중동전쟁 발발 이후 정부가 시행해온 석유 최고가격제와 관련해 \"할 수만 있다면 빨리 종료하겠다는 생각\"이라고 설명했다.\n지난달까지만 해도 민생 안정..",
+      "image": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "keywords": [
+        "반도체·AI",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12240680"
+    },
+    {
+      "id": "kr-03",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "03",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "북적거리던 거리가 어쩌다…“임대료 못 내려” 버티다 텅 비었다 ‘초비상’",
       "summary": "북적거리던 거리가 어쩌다…“임대료 못 내려” 버티다 텅 비었다 ‘초비상’",
       "keyPoints": [
@@ -6609,7 +6646,7 @@
       "fullContent": "북적거리던 거리가 어쩌다…“임대료 못 내려” 버티다 텅 비었다 ‘초비상’\n분양가와 대출 부담에 임대료를 내리지 못한 지방 상가가 빈 채 버티고 있다.\n전국 일반상가 공실률은 관련 통계 비교가 가능한 2015년 이후 가장 높아졌다.\n22일 한국부동산원이 집계한 올해 3분기 전국 일반상가 공실률은 13.7%다.\n직전 분기보다 0.3%포인트 올랐다.",
       "image": "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261222.d348e2900f4549d2b1c8eefa259fc125_P1.png",
       "keywords": [
-        "거시·정책",
+        "환율·채권",
         "서울경제",
         "DailyBriefing"
       ],
@@ -6617,12 +6654,12 @@
       "url": "https://m.sedaily.com/article/20129979"
     },
     {
-      "id": "kr-02",
+      "id": "kr-04",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "02",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
+      "badgeNum": "04",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "“싼 맛에 사 먹었는데 이게 무슨 일이야”…마트 갔다 수입산 가격 보고 깜짝",
       "summary": "“싼 맛에 사 먹었는데 이게 무슨 일이야”…마트 갔다 수입산 가격 보고 깜짝",
       "keyPoints": [
@@ -6635,64 +6672,12 @@
       "fullContent": "“싼 맛에 사 먹었는데 이게 무슨 일이야”…마트 갔다 수입산 가격 보고 깜짝\n한우값이 오르자 수입산으로 눈을 돌린 소비자가 늘었지만 그쪽 사정도 여유롭지 않다.\n22일 축산물품질평가원에 따르면 한우 1등급 등심은 100g에 1만2183원이다.\n1등급 안심은 1만6170원으로 22.3% 올랐다.\n한 근(600g)으로 따지면 등심 7만3098원, 안심 9만7020원이다.",
       "image": "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261222.47ce6e3fec3b4799a8be3b48ed00124b_P1.png",
       "keywords": [
-        "반도체·AI",
+        "글로벌·산업",
         "서울경제",
         "DailyBriefing"
       ],
       "source": "서울경제",
       "url": "https://m.sedaily.com/article/20129971"
-    },
-    {
-      "id": "kr-03",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "03",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "퇴사한 구글 딥마인드 핵심 AI 연구원… \"AI 발전 너무 빨라\"",
-      "summary": "구글 딥마인드에서 3년간 인공지능(AI) 해석가능성(interpretability) 팀을 이끌어 온 핵심 연구원 닐 난다가 AI 개발 속도가 안전 연구를 앞지르고 있다며 전격 사임했다.",
-      "keyPoints": [
-        "구글 딥마인드에서 3년간 인공지능(AI) 해석가능성(interpretability) 팀을 이끌어 온 핵심 연구원 닐 난다가 AI 개발 속도가 안전 연구를 앞지르고 있다며 전격 사임했다.",
-        "그는 21일(현지시간) 미국 CNN 시사 프로그램에 출연해 자신의 사임 배경에 대해 \"AI가 너무 빠르게 발전하고 있다\"고 거듭 경고했다.",
-        "그는 앞서 지난 18일 자신의 소셜미디어 엑스(X)에 사임 사실을 공개하고 영국 가디언 기고문 등을 통해 AI 업계의 무리한 속도 경쟁을 강하게 비판한 바 있다.",
-        "AI 모델 내부에서 어떤 사고 과정이 이뤄지는지 파악하는 '해석가능성' 분야를 총괄해 온 난다는 현재의 AI 모델들이 점점 더 통제하기 어려워지고 있다고 진단했다.",
-        "그는 \"AI 모델들은 자신의 생각과 계획, 기만행위를 숨기는 데 점점 더 능숙해지고 있다\"며 \""
-      ],
-      "fullContent": "구글 딥마인드에서 3년간 인공지능(AI) 해석가능성(interpretability) 팀을 이끌어 온 핵심 연구원 닐 난다가 AI 개발 속도가 안전 연구를 앞지르고 있다며 전격 사임했다.\n그는 21일(현지시간) 미국 CNN 시사 프로그램에 출연해 자신의 사임 배경에 대해 \"AI가 너무 빠르게 발전하고 있다\"고 거듭 경고했다.\n그는 앞서 지난 18일 자신의 소셜미디어 엑스(X)에 사임 사실을 공개하고 영국 가디언 기고문 등을 통해 AI 업계의 무리한 속도 경쟁을 강하게 비판한 바 있다.\nAI 모델 내부에서 어떤 사고 과정이 이뤄지는지 파악하는 '해석가능성' 분야를 총괄해 온 난다는 현재의 AI 모델들이 점점 더 통제하기 어려워지고 있다고 진단했다.\n그는 \"AI 모델들은 자신의 생각과 계획, 기만행위를 숨기는 데 점점 더 능숙해지고 있다\"며 \"",
-      "image": "https://image.fnnews.com/resource/media/image/2024/04/17/202404170716027068_e.jpg",
-      "keywords": [
-        "반도체·AI",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612221154055957"
-    },
-    {
-      "id": "kr-04",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "04",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "1200억대 사기조직 소탕하고 불길 속 모녀 구하고…경찰관 8명 대한민국 공무원상",
-      "summary": "피해자만 9000여명에 달하는 1200억원대 다단계 사기 조직을 검거한 경찰관과 불길이 치솟는 주택에 뛰어들어 고립된 모녀를 구조한 경찰관 등 8명이 대한민국 공무원상을 받았다.",
-      "keyPoints": [
-        "피해자만 9000여명에 달하는 1200억원대 다단계 사기 조직을 검거한 경찰관과 불길이 치솟는 주택에 뛰어들어 고립된 모녀를 구조한 경찰관 등 8명이 대한민국 공무원상을 받았다.",
-        "제도 시행 이후 경찰청 소속 수상자로는 역대 최다 인원이다.",
-        "22일 경찰청에 따르면 제12회 대한민국 공무원상 전체 수상자 66명 가운데 경찰관 8명이 선정됐다.",
-        "훈격별로는 옥조근정훈장 1명, 근정포장 2명, 대통령표창 3명, 국무총리표창 2명이다.",
-        "대한민국 공무원상은 인사혁신처가 국민을 위해 헌신·봉사하고 우수한 업무 성과를 거둔 공무원을 선발해 수여하는 상이다."
-      ],
-      "fullContent": "피해자만 9000여명에 달하는 1200억원대 다단계 사기 조직을 검거한 경찰관과 불길이 치솟는 주택에 뛰어들어 고립된 모녀를 구조한 경찰관 등 8명이 대한민국 공무원상을 받았다.\n제도 시행 이후 경찰청 소속 수상자로는 역대 최다 인원이다.\n22일 경찰청에 따르면 제12회 대한민국 공무원상 전체 수상자 66명 가운데 경찰관 8명이 선정됐다.\n훈격별로는 옥조근정훈장 1명, 근정포장 2명, 대통령표창 3명, 국무총리표창 2명이다.\n대한민국 공무원상은 인사혁신처가 국민을 위해 헌신·봉사하고 우수한 업무 성과를 거둔 공무원을 선발해 수여하는 상이다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/10/202612101202337067_e.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612220142107124"
     },
     {
       "id": "kr-05",
@@ -6701,24 +6686,24 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "서강대, 10년만에 학생총회 개의…'대법원장 탄핵 규탄' 논의",
-      "summary": "서강대학교는 22일 조희대 대법원장 탄핵소추에 대한 규탄 결의를 논의하는 학생총회를 열었다.",
+      "title": "현대車에 불똥 튄 EU의 '유럽산 우대'…튀르키예 대통령도 뿔났다",
+      "summary": "레제프 타이이프 에르도안 튀르키예 대통령은 유럽연합(EU)이 추진하는 '메이드 인 유럽'에서 자국을 배제하는 것은 EU가 직면한 기존 문제를 해결하기보다 새로운 문제를 초래할 것이라고 경고했다.",
       "keyPoints": [
-        "서강대학교는 22일 조희대 대법원장 탄핵소추에 대한 규탄 결의를 논의하는 학생총회를 열었다.",
-        "서강대 총학생회는 이날 오후 6시 서울 마포구 서강대 청년광장에서 총회를 소집해 약 3시간 30분이 지나 정족수 902명을 채웠다.",
-        "총학생회는 학생들의 입장이 마무리된 후 오후 9시50분 기준 1052명이 참석한 가운데 개의를 선언했다.",
-        "이날 안건은 ▲국회의 대법원장 탄핵소추에 대한 규탄 결의 ▲결의 안건의 결과에 따른 후속 행동의 전반 사항을 중앙운영위원회에 위임하는 건 등 2개 안건을 논의한다.",
-        "서강대에서 학생총회가 열린 건 2016년"
+        "레제프 타이이프 에르도안 튀르키예 대통령은 유럽연합(EU)이 추진하는 '메이드 인 유럽'에서 자국을 배제하는 것은 EU가 직면한 기존 문제를 해결하기보다 새로운 문제를 초래할 것이라고 경고했다.",
+        "EU가 역내 산업 보호를 위한 무역장벽을 높이면서 튀르키예를 유럽 시장 공략의 거점으로 삼아온 현대자동차도 타격을 입을 가능성이 커졌다.",
+        "21일(현지시간) 튀르키예 국영 아나톨루 통신에 따르면, 에르도안 대통령은 \"서방 국가들이 수년간 자유무역의 혜택을 누리고도 자신들의 경쟁 우위를 지키기 위해 무역 규칙을 다시 만들고 있다\"고 비판했다.",
+        "그러면서 \"수년간 공동 생산이 이뤄져 왔고 현재 공급망 다변화를 위한 노력도 진행 중임에도 메이드 인 유럽 정책에서 튀르키예를 배제하려는 것은 명백히 정치적 결정\"이",
+        "에르도안 대통령은 \"유럽 국가들이 안보 문제에서는 튀르키예의 지원을 요청하면서 경제안보 정책에서는 튀르키예를 배제하려 한다\"고 꼬집었다."
       ],
-      "fullContent": "서강대학교는 22일 조희대 대법원장 탄핵소추에 대한 규탄 결의를 논의하는 학생총회를 열었다.\n서강대 총학생회는 이날 오후 6시 서울 마포구 서강대 청년광장에서 총회를 소집해 약 3시간 30분이 지나 정족수 902명을 채웠다.\n총학생회는 학생들의 입장이 마무리된 후 오후 9시50분 기준 1052명이 참석한 가운데 개의를 선언했다.\n이날 안건은 ▲국회의 대법원장 탄핵소추에 대한 규탄 결의 ▲결의 안건의 결과에 따른 후속 행동의 전반 사항을 중앙운영위원회에 위임하는 건 등 2개 안건을 논의한다.\n서강대에서 학생총회가 열린 건 2016년",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122222091555703_1797944955.jpg",
+      "fullContent": "레제프 타이이프 에르도안 튀르키예 대통령은 유럽연합(EU)이 추진하는 '메이드 인 유럽'에서 자국을 배제하는 것은 EU가 직면한 기존 문제를 해결하기보다 새로운 문제를 초래할 것이라고 경고했다.\nEU가 역내 산업 보호를 위한 무역장벽을 높이면서 튀르키예를 유럽 시장 공략의 거점으로 삼아온 현대자동차도 타격을 입을 가능성이 커졌다.\n21일(현지시간) 튀르키예 국영 아나톨루 통신에 따르면, 에르도안 대통령은 \"서방 국가들이 수년간 자유무역의 혜택을 누리고도 자신들의 경쟁 우위를 지키기 위해 무역 규칙을 다시 만들고 있다\"고 비판했다.\n그러면서 \"수년간 공동 생산이 이뤄져 왔고 현재 공급망 다변화를 위한 노력도 진행 중임에도 메이드 인 유럽 정책에서 튀르키예를 배제하려는 것은 명백히 정치적 결정\"이\n에르도안 대통령은 \"유럽 국가들이 안보 문제에서는 튀르키예의 지원을 요청하면서 경제안보 정책에서는 튀르키예를 배제하려 한다\"고 꼬집었다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/11/03/202611031825109449_e.jpg",
       "keywords": [
         "증시·금융",
-        "아시아경제",
+        "파이낸셜뉴스",
         "DailyBriefing"
       ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122222095386015"
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612220922102126"
     },
     {
       "id": "kr-06",
@@ -6727,24 +6712,24 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "\"한국 피자에 푹 빠졌는데\" 며칠간 엉엉 운 영국 가수…결국 피자스쿨 본사 나선 사연",
-      "summary": "뒤늦게 이를 접한 피자스쿨 본사가 직접 초대장을 보내면서 화제가 되고 있다.",
+      "title": "\"수도권서 멀수록 산업용 전기료 싸진다\"",
+      "summary": "내년 4월 1일부터 수도권에서 멀수록 산업용 전기요금이 낮아진다.",
       "keyPoints": [
-        "뒤늦게 이를 접한 피자스쿨 본사가 직접 초대장을 보내면서 화제가 되고 있다.",
-        "최근 음악 전문 매체 레코드 매거진은 공식 인스타그램 계정을 통해 영국 밴드 HMLTD와의 인터뷰 내용을 공개했다.",
-        "HMLTD는 2015년 데뷔한 4인조 록밴드다.",
-        "인터뷰에서 밴드 멤버들은 지난해 3월 한국을 방문했을 당시 먹었던 피자스쿨 피자를 잊지 못한다고 밝혔다.",
-        "이들은 피자스쿨에 대한 애정을 담아 '피자스쿨 헌정곡'까지 제작해 부를"
+        "내년 4월 1일부터 수도권에서 멀수록 산업용 전기요금이 낮아진다.",
+        "전국을 11개 지역으로 나눠 ㎾h당 최대 17.4원을 깎아주는 방식이다.",
+        "정부는 지역별 인하폭이 확정되지 않아 얼어붙었던 기업 전력구매계약(PPA) 시장도 이를 기준으로 다시 열릴 것으로 보고 있다.",
+        "기후에너지환경부는 22일 국무회의에서 이 같은 내용의 '산업용 지역요금제 추진계획'을 보고했다.",
+        "2024년 6월 시행된 분산에너지 활성화 특별법에 근거해 정부와 한국전력이 설계했으며, 올해 8월 공청회를 거쳐 최종안을 확정했다."
       ],
-      "fullContent": "뒤늦게 이를 접한 피자스쿨 본사가 직접 초대장을 보내면서 화제가 되고 있다.\n최근 음악 전문 매체 레코드 매거진은 공식 인스타그램 계정을 통해 영국 밴드 HMLTD와의 인터뷰 내용을 공개했다.\nHMLTD는 2015년 데뷔한 4인조 록밴드다.\n인터뷰에서 밴드 멤버들은 지난해 3월 한국을 방문했을 당시 먹었던 피자스쿨 피자를 잊지 못한다고 밝혔다.\n이들은 피자스쿨에 대한 애정을 담아 '피자스쿨 헌정곡'까지 제작해 부를",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122221170255696_1797941822.png",
+      "fullContent": "내년 4월 1일부터 수도권에서 멀수록 산업용 전기요금이 낮아진다.\n전국을 11개 지역으로 나눠 ㎾h당 최대 17.4원을 깎아주는 방식이다.\n정부는 지역별 인하폭이 확정되지 않아 얼어붙었던 기업 전력구매계약(PPA) 시장도 이를 기준으로 다시 열릴 것으로 보고 있다.\n기후에너지환경부는 22일 국무회의에서 이 같은 내용의 '산업용 지역요금제 추진계획'을 보고했다.\n2024년 6월 시행된 분산에너지 활성화 특별법에 근거해 정부와 한국전력이 설계했으며, 올해 8월 공청회를 거쳐 최종안을 확정했다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/22/202612221112595480_e.png",
       "keywords": [
         "거시·정책",
-        "아시아경제",
+        "파이낸셜뉴스",
         "DailyBriefing"
       ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122221293562194"
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612221059530025"
     },
     {
       "id": "kr-07",
@@ -6753,6 +6738,58 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "'尹 퇴진' 외쳤던 서울대, 2년 만에 '曺 탄핵 규탄' 결의",
+      "summary": "서울대학교 학생들이 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했다.",
+      "keyPoints": [
+        "서울대학교 학생들이 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했다.",
+        "12·3 비상계엄 당시 윤석열 전 대통령의 퇴진을 요구하며 학생총회를 연 지 2년 만이다.서울대 총학생회 단과대학생회장연석회의 운영위원회(연운위)는 23일 오전 12시2분께 서울 관악구 관악캠퍼스 아크로폴리스 광장에서 열린 전체학생총회에서 '국회의 대법원장 탄핵소추에 대한 규탄 결의에 관한 건'을 찬성률 95.85%로 가결했다.",
+        "표결에 참여한 2410명 중 2310명이 찬성했다.",
+        "반대는 31명, 기권은 50명, 무효는 19명이었다.",
+        "찬성률 95.9%…2410명 중 2310명 삼권분립 놓고 찬반 엇갈린 해석 후속행동 위임안 가결 시 총궐기"
+      ],
+      "fullContent": "서울대학교 학생들이 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했다.\n12·3 비상계엄 당시 윤석열 전 대통령의 퇴진을 요구하며 학생총회를 연 지 2년 만이다.서울대 총학생회 단과대학생회장연석회의 운영위원회(연운위)는 23일 오전 12시2분께 서울 관악구 관악캠퍼스 아크로폴리스 광장에서 열린 전체학생총회에서 '국회의 대법원장 탄핵소추에 대한 규탄 결의에 관한 건'을 찬성률 95.85%로 가결했다.\n표결에 참여한 2410명 중 2310명이 찬성했다.\n반대는 31명, 기권은 50명, 무효는 19명이었다.\n찬성률 95.9%…2410명 중 2310명 삼권분립 놓고 찬반 엇갈린 해석 후속행동 위임안 가결 시 총궐기",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122300270455717_1797953225.jpg",
+      "keywords": [
+        "반도체·AI",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026122300360616002"
+    },
+    {
+      "id": "kr-08",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "08",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "2차 공공기관 이전 발표 코앞 … 박완수 경남지사 \"도 산하 공공기관·부서 재배치 검토하라\"",
+      "summary": "박완수 경남도지사가 정부의 2차 공공기관 지방 이전 추진에 맞춰 도 단위 공공기관 재배치와 서부청사 활용 방안 검토를 지시했다.",
+      "keyPoints": [
+        "박완수 경남도지사가 정부의 2차 공공기관 지방 이전 추진에 맞춰 도 단위 공공기관 재배치와 서부청사 활용 방안 검토를 지시했다.",
+        "박 도지사는 22일 실·국 본부장 회의에서 \"정부의 2차 공공기관 지방 이전 계획 발표를 앞두고 있다\"라며 \"국가균형발전 정책 취지를 도내 균형발전에도 이어갈 수 있도록 도 단위 기관과 부서의 배치 현황을 점검하라\"고 주문했다.",
+        "이어 \"도 단위 기관 재배치 기준은 균형발전\"이라며 \"기존에 검토해 온 자료를 토대로 지역별 배치 여건과 기관별 기능 등을 종합적으로 살펴보라\"고 당부했다.",
+        "박완수 경남도지사가 실·국 본부장 회의에서 정부의 2차 공공기관 이전 발표를 앞두고 도 산하 공공기관 및 부서 재배치 검토를 지시하고 있다.",
+        "박 지사는 또 \"정부 공공기관 이전에 따라 진주의 경남혁신도시 여건 등이 변할 것\"이라며 \"변화를 고려해 서부청사에 입주한 도 단위 기관과 부서 배치, 청사 활용방안을 함께 검토해 달라\"고 했다."
+      ],
+      "fullContent": "박완수 경남도지사가 정부의 2차 공공기관 지방 이전 추진에 맞춰 도 단위 공공기관 재배치와 서부청사 활용 방안 검토를 지시했다.\n박 도지사는 22일 실·국 본부장 회의에서 \"정부의 2차 공공기관 지방 이전 계획 발표를 앞두고 있다\"라며 \"국가균형발전 정책 취지를 도내 균형발전에도 이어갈 수 있도록 도 단위 기관과 부서의 배치 현황을 점검하라\"고 주문했다.\n이어 \"도 단위 기관 재배치 기준은 균형발전\"이라며 \"기존에 검토해 온 자료를 토대로 지역별 배치 여건과 기관별 기능 등을 종합적으로 살펴보라\"고 당부했다.\n박완수 경남도지사가 실·국 본부장 회의에서 정부의 2차 공공기관 이전 발표를 앞두고 도 산하 공공기관 및 부서 재배치 검토를 지시하고 있다.\n박 지사는 또 \"정부 공공기관 이전에 따라 진주의 경남혁신도시 여건 등이 변할 것\"이라며 \"변화를 고려해 서부청사에 입주한 도 단위 기관과 부서 배치, 청사 활용방안을 함께 검토해 달라\"고 했다.",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122300321855719_1797953538.jpg",
+      "keywords": [
+        "환율·채권",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026122300330411219"
+    },
+    {
+      "id": "kr-09",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "09",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
       "summary": "상미당홀딩스의 IT·디지털 솔루션 계열사 섹타나인에서 전자지급결제대행(PG) 서비스 이용 고객의 개인정보가 추...",
       "keyPoints": [
@@ -6765,7 +6802,7 @@
       "fullContent": "상미당홀딩스의 IT·디지털 솔루션 계열사 섹타나인에서 전자지급결제대행(PG) 서비스 이용 고객의 개인정보가 추...\n가맹점 관리자 계정 침해 사고 후속 조사 중 추가 확인\n섹타나인은 지난달 6일 발생한 가맹점 관리자 계정 침해 사고와 관련해 원인과 피해 범위를 조사하던 중 지난 20일 개인정보 추가 유출 사실을 확인했다고 전날 공지했다.\n섹타나인은 지난달 이 사고와 관련해 구매자명과 마스킹 된 카드번호, 카드사 정보 등이 유출됐다고 밝힌 바 있다.\n이번에 추가로 확인된 유출 정보에는 주민등록번호와 고유식별번호, 이름, 계좌번호, 생년월일, 휴대전화 번호, IP주소, 카드 유효기간 등이 포함됐다.",
       "image": "https://img.yna.co.kr/photo/cms/2022/05/21/11/PCM20220521000111003_P2.jpg",
       "keywords": [
-        "반도체·AI",
+        "글로벌·산업",
         "연합뉴스",
         "DailyBriefing"
       ],
@@ -6773,10 +6810,10 @@
       "url": "https://www.yna.co.kr/view/AKR20261222179000030"
     },
     {
-      "id": "kr-08",
+      "id": "kr-10",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "08",
+      "badgeNum": "10",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
@@ -6799,12 +6836,12 @@
       "url": "https://www.yna.co.kr/view/AKR20261222176700030"
     },
     {
-      "id": "kr-09",
+      "id": "kr-11",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "09",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
+      "badgeNum": "11",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "“4년 만에 드디어 찾아올까”…데이터로 따져본 산타랠리의 비밀 [데이터로 읽는 자산시장]",
       "summary": "크리스마스가 다가오면 아이들만큼이나 산타클로스를 기다리는 사람들이 있다.",
       "keyPoints": [
@@ -6817,7 +6854,7 @@
       "fullContent": "크리스마스가 다가오면 아이들만큼이나 산타클로스를 기다리는 사람들이 있다.\n바로 주식시장에 참여하는 투자자들이다.\n그런데 최근 3년간 미국 주식시장에는 산타클로스가 찾아오지 않았다...\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
       "image": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261221.cbdba46281b743df8fbd31c26e7cd546_R.jpg",
       "keywords": [
-        "글로벌·산업",
+        "거시·정책",
         "매일경제 증권",
         "DailyBriefing"
       ],
@@ -6825,12 +6862,12 @@
       "url": "https://www.mk.co.kr/news/stock/12240703"
     },
     {
-      "id": "kr-10",
+      "id": "kr-12",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "10",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
+      "badgeNum": "12",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
       "summary": "상상인이 보유 중인 자기주식 전량을 소각한다.",
       "keyPoints": [
@@ -6841,7 +6878,7 @@
       "fullContent": "상상인이 보유 중인 자기주식 전량을 소각한다.\n소각 규모는 발행주식 총수의 약 7.3%에 해당한다.\n상상인은 22일 이사회를 열고 자기주식 401만 8938주를 소각하기로 의결했다..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.5b00c747bbc5474e9a9d0e82dc88f89a_R.jpg",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "매일경제 증권",
         "DailyBriefing"
       ],
@@ -6849,10 +6886,10 @@
       "url": "https://www.mk.co.kr/news/stock/12240669"
     },
     {
-      "id": "kr-11",
+      "id": "kr-13",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "11",
+      "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "“유치 경쟁 차별화”…미래에셋증권, 개인용 국채 예탁금이용료율 올린다",
@@ -6875,12 +6912,12 @@
       "url": "https://m.sedaily.com/article/20129935"
     },
     {
-      "id": "kr-12",
+      "id": "kr-14",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
+      "badgeNum": "14",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "ETF 상품 경쟁에 인재 확보 전쟁…실무진부터 팀장급까지 연쇄 이동",
       "summary": "ETF 상품 경쟁에 인재 확보 전쟁…실무진부터 팀장급까지 연쇄 이동",
       "keyPoints": [
@@ -6893,58 +6930,12 @@
       "fullContent": "ETF 상품 경쟁에 인재 확보 전쟁…실무진부터 팀장급까지 연쇄 이동\n국내 상장지수펀드(ETF) 시장이 빠르게 성장하면서 자산운용사 간 전문인력 확보 경쟁이 치열해지고 있다.\n대형 운용사들이 시장점유율 확대를 위해 상품 개발과 운용 역량을 강화하는 가운데 중소형 운용사들도 잇따라 ETF 시장에 뛰어들면서 인력 수요가 커지는 모습이다.\n22일 금융투자 업계에 따르면 최근 삼성자산운용 ETF 상품개발팀 중견급 인력 2명이 한국투자신탁운용과 신한자산운용으로 각각 자리를 옮겼다.\n미래에셋자산운용은 올해 NH아문디자산운용 운용역 2명과 하나자산운용 출신 김상율 본부장을 영입했다.",
       "image": "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261222.efc5b6a961ab4004b0dcc8be9193a09b_P1.jpg",
       "keywords": [
-        "반도체·AI",
+        "글로벌·산업",
         "서울경제 마켓시그널",
         "DailyBriefing"
       ],
       "source": "서울경제 마켓시그널",
       "url": "https://m.sedaily.com/article/20129932"
-    },
-    {
-      "id": "kr-13",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "13",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "美, 한국 등 동맹국에 방산 기술이전 문턱 낮춘다…내년 2월 시행",
-      "summary": "美 국무부, 국제무기거래규정 개정 사전 승인 면제 대상 부품까지 확대 한화 필리조선소도 수혜 기대미국이 한국을 비롯한 주요 동맹국에 대한 방산 수출 규제를 완화한다.",
-      "keyPoints": [
-        "美 국무부, 국제무기거래규정 개정 사전 승인 면제 대상 부품까지 확대 한화 필리조선소도 수혜 기대미국이 한국을 비롯한 주요 동맹국에 대한 방산 수출 규제를 완화한다.",
-        "입력 : 2026.12.22 22:02"
-      ],
-      "fullContent": "美 국무부, 국제무기거래규정 개정 사전 승인 면제 대상 부품까지 확대 한화 필리조선소도 수혜 기대미국이 한국을 비롯한 주요 동맹국에 대한 방산 수출 규제를 완화한다.\n입력 : 2026.12.22 22:02",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20250503.eb8172af8dae43c69352ff250c8ae86b_R.jpg",
-      "keywords": [
-        "환율·채권",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/business/12240747"
-    },
-    {
-      "id": "kr-14",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "\"석유 최고가격 할수만 있다면 빨리 종료할 것\"",
-      "summary": "김정관 산업통상부 장관이 올 초 중동전쟁 발발 이후 정부가 시행해온 석유 최고가격제와 관련해 \"할 수만 있다면 빨리 종료하겠다는 생각\"이라고 설명했다.",
-      "keyPoints": [
-        "김정관 산업통상부 장관이 올 초 중동전쟁 발발 이후 정부가 시행해온 석유 최고가격제와 관련해 \"할 수만 있다면 빨리 종료하겠다는 생각\"이라고 설명했다.",
-        "지난달까지만 해도 민생 안정.."
-      ],
-      "fullContent": "김정관 산업통상부 장관이 올 초 중동전쟁 발발 이후 정부가 시행해온 석유 최고가격제와 관련해 \"할 수만 있다면 빨리 종료하겠다는 생각\"이라고 설명했다.\n지난달까지만 해도 민생 안정..",
-      "image": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12240680"
     },
     {
       "id": "kr-15",
@@ -6974,8 +6965,8 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "16",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "[포토] 2026년을 빛낸 금융인들",
       "summary": "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능",
       "keyPoints": [
@@ -6987,7 +6978,7 @@
       "fullContent": "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능\n입력 : 2026.12.22 17:45 업데이트 : 2026.12.22 19:35 닫기\n“뭐가 삼다수야?”…편의점서 파는 무라벨 생수병, 소비자들 ‘혼란’ 내년 1월부터 무라벨 생수병 본격화 제품 식별력 높이려 디자인 바꾸기도 친환경 살리며 소비자 알권리 보장을“어?",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01160101000002_L00.jpg",
       "keywords": [
-        "거시·정책",
+        "환율·채권",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7022,8 +7013,8 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "18",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "서비스업 키우고 '7대 미래기술' 4조원 투입",
       "summary": "정부가 반도체 호황을 발판으로 삼아 성장동력 다변화에 나선다.",
       "keyPoints": [
@@ -7033,7 +7024,7 @@
       "fullContent": "정부가 반도체 호황을 발판으로 삼아 성장동력 다변화에 나선다.\n차세대 소형모듈원자로(SMR) 등 7대 미래기술에 내년 4조원을 투입하고 고용 창출 효과가 큰 서비스업을 새 성장축으..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01110104000003_L00.jpg",
       "keywords": [
-        "환율·채권",
+        "증시·금융",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7045,8 +7036,8 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "19",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "노인 일자리 130만개까지 늘린다…활동비 인상도 검토",
       "summary": "정부가 내년 공공·민간 일자리와 직업훈련 지원 대상을 올해보다 50만명 이상 늘려 239만명 규모로 확대한다.",
       "keyPoints": [
@@ -7056,7 +7047,7 @@
       "fullContent": "정부가 내년 공공·민간 일자리와 직업훈련 지원 대상을 올해보다 50만명 이상 늘려 239만명 규모로 확대한다.\n공공기관 청년 채용 목표를 높이고 국민의 직무 역량 개발을 지원하기 ..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01160104000001_L00.jpg",
       "keywords": [
-        "글로벌·산업",
+        "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7068,8 +7059,8 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "20",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "코로나 연체 빚 5조 조정 … 140만명에 저리대출",
       "summary": "정부가 내년 서민·청년·소상공인 약 140만명에게 정부 직접대출과 보증을 통해 저금리 자금을 공급한다.",
       "keyPoints": [
@@ -7079,7 +7070,7 @@
       "fullContent": "정부가 내년 서민·청년·소상공인 약 140만명에게 정부 직접대출과 보증을 통해 저금리 자금을 공급한다.\n금융취약계층에 소액 긴급자금을 빌려주는 '민생지킴크레딧'을 출시하고, 미취업..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01160103000002_S00.jpg",
       "keywords": [
-        "증시·금융",
+        "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7093,23 +7084,23 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "UK government borrows less than expected in November",
-      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "keyPoints": [
-        "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-        "By Dearbail Jordan Business reporter",
-        "Published 22 December 2026, 07:24 GMT Updated 4 hours ago",
-        "Topic: UK government borrows less than expected in November."
+        "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+        "By Malcolm Prior Rural affairs producer",
+        "Rural affairs producer",
+        "Published 42 minutes ago"
       ],
-      "fullContent": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.\nBy Dearbail Jordan Business reporter\nPublished 22 December 2026, 07:24 GMT Updated 4 hours ago\nTopic: UK government borrows less than expected in November.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+      "fullContent": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.\nBy Malcolm Prior Rural affairs producer\nRural affairs producer\nPublished 42 minutes ago",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
       "keywords": [
         "거시·정책",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-02",
@@ -7123,10 +7114,10 @@
       "keyPoints": [
         "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
         "By Ana Faguy , Washington DC and Jonathan Josephs",
-        "Published 21 December 2026 Updated 11 minutes ago",
+        "Published 21 December 2026 Updated 1 hour ago",
         "Published 21 December 2026"
       ],
-      "fullContent": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.\nBy Ana Faguy , Washington DC and Jonathan Josephs\nPublished 21 December 2026 Updated 11 minutes ago\nPublished 21 December 2026",
+      "fullContent": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.\nBy Ana Faguy , Washington DC and Jonathan Josephs\nPublished 21 December 2026 Updated 1 hour ago\nPublished 21 December 2026",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "keywords": [
         "반도체·AI",
@@ -7143,23 +7134,23 @@
       "badgeNum": "03",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "title": "UK government borrows less than expected in November",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
       "keyPoints": [
-        "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-        "By Jessica Lamb and Tom Gerken , Technology reporter",
-        "Published 22 December 2026, 07:54 GMT Updated 4 hours ago",
-        "Topic: HMRC denies 'covering up' hack stealing 8.5 million people's data."
+        "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+        "By Dearbail Jordan Business reporter",
+        "Published 22 December 2026, 07:24 GMT Updated 5 hours ago",
+        "Topic: UK government borrows less than expected in November."
       ],
-      "fullContent": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.\nBy Jessica Lamb and Tom Gerken , Technology reporter\nPublished 22 December 2026, 07:54 GMT Updated 4 hours ago\nTopic: HMRC denies 'covering up' hack stealing 8.5 million people's data.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+      "fullContent": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.\nBy Dearbail Jordan Business reporter\nPublished 22 December 2026, 07:24 GMT Updated 5 hours ago\nTopic: UK government borrows less than expected in November.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
       "keywords": [
         "환율·채권",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-04",
@@ -7173,10 +7164,10 @@
       "keyPoints": [
         "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
         "By Laura Cress Technology reporter",
-        "Published 2 hours ago",
+        "Published 3 hours ago",
         "Topic: Roblox sued for 'empty promises' over child safety."
       ],
-      "fullContent": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.\nBy Laura Cress Technology reporter\nPublished 2 hours ago\nTopic: Roblox sued for 'empty promises' over child safety.",
+      "fullContent": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.\nBy Laura Cress Technology reporter\nPublished 3 hours ago\nTopic: Roblox sued for 'empty promises' over child safety.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
       "keywords": [
         "글로벌·산업",
@@ -7193,22 +7184,21 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
-      "summary": "So says Danni Hewson, head of financial analysis at AJ Bell , who explains: “While the headline figure suggests the economy was still moving in the...",
+      "title": "UK borrows less than expected in November as debt interest rates fall",
+      "summary": "The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chance...",
       "keyPoints": [
-        "So says Danni Hewson, head of financial analysis at AJ Bell , who explains: “While the headline figure suggests the economy was still moving in the right direction between July and September, the picture for households is considerably less rosy.",
-        "“Real disposable income per head flatlined in the third quarter, suggesting that despite economic growth, many families weren’t feeling any better off as cost-of-living pressures continued to bite.",
-        "Topic: Oil price jumps over 3% after latest Middle East tanker attacks – business live."
+        "The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts.",
+        "Topic: UK borrows less than expected in November as debt interest rates fall."
       ],
-      "fullContent": "So says Danni Hewson, head of financial analysis at AJ Bell , who explains: “While the headline figure suggests the economy was still moving in the right direction between July and September, the picture for households is considerably less rosy.\n“Real disposable income per head flatlined in the third quarter, suggesting that despite economic growth, many families weren’t feeling any better off as cost-of-living pressures continued to bite.\nTopic: Oil price jumps over 3% after latest Middle East tanker attacks – business live.",
-      "image": "https://i.guim.co.uk/img/media/776024eb6cc370561cfb8135e86378088264ec22/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3e5fe5cb22bc8cb979350c58143881b0",
+      "fullContent": "The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts.\nTopic: UK borrows less than expected in November as debt interest rates fall.",
+      "image": "https://i.guim.co.uk/img/media/e24c3311bd312e9e951d81ec64ae1697057626a9/543_359_6026_4821/master/6026.jpg?width=140&quality=85&auto=format&fit=max&s=f3d3b7076fb9ee2bb93f5a6f1b219559",
       "keywords": [
         "증시·금융",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+      "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons"
     },
     {
       "id": "gl-06",
@@ -7320,7 +7310,7 @@
         "Topic: Christmas tree indicator points to cautious consumer spending."
       ],
       "fullContent": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.\nTopic: Christmas tree indicator points to cautious consumer spending.",
-      "image": "https://image.cnbcfm.com/api/v1/image/106781102-16045781512020-11-05t075555z_338560111_rc2vwj94hwvx_rtrmadp_0_usa-holidayshopping.jpeg?v=1604578212&w=1920&h=1080",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573321-1797952941566-108573321-1797522811966-gettyimages-2308329996-2308329996.jpg?v=1797952957&w=1920&h=1080",
       "keywords": [
         "증시·금융",
         "CNBC Finance",
@@ -7380,23 +7370,23 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "13",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
+      "summary": "“Her employer does not offer any retirement plan.”",
       "keyPoints": [
-        "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-        "Topic: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?."
+        "“Her employer does not offer any retirement plan.”",
+        "Topic: ‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?."
       ],
-      "fullContent": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.\nTopic: ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?.",
-      "image": "https://images.mktw.net/im-88436405",
+      "fullContent": "“Her employer does not offer any retirement plan.”\nTopic: ‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?.",
+      "image": "https://images.mktw.net/im-27274251",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
     },
     {
       "id": "gl-14",
@@ -7405,21 +7395,22 @@
       "badgeNum": "14",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "You could have over $400 in unused perks hiding in your subscriptions",
-      "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "summary": "For decades, the paycheck got you out of bed.",
       "keyPoints": [
-        "Time to check whether those recurring charges are worth your hard-earned money.",
-        "Topic: You could have over $400 in unused perks hiding in your subscriptions."
+        "For decades, the paycheck got you out of bed.",
+        "Now, you need a new reason.",
+        "Topic: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.."
       ],
-      "fullContent": "Time to check whether those recurring charges are worth your hard-earned money.\nTopic: You could have over $400 in unused perks hiding in your subscriptions.",
-      "image": "https://images.mktw.net/im-04074073",
+      "fullContent": "For decades, the paycheck got you out of bed.\nNow, you need a new reason.\nTopic: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one..",
+      "image": "https://images.mktw.net/im-29492890",
       "keywords": [
         "글로벌·산업",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
     },
     {
       "id": "gl-15",
@@ -7428,21 +7419,21 @@
       "badgeNum": "15",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
-      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
       "keyPoints": [
-        "“We’re both married, and over the decades we’ve raised children.”",
-        "Topic: My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?."
+        "“If they can afford a $1,000 dog, they don’t need my help.”",
+        "Topic: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?."
       ],
-      "fullContent": "“We’re both married, and over the decades we’ve raised children.”\nTopic: My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?.",
-      "image": "https://images.mktw.net/im-00924947",
+      "fullContent": "“If they can afford a $1,000 dog, they don’t need my help.”\nTopic: I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?.",
+      "image": "https://images.mktw.net/im-45176413",
       "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7451,14 +7442,14 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "UK Data Strengthens Benign End to Year",
-      "summary": "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie about the UK third-quarter GDP growth on Bloomberg's \"The Opening Trade.\" (S...",
+      "title": "US Consumer Confidence Drops, Reversing Post-Election Gains",
+      "summary": "US consumer confidence fell in December as Americans downgraded their view of the economy and the labor market, giving up almost all of the gains t...",
       "keyPoints": [
-        "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie about the UK third-quarter GDP growth on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
+        "US consumer confidence fell in December as Americans downgraded their view of the economy and the labor market, giving up almost all of the gains that followed last month’s midterm elections.",
         "Source: Bloomberg Markets (거시·정책).",
-        "Topic: UK Data Strengthens Benign End to Year."
+        "Topic: US Consumer Confidence Drops, Reversing Post-Election Gains."
       ],
-      "fullContent": "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie about the UK third-quarter GDP growth on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)\nSource: Bloomberg Markets (거시·정책).\nTopic: UK Data Strengthens Benign End to Year.",
+      "fullContent": "US consumer confidence fell in December as Americans downgraded their view of the economy and the labor market, giving up almost all of the gains that followed last month’s midterm elections.\nSource: Bloomberg Markets (거시·정책).\nTopic: US Consumer Confidence Drops, Reversing Post-Election Gains.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7466,32 +7457,31 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains"
     },
     {
       "id": "gl-17",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "17",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears",
-      "summary": "Caterpillar Inc.",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
+      "summary": "Canadian stocks are heading toward their fourth straight year of gains — a rare winning streak that may have more room to run — as an unraveling gl...",
       "keyPoints": [
-        "Caterpillar Inc.",
-        "shares are stumbling toward their weakest year since 2018 as the machinery giant finds itself at the mercy of the artificial intelligence trade.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears."
+        "Canadian stocks are heading toward their fourth straight year of gains — a rare winning streak that may have more room to run — as an unraveling global AI trade and an infrastructure push cause investors to pile into old economy sectors.",
+        "Source: Bloomberg Markets (증시·금융).",
+        "Topic: Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007."
       ],
-      "fullContent": "Caterpillar Inc.\nshares are stumbling toward their weakest year since 2018 as the machinery giant finds itself at the mercy of the artificial intelligence trade.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears.",
+      "fullContent": "Canadian stocks are heading toward their fourth straight year of gains — a rare winning streak that may have more room to run — as an unraveling global AI trade and an infrastructure push cause investors to pile into old economy sectors.\nSource: Bloomberg Markets (증시·금융).\nTopic: Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007.",
       "image": "",
       "keywords": [
-        "반도체·AI",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007"
     },
     {
       "id": "gl-18",
@@ -7500,31 +7490,6 @@
       "badgeNum": "18",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "keyPoints": [
-        "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-        "By Osmond Chia Business reporter",
-        "Published 22 December 2026, 01:59 GMT Updated 02:55 GMT",
-        "Topic: US passes bill to ban prediction market bets on death and war."
-      ],
-      "fullContent": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.\nBy Osmond Chia Business reporter\nPublished 22 December 2026, 01:59 GMT Updated 02:55 GMT\nTopic: US passes bill to ban prediction market bets on death and war.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-      "keywords": [
-        "반도체·AI",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-19",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "19",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
       "title": "'They could end up being your boss': The risks and rewards of workplace romances",
       "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
       "keyPoints": [
@@ -7536,12 +7501,38 @@
       "fullContent": "Many relationships start at work, despite there being a host of emotional and professional risks.\nBy Anuk Weerawardana Business reporter\nPublished 22 December 2026, 00:01 GMT\nTopic: 'They could end up being your boss': The risks and rewards of workplace romances.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
       "keywords": [
-        "환율·채권",
+        "반도체·AI",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-19",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "19",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "keyPoints": [
+        "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+        "Published 22 December 2026, 00:41 GMT Updated 8 hours ago",
+        "22 December 2026, 00:41 GMT",
+        "Em Chikan was in a bad mood when a man knocked on her door claiming there was a problem with her roof.",
+        "\"I said 'what do you want?' I wasn't very nice,\" she says."
+      ],
+      "fullContent": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.\nPublished 22 December 2026, 00:41 GMT Updated 8 hours ago\n22 December 2026, 00:41 GMT\nEm Chikan was in a bad mood when a man knocked on her door claiming there was a problem with her roof.\n\"I said 'what do you want?' I wasn't very nice,\" she says.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg",
+      "keywords": [
+        "환율·채권",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-20",
@@ -7550,32 +7541,26 @@
       "badgeNum": "20",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
       "keyPoints": [
-        "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-        "Published 22 December 2026, 00:41 GMT Updated 7 hours ago",
-        "22 December 2026, 00:41 GMT",
-        "Em Chikan was in a bad mood when a man knocked on her door claiming there was a problem with her roof.",
-        "\"I said 'what do you want?' I wasn't very nice,\" she says."
+        "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+        "By Jessica Lamb and Tom Gerken , Technology reporter",
+        "Published 22 December 2026, 07:54 GMT Updated 5 hours ago",
+        "Topic: HMRC denies 'covering up' hack stealing 8.5 million people's data."
       ],
-      "fullContent": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.\nPublished 22 December 2026, 00:41 GMT Updated 7 hours ago\n22 December 2026, 00:41 GMT\nEm Chikan was in a bad mood when a man knocked on her door claiming there was a problem with her roof.\n\"I said 'what do you want?' I wasn't very nice,\" she says.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg",
+      "fullContent": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.\nBy Jessica Lamb and Tom Gerken , Technology reporter\nPublished 22 December 2026, 07:54 GMT Updated 5 hours ago\nTopic: HMRC denies 'covering up' hack stealing 8.5 million people's data.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
       "keywords": [
         "글로벌·산업",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schedule": [
-    {
-      "date": "2026-12-22 (화)",
-      "category": "정규장",
-      "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 섹터 수급 동향 점검"
-    },
     {
       "date": "2026-12-23 (수)",
       "category": "거시지표",
@@ -7640,6 +7625,11 @@
       "date": "2027-01-04 (월)",
       "category": "증시·수급",
       "desc": "미국 주간 증시 개장(23:30 KST) 및 주간 글로벌 수급·연준 인사 발언 점검"
+    },
+    {
+      "date": "2027-01-05 (화)",
+      "category": "정규장",
+      "desc": "미국 증시 정규장 개장(23:30 KST) 및 주요 섹터 수급 동향 점검"
     }
   ]
 }
