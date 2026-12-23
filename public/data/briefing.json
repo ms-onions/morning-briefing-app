@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 23일(Wed) 13:00 KST",
+  "updatedAt": "2026년 12월 23일(Wed) 14:00 KST",
   "dateStr": "2026-12-23",
   "indices": [
     {
@@ -199,7 +199,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 7349.16
+            "value": 7318.07
           }
         ],
         "monthly": [
@@ -297,7 +297,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7349.16
+            "value": 7318.07
           }
         ]
       }
@@ -306,9 +306,9 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24745.98,
-      "diff": -271.3,
-      "pct": -1.08,
+      "price": 25017.28,
+      "diff": 129.1,
+      "pct": 0.52,
       "history": {
         "daily": [
           {
@@ -390,10 +390,6 @@
           {
             "date": "12-21",
             "value": 25017.28
-          },
-          {
-            "date": "12-22",
-            "value": 24745.98
           }
         ],
         "weekly": [
@@ -803,7 +799,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 49799.8
+            "value": 49781.23
           }
         ],
         "monthly": [
@@ -901,7 +897,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49799.8
+            "value": 49781.23
           }
         ]
       }
@@ -910,9 +906,9 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2676.87,
-      "diff": -18.79,
-      "pct": -0.7,
+      "price": 2695.66,
+      "diff": 8.49,
+      "pct": 0.32,
       "history": {
         "daily": [
           {
@@ -994,10 +990,6 @@
           {
             "date": "12-21",
             "value": 2695.66
-          },
-          {
-            "date": "12-22",
-            "value": 2676.87
           }
         ],
         "weekly": [
@@ -1213,17 +1205,13 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 44.1,
-      "prev": 40.1,
-      "diff": 4.0,
-      "pct": 9.98,
+      "score": 44.0,
+      "prev": 44.1,
+      "diff": -0.1,
+      "pct": -0.23,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
-          {
-            "date": "11-12",
-            "value": 40.3
-          },
           {
             "date": "11-13",
             "value": 37.4
@@ -1334,157 +1322,161 @@
           },
           {
             "date": "12-22",
-            "value": 44.1
+            "value": 44.0
           },
           {
             "date": "12-23",
-            "value": 44.1
+            "value": 44.0
+          },
+          {
+            "date": "12-23",
+            "value": 44.0
           }
         ],
         "weekly": [
           {
-            "date": "26.04.10",
-            "value": 38.1
+            "date": "26.04.13",
+            "value": 41.0
           },
           {
-            "date": "26.04.17",
-            "value": 68.6
+            "date": "26.04.20",
+            "value": 70.0
           },
           {
-            "date": "26.04.24",
-            "value": 65.4
+            "date": "26.04.27",
+            "value": 66.3
           },
           {
-            "date": "26.05.01",
-            "value": 71.2
+            "date": "26.05.04",
+            "value": 66.9
           },
           {
-            "date": "26.05.08",
-            "value": 67.3
+            "date": "26.05.11",
+            "value": 66.6
           },
           {
-            "date": "26.05.15",
-            "value": 63.2
+            "date": "26.05.18",
+            "value": 62.1
           },
           {
-            "date": "26.05.22",
-            "value": 58.2
+            "date": "26.05.26",
+            "value": 59.8
           },
           {
-            "date": "26.06.01",
-            "value": 59.5
+            "date": "26.06.02",
+            "value": 57.0
           },
           {
-            "date": "26.06.08",
-            "value": 39.4
+            "date": "26.06.09",
+            "value": 33.8
           },
           {
-            "date": "26.06.15",
-            "value": 40.1
+            "date": "26.06.16",
+            "value": 39.5
           },
           {
-            "date": "26.06.23",
-            "value": 28.5
+            "date": "26.06.24",
+            "value": 26.5
           },
           {
-            "date": "26.06.30",
-            "value": 30.0
+            "date": "26.07.01",
+            "value": 31.6
           },
           {
-            "date": "26.07.08",
-            "value": 38.6
+            "date": "26.07.09",
+            "value": 44.7
           },
           {
-            "date": "26.07.15",
-            "value": 44.4
-          },
-          {
-            "date": "26.07.22",
-            "value": 44.4
-          },
-          {
-            "date": "26.07.29",
-            "value": 25.6
-          },
-          {
-            "date": "26.08.05",
-            "value": 60.2
-          },
-          {
-            "date": "26.08.12",
-            "value": 61.7
-          },
-          {
-            "date": "26.08.19",
-            "value": 56.6
-          },
-          {
-            "date": "26.08.26",
-            "value": 53.9
-          },
-          {
-            "date": "26.09.02",
-            "value": 46.1
-          },
-          {
-            "date": "26.09.10",
-            "value": 31.9
-          },
-          {
-            "date": "26.09.17",
-            "value": 29.5
-          },
-          {
-            "date": "26.09.24",
-            "value": 34.5
-          },
-          {
-            "date": "26.10.01",
-            "value": 29.2
-          },
-          {
-            "date": "26.10.08",
-            "value": 39.2
-          },
-          {
-            "date": "26.10.15",
-            "value": 32.0
-          },
-          {
-            "date": "26.10.22",
-            "value": 20.0
-          },
-          {
-            "date": "26.10.29",
-            "value": 30.8
-          },
-          {
-            "date": "26.11.05",
-            "value": 20.0
-          },
-          {
-            "date": "26.11.12",
-            "value": 40.3
-          },
-          {
-            "date": "26.11.19",
-            "value": 15.9
-          },
-          {
-            "date": "26.11.26",
-            "value": 21.3
-          },
-          {
-            "date": "26.12.03",
+            "date": "26.07.16",
             "value": 41.9
           },
           {
-            "date": "26.12.10",
-            "value": 24.5
+            "date": "26.07.23",
+            "value": 40.9
           },
           {
-            "date": "26.12.17",
+            "date": "26.07.30",
+            "value": 38.1
+          },
+          {
+            "date": "26.08.06",
+            "value": 59.7
+          },
+          {
+            "date": "26.08.13",
+            "value": 66.1
+          },
+          {
+            "date": "26.08.20",
+            "value": 51.4
+          },
+          {
+            "date": "26.08.27",
+            "value": 57.3
+          },
+          {
+            "date": "26.09.03",
+            "value": 47.5
+          },
+          {
+            "date": "26.09.11",
+            "value": 33.1
+          },
+          {
+            "date": "26.09.18",
+            "value": 28.5
+          },
+          {
+            "date": "26.09.25",
+            "value": 36.9
+          },
+          {
+            "date": "26.10.02",
+            "value": 38.2
+          },
+          {
+            "date": "26.10.09",
+            "value": 43.5
+          },
+          {
+            "date": "26.10.16",
+            "value": 18.2
+          },
+          {
+            "date": "26.10.23",
+            "value": 16.7
+          },
+          {
+            "date": "26.10.30",
+            "value": 26.3
+          },
+          {
+            "date": "26.11.06",
+            "value": 24.4
+          },
+          {
+            "date": "26.11.13",
             "value": 37.4
+          },
+          {
+            "date": "26.11.20",
+            "value": 18.6
+          },
+          {
+            "date": "26.11.27",
+            "value": 29.5
+          },
+          {
+            "date": "26.12.04",
+            "value": 33.7
+          },
+          {
+            "date": "26.12.11",
+            "value": 27.8
+          },
+          {
+            "date": "26.12.18",
+            "value": 44.5
           }
         ],
         "monthly": [
@@ -2146,9 +2138,9 @@
       }
     },
     "wti": {
-      "price": 83.8,
-      "diff": 1.86,
-      "pct": 2.27,
+      "price": 83.75,
+      "diff": -0.59,
+      "pct": -0.7,
       "history": {
         "daily": [
           {
@@ -2233,7 +2225,11 @@
           },
           {
             "date": "12-22",
-            "value": 83.8
+            "value": 84.34
+          },
+          {
+            "date": "12-23",
+            "value": 83.75
           }
         ],
         "weekly": [
@@ -2343,7 +2339,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 83.8
+            "value": 83.75
           }
         ],
         "monthly": [
@@ -2425,15 +2421,15 @@
           },
           {
             "date": "2026-12",
-            "value": 83.8
+            "value": 83.75
           }
         ]
       }
     },
     "gold": {
-      "price": 3601.8,
-      "diff": -34.1,
-      "pct": -0.94,
+      "price": 3606.8,
+      "diff": -0.5,
+      "pct": -0.01,
       "history": {
         "daily": [
           {
@@ -2518,7 +2514,11 @@
           },
           {
             "date": "12-22",
-            "value": 3601.8
+            "value": 3607.3
+          },
+          {
+            "date": "12-23",
+            "value": 3606.8
           }
         ],
         "weekly": [
@@ -2628,7 +2628,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 3601.8
+            "value": 3606.8
           }
         ],
         "monthly": [
@@ -2710,15 +2710,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3601.8
+            "value": 3606.8
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1337.48,
-      "diff": 5.97,
-      "pct": 0.45,
+      "price": 1339.28,
+      "diff": 7.77,
+      "pct": 0.58,
       "history": {
         "daily": [
           {
@@ -2811,7 +2811,7 @@
           },
           {
             "date": "12-23",
-            "value": 1337.48
+            "value": 1339.28
           }
         ],
         "weekly": [
@@ -2921,7 +2921,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 1337.48
+            "value": 1339.28
           }
         ],
         "monthly": [
@@ -3019,7 +3019,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1337.48
+            "value": 1339.28
           }
         ]
       }
@@ -6168,11 +6168,12 @@
       "summary": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.",
       "keyPoints": [
         "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.",
+        "Free Article Explore Premium Services",
         "By Reuben Gregg Brewer – Dec 22, 2026 at 4:30PM EST",
         "Tesla blazed a path to sustainable profitability that other electric vehicle companies are trying to follow.",
         "Lucid has faced problems ramping up its production."
       ],
-      "fullContent": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.\nBy Reuben Gregg Brewer – Dec 22, 2026 at 4:30PM EST\nTesla blazed a path to sustainable profitability that other electric vehicle companies are trying to follow.\nLucid has faced problems ramping up its production.",
+      "fullContent": "Rivian is at a pivotal point in its business development, and the success of the R2 will help determine its future.\nFree Article Explore Premium Services\nBy Reuben Gregg Brewer – Dec 22, 2026 at 4:30PM EST\nTesla blazed a path to sustainable profitability that other electric vehicle companies are trying to follow.\nLucid has faced problems ramping up its production.",
       "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F43fba691bb65c256f4996fb424cb3247339c0d19-1290x860.jpg&w=1200&op=resize",
       "keywords": [
         "BigTech",
@@ -6311,51 +6312,49 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "12",
-      "badgeTag": "Broadcom",
-      "category": "반도체·AI",
-      "title": "CoreWeave Is the Real Winner of Broadcom’s OpenAI Backstop, Not Oracle",
-      "summary": "Key TakeawaysBroadcom (AVGO:NASDAQ) has reportedly agreed to backstop most of the financing OpenAI needs to deploy its custom Jalapeño chip, and Or...",
+      "badgeTag": "AMD",
+      "category": "거시·정책",
+      "title": "Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain",
+      "summary": "If Advanced Micro Devices sat on your watchlist instead of in your account, the last 12 months may feel expensive to look back on.",
       "keyPoints": [
-        "Key TakeawaysBroadcom (AVGO:NASDAQ) has reportedly agreed to backstop most of the financing OpenAI needs to deploy its custom Jalapeño chip, and Oracle (ORCL:NYSE) rose on the news.",
-        "CoreWeave (CRWV:NASDAQ) has more to gain because it borrows against customer contracts, and those include about $22.",
-        "Broadcom has agreed to backstop most of the tens of billions of dollars needed to deploy OpenAI’s Jalapeño chip, the Financial Times reported on Sunday.",
-        "Investors read it as good news for Oracle, a major infrastructure provider to OpenAI.",
-        "The stock rose 0.4% on Dec."
+        "If Advanced Micro Devices sat on your watchlist instead of in your account, the last 12 months may feel expensive to look back on.",
+        "For Advanced Micro Devices shareholders, the return over the past year was 121.3%, including dividends.",
+        "That surge arrived while Wall Street was split on how far AI data center demand and cloud partnerships could reshape AMD’s earnings power.",
+        "If you rewind to December 2025, what early conviction about AI and cloud-driven infrastructure would have given you..."
       ],
-      "fullContent": "Key TakeawaysBroadcom (AVGO:NASDAQ) has reportedly agreed to backstop most of the financing OpenAI needs to deploy its custom Jalapeño chip, and Oracle (ORCL:NYSE) rose on the news.\nCoreWeave (CRWV:NASDAQ) has more to gain because it borrows against customer contracts, and those include about $22.\nBroadcom has agreed to backstop most of the tens of billions of dollars needed to deploy OpenAI’s Jalapeño chip, the Financial Times reported on Sunday.\nInvestors read it as good news for Oracle, a major infrastructure provider to OpenAI.\nThe stock rose 0.4% on Dec.",
-      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1791562499/images/8-4_1382247ab71/8-4_1382247ab71.png?_i=AA",
+      "fullContent": "If Advanced Micro Devices sat on your watchlist instead of in your account, the last 12 months may feel expensive to look back on.\nFor Advanced Micro Devices shareholders, the return over the past year was 121.3%, including dividends.\nThat surge arrived while Wall Street was split on how far AI data center demand and cloud partnerships could reshape AMD’s earnings power.\nIf you rewind to December 2025, what early conviction about AI and cloud-driven infrastructure would have given you...",
+      "image": "https://s.yimg.com/lo/mysterio/api/088b4b683f15dc42d170c7411d95ae6dc0ad459f3f7e25db23768cb3b4ca20d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1716bae095cc56d6b753ec29493a67a.jpg",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "거시·정책",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.tikr.com/blog/coreweave-stock-broadcom-openai-backstop?ref=yahoofinance&tlnk=yf-261222-mpxq3677&.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html?.tsrc=rss"
     },
     {
       "id": "bt-13",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "13",
-      "badgeTag": "Amazon",
-      "category": "증시·금융",
-      "title": "5 Stocks I'm Most Excited to Own in 2027",
-      "summary": "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.",
+      "badgeTag": "NVIDIA",
+      "category": "반도체·AI",
+      "title": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
+      "summary": "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model.",
       "keyPoints": [
-        "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.",
-        "By Micah Zimmerman – Dec 22, 2026 at 9:30PM EST",
-        "Amazon leads my 2027 list because its cloud unit expects revenue growth of more than 40% in 2027.",
-        "Royal Caribbean says 2027 bookings are pacing ahead of historical levels at higher rates, and Ulta Beauty raised its full-year outlook after comparable sales rose 5.8%."
+        "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model.",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
+        "Topic: Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders."
       ],
-      "fullContent": "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.\nBy Micah Zimmerman – Dec 22, 2026 at 9:30PM EST\nAmazon leads my 2027 list because its cloud unit expects revenue growth of more than 40% in 2027.\nRoyal Caribbean says 2027 bookings are pacing ahead of historical levels at higher rates, and Ulta Beauty raised its full-year outlook after comparable sales rose 5.8%.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F173103391efb2348248ff67aa56435e673be5d27-2560x1707.jpg&w=1200&op=resize",
+      "fullContent": "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model.\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders.",
+      "image": "https://news.stocktwits-cdn.com/large_jensen_huang_f24f1dc3ec.jpg",
       "keywords": [
         "BigTech",
-        "증시·금융",
+        "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/22/5-stocks-im-most-excited-to-own-in-2027/?.tsrc=rss"
+      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-bullish-nvidia-2027-chip-rental-pivot-fantastic-shareholders/cNdKaKaRaIA?.tsrc=rss"
     },
     {
       "id": "bt-14",
@@ -6548,23 +6547,21 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "코트라·코이카 부산 온다…14곳 이전, 산은 제외",
-      "summary": "해양기관만 7곳, 해양수도 속도 1700명 서울보증보험도 부산행 부산상의 “산은 이전 재검토를”대한무역투자진흥공사(KOTRA·코트라)와 한국국제협력단(KOICA·코이카), 서울보증..",
+      "title": "올들어 출생아 24.3만명...7년 만에 최다",
+      "summary": "증가율 13.9%로 역대 최고 수도권 순유입은 9년來 최소올해 들어 10월까지 태어난 아기가 지난해 같은 기간보다 3만명 가까이 늘었다.",
       "keyPoints": [
-        "해양기관만 7곳, 해양수도 속도 1700명 서울보증보험도 부산행 부산상의 “산은 이전 재검토를”대한무역투자진흥공사(KOTRA·코트라)와 한국국제협력단(KOICA·코이카), 서울보증..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목",
-        "입력 : 2026.12.23 13:22"
+        "증가율 13.9%로 역대 최고 수도권 순유입은 9년來 최소올해 들어 10월까지 태어난 아기가 지난해 같은 기간보다 3만명 가까이 늘었다.",
+        "출생아 수 증가율은 ‘황금돼지띠’ 열풍이 .."
       ],
-      "fullContent": "해양기관만 7곳, 해양수도 속도 1700명 서울보증보험도 부산행 부산상의 “산은 이전 재검토를”대한무역투자진흥공사(KOTRA·코트라)와 한국국제협력단(KOICA·코이카), 서울보증..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목\n입력 : 2026.12.23 13:22",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.53074e073ccd4cceb66e80a4f0bb7d30_R.png",
+      "fullContent": "증가율 13.9%로 역대 최고 수도권 순유입은 9년來 최소올해 들어 10월까지 태어난 아기가 지난해 같은 기간보다 3만명 가까이 늘었다.\n출생아 수 증가율은 ‘황금돼지띠’ 열풍이 ..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/23/rcv.YNA.20261105.PYH2026110510820005100_R.jpg",
       "keywords": [
         "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/society/12241155"
+      "url": "https://www.mk.co.kr/news/economy/12241222"
     },
     {
       "id": "kr-02",
@@ -6573,21 +6570,23 @@
       "badgeNum": "02",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "“배당금으로 노후 월세 번다”…직장인 울리는 ETF 등 광고 ‘확’ 뜯어고친다",
-      "summary": "새해 1월 4일부터 ‘금투사 광고 업무 종합개선안’ 시행 자체 SNS 신규 ETF·고위험 상품 광고도 금투협 심사 필수 유튜버 ‘핀플루언서’ 광고, 계약부터 사후관리까지 집중 점검..",
+      "title": "실손보험료 9% 오르는데…자동차보험료는 1% 내린다",
+      "summary": "지난달 車보험 손해율 10%P 감소 자연재해 적어 5개월 연속 개선세 정비료 등 보험료 인상요인 최소화금융당국과 보험업계가 내년 자동차보험료를 평균 1% 인하하는 방안을 논의하고..",
       "keyPoints": [
-        "새해 1월 4일부터 ‘금투사 광고 업무 종합개선안’ 시행 자체 SNS 신규 ETF·고위험 상품 광고도 금투협 심사 필수 유튜버 ‘핀플루언서’ 광고, 계약부터 사후관리까지 집중 점검..",
-        "입력 : 2026.12.23 12:25"
+        "지난달 車보험 손해율 10%P 감소 자연재해 적어 5개월 연속 개선세 정비료 등 보험료 인상요인 최소화금융당국과 보험업계가 내년 자동차보험료를 평균 1% 인하하는 방안을 논의하고..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
+        "입력 : 2026.12.23 14:34"
       ],
-      "fullContent": "새해 1월 4일부터 ‘금투사 광고 업무 종합개선안’ 시행 자체 SNS 신규 ETF·고위험 상품 광고도 금투협 심사 필수 유튜버 ‘핀플루언서’ 광고, 계약부터 사후관리까지 집중 점검..\n입력 : 2026.12.23 12:25",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.f55e889c152d42e2aae32eab09286e76_R.png",
+      "fullContent": "지난달 車보험 손해율 10%P 감소 자연재해 적어 5개월 연속 개선세 정비료 등 보험료 인상요인 최소화금융당국과 보험업계가 내년 자동차보험료를 평균 1% 인하하는 방안을 논의하고..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n입력 : 2026.12.23 14:34",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.317a13a04ee64989a4d620fa35217110_R.png",
       "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12241142"
+      "url": "https://www.mk.co.kr/news/economy/12241215"
     },
     {
       "id": "kr-03",
@@ -6638,52 +6637,52 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "05",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "[르포] 경희대생 99.7% 찬성…'조희대 탄핵 규탄' 결의안 가결(종합) [초유의 대법원장 탄핵]",
-      "summary": "경희대 학생들이 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 가결했다.",
-      "keyPoints": [
-        "경희대 학생들이 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 가결했다.",
-        "재학생들은 사법부 독립과 민주주의 수호를 촉구하며 대학 차원의 공식 입장을 정했다.",
-        "경희대 총학생회는 23일 오전 1시29분께 서울 동대문구 경희대 서울캠퍼스 노천극장에서 열린 학생총회에서 '대법원장 탄핵소추안 통과 규탄 결의에 관한 건'을 가결했다고 밝혔다.",
-        "표결에는 1982명이 참여했다.",
-        "이 가운데 찬성은 1977명(99.7%)이었으며 반대 2명, 기권 3명으로 집계됐다."
-      ],
-      "fullContent": "경희대 학생들이 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 가결했다.\n재학생들은 사법부 독립과 민주주의 수호를 촉구하며 대학 차원의 공식 입장을 정했다.\n경희대 총학생회는 23일 오전 1시29분께 서울 동대문구 경희대 서울캠퍼스 노천극장에서 열린 학생총회에서 '대법원장 탄핵소추안 통과 규탄 결의에 관한 건'을 가결했다고 밝혔다.\n표결에는 1982명이 참여했다.\n이 가운데 찬성은 1977명(99.7%)이었으며 반대 2명, 기권 3명으로 집계됐다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/23/202612230216580858_e.jpg",
-      "keywords": [
-        "증시·금융",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612230143129869"
-    },
-    {
-      "id": "kr-06",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "06",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "[속보]S&P, 엔비디아 신용등급 강등",
-      "summary": "송경재 국제부 [email protected] AI, 폭주 기관차 되나…내부 통제 구멍 속 내년 중반 스스로 진화 가능 2026-12-23 08:10 [국제유가] 중동 악재 속 3%대 상승…브렌트유, 닷새 내리 올라 2026-12-23 06:46",
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 한 계단 강등",
+      "summary": "엔비디아는 미국의 반도체 수출 통제를 강화하는 칩 수출통제법이 하원에서 압도적인 지지로 통과된 충격에 더해 신용등급 강등이라는 더블펀치를 맞았다.",
       "keyPoints": [
-        "송경재 국제부 [email protected] AI, 폭주 기관차 되나…내부 통제 구멍 속 내년 중반 스스로 진화 가능 2026-12-23 08:10 [국제유가] 중동 악재 속 3%대 상승…브렌트유, 닷새 내리 올라 2026-12-23 06:46",
-        "AI, 폭주 기관차 되나…내부 통제 구멍 속 내년 중반 스스로 진화 가능 2026-12-23 08:10",
-        "중동 악재 속 3%대 상승…브렌트유, 닷새 내리 올라 2026-12-23 06:46",
-        "이 시각 핫클릭 이슈 '혼전 임신' 결혼 발표한 허경환, 이상형女는 담배 2시간 동안...",
-        "휴가 첫날 야산서 숨진채 발견된 육군 병장, 휴대폰 기록에 발칵 서태지와 비밀 결혼했던 이지아 폭탄 고백 \"특정 시기에...\" 고려대 학총 소집 제안한 임영웅, 김어준 \"현혹돼선 안돼\" 발언에..."
+        "엔비디아는 미국의 반도체 수출 통제를 강화하는 칩 수출통제법이 하원에서 압도적인 지지로 통과된 충격에 더해 신용등급 강등이라는 더블펀치를 맞았다.",
+        "CNBC 등 외신에 따르면 S&P는 보고서에서 \"엔비디아의 사업과 재무 펀더멘털이 여전히 탄탄하지만 수출 통제 규정 위반 가능성과 계속되는 조사가 신용 하방 위험으로 작용하고 있다\"고 밝혔다.",
+        "S&P는 신용등급 추가 강등 가능성도 열어뒀다.",
+        "보고서는 \"부정적 등급 전망은 최근 상황의 유동적인 특성을 반영한 것\"이라면서 \"추가적인 평가나 현재 진행 중인 조사 결과 및 관련 공시를 통해 엔비디아의 평판이나",
+        "S&P는 앞서 지난달 말 엔비디아를 '부정적 관찰 대상'으로 지정해, 신용등급 강등 가능성을 시사한 바 있다."
       ],
-      "fullContent": "송경재 국제부 [email protected] AI, 폭주 기관차 되나…내부 통제 구멍 속 내년 중반 스스로 진화 가능 2026-12-23 08:10 [국제유가] 중동 악재 속 3%대 상승…브렌트유, 닷새 내리 올라 2026-12-23 06:46\nAI, 폭주 기관차 되나…내부 통제 구멍 속 내년 중반 스스로 진화 가능 2026-12-23 08:10\n중동 악재 속 3%대 상승…브렌트유, 닷새 내리 올라 2026-12-23 06:46\n이 시각 핫클릭 이슈 '혼전 임신' 결혼 발표한 허경환, 이상형女는 담배 2시간 동안...\n휴가 첫날 야산서 숨진채 발견된 육군 병장, 휴대폰 기록에 발칵 서태지와 비밀 결혼했던 이지아 폭탄 고백 \"특정 시기에...\" 고려대 학총 소집 제안한 임영웅, 김어준 \"현혹돼선 안돼\" 발언에...",
-      "image": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
+      "fullContent": "엔비디아는 미국의 반도체 수출 통제를 강화하는 칩 수출통제법이 하원에서 압도적인 지지로 통과된 충격에 더해 신용등급 강등이라는 더블펀치를 맞았다.\nCNBC 등 외신에 따르면 S&P는 보고서에서 \"엔비디아의 사업과 재무 펀더멘털이 여전히 탄탄하지만 수출 통제 규정 위반 가능성과 계속되는 조사가 신용 하방 위험으로 작용하고 있다\"고 밝혔다.\nS&P는 신용등급 추가 강등 가능성도 열어뒀다.\n보고서는 \"부정적 등급 전망은 최근 상황의 유동적인 특성을 반영한 것\"이라면서 \"추가적인 평가나 현재 진행 중인 조사 결과 및 관련 공시를 통해 엔비디아의 평판이나\nS&P는 앞서 지난달 말 엔비디아를 '부정적 관찰 대상'으로 지정해, 신용등급 강등 가능성을 시사한 바 있다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/23/202612230006227725_e.jpg",
       "keywords": [
         "반도체·AI",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612230226150870"
+      "url": "https://www.fnnews.com/news/202612230248006927"
+    },
+    {
+      "id": "kr-06",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "06",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "이중펀치 맞은 뉴욕증시 닷새 만에 하락 전환",
+      "summary": "뉴욕증시 3대 지수가 22일(현지시간) 하락세로 방향을 틀었다.",
+      "keyPoints": [
+        "뉴욕증시 3대 지수가 22일(현지시간) 하락세로 방향을 틀었다.",
+        "지난 16일 시작한 상승세가 5거래일 만에 약세로 돌아섰다.",
+        "미국 반도체 수출 통제를 강화하는 법안이 하원에서 331-0으로 통과된 데 따른 충격과 엔비디아 신용등급 강등이라는 이중펀치가 시장을 끌어내렸다.",
+        "오후 들어 반도체 종목들이 몰려있는 기술주 위주의 나스닥지수는 전장 대비 389.84p(1.56%) 하락한 2만4627.44로 떨어졌다.",
+        "기술주 비중이 높아졌지만 여전히 시황을 폭넓게 반영하는 스탠더드앤드푸어스(S&P)500지수도 55.77p(0.76%) 내린 7293.39를 기록했다."
+      ],
+      "fullContent": "뉴욕증시 3대 지수가 22일(현지시간) 하락세로 방향을 틀었다.\n지난 16일 시작한 상승세가 5거래일 만에 약세로 돌아섰다.\n미국 반도체 수출 통제를 강화하는 법안이 하원에서 331-0으로 통과된 데 따른 충격과 엔비디아 신용등급 강등이라는 이중펀치가 시장을 끌어내렸다.\n오후 들어 반도체 종목들이 몰려있는 기술주 위주의 나스닥지수는 전장 대비 389.84p(1.56%) 하락한 2만4627.44로 떨어졌다.\n기술주 비중이 높아졌지만 여전히 시황을 폭넓게 반영하는 스탠더드앤드푸어스(S&P)500지수도 55.77p(0.76%) 내린 7293.39를 기록했다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/22/202612220039046209_e.jpg",
+      "keywords": [
+        "증시·금융",
+        "파이낸셜뉴스",
+        "DailyBriefing"
+      ],
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612230219405556"
     },
     {
       "id": "kr-07",
@@ -6692,24 +6691,24 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "BISTEP 임직원의 급여 자투리… 반여동 취약계층에 온기 전해",
-      "summary": "부산과학기술고등교육진흥원(BISTEP) 임직원들이 한 해 동안 모은 정성을 지역 취약계층의 겨울나기에 보탰다.",
+      "title": "헌재, '李대통령 대법관 재제청 요구' 국민의힘 권한쟁의 각하",
+      "summary": "이재명 대통령이 조희대 대법원장에게 대법관 후보자를 다시 제청하라고 요구한 것은 위헌이라며 국민의힘 의원들이 제기한 권한쟁의심판이 헌법재판소에서 각하됐다.",
       "keyPoints": [
-        "부산과학기술고등교육진흥원(BISTEP) 임직원들이 한 해 동안 모은 정성을 지역 취약계층의 겨울나기에 보탰다.",
-        "BISTEP은 지난 22일 반여2동 행정복지센터에서 '2026년 사랑의 온기 및 희망 나눔' 성금 기부식을 열고 반여2·3동 취약계층을 위한 성금을 기탁했다고 전했다.",
-        "이번 성금은 임직원들이 자발적으로 참여한 급여 자투리 모금과 연말 이웃사랑 성금 모금 활동을 통해 마련됐다.",
-        "기탁금은 반여2·3동 행정복지센터를 통해 지역 내 취약 가구에 전기매트와 대용량 멀티탭 등 겨울철 생활용품을 지원하는 데 사용될 예정이다.",
-        "이날 기부식에는 부산시의회 김태효 의원과 해운대구의회 장성철 의원, 임용관 BISTEP 원장 직무대행, 반여2동장 등이 참석해 나눔의 의미를 함께했다."
+        "이재명 대통령이 조희대 대법원장에게 대법관 후보자를 다시 제청하라고 요구한 것은 위헌이라며 국민의힘 의원들이 제기한 권한쟁의심판이 헌법재판소에서 각하됐다.",
+        "헌재는 23일 국민의힘 소속 의원 109명이 이 대통령을 상대로 제기한 권한쟁의심판 청구를 재판관 전원일치 의견으로 각하했다.",
+        "청구 자격 등 적법 요건을 갖추지 못했다고 판단한 것으로, 재제청 요구 자체의 위헌 여부에 대해서는 판단하지 않았다.",
+        "헌재는 \"대법관 임명에 대한 국회의 동의권은 국회에 귀속되는 권한\"이라며 개별 국회의원이 이를 대신해 권한쟁의심판을 청구할 수 없다고 판",
+        "“국회 권한침해, 개별 의원이 다툴 수 없어” “의원 심의·표결권 침해 가능성도 없어” 재판관 전원일치 결정…본안 판단 없이 종결"
       ],
-      "fullContent": "부산과학기술고등교육진흥원(BISTEP) 임직원들이 한 해 동안 모은 정성을 지역 취약계층의 겨울나기에 보탰다.\nBISTEP은 지난 22일 반여2동 행정복지센터에서 '2026년 사랑의 온기 및 희망 나눔' 성금 기부식을 열고 반여2·3동 취약계층을 위한 성금을 기탁했다고 전했다.\n이번 성금은 임직원들이 자발적으로 참여한 급여 자투리 모금과 연말 이웃사랑 성금 모금 활동을 통해 마련됐다.\n기탁금은 반여2·3동 행정복지센터를 통해 지역 내 취약 가구에 전기매트와 대용량 멀티탭 등 겨울철 생활용품을 지원하는 데 사용될 예정이다.\n이날 기부식에는 부산시의회 김태효 의원과 해운대구의회 장성철 의원, 임용관 BISTEP 원장 직무대행, 반여2동장 등이 참석해 나눔의 의미를 함께했다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122313335556549_1798000435.jpg",
+      "fullContent": "이재명 대통령이 조희대 대법원장에게 대법관 후보자를 다시 제청하라고 요구한 것은 위헌이라며 국민의힘 의원들이 제기한 권한쟁의심판이 헌법재판소에서 각하됐다.\n헌재는 23일 국민의힘 소속 의원 109명이 이 대통령을 상대로 제기한 권한쟁의심판 청구를 재판관 전원일치 의견으로 각하했다.\n청구 자격 등 적법 요건을 갖추지 못했다고 판단한 것으로, 재제청 요구 자체의 위헌 여부에 대해서는 판단하지 않았다.\n헌재는 \"대법관 임명에 대한 국회의 동의권은 국회에 귀속되는 권한\"이라며 개별 국회의원이 이를 대신해 권한쟁의심판을 청구할 수 없다고 판\n“국회 권한침해, 개별 의원이 다툴 수 없어” “의원 심의·표결권 침해 가능성도 없어” 재판관 전원일치 결정…본안 판단 없이 종결",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026121409324644643_1797208367.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122313354051432"
+      "url": "https://view.asiae.co.kr/article/2026122314391192049"
     },
     {
       "id": "kr-08",
@@ -6718,50 +6717,50 @@
       "badgeNum": "08",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "공공기관 이전 제주 ‘단 1곳’에 반발…책임론 확산",
-      "summary": "정부가 23일 발표한 제2차 공공기관 지방 이전 계획에서 전체 174개 기관 가운데 제주에는 한국문화관광연구원 단 1곳만 배정되면서 제주 도정과 여야 정치권, 경제·관광·말산업계 전반에서 반발이 확산하고 여당 소속 도지사와 지역 국회의원들을 향한 책임론까지 제기되...",
+      "title": "고교학점제로 '몽골·브라질' 문화 학습…특수외국어 교육 확대",
+      "summary": "고교학점제를 통해 고등학생들이 몽골과 포르투갈·브라질의 언어·문화를 배울 기회가 확대된다.",
       "keyPoints": [
-        "정부가 23일 발표한 제2차 공공기관 지방 이전 계획에서 전체 174개 기관 가운데 제주에는 한국문화관광연구원 단 1곳만 배정되면서 제주 도정과 여야 정치권, 경제·관광·말산업계 전반에서 반발이 확산하고 여당 소속 도지사와 지역 국회의원들을 향한 책임론까지 제기되고 있다.위성곤 제주도지사는 이날 정부 발표 직후 입장문을 내고 \"오늘 정부가 발표한 제2차 공공기관 지방 이전 계획은 수용할 수 없다\"며 \"한마디로 참담한 심정\"이라고 밝혔다.",
-        "위 지사는 \"제주의 입장을 정부에 충분히 전달했는지, 유치 전략과 대응 과정에 부족함은 없었는",
-        "위성곤 지사 “수용 불가·참담” 야권 “모멸감”…도정·의원 비판 경제·관광·말산업계 일제히 규탄",
-        "위성곤 지사가 23일 정부의 제2차 공공기관 이전 계획 발표 직후 입장발표를 진행했다.",
-        "위성곤 제주도지사는 이날 정부 발표 직후 입장문을 내고 \"오늘 정부가 발표한 제2차 공공기관 지방 이전 계획은 수용할 수 없다\"며 \"한마디로 참담한 심정\"이라고 밝혔다."
+        "고교학점제를 통해 고등학생들이 몽골과 포르투갈·브라질의 언어·문화를 배울 기회가 확대된다.",
+        "대학에서는 특수외국어를 전공하지 않는 학생들도 관련 강좌를 수강할 수 있도록 학점교류가 활성화된다.",
+        "교육부와 국립국제교육원은 23일 이 같은 내용을 담은 '제3차 특수외국어 교육 진흥 기본계획(2027~2031)'을 발표했다.",
+        "특수외국어는 국가 발전을 위해 전략적으로 필요한 외국어로, 관련 법령에 따라 아랍어·힌디어·몽골어·폴란드어 등 53개 언어가 지정돼 있다.",
+        "교육부는 외교·통상·기술 협력 확대와 국내 문화적 다양성 증가에 대응해 특수외"
       ],
-      "fullContent": "정부가 23일 발표한 제2차 공공기관 지방 이전 계획에서 전체 174개 기관 가운데 제주에는 한국문화관광연구원 단 1곳만 배정되면서 제주 도정과 여야 정치권, 경제·관광·말산업계 전반에서 반발이 확산하고 여당 소속 도지사와 지역 국회의원들을 향한 책임론까지 제기되고 있다.위성곤 제주도지사는 이날 정부 발표 직후 입장문을 내고 \"오늘 정부가 발표한 제2차 공공기관 지방 이전 계획은 수용할 수 없다\"며 \"한마디로 참담한 심정\"이라고 밝혔다.\n위 지사는 \"제주의 입장을 정부에 충분히 전달했는지, 유치 전략과 대응 과정에 부족함은 없었는\n위성곤 지사 “수용 불가·참담” 야권 “모멸감”…도정·의원 비판 경제·관광·말산업계 일제히 규탄\n위성곤 지사가 23일 정부의 제2차 공공기관 이전 계획 발표 직후 입장발표를 진행했다.\n위성곤 제주도지사는 이날 정부 발표 직후 입장문을 내고 \"오늘 정부가 발표한 제2차 공공기관 지방 이전 계획은 수용할 수 없다\"며 \"한마디로 참담한 심정\"이라고 밝혔다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122313073456529_1797998853.png",
+      "fullContent": "고교학점제를 통해 고등학생들이 몽골과 포르투갈·브라질의 언어·문화를 배울 기회가 확대된다.\n대학에서는 특수외국어를 전공하지 않는 학생들도 관련 강좌를 수강할 수 있도록 학점교류가 활성화된다.\n교육부와 국립국제교육원은 23일 이 같은 내용을 담은 '제3차 특수외국어 교육 진흥 기본계획(2027~2031)'을 발표했다.\n특수외국어는 국가 발전을 위해 전략적으로 필요한 외국어로, 관련 법령에 따라 아랍어·힌디어·몽골어·폴란드어 등 53개 언어가 지정돼 있다.\n교육부는 외교·통상·기술 협력 확대와 국내 문화적 다양성 증가에 대응해 특수외",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122314351056657_1798004110.png",
       "keywords": [
         "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122313084596041"
+      "url": "https://view.asiae.co.kr/article/2026122314362686508"
     },
     {
       "id": "kr-09",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "09",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "산업은행 이전 무산…부산시·상공계 \"서울 잔류 결정 아쉽다\"",
-      "summary": "정부가 23일 발표한 '제2차 공공기관 지방 이전 계획'에 한국산업은행 본점 부산 이전이 빠진 것과 관련 부산...",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "'27개 최다' 세종, 한은 등 이전 환영…\"행정수도 완성 동력\"(종합)",
+      "summary": "조상호 세종시장은 23일 정부의 2차 공공기관 이전 발표에 따라 한국은행(한은), 한국행정연구원, 예금보험공사...",
       "keyPoints": [
-        "정부가 23일 발표한 '제2차 공공기관 지방 이전 계획'에 한국산업은행 본점 부산 이전이 빠진 것과 관련 부산...",
-        "\"국가균형발전 중요한 전환점…정부에 산은 이전 재검토 요청\"",
-        "부산시는 공공기관 부산 이전 계획에 기관 14곳이 포함된 데 대해 환영하면서도 한국산업은행이 제외된 것은 매우 아쉽다는 입장을 밝혔다.",
-        "시 고위 관계자는 \"국가균형발전을 위한 중요한 전환점에 대규모 자금조달·정책금융 공급 등 금융과 전략산업과의 직접적 연계가 필수적인 국책 금융기관을 서울에 잔류시킬 수밖에 없는 정부의 고뇌는 깊이 이해한다\"며 \"국책 금융기관의 서울 잔류 결정은 매우 아쉽지만, 부산으로의 이전 기회가 완전히 닫히지 않았다는 점에서 다시 한번 기회를 가질 가능성을 준다고 본다\"고 말했다.",
-        "부산상공회의소는 지역사회와 경제계가 오랜 기간 염원해 온 산업은행 등 핵심 국책금융기관의 부산 이전이 이번 계획에 반영되지 않은 점에 큰 아쉬움을 나타내며 정부에 산은 본점 부산 이전을 재검토해 달라고 요청했다."
+        "조상호 세종시장은 23일 정부의 2차 공공기관 이전 발표에 따라 한국은행(한은), 한국행정연구원, 예금보험공사...",
+        "세종시장 \"한은 이전으로 정책금융 거점 도약 기대…행정수도특별법 협조 요청\"",
+        "조 시장은 이날 오전 입장문을 통해 \"이번 2차 공공기관 이전 발표는 국가 균형성장의 새로운 이정표가 될 것\"이라며 \"세종행이 결정된 27개 기관을 40만 시민과 함께 진심으로 환영한다\"고 말했다.",
+        "27개 공공기관은 이번에 지역별 이전이 발표된 174개 공공기관 중 가장 큰 규모다.",
+        "앞서 정부는 한국은행, 예금보험공사, 서민금융진흥원, 신용회복위원회, 세종학당재단, 한국행정연구원, 한국형사·법무정책연구원, 한국여성정책연구원, 중소벤처기업연구원, 언론진흥재단, 한국방송광고진흥공사 등 27개 기관을 세종시로 이전하겠다고 발표했다."
       ],
-      "fullContent": "정부가 23일 발표한 '제2차 공공기관 지방 이전 계획'에 한국산업은행 본점 부산 이전이 빠진 것과 관련 부산...\n\"국가균형발전 중요한 전환점…정부에 산은 이전 재검토 요청\"\n부산시는 공공기관 부산 이전 계획에 기관 14곳이 포함된 데 대해 환영하면서도 한국산업은행이 제외된 것은 매우 아쉽다는 입장을 밝혔다.\n시 고위 관계자는 \"국가균형발전을 위한 중요한 전환점에 대규모 자금조달·정책금융 공급 등 금융과 전략산업과의 직접적 연계가 필수적인 국책 금융기관을 서울에 잔류시킬 수밖에 없는 정부의 고뇌는 깊이 이해한다\"며 \"국책 금융기관의 서울 잔류 결정은 매우 아쉽지만, 부산으로의 이전 기회가 완전히 닫히지 않았다는 점에서 다시 한번 기회를 가질 가능성을 준다고 본다\"고 말했다.\n부산상공회의소는 지역사회와 경제계가 오랜 기간 염원해 온 산업은행 등 핵심 국책금융기관의 부산 이전이 이번 계획에 반영되지 않은 점에 큰 아쉬움을 나타내며 정부에 산은 본점 부산 이전을 재검토해 달라고 요청했다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307090001300_P2.jpg",
+      "fullContent": "조상호 세종시장은 23일 정부의 2차 공공기관 이전 발표에 따라 한국은행(한은), 한국행정연구원, 예금보험공사...\n세종시장 \"한은 이전으로 정책금융 거점 도약 기대…행정수도특별법 협조 요청\"\n조 시장은 이날 오전 입장문을 통해 \"이번 2차 공공기관 이전 발표는 국가 균형성장의 새로운 이정표가 될 것\"이라며 \"세종행이 결정된 27개 기관을 40만 시민과 함께 진심으로 환영한다\"고 말했다.\n27개 공공기관은 이번에 지역별 이전이 발표된 174개 공공기관 중 가장 큰 규모다.\n앞서 정부는 한국은행, 예금보험공사, 서민금융진흥원, 신용회복위원회, 세종학당재단, 한국행정연구원, 한국형사·법무정책연구원, 한국여성정책연구원, 중소벤처기업연구원, 언론진흥재단, 한국방송광고진흥공사 등 27개 기관을 세종시로 이전하겠다고 발표했다.",
+      "image": "https://img.yna.co.kr/photo/cms/2026/11/23/64/PCM20261123000064063_P2.jpg",
       "keywords": [
-        "글로벌·산업",
+        "환율·채권",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223097800051"
+      "url": "https://www.yna.co.kr/view/AKR20261223081051063"
     },
     {
       "id": "kr-10",
@@ -6770,32 +6769,178 @@
       "badgeNum": "10",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "11월 자동차보험 손해율 80.9%…1년 새 11.1%p 하락",
-      "summary": "지난달 자동차보험 손해율이 자연재해와 사고 건수 감소 등의 영향으로 지난해 같은 달보다 큰 폭으로 개선됐다.",
+      "title": "금융기관 지방 이전에 엇갈린 희비…노조 반발 잇따라(종합)",
+      "summary": "배영경 기자 송진원 기자 강류나 기자",
       "keyPoints": [
-        "지난달 자동차보험 손해율이 자연재해와 사고 건수 감소 등의 영향으로 지난해 같은 달보다 큰 폭으로 개선됐다.",
-        "강수량 감소·자연재해 축소 영향…사고 건수도 줄어 1∼11월 누적 손해율 84.0%…연말 정비공임 인상 변수",
-        "23일 손해보험업계에 따르면 삼성화재·현대해상·DB손해보험·KB손해보험 등 대형 손해보험사 4곳의 11월 손해율(단순 평균)은 80.9%로 작년 동월 대비 11.1%포인트(p) 하락했다.",
-        "작년 11월 손해율은 92.0%였다.",
-        "자동차보험 손해율은 보험료 수입 대비 지급 보험금 등의 비율로 수치가 낮을수록 보험사의 수익성 개선에 도움이 된다."
+        "배영경 기자 송진원 기자 강류나 기자",
+        "새마을금고·신복위·예보 노조, 이전 결정 철회 촉구 금감원·국책은행 서울 잔류…안도 속 불안감 여전",
+        "특히 새마을금고와 신복위 노조는 공공기관이 아닌데도 지방 이전 대상에 포함됐다며 결정 철회를 요구하거나 파업 등 집단행동 가능성을 내비쳤다.",
+        "반면 금융감독원과 산업은행 등 서울 잔류가 확정된 기관 내부에서는 안도하는 분위기지만, 일각에선 언제든지 이전 대상에 포함될 수 있다는 불안감도 감지됐다.",
+        "◇ 새마을·신복위 노조 \"공공기관 아닌데\"…예보 노조 \"국가폭력\""
       ],
-      "fullContent": "지난달 자동차보험 손해율이 자연재해와 사고 건수 감소 등의 영향으로 지난해 같은 달보다 큰 폭으로 개선됐다.\n강수량 감소·자연재해 축소 영향…사고 건수도 줄어 1∼11월 누적 손해율 84.0%…연말 정비공임 인상 변수\n23일 손해보험업계에 따르면 삼성화재·현대해상·DB손해보험·KB손해보험 등 대형 손해보험사 4곳의 11월 손해율(단순 평균)은 80.9%로 작년 동월 대비 11.1%포인트(p) 하락했다.\n작년 11월 손해율은 92.0%였다.\n자동차보험 손해율은 보험료 수입 대비 지급 보험금 등의 비율로 수치가 낮을수록 보험사의 수익성 개선에 도움이 된다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/24/PYH2026102402480005500_P2.jpg",
+      "fullContent": "배영경 기자 송진원 기자 강류나 기자\n새마을금고·신복위·예보 노조, 이전 결정 철회 촉구 금감원·국책은행 서울 잔류…안도 속 불안감 여전\n특히 새마을금고와 신복위 노조는 공공기관이 아닌데도 지방 이전 대상에 포함됐다며 결정 철회를 요구하거나 파업 등 집단행동 가능성을 내비쳤다.\n반면 금융감독원과 산업은행 등 서울 잔류가 확정된 기관 내부에서는 안도하는 분위기지만, 일각에선 언제든지 이전 대상에 포함될 수 있다는 불안감도 감지됐다.\n◇ 새마을·신복위 노조 \"공공기관 아닌데\"…예보 노조 \"국가폭력\"",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122306620001300_P2.jpg",
       "keywords": [
         "증시·금융",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223092000002"
+      "url": "https://www.yna.co.kr/view/AKR20261223085251002"
     },
     {
       "id": "kr-11",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "11",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "[단독]토종 PEF 전주행 신호탄···10조 굴리는 IMM PE도 사무소 연다",
+      "summary": "1월 초 사무소 개소 목표 연기금·공제회 줄줄이 전주행 토종 PEF 이전도 봇물 전망국내 대표 토종 사모펀드(PEF) 운용사인 IMM프라이빗에쿼티(IMM PE)가 내년 초 전주..",
+      "keyPoints": [
+        "1월 초 사무소 개소 목표 연기금·공제회 줄줄이 전주행 토종 PEF 이전도 봇물 전망국내 대표 토종 사모펀드(PEF) 운용사인 IMM프라이빗에쿼티(IMM PE)가 내년 초 전주..",
+        "입력 : 2026.12.23 14:11"
+      ],
+      "fullContent": "1월 초 사무소 개소 목표 연기금·공제회 줄줄이 전주행 토종 PEF 이전도 봇물 전망국내 대표 토종 사모펀드(PEF) 운용사인 IMM프라이빗에쿼티(IMM PE)가 내년 초 전주..\n입력 : 2026.12.23 14:11",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.a8c2725c2f5946a2a77fa48bfa95099b_R.jpg",
+      "keywords": [
+        "거시·정책",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12241194"
+    },
+    {
+      "id": "kr-12",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "12",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "“배당금으로 노후 월세 번다”…직장인 울리는 ETF 등 광고 ‘확’ 뜯어고친다",
+      "summary": "새해 1월 4일부터 ‘금투사 광고 업무 종합개선안’ 시행 자체 SNS 신규 ETF·고위험 상품 광고도 금투협 심사 필수 유튜버 ‘핀플루언서’ 광고, 계약부터 사후관리까지 집중 점검..",
+      "keyPoints": [
+        "새해 1월 4일부터 ‘금투사 광고 업무 종합개선안’ 시행 자체 SNS 신규 ETF·고위험 상품 광고도 금투협 심사 필수 유튜버 ‘핀플루언서’ 광고, 계약부터 사후관리까지 집중 점검..",
+        "입력 : 2026.12.23 12:25"
+      ],
+      "fullContent": "새해 1월 4일부터 ‘금투사 광고 업무 종합개선안’ 시행 자체 SNS 신규 ETF·고위험 상품 광고도 금투협 심사 필수 유튜버 ‘핀플루언서’ 광고, 계약부터 사후관리까지 집중 점검..\n입력 : 2026.12.23 12:25",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.f55e889c152d42e2aae32eab09286e76_R.png",
+      "keywords": [
+        "반도체·AI",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/economy/12241142"
+    },
+    {
+      "id": "kr-13",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "13",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "상장사 감사위·외부감사인 소통 늘었다…2020년 이후 최대폭 증가",
+      "summary": "상장사 감사위·외부감사인 소통 늘었다…2020년 이후 최대폭 증가",
+      "keyPoints": [
+        "상장사 감사위·외부감사인 소통 늘었다…2020년 이후 최대폭 증가",
+        "지난해 유가증권시장 상장사들의 감사위원회와 외부감사인 간 소통 횟수가 2020년 핵심감사제 전면 시행 이후 가장 큰 폭으로 늘어난 것으로 나타났다.",
+        "감사보고서에 기재하는 핵심감사사항은 같은 기간 가장 적어지면서 주요 회계 이슈에 집중하는 경향이 뚜렷해졌다.",
+        "23일 한국상장회사협의회는 유가증권시장 12월 결산 상장사 786곳의 2025년 감사보고서를 분석한 결과 감사 또는 감사위원회와 외부감사인 간 소통 횟수가 회사당 평균 3.95회로 집계됐다고 밝혔다.",
+        "전년(3.64회) 대비 0.31회 늘어난 것으로 핵심감사제가 전면 시행된 2020년 이후 최대 증가 폭이다."
+      ],
+      "fullContent": "상장사 감사위·외부감사인 소통 늘었다…2020년 이후 최대폭 증가\n지난해 유가증권시장 상장사들의 감사위원회와 외부감사인 간 소통 횟수가 2020년 핵심감사제 전면 시행 이후 가장 큰 폭으로 늘어난 것으로 나타났다.\n감사보고서에 기재하는 핵심감사사항은 같은 기간 가장 적어지면서 주요 회계 이슈에 집중하는 경향이 뚜렷해졌다.\n23일 한국상장회사협의회는 유가증권시장 12월 결산 상장사 786곳의 2025년 감사보고서를 분석한 결과 감사 또는 감사위원회와 외부감사인 간 소통 횟수가 회사당 평균 3.95회로 집계됐다고 밝혔다.\n전년(3.64회) 대비 0.31회 늘어난 것으로 핵심감사제가 전면 시행된 2020년 이후 최대 증가 폭이다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20261223.18878783d2274ec595b3c21c75ad0b46_P1.png",
+      "keywords": [
+        "환율·채권",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20130271"
+    },
+    {
+      "id": "kr-14",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "14",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "MDS인텔리전스, 차량 암호 키 관리 기술 PCT 국제출원",
+      "summary": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"086960\",\"PRE_GAP\":15,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING...",
+      "keyPoints": [
+        "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"086960\",\"PRE_GAP\":15,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"MDS테크\"}]",
+        "MDS인텔리전스, 차량 암호 키 관리 기술 PCT 국제출원",
+        "MDS테크(086960) 의 계열사 MDS인텔리전스는 차량 내 암호 키 관리 기술의 특허협력조약(PCT) 국제출원을 마치고 소프트웨어 중심 자동차(SDV) 보안 시장 공략에 나선다고 23일 밝혔다.",
+        "출원 대상은 차량에 탑재하는 키 관리 장치와 동작 방법이다.",
+        "회사는 차량 내 암호화 통신을 지원하는 이 기술을 올해 2월 국내에 특허 출원했으며, 7월 PCT 국제출원을 진행했다."
+      ],
+      "fullContent": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"086960\",\"PRE_GAP\":15,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"MDS테크\"}]\nMDS인텔리전스, 차량 암호 키 관리 기술 PCT 국제출원\nMDS테크(086960) 의 계열사 MDS인텔리전스는 차량 내 암호 키 관리 기술의 특허협력조약(PCT) 국제출원을 마치고 소프트웨어 중심 자동차(SDV) 보안 시장 공략에 나선다고 23일 밝혔다.\n출원 대상은 차량에 탑재하는 키 관리 장치와 동작 방법이다.\n회사는 차량 내 암호화 통신을 지원하는 이 기술을 올해 2월 국내에 특허 출원했으며, 7월 PCT 국제출원을 진행했다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20261223.e332ca505506410caa59a7e5caa77015_P1.jpg",
+      "keywords": [
+        "글로벌·산업",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20130215"
+    },
+    {
+      "id": "kr-15",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "15",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "수도권 집값 뛸 때 지방은 제자리…가계 빚 부담마저 역전",
+      "summary": "비수도권 자산 대비 부채비율 16.5% 수도권은 17.1%서 16.1%로 하락 부동산 자산 증가율 5.5% vs 0.3% 순자산 격차 1년 새 4000만원 벌어져올해 비수도권 가구..",
+      "keyPoints": [
+        "비수도권 자산 대비 부채비율 16.5% 수도권은 17.1%서 16.1%로 하락 부동산 자산 증가율 5.5% vs 0.3% 순자산 격차 1년 새 4000만원 벌어져올해 비수도권 가구..",
+        "입력 : 2026.12.23 14:26"
+      ],
+      "fullContent": "비수도권 자산 대비 부채비율 16.5% 수도권은 17.1%서 16.1%로 하락 부동산 자산 증가율 5.5% vs 0.3% 순자산 격차 1년 새 4000만원 벌어져올해 비수도권 가구..\n입력 : 2026.12.23 14:26",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/23/rcv.YNA.20260806.PYH2026080609920001300_R.jpg",
+      "keywords": [
+        "반도체·AI",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12241208"
+    },
+    {
+      "id": "kr-16",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "16",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "코트라·코이카 부산 온다…14곳 이전, 산은 제외",
+      "summary": "해양기관만 7곳, 해양수도 속도 1700명 서울보증보험도 부산행 부산상의 “산은 이전 재검토를”대한무역투자진흥공사(KOTRA·코트라)와 한국국제협력단(KOICA·코이카), 서울보증..",
+      "keyPoints": [
+        "해양기관만 7곳, 해양수도 속도 1700명 서울보증보험도 부산행 부산상의 “산은 이전 재검토를”대한무역투자진흥공사(KOTRA·코트라)와 한국국제협력단(KOICA·코이카), 서울보증..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목 AI해설",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목 AI해설",
+        "입력 : 2026.12.23 13:22"
+      ],
+      "fullContent": "해양기관만 7곳, 해양수도 속도 1700명 서울보증보험도 부산행 부산상의 “산은 이전 재검토를”대한무역투자진흥공사(KOTRA·코트라)와 한국국제협력단(KOICA·코이카), 서울보증..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 관련종목 AI해설\n입력 : 2026.12.23 13:22",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.53074e073ccd4cceb66e80a4f0bb7d30_R.png",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/society/12241155"
+    },
+    {
+      "id": "kr-17",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "17",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "[속보] 미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
       "summary": "목표 수익률 연 4.2% 정부 “시장 중립적으로 운용” 주식·채권시장 영향 최소화미래 성장동력 확보 등을 위해 조성한 미래대응기금(이하 ‘미래기금’)이 39조원 규모의 여유자금 투..",
       "keyPoints": [
@@ -6805,95 +6950,20 @@
       "fullContent": "목표 수익률 연 4.2% 정부 “시장 중립적으로 운용” 주식·채권시장 영향 최소화미래 성장동력 확보 등을 위해 조성한 미래대응기금(이하 ‘미래기금’)이 39조원 규모의 여유자금 투..\n입력 : 2026.12.23 11:57",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.3237fcac863847478c26d6747946307c_R.png",
       "keywords": [
-        "반도체·AI",
-        "매일경제 증권",
+        "증시·금융",
+        "매일경제",
         "DailyBriefing"
       ],
-      "source": "매일경제 증권",
+      "source": "매일경제",
       "url": "https://www.mk.co.kr/news/economy/12241134"
     },
     {
-      "id": "kr-12",
+      "id": "kr-18",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "AI 투자 광풍 1년…반도체주는 웃고 빅테크는 시험대",
-      "summary": "KB증권 “2028년까지 메모리 공급 부족” 토스증권 “AI 설비투자 증가율 내년 둔화”인공지능(AI) 투자 열풍이 이어지는 가운데 반도체 기업과 글로벌 빅테크의 희비가 엇갈릴 전..",
-      "keyPoints": [
-        "KB증권 “2028년까지 메모리 공급 부족” 토스증권 “AI 설비투자 증가율 내년 둔화”인공지능(AI) 투자 열풍이 이어지는 가운데 반도체 기업과 글로벌 빅테크의 희비가 엇갈릴 전..",
-        "입력 : 2026.12.23 11:27"
-      ],
-      "fullContent": "KB증권 “2028년까지 메모리 공급 부족” 토스증권 “AI 설비투자 증가율 내년 둔화”인공지능(AI) 투자 열풍이 이어지는 가운데 반도체 기업과 글로벌 빅테크의 희비가 엇갈릴 전..\n입력 : 2026.12.23 11:27",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.8a8c372df18542aeb35850c53653f922_R.jpg",
-      "keywords": [
-        "반도체·AI",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12241120"
-    },
-    {
-      "id": "kr-13",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "13",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "MDS인텔리전스, 차량 암호 키 관리 기술 PCT 국제출원",
-      "summary": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"086960\",\"PRE_GAP\":-25,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPIN...",
-      "keyPoints": [
-        "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"086960\",\"PRE_GAP\":-25,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"MDS테크\"}]",
-        "MDS인텔리전스, 차량 암호 키 관리 기술 PCT 국제출원",
-        "MDS테크(086960) 의 계열사 MDS인텔리전스는 차량 내 암호 키 관리 기술의 특허협력조약(PCT) 국제출원을 마치고 소프트웨어 중심 자동차(SDV) 보안 시장 공략에 나선다고 23일 밝혔다.",
-        "출원 대상은 차량에 탑재하는 키 관리 장치와 동작 방법이다.",
-        "회사는 차량 내 암호화 통신을 지원하는 이 기술을 올해 2월 국내에 특허 출원했으며, 7월 PCT 국제출원을 진행했다."
-      ],
-      "fullContent": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"086960\",\"PRE_GAP\":-25,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"MDS테크\"}]\nMDS인텔리전스, 차량 암호 키 관리 기술 PCT 국제출원\nMDS테크(086960) 의 계열사 MDS인텔리전스는 차량 내 암호 키 관리 기술의 특허협력조약(PCT) 국제출원을 마치고 소프트웨어 중심 자동차(SDV) 보안 시장 공략에 나선다고 23일 밝혔다.\n출원 대상은 차량에 탑재하는 키 관리 장치와 동작 방법이다.\n회사는 차량 내 암호화 통신을 지원하는 이 기술을 올해 2월 국내에 특허 출원했으며, 7월 PCT 국제출원을 진행했다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20261223.e332ca505506410caa59a7e5caa77015_P1.jpg",
-      "keywords": [
-        "환율·채권",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20130215"
-    },
-    {
-      "id": "kr-14",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "14",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "“드림인사이트, 광고 특화 AI 솔루션 기반 수익성 개선 기대”",
-      "summary": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"362990\",\"PRE_GAP\":35,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING...",
-      "keyPoints": [
-        "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"362990\",\"PRE_GAP\":35,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"드림인사이트\"}]",
-        "“드림인사이트, 광고 특화 AI 솔루션 기반 수익성 개선 기대”",
-        "독립리서치 ARC리서치는 23일 글로벌 통합 AI 마케팅 콘텐츠 그룹 드림인사이트(362990) 가 자체 개발한 광고 특화 인공지능(AI) 솔루션 ‘DMAX AI’의 외부 판매와 기존 광고대행 사업의 수익성 개선으로 기업가치가 재평가 될 것으로 전망했다.",
-        "ARC리서치는 드림인사이트의 광고 특화 AI 솔루션 사업에 주목했다.",
-        "DMAX AI를 활용한 광고 운영 효율화와 내년 1분기 외부 고객 대상 솔루션 판매가 새로운 성장 동력으로 작용할 것이란 분석이다."
-      ],
-      "fullContent": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"362990\",\"PRE_GAP\":35,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"드림인사이트\"}]\n“드림인사이트, 광고 특화 AI 솔루션 기반 수익성 개선 기대”\n독립리서치 ARC리서치는 23일 글로벌 통합 AI 마케팅 콘텐츠 그룹 드림인사이트(362990) 가 자체 개발한 광고 특화 인공지능(AI) 솔루션 ‘DMAX AI’의 외부 판매와 기존 광고대행 사업의 수익성 개선으로 기업가치가 재평가 될 것으로 전망했다.\nARC리서치는 드림인사이트의 광고 특화 AI 솔루션 사업에 주목했다.\nDMAX AI를 활용한 광고 운영 효율화와 내년 1분기 외부 고객 대상 솔루션 판매가 새로운 성장 동력으로 작용할 것이란 분석이다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20261223.58b118c1d7c448a5b17f426f4e713c13_P1.png",
-      "keywords": [
-        "반도체·AI",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20130192"
-    },
-    {
-      "id": "kr-15",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "15",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
+      "badgeNum": "18",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "청년만 빌릴 수 있는 새희망홀씨 나왔다…청년 대출 문턱 낮춘 KB",
       "summary": "500만원까지 최장 7년간 대출 청년 겨냥 포용금융상품 잇따라KB국민은행이 청년 전용 새희망홀씨 상품을 출시했다.",
       "keyPoints": [
@@ -6903,7 +6973,7 @@
       "fullContent": "500만원까지 최장 7년간 대출 청년 겨냥 포용금융상품 잇따라KB국민은행이 청년 전용 새희망홀씨 상품을 출시했다.\n만 34세 이하라면 소득이나 신용점수가 낮아도 우대금리를 적용해 ..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.1f28789a9e8a41b0b439a28d0984fbf3_R.png",
       "keywords": [
-        "환율·채권",
+        "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
@@ -6911,10 +6981,10 @@
       "url": "https://www.mk.co.kr/news/economy/12241124"
     },
     {
-      "id": "kr-16",
+      "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "16",
+      "badgeNum": "19",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
@@ -6934,10 +7004,10 @@
       "url": "https://www.mk.co.kr/news/economy/12241099"
     },
     {
-      "id": "kr-17",
+      "id": "kr-20",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "17",
+      "badgeNum": "20",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
@@ -6957,77 +7027,6 @@
       "url": "https://www.mk.co.kr/news/economy/12241081"
     },
     {
-      "id": "kr-18",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "18",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "“한 푼도 안 낸다고?”…서금원 찾은 청년에 ‘무료 실손보험’",
-      "summary": "보험료를 한 푼도 내지 않고 실손의료보험에 가입할 수 있다면 어떨까.",
-      "keyPoints": [
-        "보험료를 한 푼도 내지 않고 실손의료보험에 가입할 수 있다면 어떨까.",
-        "내년부터 서민금융진흥원의 복합지원 서비스를 받은 이용자와 정책서민금융을 이용하는 청년에게 무료 단체 실손보험을.."
-      ],
-      "fullContent": "보험료를 한 푼도 내지 않고 실손의료보험에 가입할 수 있다면 어떨까.\n내년부터 서민금융진흥원의 복합지원 서비스를 받은 이용자와 정책서민금융을 이용하는 청년에게 무료 단체 실손보험을..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.c11bb1bbb46b4687879bc5bbed89dd1c_R.png",
-      "keywords": [
-        "거시·정책",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12241059"
-    },
-    {
-      "id": "kr-19",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "19",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "[속보] 새마을금고→대구·마사회→경북·공항공사→충북",
-      "summary": "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능",
-      "keyPoints": [
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능",
-        "입력 : 2026.12.23 10:06",
-        "백지연 기자 “거제 최대 규모”…현대엔지니어링, ‘힐스테이트 거제시그니처’ 10월 분양 예정 대한주택건설협회, 명절 맞아 이웃 사랑 나눔 실천… 1억여원 지원"
-      ],
-      "fullContent": "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능\n입력 : 2026.12.23 10:06\n백지연 기자 “거제 최대 규모”…현대엔지니어링, ‘힐스테이트 거제시그니처’ 10월 분양 예정 대한주택건설협회, 명절 맞아 이웃 사랑 나눔 실천… 1억여원 지원",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.704d3598a61c4abab9c62c6e11ead6c4_R.jpg",
-      "keywords": [
-        "반도체·AI",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12241027"
-    },
-    {
-      "id": "kr-20",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "20",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고",
-      "summary": "인공지능(AI)을 활용한 사이버 공격 위협이 커지자 비상용 현금을 집에 마련해야 한다는 유럽중앙은행(ECB) 고위 관계자의 권고가 나왔다.",
-      "keyPoints": [
-        "인공지능(AI)을 활용한 사이버 공격 위협이 커지자 비상용 현금을 집에 마련해야 한다는 유럽중앙은행(ECB) 고위 관계자의 권고가 나왔다.",
-        "최근 유럽에서 정부 기관부터 은행, 항공.."
-      ],
-      "fullContent": "인공지능(AI)을 활용한 사이버 공격 위협이 커지자 비상용 현금을 집에 마련해야 한다는 유럽중앙은행(ECB) 고위 관계자의 권고가 나왔다.\n최근 유럽에서 정부 기관부터 은행, 항공..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20260910.56b92061321646afb917a58eccf08e38_R.png",
-      "keywords": [
-        "환율·채권",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/it/12240934"
-    },
-    {
       "id": "gl-01",
       "region": "global",
       "regionLabel": "해외",
@@ -7039,10 +7038,10 @@
       "keyPoints": [
         "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
         "By Osmond Chia Business reporter",
-        "Published 1 hour ago",
+        "Published 2 hours ago",
         "Topic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic."
       ],
-      "fullContent": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\nBy Osmond Chia Business reporter\nPublished 1 hour ago\nTopic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic.",
+      "fullContent": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\nBy Osmond Chia Business reporter\nPublished 2 hours ago\nTopic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
       "keywords": [
         "거시·정책",
@@ -7387,24 +7386,24 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "16",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
-      "summary": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald...",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "Former Serbia Central Bank Chief Soskic Named PM Designate: N1",
+      "summary": "A former governor of the National Bank of Serbia will lead the Balkan country’s next government following the ouster of the veteran leader Aleksand...",
       "keyPoints": [
-        "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill.",
-        "Source: Bloomberg Markets (증시·금융).",
-        "Topic: Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap."
+        "A former governor of the National Bank of Serbia will lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster N1 reported early Wednesday.",
+        "Source: Bloomberg Markets (거시·정책).",
+        "Topic: Former Serbia Central Bank Chief Soskic Named PM Designate: N1."
       ],
-      "fullContent": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill.\nSource: Bloomberg Markets (증시·금융).\nTopic: Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap.",
+      "fullContent": "A former governor of the National Bank of Serbia will lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster N1 reported early Wednesday.\nSource: Bloomberg Markets (거시·정책).\nTopic: Former Serbia Central Bank Chief Soskic Named PM Designate: N1.",
       "image": "",
       "keywords": [
-        "증시·금융",
+        "거시·정책",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1"
     },
     {
       "id": "gl-17",
@@ -7413,14 +7412,15 @@
       "badgeNum": "17",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "Latest Oil Market News and Analysis for Dec. 23",
-      "summary": "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.",
+      "title": "Louis Vuitton Faces Sales Drop in China",
+      "summary": "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling.",
       "keyPoints": [
-        "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Latest Oil Market News and Analysis for Dec. 23."
+        "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling.",
+        "The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy.",
+        "Bloomberg’s Shirley Zhao explains further.",
+        "Source: Bloomberg Markets (반도체·AI)."
       ],
-      "fullContent": "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Latest Oil Market News and Analysis for Dec. 23.",
+      "fullContent": "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling.\nThe downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy.\nBloomberg’s Shirley Zhao explains further.\nSource: Bloomberg Markets (반도체·AI).",
       "image": "",
       "keywords": [
         "반도체·AI",
@@ -7428,7 +7428,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video"
     },
     {
       "id": "gl-18",
