@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 24일(Thu) 14:00 KST",
+  "updatedAt": "2026년 12월 24일(Thu) 15:00 KST",
   "dateStr": "2026-12-24",
   "indices": [
     {
@@ -2162,9 +2162,9 @@
       }
     },
     "wti": {
-      "price": 80.84,
-      "diff": -0.45,
-      "pct": -0.55,
+      "price": 80.8,
+      "diff": -0.49,
+      "pct": -0.6,
       "history": {
         "daily": [
           {
@@ -2253,7 +2253,7 @@
           },
           {
             "date": "12-24",
-            "value": 80.84
+            "value": 80.8
           }
         ],
         "weekly": [
@@ -2363,7 +2363,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 80.84
+            "value": 80.8
           }
         ],
         "monthly": [
@@ -2445,15 +2445,15 @@
           },
           {
             "date": "2026-12",
-            "value": 80.84
+            "value": 80.8
           }
         ]
       }
     },
     "gold": {
-      "price": 3664.1,
-      "diff": 45.5,
-      "pct": 1.26,
+      "price": 3671.1,
+      "diff": 52.5,
+      "pct": 1.45,
       "history": {
         "daily": [
           {
@@ -2542,7 +2542,7 @@
           },
           {
             "date": "12-24",
-            "value": 3664.1
+            "value": 3671.1
           }
         ],
         "weekly": [
@@ -2652,7 +2652,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 3663.9
+            "value": 3671.1
           }
         ],
         "monthly": [
@@ -2734,15 +2734,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3663.9
+            "value": 3671.1
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1334.4,
-      "diff": -1.93,
-      "pct": -0.14,
+      "price": 1336.58,
+      "diff": 0.25,
+      "pct": 0.02,
       "history": {
         "daily": [
           {
@@ -2835,7 +2835,7 @@
           },
           {
             "date": "12-24",
-            "value": 1334.4
+            "value": 1336.58
           }
         ],
         "weekly": [
@@ -2945,7 +2945,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 1334.4
+            "value": 1336.58
           }
         ],
         "monthly": [
@@ -3043,7 +3043,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1334.4
+            "value": 1336.58
           }
         ]
       }
@@ -4494,7 +4494,7 @@
           },
           {
             "date": "2025-05",
-            "value": 134.57
+            "value": 134.58
           },
           {
             "date": "2025-06",
@@ -4580,7 +4580,7 @@
       "price": 273.24,
       "diff": 0.41,
       "pct": 0.15,
-      "per": 22.09,
+      "per": 22.12,
       "pbr": 4.81,
       "roe": 27.42,
       "history": {
@@ -4882,9 +4882,9 @@
     },
     {
       "ticker": "META",
-      "price": 732.04,
-      "diff": 9.55,
-      "pct": 1.32,
+      "price": 730.22,
+      "diff": -1.82,
+      "pct": -0.25,
       "per": 24.91,
       "pbr": 6.85,
       "roe": 32.26,
@@ -4969,6 +4969,10 @@
           {
             "date": "12-22",
             "value": 732.04
+          },
+          {
+            "date": "12-23",
+            "value": 730.22
           }
         ],
         "weekly": [
@@ -6350,6 +6354,31 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "11",
+      "badgeTag": "NVIDIA",
+      "category": "반도체·AI",
+      "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+      "summary": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads.",
+      "keyPoints": [
+        "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads.",
+        "The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models.",
+        "Enterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures.",
+        "GPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI..."
+      ],
+      "fullContent": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads.\nThe software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models.\nEnterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures.\nGPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI...",
+      "image": "https://s.yimg.com/lo/mysterio/api/088b4b683f15dc42d170c7411d95ae6dc0ad459f3f7e25db23768cb3b4ca20d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1716bae095cc56d6b753ec29493a67a.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-12",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "12",
       "badgeTag": "Amazon",
       "category": "반도체·AI",
       "title": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
@@ -6372,10 +6401,10 @@
       "url": "https://finance.yahoo.com/small-business/articles/doba-launches-direct-amazon-listing-053900114.html?.tsrc=rss"
     },
     {
-      "id": "bt-12",
+      "id": "bt-13",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "12",
+      "badgeNum": "13",
       "badgeTag": "Apple",
       "category": "반도체·AI",
       "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
@@ -6383,9 +6412,10 @@
       "keyPoints": [
         "AI monetization, strong iPhone demand and U.S.",
         "manufacturing investments support Apple’s growth.",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
         "Topic: AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside."
       ],
-      "fullContent": "AI monetization, strong iPhone demand and U.S.\nmanufacturing investments support Apple’s growth.\nTopic: AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside.",
+      "fullContent": "AI monetization, strong iPhone demand and U.S.\nmanufacturing investments support Apple’s growth.\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside.",
       "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2302078786_5245359eda.jpg",
       "keywords": [
         "BigTech",
@@ -6394,29 +6424,6 @@
       ],
       "source": "Yahoo Finance · Semi/AI",
       "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70?.tsrc=rss"
-    },
-    {
-      "id": "bt-13",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "13",
-      "badgeTag": "Broadcom",
-      "category": "반도체·AI",
-      "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-      "summary": "Broadcom CEO Hock Tan sold a total of $17.2 million worth of company shares directly and through his trust.",
-      "keyPoints": [
-        "Broadcom CEO Hock Tan sold a total of $17.2 million worth of company shares directly and through his trust.",
-        "Topic: Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum."
-      ],
-      "fullContent": "Broadcom CEO Hock Tan sold a total of $17.2 million worth of company shares directly and through his trust.\nTopic: Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum.",
-      "image": "https://news.stocktwits-cdn.com/large_Stock_exchange_fcaab528b2.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W?.tsrc=rss"
     },
     {
       "id": "bt-14",
@@ -6607,8 +6614,351 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "01",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "한은 노조, 본점 세종 이전 국정조사 요구…“결정 과정 밝혀야”",
+      "summary": "한국은행 노동조합이 정부의 한은 본점 세종 이전 추진 과정을 국정조사해야 한다고 촉구했다.",
+      "keyPoints": [
+        "한국은행 노동조합이 정부의 한은 본점 세종 이전 추진 과정을 국정조사해야 한다고 촉구했다.",
+        "이전 결정의 법적 근거와 절차적 적법성을 확인하고 중앙은행의 독립성과 금융안정에 미칠 영.."
+      ],
+      "fullContent": "한국은행 노동조합이 정부의 한은 본점 세종 이전 추진 과정을 국정조사해야 한다고 촉구했다.\n이전 결정의 법적 근거와 절차적 적법성을 확인하고 중앙은행의 독립성과 금융안정에 미칠 영..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.88e96d82f4684f2cb6261b81acede04a_R.jpg",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12242320"
+    },
+    {
+      "id": "kr-02",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "02",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "카드포인트 지역상품권 전환 주도…금융위 공무원에 1000만원 포상",
+      "summary": "미사용 카드포인트의 지역사랑상품권 전환체계 마련 등 행정 혁신을 이끈 공무원들이 파격적인 보상을 받았다.",
+      "keyPoints": [
+        "미사용 카드포인트의 지역사랑상품권 전환체계 마련 등 행정 혁신을 이끈 공무원들이 파격적인 보상을 받았다.",
+        "24일 금융위원회는 제4회 ‘금융위人(인)상’ 시상식을 열고 탁월한 업무 .."
+      ],
+      "fullContent": "미사용 카드포인트의 지역사랑상품권 전환체계 마련 등 행정 혁신을 이끈 공무원들이 파격적인 보상을 받았다.\n24일 금융위원회는 제4회 ‘금융위人(인)상’ 시상식을 열고 탁월한 업무 ..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.bd66b161e1874682a2f4d3dc9135a73f_R.jpg",
+      "keywords": [
+        "반도체·AI",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12242301"
+    },
+    {
+      "id": "kr-03",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "03",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "자영업자 연체율 첫 1% 돌파…영세·대형사업자 격차 10배",
+      "summary": "자영업자 연체율 첫 1% 돌파…영세·대형사업자 격차 10배",
+      "keyPoints": [
+        "자영업자 연체율 첫 1% 돌파…영세·대형사업자 격차 10배",
+        "지난해 개인사업자의 대출 연체율이 통계 작성 이후 처음으로 1%를 넘어섰다.",
+        "영세사업자의 연체율은 역대 최고치로 치솟은 반면 대형 사업자의 연체율은 오히려 하락해 양측의 격차가 10배로 벌어지는 등 자영업자 사이에서도 K자형 양극화가 뚜렷해졌다.",
+        "24일 국가데이터처가 발표한 ‘2025년 일자리행정통계 개인사업자 부채(잠정)’에 따르면 지난해 말 개인사업자의 대출잔액 기준 연체율은 1.16%로 전년보다 0.19%포인트 상승했다.",
+        "2017년 통계 작성 이래 가장 높은 수준이다."
+      ],
+      "fullContent": "자영업자 연체율 첫 1% 돌파…영세·대형사업자 격차 10배\n지난해 개인사업자의 대출 연체율이 통계 작성 이후 처음으로 1%를 넘어섰다.\n영세사업자의 연체율은 역대 최고치로 치솟은 반면 대형 사업자의 연체율은 오히려 하락해 양측의 격차가 10배로 벌어지는 등 자영업자 사이에서도 K자형 양극화가 뚜렷해졌다.\n24일 국가데이터처가 발표한 ‘2025년 일자리행정통계 개인사업자 부채(잠정)’에 따르면 지난해 말 개인사업자의 대출잔액 기준 연체율은 1.16%로 전년보다 0.19%포인트 상승했다.\n2017년 통계 작성 이래 가장 높은 수준이다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/rcv.NEWS1.NEWS1.20261221.2026-12-21T135701_1008273809_INDUSTRY_I_P1.jpg",
+      "keywords": [
+        "환율·채권",
+        "서울경제",
+        "DailyBriefing"
+      ],
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20130810"
+    },
+    {
+      "id": "kr-04",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "04",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "프랜차이즈 점포 매출, 한식 3100만원 줄고 치킨 1600만원 늘었다",
+      "summary": "프랜차이즈 점포 매출, 한식 3100만원 줄고 치킨 1600만원 늘었다",
+      "keyPoints": [
+        "프랜차이즈 점포 매출, 한식 3100만원 줄고 치킨 1600만원 늘었다",
+        "지난해 국내 프랜차이즈 가맹점이 1만2000개 가까이 늘었지만 이들 매장에서 일하는 사람은 오히려 8만명 가량 줄어든 것으로 나타났다.",
+        "전체 매출액은 125조원을 돌파하며 외형 성장을 이어갔지만 가맹점당 매출은 5년 만에 감소세로 돌아섰다.",
+        "국가데이터처가 24일 발표한 ‘2025년 프랜차이즈(가맹점) 통계 결과(잠정)’에 따르면 지난해 말 전국 프랜차이즈 가맹점 수는 35만8664개로 전년 대비 3.3% 증가했다.",
+        "반면 가맹점 종사자 수는 103만7667명으로 1년 새 7만 9368명(7.1%) 감소했다."
+      ],
+      "fullContent": "프랜차이즈 점포 매출, 한식 3100만원 줄고 치킨 1600만원 늘었다\n지난해 국내 프랜차이즈 가맹점이 1만2000개 가까이 늘었지만 이들 매장에서 일하는 사람은 오히려 8만명 가량 줄어든 것으로 나타났다.\n전체 매출액은 125조원을 돌파하며 외형 성장을 이어갔지만 가맹점당 매출은 5년 만에 감소세로 돌아섰다.\n국가데이터처가 24일 발표한 ‘2025년 프랜차이즈(가맹점) 통계 결과(잠정)’에 따르면 지난해 말 전국 프랜차이즈 가맹점 수는 35만8664개로 전년 대비 3.3% 증가했다.\n반면 가맹점 종사자 수는 103만7667명으로 1년 새 7만 9368명(7.1%) 감소했다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.e3c57e76ae8f4b019ee3a7a695671209_P1.png",
+      "keywords": [
+        "글로벌·산업",
+        "서울경제",
+        "DailyBriefing"
+      ],
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20130777"
+    },
+    {
+      "id": "kr-05",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "05",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "'따뜻한 겨울' 패딩 매장엔 '찬 바람'만",
+      "summary": "지구온난화와 슈퍼 엘니뇨가 겹치면서 이례적인 따뜻한 겨울 날씨 속에 전 세계 겨울 외투 매장에 찬 바람이 불고 있다.",
+      "keyPoints": [
+        "지구온난화와 슈퍼 엘니뇨가 겹치면서 이례적인 따뜻한 겨울 날씨 속에 전 세계 겨울 외투 매장에 찬 바람이 불고 있다.",
+        "매장에 진열된 코트와 패딩 등 고가 방한복에 먼지가 쌓이거나 조기 할인 행사가 잇따르고 있다.",
+        "의류, 소매 업계 실적에도 빨간불이 켜졌다.",
+        "외투는 셔츠에 비해 훨씬 고가여서 실적 충격이 클 수밖에 없다.",
+        "태평양 해수 온도가 30℃를 넘어서는 슈퍼 엘니뇨가 지구온난화를 증폭시킨 탓에 10월과 11월은 관측 사상 가장 따뜻했다."
+      ],
+      "fullContent": "지구온난화와 슈퍼 엘니뇨가 겹치면서 이례적인 따뜻한 겨울 날씨 속에 전 세계 겨울 외투 매장에 찬 바람이 불고 있다.\n매장에 진열된 코트와 패딩 등 고가 방한복에 먼지가 쌓이거나 조기 할인 행사가 잇따르고 있다.\n의류, 소매 업계 실적에도 빨간불이 켜졌다.\n외투는 셔츠에 비해 훨씬 고가여서 실적 충격이 클 수밖에 없다.\n태평양 해수 온도가 30℃를 넘어서는 슈퍼 엘니뇨가 지구온난화를 증폭시킨 탓에 10월과 11월은 관측 사상 가장 따뜻했다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/23/202612230630357852_e.JPG",
+      "keywords": [
+        "증시·금융",
+        "파이낸셜뉴스",
+        "DailyBriefing"
+      ],
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612240549031152"
+    },
+    {
+      "id": "kr-06",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
+      "title": "\"내년 정제마진 강세 지속\"…에쓰오일 영업익 6.5조 전망-한투證",
+      "summary": "러시아와 중동 지역의 정유설비 가동 차질로 국내 정유업계의 수익성 개선세가 내년에도 이어질 것이라는 전망이 나왔다.",
+      "keyPoints": [
+        "러시아와 중동 지역의 정유설비 가동 차질로 국내 정유업계의 수익성 개선세가 내년에도 이어질 것이라는 전망이 나왔다.",
+        "한국투자증권은 글로벌 석유제품 공급 부족으로 정제마진 강세가 지속되면서 에쓰오일(S-OIL)의 내년 영업이익이 올해보다 35.4% 증가할 것으로 내다봤다.",
+        "24일 금융투자업계에 따르면 한국투자증권은 전날 발간한 보고서에서 정유·석유화학 업종에 대한 투자의견 '비중확대'를 유지했다.",
+        "업종 내 최선호주로 에쓰오일을 제시하고 투자의견 '매수'와 목표주가 18만원을 유지했다.",
+        "에쓰오일의 내년 연결 영업이익은 6조5010억원으로 올해 전망치인 4조8030억원보다 35.4% 증가할 것으로 추정했다."
+      ],
+      "fullContent": "러시아와 중동 지역의 정유설비 가동 차질로 국내 정유업계의 수익성 개선세가 내년에도 이어질 것이라는 전망이 나왔다.\n한국투자증권은 글로벌 석유제품 공급 부족으로 정제마진 강세가 지속되면서 에쓰오일(S-OIL)의 내년 영업이익이 올해보다 35.4% 증가할 것으로 내다봤다.\n24일 금융투자업계에 따르면 한국투자증권은 전날 발간한 보고서에서 정유·석유화학 업종에 대한 투자의견 '비중확대'를 유지했다.\n업종 내 최선호주로 에쓰오일을 제시하고 투자의견 '매수'와 목표주가 18만원을 유지했다.\n에쓰오일의 내년 연결 영업이익은 6조5010억원으로 올해 전망치인 4조8030억원보다 35.4% 증가할 것으로 추정했다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/23/202612231445502548_e.jpg",
+      "keywords": [
+        "거시·정책",
+        "파이낸셜뉴스",
+        "DailyBriefing"
+      ],
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612231441304548"
+    },
+    {
+      "id": "kr-07",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "07",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "[속보] '정교유착' 한학자 통일교 총재 2심서 징역 2년→2년4개월",
+      "summary": "'정교유착' 한학자 통일교 총재 2심서 징역 2년→2년4개월",
+      "keyPoints": [
+        "'정교유착' 한학자 통일교 총재 2심서 징역 2년→2년4개월",
+        "효성 조석래, 살해당했나…서울대병원 의료진 압수수색",
+        "4주 연속 빠진 서울 아파트값…한강벨트 낙폭↑",
+        "생존 기로 선 '기술의 닛산'…도요타와 제휴 협상·혼다와 합병 논의",
+        "\"1000억 중 250억 내라면 누가 자백하겠나\"…담합 기업들 입 닫을라[리니언시, 누굴 믿나③]"
+      ],
+      "fullContent": "'정교유착' 한학자 통일교 총재 2심서 징역 2년→2년4개월\n효성 조석래, 살해당했나…서울대병원 의료진 압수수색\n4주 연속 빠진 서울 아파트값…한강벨트 낙폭↑\n생존 기로 선 '기술의 닛산'…도요타와 제휴 협상·혼다와 합병 논의\n\"1000억 중 250억 내라면 누가 자백하겠나\"…담합 기업들 입 닫을라[리니언시, 누굴 믿나③]",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2025091710145636473_1758071697.jpg",
+      "keywords": [
+        "반도체·AI",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026122415461352925"
+    },
+    {
+      "id": "kr-08",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "08",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "[On Stage]맥베스의 마녀들은 좌익용공분자였다?",
+      "summary": "\"맥베스가 왕이 될 것이라고 예언한 마녀들은 좌익용공분자입니다.\" 종로경찰서에서 대공 업무를 담당하는 형사 최경구가 윌리엄 셰익스피어의 '맥베스'를 읽고 내놓은 감상평이다.",
+      "keyPoints": [
+        "\"맥베스가 왕이 될 것이라고 예언한 마녀들은 좌익용공분자입니다.\" 종로경찰서에서 대공 업무를 담당하는 형사 최경구가 윌리엄 셰익스피어의 '맥베스'를 읽고 내놓은 감상평이다.",
+        "맥베스가 스코틀랜드 왕 덩컨을 죽이고 왕위를 찬탈했으니 이는 쿠데타이고, 이를 부추긴 마녀들은 때려잡아야 할 빨갱이라는 논리다.",
+        "객석에서는 최경구의 단순하면서도 기발한 논리 전개에 웃음이 터진다.",
+        "최경구에게 책을 권한 글짓기 학원 원장 김문식은 황당한 표정을 지으며 마지못해 신선한 해석이라고 평한다.",
+        "알베르 카뮈의 '이방인', 도스토옙스키의 '죄와 벌', 톨스"
+      ],
+      "fullContent": "\"맥베스가 왕이 될 것이라고 예언한 마녀들은 좌익용공분자입니다.\" 종로경찰서에서 대공 업무를 담당하는 형사 최경구가 윌리엄 셰익스피어의 '맥베스'를 읽고 내놓은 감상평이다.\n맥베스가 스코틀랜드 왕 덩컨을 죽이고 왕위를 찬탈했으니 이는 쿠데타이고, 이를 부추긴 마녀들은 때려잡아야 할 빨갱이라는 논리다.\n객석에서는 최경구의 단순하면서도 기발한 논리 전개에 웃음이 터진다.\n최경구에게 책을 권한 글짓기 학원 원장 김문식은 황당한 표정을 지으며 마지못해 신선한 해석이라고 평한다.\n알베르 카뮈의 '이방인', 도스토옙스키의 '죄와 벌', 톨스",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122415385058326_1798094330.jpg",
+      "keywords": [
+        "환율·채권",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026122415442646160"
+    },
+    {
+      "id": "kr-09",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "09",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "충남도, 캄보디아와 계절근로자 도입 협약…\"농촌 인력난 해소\"",
+      "summary": "충남도가 농촌 인력난 해소를 위해 외국인 계절근로자 도입 국가를 확대한다.",
+      "keyPoints": [
+        "충남도가 농촌 인력난 해소를 위해 외국인 계절근로자 도입 국가를 확대한다.",
+        "충남도는 24일 도청에서 캄보디아 노동직업훈련부와 외국인 계절근로자 도입을 위한 통합 업무협약을 체결했다고 밝혔다.",
+        "이번 협약은 농촌인구 감소와 고령화에 따른 농업 인력 부족에 대응하고 안정적인 인력 수급 체계를 마련하기 위해 추진됐다.",
+        "도내 외국인 계절근로자 유치 규모는 2023년 3천933명에서 2024년 7천804명, 지난해 1만1천608명으로 꾸준히 증가했다.",
+        "올해는 1만3천명을 넘어설 것으로 전망된다."
+      ],
+      "fullContent": "충남도가 농촌 인력난 해소를 위해 외국인 계절근로자 도입 국가를 확대한다.\n충남도는 24일 도청에서 캄보디아 노동직업훈련부와 외국인 계절근로자 도입을 위한 통합 업무협약을 체결했다고 밝혔다.\n이번 협약은 농촌인구 감소와 고령화에 따른 농업 인력 부족에 대응하고 안정적인 인력 수급 체계를 마련하기 위해 추진됐다.\n도내 외국인 계절근로자 유치 규모는 2023년 3천933명에서 2024년 7천804명, 지난해 1만1천608명으로 꾸준히 증가했다.\n올해는 1만3천명을 넘어설 것으로 전망된다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224127900063_01_i_P2.jpg",
+      "keywords": [
+        "글로벌·산업",
+        "연합뉴스",
+        "DailyBriefing"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224127900063"
+    },
+    {
+      "id": "kr-10",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "10",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "[경제스냅] 신한은행, 발달장애인 연주단 '신한 SOL레미오' 성탄절 콘서트",
+      "summary": "▲ 신한은행은 24일 서울 중구 본점 대강당에서 임직원과 함께하는 '신한 SOL레미오 크리스마스 콘서트'를 열었다.",
+      "keyPoints": [
+        "▲ 신한은행은 24일 서울 중구 본점 대강당에서 임직원과 함께하는 '신한 SOL레미오 크리스마스 콘서트'를 열었다.",
+        "'신한 SOL레미오'는 장애...",
+        "공유하기 URL이 복사되었습니다.",
+        "본문 글자 크기 조정 제보"
+      ],
+      "fullContent": "▲ 신한은행은 24일 서울 중구 본점 대강당에서 임직원과 함께하는 '신한 SOL레미오 크리스마스 콘서트'를 열었다.\n'신한 SOL레미오'는 장애...\n공유하기 URL이 복사되었습니다.\n본문 글자 크기 조정 제보",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224128100002_01_i_P2.jpg",
+      "keywords": [
+        "환율·채권",
+        "연합뉴스",
+        "DailyBriefing"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224128100002"
+    },
+    {
+      "id": "kr-11",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "11",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
+      "summary": "금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다.",
+      "keyPoints": [
+        "금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다.",
+        "해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다.."
+      ],
+      "fullContent": "금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다.\n해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.1e8bbcaef41549148afbdf128c192775_R.jpg",
+      "keywords": [
+        "거시·정책",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12242258"
+    },
+    {
+      "id": "kr-12",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "12",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "에브리봇, 2027년 경영 화두 ‘AI IN MOTION’ 선포…피지컬 AI 사업화 가속",
+      "summary": "피지컬 AI 로봇 전문기업 에브리봇이 2027년 경영 화두로 ‘AI IN MOTION’을 내걸고 AI 기술을 실제 제품·서비스로 구현하는 데 역량을 쏟는다.",
+      "keyPoints": [
+        "피지컬 AI 로봇 전문기업 에브리봇이 2027년 경영 화두로 ‘AI IN MOTION’을 내걸고 AI 기술을 실제 제품·서비스로 구현하는 데 역량을 쏟는다.",
+        "에브리봇은 24일 ‘A.."
+      ],
+      "fullContent": "피지컬 AI 로봇 전문기업 에브리봇이 2027년 경영 화두로 ‘AI IN MOTION’을 내걸고 AI 기술을 실제 제품·서비스로 구현하는 데 역량을 쏟는다.\n에브리봇은 24일 ‘A..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.d28771e8b5734af08ffae6b10abe93d2_R.png",
+      "keywords": [
+        "반도체·AI",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12242257"
+    },
+    {
+      "id": "kr-13",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "13",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "[코스피] 22.99포인트(0.44%) 오른 5246.43 마감",
+      "summary": "조수연 기자 AX콘텐츠랩 디지털편집부 3.30포인트(0.45%) 내린 737.23 마감 영상 “회사만 오면 머리가 지끈지끈” 상사 탓인 줄 알았는데…겨울철 직장인들 괴롭히는 ‘이 병’",
+      "keyPoints": [
+        "조수연 기자 AX콘텐츠랩 디지털편집부 3.30포인트(0.45%) 내린 737.23 마감 영상 “회사만 오면 머리가 지끈지끈” 상사 탓인 줄 알았는데…겨울철 직장인들 괴롭히는 ‘이 병’"
+      ],
+      "fullContent": "조수연 기자 AX콘텐츠랩 디지털편집부 3.30포인트(0.45%) 내린 737.23 마감 영상 “회사만 오면 머리가 지끈지끈” 상사 탓인 줄 알았는데…겨울철 직장인들 괴롭히는 ‘이 병’",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.ecda465a3d4d4e628f71599e3a1bc55d_P1.jpg",
+      "keywords": [
+        "증시·금융",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20130803"
+    },
+    {
+      "id": "kr-14",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "14",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "[코스닥] 3.30포인트(0.45%) 내린 737.23 마감",
+      "summary": "조수연 기자 AX콘텐츠랩 디지털편집부 22.99포인트(0.44%) 오른 5246.43 마감 영상 “회사만 오면 머리가 지끈지끈” 상사 탓인 줄 알았는데…겨울철 직장인들 괴롭히는 ‘이 병’",
+      "keyPoints": [
+        "조수연 기자 AX콘텐츠랩 디지털편집부 22.99포인트(0.44%) 오른 5246.43 마감 영상 “회사만 오면 머리가 지끈지끈” 상사 탓인 줄 알았는데…겨울철 직장인들 괴롭히는 ‘이 병’"
+      ],
+      "fullContent": "조수연 기자 AX콘텐츠랩 디지털편집부 22.99포인트(0.44%) 오른 5246.43 마감 영상 “회사만 오면 머리가 지끈지끈” 상사 탓인 줄 알았는데…겨울철 직장인들 괴롭히는 ‘이 병’",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.62bb3b8a65f04c8b9c449e2509d99449_P1.jpg",
+      "keywords": [
+        "증시·금융",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20130802"
+    },
+    {
+      "id": "kr-15",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "15",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "“이혼소송도 보장?”…올해 등장한 이색 보험",
       "summary": "임신하면 지원금을 받고, 가정폭력으로 이혼소송을 진행할 때는 법률비용을 보장받을 수 있다면 어떨까.",
       "keyPoints": [
@@ -6618,364 +6968,12 @@
       "fullContent": "임신하면 지원금을 받고, 가정폭력으로 이혼소송을 진행할 때는 법률비용을 보장받을 수 있다면 어떨까.\n올해 보험업계에서는 이처럼 기존 보험상품에서 찾아보기 어려웠던 이색 보장이 잇따..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.abc3d5f6c4d84d2191e07a49c1152c2f_R.png",
       "keywords": [
-        "거시·정책",
+        "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
       "url": "https://www.mk.co.kr/news/economy/12242196"
-    },
-    {
-      "id": "kr-02",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "02",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "“누군 자산 11억, 누군 1900만원”…같은 세대 맞나요? 씁쓸한 청년들",
-      "summary": "자산격차 최대 58배로 벌어져 “쉬었음” 청년 40만명대 유지청년층의 자산 격차가 최대 58배까지 벌어지고 수도권 청년 1인 가구 10명 중 1명은 최저주거기준에도 미달하는 주택에..",
-      "keyPoints": [
-        "자산격차 최대 58배로 벌어져 “쉬었음” 청년 40만명대 유지청년층의 자산 격차가 최대 58배까지 벌어지고 수도권 청년 1인 가구 10명 중 1명은 최저주거기준에도 미달하는 주택에.."
-      ],
-      "fullContent": "자산격차 최대 58배로 벌어져 “쉬었음” 청년 40만명대 유지청년층의 자산 격차가 최대 58배까지 벌어지고 수도권 청년 1인 가구 10명 중 1명은 최저주거기준에도 미달하는 주택에..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.4cf5d718e84e430a859bca964571a00d_R.jpg",
-      "keywords": [
-        "반도체·AI",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12242136"
-    },
-    {
-      "id": "kr-03",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "03",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "국민 10명 중 4명 “지역·필수의료 위해 건보료 인상 동의”…72% “지역의료 보장되면 지방 거주”",
-      "summary": "국민 10명 중 4명 “지역·필수의료 위해 건보료 인상 동의”…72% “지역의료 보장되면 지방 거주”",
-      "keyPoints": [
-        "국민 10명 중 4명 “지역·필수의료 위해 건보료 인상 동의”…72% “지역의료 보장되면 지방 거주”",
-        "국민 10명 중 4명은 지역·필수의료를 강화하기 위해 건강보험료를 더 낼 의향이 있는 것으로 나타났다.",
-        "지역에서 필요한 의료서비스를 충분히 받을 수 있다면 지방에 거주하거나 계속 거주할 의향이 있다는 응답도 70%를 넘어섰다.",
-        "복지부는 저출생·고령화와 지방소멸에 대응하기 위해 건강보험 보상체계와 의료전달체계를 개편하는 등 향후 20년간 보건의료체계의 구조적 전환을 추진할 방침이다.",
-        "보건복지부는 24일 정부서울청사에서 제13차 의료혁신위원회를 열고 이 같은 내용을 담은 ‘의료혁신 2045 녹서(Green Paper)’를 발표했다."
-      ],
-      "fullContent": "국민 10명 중 4명 “지역·필수의료 위해 건보료 인상 동의”…72% “지역의료 보장되면 지방 거주”\n국민 10명 중 4명은 지역·필수의료를 강화하기 위해 건강보험료를 더 낼 의향이 있는 것으로 나타났다.\n지역에서 필요한 의료서비스를 충분히 받을 수 있다면 지방에 거주하거나 계속 거주할 의향이 있다는 응답도 70%를 넘어섰다.\n복지부는 저출생·고령화와 지방소멸에 대응하기 위해 건강보험 보상체계와 의료전달체계를 개편하는 등 향후 20년간 보건의료체계의 구조적 전환을 추진할 방침이다.\n보건복지부는 24일 정부서울청사에서 제13차 의료혁신위원회를 열고 이 같은 내용을 담은 ‘의료혁신 2045 녹서(Green Paper)’를 발표했다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.10e9d111780344a09369dcb97ab7bf25_P1.png",
-      "keywords": [
-        "환율·채권",
-        "서울경제",
-        "DailyBriefing"
-      ],
-      "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20130671"
-    },
-    {
-      "id": "kr-04",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "04",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "자영업자 이자부담 소득 60.9% 육박…비은행권 연체율 급등",
-      "summary": "자영업자 이자부담 소득 60.9% 육박…비은행권 연체율 급등",
-      "keyPoints": [
-        "자영업자 이자부담 소득 60.9% 육박…비은행권 연체율 급등",
-        "▲ AI 프리즘* 맞춤형 경제 브리핑 * 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은 한국언론진흥재단의 지원을 받아 개발한 ‘인공지능(AI) 기반 맞춤형 뉴스 추천 및 요약 서비스’입니다.",
-        "독자 유형별 맞춤 뉴스 6개를 선별해 제공합니다.",
-        "▲ AI 프리즘* 맞춤형 경제 브리핑",
-        "* 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은 한국언론진흥재단의 지원을 받아 개발한 ‘인공지능(AI) 기반 맞춤형 뉴스 추천 및 요약 서비스’입니다."
-      ],
-      "fullContent": "자영업자 이자부담 소득 60.9% 육박…비은행권 연체율 급등\n▲ AI 프리즘* 맞춤형 경제 브리핑 * 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은 한국언론진흥재단의 지원을 받아 개발한 ‘인공지능(AI) 기반 맞춤형 뉴스 추천 및 요약 서비스’입니다.\n독자 유형별 맞춤 뉴스 6개를 선별해 제공합니다.\n▲ AI 프리즘* 맞춤형 경제 브리핑\n* 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은 한국언론진흥재단의 지원을 받아 개발한 ‘인공지능(AI) 기반 맞춤형 뉴스 추천 및 요약 서비스’입니다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261223.5ce401ebba6c461b9fecc94b1928dafe_P1.jpeg",
-      "keywords": [
-        "글로벌·산업",
-        "서울경제",
-        "DailyBriefing"
-      ],
-      "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20130634"
-    },
-    {
-      "id": "kr-05",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "05",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "월가 투자은행들 \"내년 브렌트유 70달러 중후반...경유 품귀난은 지속\"",
-      "summary": "국제 유가가 중동 지역 원유 공급이 늘면서 내년에 브렌트유가 배럴당 70달러 중후반 수준으로 떨어질 것으로 전망됐다.",
-      "keyPoints": [
-        "국제 유가가 중동 지역 원유 공급이 늘면서 내년에 브렌트유가 배럴당 70달러 중후반 수준으로 떨어질 것으로 전망됐다.",
-        "국제 유가 기준 유종인 브렌트유는 올해 배럴당 126달러까지 치솟은 바 있다.",
-        "다만 시장에 원유는 넘쳐나도, 정작 이를 정제할 설비가 부족해 경유·항공유 등 정제유 품귀 현상은 지속될 것으로 우려됐다.",
-        "브렌트유, 70달러 중후반에서 88달러 골드만은 브렌트유가 내년 말 배럴당 '70달러 후반'에 거래될 것으로 전망했다.",
-        "모건스탠리는 내년 4분기를 기준으로 이보다 낮은 75달러를 제시했다."
-      ],
-      "fullContent": "국제 유가가 중동 지역 원유 공급이 늘면서 내년에 브렌트유가 배럴당 70달러 중후반 수준으로 떨어질 것으로 전망됐다.\n국제 유가 기준 유종인 브렌트유는 올해 배럴당 126달러까지 치솟은 바 있다.\n다만 시장에 원유는 넘쳐나도, 정작 이를 정제할 설비가 부족해 경유·항공유 등 정제유 품귀 현상은 지속될 것으로 우려됐다.\n브렌트유, 70달러 중후반에서 88달러 골드만은 브렌트유가 내년 말 배럴당 '70달러 후반'에 거래될 것으로 전망했다.\n모건스탠리는 내년 4분기를 기준으로 이보다 낮은 75달러를 제시했다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/18/202612180009091071_e.jpg",
-      "keywords": [
-        "환율·채권",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612240218580819"
-    },
-    {
-      "id": "kr-06",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "06",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "실리콘밸리 VC 앤드리슨 호로위츠, 음란 AI 업체들에 대규모 투자",
-      "summary": "실리콘밸리 핵심 벤처캐피털 가운데 한 곳인 '앤드리슨 호로위츠'가 음란한 대화나 이미지에 특화한 인공지능(AI) 기업들에 수억달러를 투자하고 있다고 파이낸셜타임스(FT)가 23일(현지시간) 보도했다.",
-      "keyPoints": [
-        "실리콘밸리 핵심 벤처캐피털 가운데 한 곳인 '앤드리슨 호로위츠'가 음란한 대화나 이미지에 특화한 인공지능(AI) 기업들에 수억달러를 투자하고 있다고 파이낸셜타임스(FT)가 23일(현지시간) 보도했다.",
-        "이들의 AI를 활용하면 사용자들이 가상 공간에서 사진 속 사람을 알몸으로 만들 수도 있다.",
-        "2009년 출범한 앤드리슨은 전 세계에서 가장 거대하고 영향력 있는 벤처캐피털 가운데 하나다.",
-        "스페이스X, 오픈AI, 데이터브릭스, 또 최근 미국 핵심 방산 기업으로 부상한 앤듀릴 지분 투자자다.",
-        "앤드리슨은 AI 기술 발전 속도를 높이는 것이 중요하다며 규제 완화를 주장하고 있다."
-      ],
-      "fullContent": "실리콘밸리 핵심 벤처캐피털 가운데 한 곳인 '앤드리슨 호로위츠'가 음란한 대화나 이미지에 특화한 인공지능(AI) 기업들에 수억달러를 투자하고 있다고 파이낸셜타임스(FT)가 23일(현지시간) 보도했다.\n이들의 AI를 활용하면 사용자들이 가상 공간에서 사진 속 사람을 알몸으로 만들 수도 있다.\n2009년 출범한 앤드리슨은 전 세계에서 가장 거대하고 영향력 있는 벤처캐피털 가운데 하나다.\n스페이스X, 오픈AI, 데이터브릭스, 또 최근 미국 핵심 방산 기업으로 부상한 앤듀릴 지분 투자자다.\n앤드리슨은 AI 기술 발전 속도를 높이는 것이 중요하다며 규제 완화를 주장하고 있다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/08/29/202608290309117665_e.jpg",
-      "keywords": [
-        "반도체·AI",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612240329245140"
-    },
-    {
-      "id": "kr-07",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "07",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "한국투자증권, 대표 애널리스트 총출동...'2027 증시 대전망'",
-      "summary": "새해를 앞두고 한국투자증권 대표 애널리스트 5인이 2027년 국내외 증시 흐름을 전망하고 유망 투자전략을 제시한다.",
-      "keyPoints": [
-        "새해를 앞두고 한국투자증권 대표 애널리스트 5인이 2027년 국내외 증시 흐름을 전망하고 유망 투자전략을 제시한다.",
-        "한국투자증권은 오는 26~27일 오후 5시 공식 유튜브 채널에서 '2027년 증시 대전망' 특집 방송을 진행한다고 24일 밝혔다.",
-        "이번 특집은 자본시장을 둘러싼 환경 변화에 발맞춰 최근 증시 흐름을 종합적으로 진단하고, 향후 투자 방향성을 제시하기 위해 마련됐다.",
-        "26일에는 국내외 거시시장 전망을, 27일에는 반도체와 방산 등 주요 산업 분석을 다룬다.",
-        "첫날에는 김대준 애널리스트가 출연해 2027년 코스피 연"
-      ],
-      "fullContent": "새해를 앞두고 한국투자증권 대표 애널리스트 5인이 2027년 국내외 증시 흐름을 전망하고 유망 투자전략을 제시한다.\n한국투자증권은 오는 26~27일 오후 5시 공식 유튜브 채널에서 '2027년 증시 대전망' 특집 방송을 진행한다고 24일 밝혔다.\n이번 특집은 자본시장을 둘러싼 환경 변화에 발맞춰 최근 증시 흐름을 종합적으로 진단하고, 향후 투자 방향성을 제시하기 위해 마련됐다.\n26일에는 국내외 거시시장 전망을, 27일에는 반도체와 방산 등 주요 산업 분석을 다룬다.\n첫날에는 김대준 애널리스트가 출연해 2027년 코스피 연",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122414364558215_1798090605.jpg",
-      "keywords": [
-        "증시·금융",
-        "아시아경제",
-        "DailyBriefing"
-      ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122414373932622"
-    },
-    {
-      "id": "kr-08",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "08",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "무신사, 강남·명동 편집숍 접는다…오프라인 전략 재편",
-      "summary": "무신사가 강남과 명동에서 운영하던 패션 편집숍을 내년 1월 종료한다.",
-      "keyPoints": [
-        "무신사가 강남과 명동에서 운영하던 패션 편집숍을 내년 1월 종료한다.",
-        "주요 상권에 대형 편집숍을 출점하던 기존 전략에서 벗어나 성수·홍대 등 핵심 상권에 집중하고, 신발·뷰티·가방 등 카테고리 전문 매장을 확대하는 방향으로 오프라인 사업을 재편한다.",
-        "무신사는 패션 편집숍 '무신사 스토어' 강남점과 명동점의 운영을 내년 1월 중 종료한다고 밝혔다.",
-        "2023년 첫 편집숍을 연 이후 3년간 상권과 매장 형태별로 쌓은 운영 경험을 바탕으로 한 '오프라인 스토어 2.0' 전략의 일환이다.",
-        "앞으로 무신사 스토어는 성수·홍대 등 외국인과 10"
-      ],
-      "fullContent": "무신사가 강남과 명동에서 운영하던 패션 편집숍을 내년 1월 종료한다.\n주요 상권에 대형 편집숍을 출점하던 기존 전략에서 벗어나 성수·홍대 등 핵심 상권에 집중하고, 신발·뷰티·가방 등 카테고리 전문 매장을 확대하는 방향으로 오프라인 사업을 재편한다.\n무신사는 패션 편집숍 '무신사 스토어' 강남점과 명동점의 운영을 내년 1월 중 종료한다고 밝혔다.\n2023년 첫 편집숍을 연 이후 3년간 상권과 매장 형태별로 쌓은 운영 경험을 바탕으로 한 '오프라인 스토어 2.0' 전략의 일환이다.\n앞으로 무신사 스토어는 성수·홍대 등 외국인과 10",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122414360058211_1798090560.jpg",
-      "keywords": [
-        "환율·채권",
-        "아시아경제",
-        "DailyBriefing"
-      ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122414363229692"
-    },
-    {
-      "id": "kr-09",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "09",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-      "summary": "■ 윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정",
-      "keyPoints": [
-        "■ 윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정",
-        "정치 브로커 명태균씨로부터 여론조사를 무상으로 받은 혐의로 기소된 윤석열 전 대통령에게 무죄가 확정됐다.",
-        "이른바 '3대 특검' 등에 의해 기소된 형사사건 10건 중 확정판결이 나온 것은 3번째다.",
-        "그는 앞서 대법원에서 '체포 방해' 혐의로 징역 7년을, '내란 재판 위증' 혐의 사건에서 무죄를 각각 확정받았다.",
-        "전문보기: https://www.yna.co.kr/view/AKR20261224070651004"
-      ],
-      "fullContent": "■ 윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정\n정치 브로커 명태균씨로부터 여론조사를 무상으로 받은 혐의로 기소된 윤석열 전 대통령에게 무죄가 확정됐다.\n이른바 '3대 특검' 등에 의해 기소된 형사사건 10건 중 확정판결이 나온 것은 3번째다.\n그는 앞서 대법원에서 '체포 방해' 혐의로 징역 7년을, '내란 재판 위증' 혐의 사건에서 무죄를 각각 확정받았다.\n전문보기: https://www.yna.co.kr/view/AKR20261224070651004",
-      "image": "https://img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P2.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "연합뉴스",
-        "DailyBriefing"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224100200011"
-    },
-    {
-      "id": "kr-10",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "10",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "호남 반도체 산단 토지거래허가구역 94% 해제 공고(종합)",
-      "summary": "호남반도체 첨단국가산업단지 조성을 위해 광범위하게 지정된 토지거래허가구역이 5개월여 만에 대폭 축소된다.",
-      "keyPoints": [
-        "호남반도체 첨단국가산업단지 조성을 위해 광범위하게 지정된 토지거래허가구역이 5개월여 만에 대폭 축소된다.",
-        "29일부터 364.19㎢→20.64㎢…산단 인근 3개 구로 축소",
-        "국토교통부는 24일 국가산단 일대 토지거래허가구역을 기존 364.19㎢에서 20.64㎢로 94.3% 축소하는 조정 공고를 했다.",
-        "오는 29일부터 동구·북구·나주시·장성군·화순군이 허가구역에서 제외되고, 지정 대상 지역은 8개 시·군·구 224개 동·리에서 3개 구 13개 동으로 줄어든다.",
-        "국토부 지정 토지조서에 따르면 총 2만2천116필지가 포함됐으며, 아파트는 광산구 9개 단지 1천224세대만 규제 대상에 남는다."
-      ],
-      "fullContent": "호남반도체 첨단국가산업단지 조성을 위해 광범위하게 지정된 토지거래허가구역이 5개월여 만에 대폭 축소된다.\n29일부터 364.19㎢→20.64㎢…산단 인근 3개 구로 축소\n국토교통부는 24일 국가산단 일대 토지거래허가구역을 기존 364.19㎢에서 20.64㎢로 94.3% 축소하는 조정 공고를 했다.\n오는 29일부터 동구·북구·나주시·장성군·화순군이 허가구역에서 제외되고, 지정 대상 지역은 8개 시·군·구 224개 동·리에서 3개 구 13개 동으로 줄어든다.\n국토부 지정 토지조서에 따르면 총 2만2천116필지가 포함됐으며, 아파트는 광산구 9개 단지 1천224세대만 규제 대상에 남는다.",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224066951054_02_i_P2.jpg",
-      "keywords": [
-        "반도체·AI",
-        "연합뉴스",
-        "DailyBriefing"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224066951054"
-    },
-    {
-      "id": "kr-11",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "11",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다",
-      "summary": "KB증권과 한화투자증권, 삼성증권, 유진투자증권 등 증권사 4곳이 토큰증권(STO) 시장 선점을 위해 손을 잡는다.",
-      "keyPoints": [
-        "KB증권과 한화투자증권, 삼성증권, 유진투자증권 등 증권사 4곳이 토큰증권(STO) 시장 선점을 위해 손을 잡는다.",
-        "블록체인 기반 거래 인프라를 공동으로 활용하는 것은 물론 투자상.."
-      ],
-      "fullContent": "KB증권과 한화투자증권, 삼성증권, 유진투자증권 등 증권사 4곳이 토큰증권(STO) 시장 선점을 위해 손을 잡는다.\n블록체인 기반 거래 인프라를 공동으로 활용하는 것은 물론 투자상..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.52e5c0b2bba34aa6a85660e5a205e561_R.jpg",
-      "keywords": [
-        "거시·정책",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12242241"
-    },
-    {
-      "id": "kr-12",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "허그앤멍, ‘2026 지역브랜드 대상’ 성동구 우수애견유치원 선정…얼굴인식 케어 주목",
-      "summary": "유니온바이오메트릭스 자회사 프리미엄 반려견 케어 브랜드 허그앤멍(Hug&Mung)이 ‘2026 지역브랜드 대상(KLBA)’ 애견유치원 부문에서 성동구 우수애견유치원으로 뽑혔다.",
-      "keyPoints": [
-        "유니온바이오메트릭스 자회사 프리미엄 반려견 케어 브랜드 허그앤멍(Hug&Mung)이 ‘2026 지역브랜드 대상(KLBA)’ 애견유치원 부문에서 성동구 우수애견유치원으로 뽑혔다.",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-        "입력 : 2026.12.24 14:28"
-      ],
-      "fullContent": "유니온바이오메트릭스 자회사 프리미엄 반려견 케어 브랜드 허그앤멍(Hug&Mung)이 ‘2026 지역브랜드 대상(KLBA)’ 애견유치원 부문에서 성동구 우수애견유치원으로 뽑혔다.\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n입력 : 2026.12.24 14:28",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.704a1eb67420493ba762c9b993660414_R.png",
-      "keywords": [
-        "반도체·AI",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12242207"
-    },
-    {
-      "id": "kr-13",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "13",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "동아에스티, 릴리 AI 플랫폼 ‘튠랩’ 참여…연구개발 혁신 가속화",
-      "summary": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"170900\",\"PRE_GAP\":-300,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPI...",
-      "keyPoints": [
-        "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"170900\",\"PRE_GAP\":-300,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"동아에스티\"}]",
-        "동아에스티, 릴리 AI 플랫폼 ‘튠랩’ 참여…연구개발 혁신 가속화",
-        "동아에스티는 일라이 릴리가 개발한 AI·머신러닝(ML) 기반 신약 개발 협업 플랫폼 ‘튠랩’에 참여한다고 24일 밝혔다.",
-        "이번 참여는 글로벌 제약·바이오 기업의 축적된 연구개발 데이터를 학습한 AI 모델을 활용해 신약 후보물질 발굴·최적화 과정의 효율성을 높이기 위해 추진됐다.",
-        "튠랩은 릴리가 2025년 9월 선보인 AI 기반 신약 개발 협업 플랫폼이다."
-      ],
-      "fullContent": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"170900\",\"PRE_GAP\":-300,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"동아에스티\"}]\n동아에스티, 릴리 AI 플랫폼 ‘튠랩’ 참여…연구개발 혁신 가속화\n동아에스티는 일라이 릴리가 개발한 AI·머신러닝(ML) 기반 신약 개발 협업 플랫폼 ‘튠랩’에 참여한다고 24일 밝혔다.\n이번 참여는 글로벌 제약·바이오 기업의 축적된 연구개발 데이터를 학습한 AI 모델을 활용해 신약 후보물질 발굴·최적화 과정의 효율성을 높이기 위해 추진됐다.\n튠랩은 릴리가 2025년 9월 선보인 AI 기반 신약 개발 협업 플랫폼이다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.0d2fc1b314f84963ad1cab6067aac299_P1.jpg",
-      "keywords": [
-        "반도체·AI",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20130736"
-    },
-    {
-      "id": "kr-14",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "대원제약, P-CAB 신약 ‘파도원’ 국내 허가 신청",
-      "summary": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"003220\",\"PRE_GAP\":-110,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPI...",
-      "keyPoints": [
-        "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"003220\",\"PRE_GAP\":-110,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"대원제약\"}]",
-        "대원제약, P-CAB 신약 ‘파도원’ 국내 허가 신청",
-        "대원제약(003220) 이 칼륨 경쟁적 위산분비 억제제(P-CAB) 계열 위식도역류질환 치료제의 국내 품목 허가를 신청하며 시장 진출에 속도를 낸다.",
-        "대원제약은 식품의약품안전처에 미란성 위식도역류질환 치료제 ‘파도원(성분명 파도프라잔)’의 품목 허가를 신청했다고 24일 밝혔다.",
-        "대원제약은 2024년 일동제약의 신약개발 자회사 유노비아와 공동개발 라이선스 계약을 체결해 파도프라잔의 국내 개발 및 사업화 권리를 확보했다."
-      ],
-      "fullContent": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"003220\",\"PRE_GAP\":-110,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"대원제약\"}]\n대원제약, P-CAB 신약 ‘파도원’ 국내 허가 신청\n대원제약(003220) 이 칼륨 경쟁적 위산분비 억제제(P-CAB) 계열 위식도역류질환 치료제의 국내 품목 허가를 신청하며 시장 진출에 속도를 낸다.\n대원제약은 식품의약품안전처에 미란성 위식도역류질환 치료제 ‘파도원(성분명 파도프라잔)’의 품목 허가를 신청했다고 24일 밝혔다.\n대원제약은 2024년 일동제약의 신약개발 자회사 유노비아와 공동개발 라이선스 계약을 체결해 파도프라잔의 국내 개발 및 사업화 권리를 확보했다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261030.d6df1cd552bc4d3ebdf37e56720ea2d7_P1.png",
-      "keywords": [
-        "글로벌·산업",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20130667"
-    },
-    {
-      "id": "kr-15",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "15",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "공급과잉·규제 불확실성 ‘이중고’… 해운업계 총력 대응",
-      "summary": "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생..",
-      "keyPoints": [
-        "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생.."
-      ],
-      "fullContent": "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.0d6ad99fcaed45fb86f08229d6414461_R.jpg",
-      "keywords": [
-        "반도체·AI",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12242135"
     },
     {
       "id": "kr-16",
@@ -6984,6 +6982,52 @@
       "badgeNum": "16",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
+      "title": "“누군 자산 11억, 누군 1900만원”…같은 세대 맞나요? 씁쓸한 청년들",
+      "summary": "자산격차 최대 58배로 벌어져 “쉬었음” 청년 40만명대 유지청년층의 자산 격차가 최대 58배까지 벌어지고 수도권 청년 1인 가구 10명 중 1명은 최저주거기준에도 미달하는 주택에..",
+      "keyPoints": [
+        "자산격차 최대 58배로 벌어져 “쉬었음” 청년 40만명대 유지청년층의 자산 격차가 최대 58배까지 벌어지고 수도권 청년 1인 가구 10명 중 1명은 최저주거기준에도 미달하는 주택에..",
+        "입력 : 2026.12.24 13:45 업데이트 : 2026.12.24 15:22 닫기"
+      ],
+      "fullContent": "자산격차 최대 58배로 벌어져 “쉬었음” 청년 40만명대 유지청년층의 자산 격차가 최대 58배까지 벌어지고 수도권 청년 1인 가구 10명 중 1명은 최저주거기준에도 미달하는 주택에..\n입력 : 2026.12.24 13:45 업데이트 : 2026.12.24 15:22 닫기",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.4cf5d718e84e430a859bca964571a00d_R.jpg",
+      "keywords": [
+        "환율·채권",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12242136"
+    },
+    {
+      "id": "kr-17",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "17",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "공급과잉·규제 불확실성 ‘이중고’… 해운업계 총력 대응",
+      "summary": "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생..",
+      "keyPoints": [
+        "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생..",
+        "입력 : 2026.12.24 13:45"
+      ],
+      "fullContent": "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생..\n입력 : 2026.12.24 13:45",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.0d6ad99fcaed45fb86f08229d6414461_R.jpg",
+      "keywords": [
+        "글로벌·산업",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12242135"
+    },
+    {
+      "id": "kr-18",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "18",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "“연말 송년회는 추억 속으로”…경제 호황이라는데 민생은 ‘한파’ [기자24시]",
       "summary": "5년간 경제 13% 성장에도 가계 실질소득 뒷걸음질쳐 50조 재정투입만 기대선 안돼 민간·가계 자생력 키워야유난히 포근한 겨울이다.",
       "keyPoints": [
@@ -6993,7 +7037,7 @@
       "fullContent": "5년간 경제 13% 성장에도 가계 실질소득 뒷걸음질쳐 50조 재정투입만 기대선 안돼 민간·가계 자생력 키워야유난히 포근한 겨울이다.\n좀처럼 눈이 내리지 않는 탓에 연말 분위기가 ..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.NEWS1.NEWS1.20261222.2026-12-22T140724_1008276065_SOCIETY_I_R.jpg",
       "keywords": [
-        "환율·채권",
+        "증시·금융",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7001,12 +7045,12 @@
       "url": "https://www.mk.co.kr/news/economy/12242131"
     },
     {
-      "id": "kr-17",
+      "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "17",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
+      "badgeNum": "19",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "청소년 고객 두달새 5배…토스뱅크 K-패스 100만명 돌파",
       "summary": "이달 신규 발급 절반이 청소년 타사서 갈아탄 고객도 11만명대중교통비 환급 대상이 청소년으로 확대되면서 토스뱅크 K-패스 체크카드의 청소년 고객이 두 달 새 5배로 늘었다.",
       "keyPoints": [
@@ -7016,7 +7060,7 @@
       "fullContent": "이달 신규 발급 절반이 청소년 타사서 갈아탄 고객도 11만명대중교통비 환급 대상이 청소년으로 확대되면서 토스뱅크 K-패스 체크카드의 청소년 고객이 두 달 새 5배로 늘었다.\n입력 : 2026.12.24 13:33",
       "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.69d50523f0ce48babfe34c93602daccf_R.png",
       "keywords": [
-        "글로벌·산업",
+        "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7024,10 +7068,10 @@
       "url": "https://www.mk.co.kr/news/economy/12242117"
     },
     {
-      "id": "kr-18",
+      "id": "kr-20",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "18",
+      "badgeNum": "20",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "청년창업 금융사다리 1조원 달성…대출금리 2%대로 낮춘다",
@@ -7047,52 +7091,6 @@
       "url": "https://www.mk.co.kr/news/economy/12242116"
     },
     {
-      "id": "kr-19",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "19",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "“난 서울 집수저, 넌 전세수저”…한국 빈부격차 94%, 부동산이 갈랐다",
-      "summary": "부동산 기여율 1년새 12.6%P 껑충 소득 상·하위 부동산 격차 8.2배 부모 재산격차, 자녀세대에 대물림 자산상위 진입률 10.4% vs 0.2%지난해 한국 가계의 빈부는 부..",
-      "keyPoints": [
-        "부동산 기여율 1년새 12.6%P 껑충 소득 상·하위 부동산 격차 8.2배 부모 재산격차, 자녀세대에 대물림 자산상위 진입률 10.4% vs 0.2%지난해 한국 가계의 빈부는 부..",
-        "입력 : 2026.12.24 12:00 업데이트 : 2026.12.24 13:38 닫기"
-      ],
-      "fullContent": "부동산 기여율 1년새 12.6%P 껑충 소득 상·하위 부동산 격차 8.2배 부모 재산격차, 자녀세대에 대물림 자산상위 진입률 10.4% vs 0.2%지난해 한국 가계의 빈부는 부..\n입력 : 2026.12.24 12:00 업데이트 : 2026.12.24 13:38 닫기",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261223.PYH2026122308970001300_R.jpg",
-      "keywords": [
-        "거시·정책",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12242069"
-    },
-    {
-      "id": "kr-20",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "20",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "은행연합회 해킹사고…대출모집인 5만9000명 정보 유출",
-      "summary": "은행을 비롯한 금융권에서 해킹 사고가 잇따르는 가운데 은행연합회에서도 개인정보 유출이 발생했다.",
-      "keyPoints": [
-        "은행을 비롯한 금융권에서 해킹 사고가 잇따르는 가운데 은행연합회에서도 개인정보 유출이 발생했다.",
-        "은행연합회는 대출모집인 조회 시스템에 대한 외부 침해로 대출모집인 5만9000여명의.."
-      ],
-      "fullContent": "은행을 비롯한 금융권에서 해킹 사고가 잇따르는 가운데 은행연합회에서도 개인정보 유출이 발생했다.\n은행연합회는 대출모집인 조회 시스템에 대한 외부 침해로 대출모집인 5만9000여명의..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.d3e9ec3e6349474c80aab3bb28b47b3b_R.png",
-      "keywords": [
-        "반도체·AI",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12242068"
-    },
-    {
       "id": "gl-01",
       "region": "global",
       "regionLabel": "해외",
@@ -7104,9 +7102,9 @@
       "keyPoints": [
         "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
         "By Osmond Chia and Jonathan Josephs , Business reporters",
-        "Published 23 December 2026 Updated 56 minutes ago"
+        "Published 23 December 2026 Updated 2 hours ago"
       ],
-      "fullContent": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\nBy Osmond Chia and Jonathan Josephs , Business reporters\nPublished 23 December 2026 Updated 56 minutes ago",
+      "fullContent": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\nBy Osmond Chia and Jonathan Josephs , Business reporters\nPublished 23 December 2026 Updated 2 hours ago",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
       "keywords": [
         "거시·정책",
@@ -7151,10 +7149,10 @@
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
       "keyPoints": [
         "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-        "Published 2 hours ago",
+        "Published 3 hours ago",
         "Topic: South Korea's 'divorce of the century' closes as court confirms $700m settlement."
       ],
-      "fullContent": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.\nPublished 2 hours ago\nTopic: South Korea's 'divorce of the century' closes as court confirms $700m settlement.",
+      "fullContent": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.\nPublished 3 hours ago\nTopic: South Korea's 'divorce of the century' closes as court confirms $700m settlement.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
       "keywords": [
         "환율·채권",
@@ -7195,22 +7193,21 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
-      "summary": "The vast majority of the payment from TJ Morris, the company behind the chain, went to Tom Morris, the 72-year-old billionaire founder who controls...",
+      "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+      "summary": "Four former Bank of England policymakers told the Guardian that consumers tightening their belts in response to the damage to their finances would ...",
       "keyPoints": [
-        "The vast majority of the payment from TJ Morris, the company behind the chain, went to Tom Morris, the 72-year-old billionaire founder who controls more than 90% of its shares.",
-        "The rest is owned by family trusts.",
-        "Topic: Home Bargains pays out near £60m dividend to one of Britain’s richest families."
+        "Four former Bank of England policymakers told the Guardian that consumers tightening their belts in response to the damage to their finances would drag down economic growth in the first half of 2027.",
+        "Topic: UK faces biggest drop in real wages since Liz Truss premiership, economists warn."
       ],
-      "fullContent": "The vast majority of the payment from TJ Morris, the company behind the chain, went to Tom Morris, the 72-year-old billionaire founder who controls more than 90% of its shares.\nThe rest is owned by family trusts.\nTopic: Home Bargains pays out near £60m dividend to one of Britain’s richest families.",
-      "image": "https://i.guim.co.uk/img/media/dba08bc7fda0610bade1565cbd1135b27cbba1cf/359_0_4799_3840/master/4799.jpg?width=140&quality=85&auto=format&fit=max&s=bc9ea112fdfd09e9be4f743b1760c75c",
+      "fullContent": "Four former Bank of England policymakers told the Guardian that consumers tightening their belts in response to the damage to their finances would drag down economic growth in the first half of 2027.\nTopic: UK faces biggest drop in real wages since Liz Truss premiership, economists warn.",
+      "image": "https://i.guim.co.uk/img/media/d3d8d64d7eb06d025646776c89c30fa9fb5fdf20/22_0_2916_2333/master/2916.jpg?width=140&quality=85&auto=format&fit=max&s=b44875e3bf0ed460c7823d5f65d3da16",
       "keywords": [
         "증시·금융",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail"
+      "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn"
     },
     {
       "id": "gl-06",
@@ -7219,68 +7216,69 @@
       "badgeNum": "06",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "summary": "China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters n...",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most a...",
       "keyPoints": [
-        "China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US.",
-        "Topic: China reportedly considering rare earth export ban after US curbs on AI chips."
+        "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.",
+        "Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.",
+        "Topic: Denmark’s ‘aggressive’ green targets not holding back economy, says minister."
       ],
-      "fullContent": "China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US.\nTopic: China reportedly considering rare earth export ban after US curbs on AI chips.",
-      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+      "fullContent": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.\nLars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.\nTopic: Denmark’s ‘aggressive’ green targets not holding back economy, says minister.",
+      "image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
       "keywords": [
         "반도체·AI",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard"
     },
     {
       "id": "gl-07",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "07",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "summary": "The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Sec...",
-      "keyPoints": [
-        "The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips.",
-        "Topic: Cancelled Nvidia orders spark glut in secondhand AI chip market."
-      ],
-      "fullContent": "The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips.\nTopic: Cancelled Nvidia orders spark glut in secondhand AI chip market.",
-      "image": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=09e90ae115a18112621a3b37e7185527",
-      "keywords": [
-        "반도체·AI",
-        "The Guardian",
-        "DailyBriefing"
-      ],
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
-    },
-    {
-      "id": "gl-08",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "08",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
-      "summary": "Locals say staff and cafe training young people with special needs helped make Gobowen ‘more than a station’ The sign strapped to the fence at Gobo...",
+      "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
+      "summary": "The Reform UK leader told the Palantir co-founder Joe Lonsdale he was the subject of an establishment conspiracy, revealing as he did so that he ha...",
       "keyPoints": [
-        "Locals say staff and cafe training young people with special needs helped make Gobowen ‘more than a station’ The sign strapped to the fence at Gobowen railway station tells passengers they can now simply tap in and out to travel.",
-        "But the onset of e-ticketing and online booking has come at a cost to this village on the Welsh border in north Shropshire, halfway along the Shrewsbury-Chester branch line.",
-        "With ever fewer passengers paying in person, the station ticket office, kept alive for decades in defiance of railway cuts, has decided it has no option but to finally turn off the lights."
+        "The Reform UK leader told the Palantir co-founder Joe Lonsdale he was the subject of an establishment conspiracy, revealing as he did so that he has been subject to previously unknown inquiries from tax officials.",
+        "Topic: Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation."
       ],
-      "fullContent": "Locals say staff and cafe training young people with special needs helped make Gobowen ‘more than a station’ The sign strapped to the fence at Gobowen railway station tells passengers they can now simply tap in and out to travel.\nBut the onset of e-ticketing and online booking has come at a cost to this village on the Welsh border in north Shropshire, halfway along the Shrewsbury-Chester branch line.\nWith ever fewer passengers paying in person, the station ticket office, kept alive for decades in defiance of railway cuts, has decided it has no option but to finally turn off the lights.",
-      "image": "https://i.guim.co.uk/img/media/1faee92effcba8845c0a03c300b6a338f10a52a5/291_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=8b8ae46d0d77fe597294f279a7dd20f6",
+      "fullContent": "The Reform UK leader told the Palantir co-founder Joe Lonsdale he was the subject of an establishment conspiracy, revealing as he did so that he has been subject to previously unknown inquiries from tax officials.\nTopic: Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation.",
+      "image": "https://i.guim.co.uk/img/media/6546d8fcca76f6d283a52b83329cffda70d4ba7f/903_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=75b9a2d9232831cd9c63063a8ba87893",
       "keywords": [
         "환율·채권",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station"
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation"
+    },
+    {
+      "id": "gl-08",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "08",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limit...",
+      "keyPoints": [
+        "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.",
+        "The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown .",
+        "Topic: SpaceX says it slowed Starlink in Ukraine over unauthorised drone use."
+      ],
+      "fullContent": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.\nThe restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown .\nTopic: SpaceX says it slowed Starlink in Ukraine over unauthorised drone use.",
+      "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b",
+      "keywords": [
+        "글로벌·산업",
+        "The Guardian",
+        "DailyBriefing"
+      ],
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
     },
     {
       "id": "gl-09",
@@ -7448,49 +7446,45 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "16",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
-      "summary": "Corn futures edged higher in Chicago as stronger-than-expected US exports and elevated ethanol production signaled robust demand for the grain.",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap",
+      "summary": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip exp...",
       "keyPoints": [
-        "Corn futures edged higher in Chicago as stronger-than-expected US exports and elevated ethanol production signaled robust demand for the grain.",
-        "Source: Bloomberg Markets (거시·정책).",
-        "Topic: Corn Edges Higher on Strong US Export Sales and Ethanol Output."
+        "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.",
+        "Topic: Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap."
       ],
-      "fullContent": "Corn futures edged higher in Chicago as stronger-than-expected US exports and elevated ethanol production signaled robust demand for the grain.\nSource: Bloomberg Markets (거시·정책).\nTopic: Corn Edges Higher on Strong US Export Sales and Ethanol Output.",
+      "fullContent": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.\nTopic: Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap.",
       "image": "",
       "keywords": [
-        "거시·정책",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
     },
     {
       "id": "gl-17",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "17",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Nissan Jumps on Reports of Honda Merger Talk",
-      "summary": "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procure...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "FTSE 100 Live: UK Stocks to Extend Festive Rally With Record In Sight",
+      "summary": "Topic: FTSE 100 Live: UK Stocks to Extend Festive Rally With Record In Sight.",
       "keyPoints": [
-        "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota.",
-        "Bloomberg’s Aya Wagatsuma considers some of the implications for Nissan and the auto sector.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Nissan Jumps on Reports of Honda Merger Talk."
+        "Topic: FTSE 100 Live: UK Stocks to Extend Festive Rally With Record In Sight."
       ],
-      "fullContent": "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota.\nBloomberg’s Aya Wagatsuma considers some of the implications for Nissan and the auto sector.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Nissan Jumps on Reports of Honda Merger Talk.",
+      "fullContent": "Topic: FTSE 100 Live: UK Stocks to Extend Festive Rally With Record In Sight.",
       "image": "",
       "keywords": [
-        "반도체·AI",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video"
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today"
     },
     {
       "id": "gl-18",
