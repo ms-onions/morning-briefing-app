@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 24일(Thu) 08:00 KST",
+  "updatedAt": "2026년 12월 24일(Thu) 09:00 KST",
   "dateStr": "2026-12-24",
   "indices": [
     {
@@ -7,8 +7,8 @@
       "name": "S&P 500",
       "sub": "대형주",
       "price": 7378.44,
-      "diff": 29.28,
-      "pct": 0.4,
+      "diff": 60.37,
+      "pct": 0.82,
       "history": {
         "daily": [
           {
@@ -86,6 +86,10 @@
           {
             "date": "12-21",
             "value": 7349.16
+          },
+          {
+            "date": "12-22",
+            "value": 7318.07
           },
           {
             "date": "12-23",
@@ -307,8 +311,8 @@
       "name": "NASDAQ Composite",
       "sub": "기술주",
       "price": 25028.96,
-      "diff": 11.68,
-      "pct": 0.05,
+      "diff": 282.98,
+      "pct": 1.14,
       "history": {
         "daily": [
           {
@@ -386,6 +390,10 @@
           {
             "date": "12-21",
             "value": 25017.28
+          },
+          {
+            "date": "12-22",
+            "value": 24745.98
           },
           {
             "date": "12-23",
@@ -607,8 +615,8 @@
       "name": "Dow Jones",
       "sub": "우량주",
       "price": 50106.46,
-      "diff": 306.63,
-      "pct": 0.62,
+      "diff": 325.23,
+      "pct": 0.65,
       "history": {
         "daily": [
           {
@@ -686,6 +694,10 @@
           {
             "date": "12-21",
             "value": 49799.83
+          },
+          {
+            "date": "12-22",
+            "value": 49781.23
           },
           {
             "date": "12-23",
@@ -907,8 +919,8 @@
       "name": "Russell 2000",
       "sub": "중소형주",
       "price": 2688.78,
-      "diff": -6.88,
-      "pct": -0.26,
+      "diff": 11.91,
+      "pct": 0.44,
       "history": {
         "daily": [
           {
@@ -986,6 +998,10 @@
           {
             "date": "12-21",
             "value": 2695.66
+          },
+          {
+            "date": "12-22",
+            "value": 2676.87
           },
           {
             "date": "12-23",
@@ -1482,59 +1498,59 @@
         "monthly": [
           {
             "date": "2025-12",
-            "value": 58.6
+            "value": 58.0
           },
           {
             "date": "2026-01",
-            "value": 65.0
+            "value": 65.5
           },
           {
-            "date": "2026-02",
-            "value": 41.2
+            "date": "2026-03",
+            "value": 34.3
           },
           {
             "date": "2026-04",
-            "value": 15.9
+            "value": 18.3
           },
           {
             "date": "2026-05",
-            "value": 66.9
+            "value": 67.3
           },
           {
             "date": "2026-06",
-            "value": 54.6
+            "value": 41.9
           },
           {
             "date": "2026-07",
-            "value": 38.6
+            "value": 44.7
           },
           {
             "date": "2026-08",
-            "value": 65.1
+            "value": 64.4
           },
           {
             "date": "2026-09",
-            "value": 38.2
+            "value": 31.9
           },
           {
             "date": "2026-10",
-            "value": 43.5
+            "value": 45.2
           },
           {
             "date": "2026-11",
-            "value": 37.4
+            "value": 35.9
           },
           {
             "date": "2026-12",
-            "value": 24.5
+            "value": 27.8
           }
         ]
       }
     },
     "vix": {
       "price": 15.68,
-      "diff": -1.32,
-      "pct": -7.76,
+      "diff": -1.67,
+      "pct": -9.63,
       "history": {
         "daily": [
           {
@@ -1620,6 +1636,10 @@
           {
             "date": "12-21",
             "value": 17.0
+          },
+          {
+            "date": "12-22",
+            "value": 17.35
           },
           {
             "date": "12-23",
@@ -1838,8 +1858,8 @@
     },
     "us10y": {
       "price": 5.028,
-      "diff": 0.018,
-      "pct": 0.36,
+      "diff": 0.017,
+      "pct": 0.34,
       "history": {
         "daily": [
           {
@@ -1921,6 +1941,10 @@
           {
             "date": "12-21",
             "value": 5.01
+          },
+          {
+            "date": "12-22",
+            "value": 5.011
           },
           {
             "date": "12-23",
@@ -2138,9 +2162,9 @@
       }
     },
     "wti": {
-      "price": 81.2,
-      "diff": -3.14,
-      "pct": -3.72,
+      "price": 81.19,
+      "diff": -3.15,
+      "pct": -3.73,
       "history": {
         "daily": [
           {
@@ -2229,7 +2253,7 @@
           },
           {
             "date": "12-23",
-            "value": 81.2
+            "value": 81.19
           }
         ],
         "weekly": [
@@ -2339,7 +2363,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 81.2
+            "value": 81.19
           }
         ],
         "monthly": [
@@ -2421,15 +2445,15 @@
           },
           {
             "date": "2026-12",
-            "value": 81.2
+            "value": 81.19
           }
         ]
       }
     },
     "gold": {
-      "price": 3643.7,
-      "diff": 36.4,
-      "pct": 1.01,
+      "price": 3633.1,
+      "diff": 25.8,
+      "pct": 0.72,
       "history": {
         "daily": [
           {
@@ -2518,7 +2542,7 @@
           },
           {
             "date": "12-23",
-            "value": 3643.7
+            "value": 3633.1
           }
         ],
         "weekly": [
@@ -2628,7 +2652,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 3643.7
+            "value": 3633.1
           }
         ],
         "monthly": [
@@ -2710,21 +2734,17 @@
           },
           {
             "date": "2026-12",
-            "value": 3643.7
+            "value": 3633.1
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1337.05,
-      "diff": 5.54,
-      "pct": 0.42,
+      "price": 1336.78,
+      "diff": 0.45,
+      "pct": 0.03,
       "history": {
         "daily": [
-          {
-            "date": "11-23",
-            "value": 1344.31
-          },
           {
             "date": "11-24",
             "value": 1341.02
@@ -2811,7 +2831,11 @@
           },
           {
             "date": "12-23",
-            "value": 1337.05
+            "value": 1336.33
+          },
+          {
+            "date": "12-24",
+            "value": 1336.78
           }
         ],
         "weekly": [
@@ -2921,7 +2945,7 @@
           },
           {
             "date": "26.12.21",
-            "value": 1337.05
+            "value": 1336.78
           }
         ],
         "monthly": [
@@ -3019,7 +3043,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1337.05
+            "value": 1336.78
           }
         ]
       }
@@ -3029,8 +3053,8 @@
     {
       "ticker": "MSFT",
       "price": 460.21,
-      "diff": 1.45,
-      "pct": 0.32,
+      "diff": 1.3,
+      "pct": 0.28,
       "per": 24.02,
       "pbr": 7.26,
       "roe": 34.22,
@@ -3111,6 +3135,10 @@
           {
             "date": "12-21",
             "value": 458.76
+          },
+          {
+            "date": "12-22",
+            "value": 458.91
           },
           {
             "date": "12-23",
@@ -3330,8 +3358,8 @@
     {
       "ticker": "GOOGL",
       "price": 289.42,
-      "diff": -0.74,
-      "pct": -0.26,
+      "diff": -0.5,
+      "pct": -0.17,
       "per": 14.97,
       "pbr": 5.39,
       "roe": 44.29,
@@ -3412,6 +3440,10 @@
           {
             "date": "12-21",
             "value": 290.16
+          },
+          {
+            "date": "12-22",
+            "value": 289.92
           },
           {
             "date": "12-23",
@@ -3631,8 +3663,8 @@
     {
       "ticker": "TSLA",
       "price": 394.02,
-      "diff": 2.48,
-      "pct": 0.63,
+      "diff": 1.86,
+      "pct": 0.47,
       "per": 414.76,
       "pbr": 17.44,
       "roe": 3.84,
@@ -3713,6 +3745,10 @@
           {
             "date": "12-21",
             "value": 391.54
+          },
+          {
+            "date": "12-22",
+            "value": 392.16
           },
           {
             "date": "12-23",
@@ -3932,8 +3968,8 @@
     {
       "ticker": "AAPL",
       "price": 342.43,
-      "diff": 0.42,
-      "pct": 0.12,
+      "diff": 0.89,
+      "pct": 0.26,
       "per": 38.18,
       "pbr": 44.4,
       "roe": 142.26,
@@ -4014,6 +4050,10 @@
           {
             "date": "12-21",
             "value": 342.01
+          },
+          {
+            "date": "12-22",
+            "value": 341.54
           },
           {
             "date": "12-23",
@@ -4233,8 +4273,8 @@
     {
       "ticker": "NVDA",
       "price": 140.81,
-      "diff": -0.63,
-      "pct": -0.45,
+      "diff": 5.88,
+      "pct": 4.36,
       "per": 15.86,
       "pbr": 12.71,
       "roe": 117.36,
@@ -4315,6 +4355,10 @@
           {
             "date": "12-21",
             "value": 141.44
+          },
+          {
+            "date": "12-22",
+            "value": 134.93
           },
           {
             "date": "12-23",
@@ -4534,8 +4578,8 @@
     {
       "ticker": "AMZN",
       "price": 273.24,
-      "diff": 3.62,
-      "pct": 1.34,
+      "diff": 0.41,
+      "pct": 0.15,
       "per": 22.09,
       "pbr": 4.81,
       "roe": 27.42,
@@ -4616,6 +4660,10 @@
           {
             "date": "12-21",
             "value": 269.62
+          },
+          {
+            "date": "12-22",
+            "value": 272.83
           },
           {
             "date": "12-23",
@@ -4835,8 +4883,8 @@
     {
       "ticker": "META",
       "price": 730.22,
-      "diff": 7.73,
-      "pct": 1.07,
+      "diff": -1.82,
+      "pct": -0.25,
       "per": 24.91,
       "pbr": 6.85,
       "roe": 32.26,
@@ -4917,6 +4965,10 @@
           {
             "date": "12-21",
             "value": 722.49
+          },
+          {
+            "date": "12-22",
+            "value": 732.04
           },
           {
             "date": "12-23",
@@ -5136,8 +5188,8 @@
     {
       "ticker": "AVGO",
       "price": 399.65,
-      "diff": -0.14,
-      "pct": -0.04,
+      "diff": 10.71,
+      "pct": 2.75,
       "per": 42.93,
       "pbr": 17.0,
       "roe": 46.92,
@@ -5218,6 +5270,10 @@
           {
             "date": "12-21",
             "value": 399.79
+          },
+          {
+            "date": "12-22",
+            "value": 388.94
           },
           {
             "date": "12-23",
@@ -5437,8 +5493,8 @@
     {
       "ticker": "MU",
       "price": 771.03,
-      "diff": -28.97,
-      "pct": -3.62,
+      "diff": -2.89,
+      "pct": -0.37,
       "per": 7.19,
       "pbr": 4.75,
       "roe": 104.48,
@@ -5519,6 +5575,10 @@
           {
             "date": "12-21",
             "value": 800.0
+          },
+          {
+            "date": "12-22",
+            "value": 773.92
           },
           {
             "date": "12-23",
@@ -5738,8 +5798,8 @@
     {
       "ticker": "AMD",
       "price": 487.62,
-      "diff": -17.32,
-      "pct": -3.43,
+      "diff": 11.98,
+      "pct": 2.52,
       "per": 104.19,
       "pbr": 11.69,
       "roe": 11.96,
@@ -5820,6 +5880,10 @@
           {
             "date": "12-21",
             "value": 504.94
+          },
+          {
+            "date": "12-22",
+            "value": 475.64
           },
           {
             "date": "12-23",
@@ -6069,6 +6133,30 @@
       "badgeNum": "02",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
+      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+      "summary": "Ark’s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S.",
+      "keyPoints": [
+        "Ark’s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S.",
+        "urban roads by 2040.",
+        "Topic: ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving."
+      ],
+      "fullContent": "Ark’s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S.\nurban roads by 2040.\nTopic: ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving.",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2303978949_970d856889.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P?.tsrc=rss"
+    },
+    {
+      "id": "bt-03",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "03",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
       "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
       "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival.",
       "keyPoints": [
@@ -6089,10 +6177,10 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html?.tsrc=rss"
     },
     {
-      "id": "bt-03",
+      "id": "bt-04",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "03",
+      "badgeNum": "04",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "Tesla buyers face surprising shift in year-end deals",
@@ -6112,10 +6200,10 @@
       "url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals?.tsrc=rss"
     },
     {
-      "id": "bt-04",
+      "id": "bt-05",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "04",
+      "badgeNum": "05",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
@@ -6136,29 +6224,6 @@
       ],
       "source": "Yahoo Finance",
       "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/?.tsrc=rss"
-    },
-    {
-      "id": "bt-05",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "05",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Microsoft CEO flags a costly new threat facing businesses",
-      "summary": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.",
-      "keyPoints": [
-        "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.",
-        "Topic: Microsoft CEO flags a costly new threat facing businesses."
-      ],
-      "fullContent": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.\nTopic: Microsoft CEO flags a costly new threat facing businesses.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks?.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6217,7 +6282,7 @@
       "regionLabel": "빅테크",
       "badgeNum": "08",
       "badgeTag": "OpenAI",
-      "category": "글로벌·산업",
+      "category": "증시·금융",
       "title": "ChatGPT faces backlash over a change to its $20 subscription",
       "summary": "Topic: ChatGPT faces backlash over a change to its $20 subscription.",
       "keyPoints": [
@@ -6227,7 +6292,7 @@
       "image": "",
       "keywords": [
         "BigTech",
-        "글로벌·산업",
+        "증시·금융",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
@@ -6314,22 +6379,24 @@
       "regionLabel": "빅테크",
       "badgeNum": "12",
       "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "category": "거시·정책",
+      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia.",
       "keyPoints": [
-        "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-        "Topic: Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’."
+        "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia.",
+        "Is another sell-off coming, or is this a buying opportunity?",
+        "Source: Yahoo Finance · Semi/AI (거시·정책).",
+        "Topic: Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia."
       ],
-      "fullContent": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.\nTopic: Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&w=1920&h=1080",
+      "fullContent": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia.\nIs another sell-off coming, or is this a buying opportunity?\nSource: Yahoo Finance · Semi/AI (거시·정책).\nTopic: Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia.",
+      "image": "",
       "keywords": [
-        "CNBC Tech",
-        "증시·금융",
-        "CNBC Tech"
+        "BigTech",
+        "거시·정책",
+        "Yahoo Finance · Semi/AI"
       ],
-      "source": "CNBC Tech",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
     },
     {
       "id": "bt-13",
@@ -6338,24 +6405,22 @@
       "badgeNum": "13",
       "badgeTag": "NVIDIA",
       "category": "반도체·AI",
-      "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-      "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a custome...",
+      "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+      "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory,...",
       "keyPoints": [
-        "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the managed environment.",
-        "The same software stack is intended to be reused across sites, including four Texas data center projects with 3.2 GW of approved Base Load power, which could shape how IREN turns its large AI backlog into operating capacity.",
-        "We will now look at how IREN's first managed AI...",
-        "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-        "Sasha Jovanovic Wed, December 23, 2026 at 6:15 PM EST • 4 min read"
+        "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
+        "Topic: Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’."
       ],
-      "fullContent": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the managed environment.\nThe same software stack is intended to be reused across sites, including four Texas data center projects with 3.2 GW of approved Base Load power, which could shape how IREN turns its large AI backlog into operating capacity.\nWe will now look at how IREN's first managed AI...\nIs First AI Cloud Launch Altering The Investment Case For IREN (IREN)?\nSasha Jovanovic Wed, December 23, 2026 at 6:15 PM EST • 4 min read",
-      "image": "https://s.yimg.com/lo/mysterio/api/fe3b47e5326d1fdfc71bac8016b01ebd63252d1d710543a819483ae15df91b31/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F43e1667cb7476cb45f84db58a8de8d48.jpg",
+      "fullContent": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’.",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2304901358_8cfbbd689d.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss"
+      "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss"
     },
     {
       "id": "bt-14",
@@ -6363,25 +6428,23 @@
       "regionLabel": "빅테크",
       "badgeNum": "14",
       "badgeTag": "NVIDIA",
-      "category": "반도체·AI",
-      "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
-      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp.",
+      "category": "환율·채권",
+      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+      "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
       "keyPoints": [
-        "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp.",
-        "ranked 7th on this list.",
-        "Investors’ views on AI expenditure are changing.",
-        "And one of the key bears has also changed his position.",
-        "After sounding warnings for some time […]"
+        "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
+        "Source: Yahoo Finance · Semi/AI (환율·채권).",
+        "Topic: SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B."
       ],
-      "fullContent": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp.\nranked 7th on this list.\nInvestors’ views on AI expenditure are changing.\nAnd one of the key bears has also changed his position.\nAfter sounding warnings for some time […]",
-      "image": "https://s.yimg.com/lo/mysterio/api/e89a356ae06967098a77895565590c58ab33f0ab7c08264b24ab6ab7b7c9d6ae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F086ee30d8d7f96be325fd9f9e4b88564.jpg",
+      "fullContent": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.\nSource: Yahoo Finance · Semi/AI (환율·채권).\nTopic: SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B.",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2269581512_58017de19d.jpg",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "환율·채권",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html?.tsrc=rss"
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss"
     },
     {
       "id": "bt-15",
@@ -6389,25 +6452,25 @@
       "regionLabel": "빅테크",
       "badgeNum": "15",
       "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-      "summary": "23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
+      "category": "반도체·AI",
+      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+      "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more s...",
       "keyPoints": [
-        "23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
-        "Free Article Explore Premium Services",
-        "By Robert Izquierdo – Dec 23, 2026 at 5:50PM EST",
-        "NVDA - Nvidia $140.81 +$5.88 (+4.36%) NASDAQ · As of 4:00 PM ET 12/23/26 Premium Feature Moneyball Superscore 95 /100",
-        "NASDAQ · As of 4:00 PM ET 12/23/26"
+        "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
+        "Nvidia (NASDAQ: NVDA) has invested at least $70 billion in companies in 2026, helping finance the artificial intelligence boom that has driven demand for its own chips.",
+        "But as investors increasingly question the sustainability of AI infrastructure spending, the chipmaker faces a dilemma: some of its customers depend on Nvidia's financial support to purchase the very hardware it sells.",
+        "A slowdown in Nvidia's investments in 2027 could leave those companies facing greater pressure to secure financing elsewhere, potentially affecting demand for the chipmaker's products.",
+        "Nvidia purchased $58.1 billion in equity securities in the nine months ended October 25, compared with less than $5 billion during the corresponding period a year earlier, according to figures from its December 9 regulatory filing cited by CNBC."
       ],
-      "fullContent": "23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.\nFree Article Explore Premium Services\nBy Robert Izquierdo – Dec 23, 2026 at 5:50PM EST\nNVDA - Nvidia $140.81 +$5.88 (+4.36%) NASDAQ · As of 4:00 PM ET 12/23/26 Premium Feature Moneyball Superscore 95 /100\nNASDAQ · As of 4:00 PM ET 12/23/26",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize",
+      "fullContent": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.\nNvidia (NASDAQ: NVDA) has invested at least $70 billion in companies in 2026, helping finance the artificial intelligence boom that has driven demand for its own chips.\nBut as investors increasingly question the sustainability of AI infrastructure spending, the chipmaker faces a dilemma: some of its customers depend on Nvidia's financial support to purchase the very hardware it sells.\nA slowdown in Nvidia's investments in 2027 could leave those companies facing greater pressure to secure financing elsewhere, potentially affecting demand for the chipmaker's products.\nNvidia purchased $58.1 billion in equity securities in the nine months ended October 25, compared with less than $5 billion during the corresponding period a year earlier, according to figures from its December 9 regulatory filing cited by CNBC.",
+      "image": "https://d.ibtimes.com/en/full/4626364/nvidia.jpg",
       "keywords": [
         "BigTech",
-        "증시·금융",
+        "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss"
+      "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss"
     },
     {
       "id": "bt-16",
@@ -6498,12 +6561,12 @@
       "summary": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes.",
       "keyPoints": [
         "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes.",
-        "Tough guy action movies were Eastwood's bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ).",
+        "Tough-guy action movies were Eastwood's bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ).",
         "As a director , his output proved even more diverse, including Bird , a wonderful 1988 biopic of jazz saxophonist Charlie \"Bird\" Parker (Eastwood was a lifelong jazz aficionado).",
         "Eastwood's undeniable masterpiece, as both actor and director, was 1992's Unforgiven .",
         "Eastwood continued working well into his 90s; his final directorial feature was 2024's Juror #2 , starring Nicholas Hoult."
       ],
-      "fullContent": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes.\nTough guy action movies were Eastwood's bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ).\nAs a director , his output proved even more diverse, including Bird , a wonderful 1988 biopic of jazz saxophonist Charlie \"Bird\" Parker (Eastwood was a lifelong jazz aficionado).\nEastwood's undeniable masterpiece, as both actor and director, was 1992's Unforgiven .\nEastwood continued working well into his 90s; his final directorial feature was 2024's Juror #2 , starring Nicholas Hoult.",
+      "fullContent": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes.\nTough-guy action movies were Eastwood's bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ).\nAs a director , his output proved even more diverse, including Bird , a wonderful 1988 biopic of jazz saxophonist Charlie \"Bird\" Parker (Eastwood was a lifelong jazz aficionado).\nEastwood's undeniable masterpiece, as both actor and director, was 1992's Unforgiven .\nEastwood continued working well into his 90s; his final directorial feature was 2024's Juror #2 , starring Nicholas Hoult.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
       "keywords": [
         "Ars Technica",
@@ -6548,6 +6611,31 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
+      "title": "“어쩐지 사표 던질 때 다들 말리더라”…‘매출 0원’ 사업자 36만명 육박",
+      "summary": "작년 35만6972명 매출 0원 신고 전체 사업자 100명 중 9명가량은 사업소득 전혀 없거나 적자 상태 4명 중 3명 월평균 100만원 안돼지난해 매출이 한 푼도 없다고 신고한 ..",
+      "keyPoints": [
+        "작년 35만6972명 매출 0원 신고 전체 사업자 100명 중 9명가량은 사업소득 전혀 없거나 적자 상태 4명 중 3명 월평균 100만원 안돼지난해 매출이 한 푼도 없다고 신고한 ..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
+        "입력 : 2026.12.24 09:19"
+      ],
+      "fullContent": "작년 35만6972명 매출 0원 신고 전체 사업자 100명 중 9명가량은 사업소득 전혀 없거나 적자 상태 4명 중 3명 월평균 100만원 안돼지난해 매출이 한 푼도 없다고 신고한 ..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n입력 : 2026.12.24 09:19",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.72c82059f1e8481eb785bc1cb5bc76a3_R.png",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12241943"
+    },
+    {
+      "id": "kr-02",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "02",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "“이 와중에 설마 아파트값 더 뛰겠어?”…집값상승 기대 9개월 만에 최대폭 하락",
       "summary": "국내외 증시 조정과 반도체 업황 불확실성이 겹치면서 소비자심리가 석 달 연속 하락했다.",
       "keyPoints": [
@@ -6557,35 +6645,12 @@
       "fullContent": "국내외 증시 조정과 반도체 업황 불확실성이 겹치면서 소비자심리가 석 달 연속 하락했다.\n정부의 부동산 대책과 대출금리 상승으로 집값 상승 기대도 9개월 만에 가장 큰 폭으로 꺾였다..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261217.PYH2026121710530001300_R.jpg",
       "keywords": [
-        "거시·정책",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12241894"
-    },
-    {
-      "id": "kr-02",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "02",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
-      "summary": "증시 조정·반도체 불확실성에 소비심리 3개월 연속으로 하락 8개월 만에 가장 낮은 수준 기록국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했..",
-      "keyPoints": [
-        "증시 조정·반도체 불확실성에 소비심리 3개월 연속으로 하락 8개월 만에 가장 낮은 수준 기록국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했..",
-        "입력 : 2026.12.24 06:28 업데이트 : 2026.12.24 08:13 닫기"
-      ],
-      "fullContent": "증시 조정·반도체 불확실성에 소비심리 3개월 연속으로 하락 8개월 만에 가장 낮은 수준 기록국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했..\n입력 : 2026.12.24 06:28 업데이트 : 2026.12.24 08:13 닫기",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.431558160a444d24ac72e82f454e9243_R.jpg",
-      "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12241839"
+      "url": "https://www.mk.co.kr/news/economy/12241894"
     },
     {
       "id": "kr-03",
@@ -6698,24 +6763,24 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "파라다이스그룹, 연말 이웃돕기 성금 1억원 기부",
-      "summary": "파라다이스그룹이 연말을 맞아 사랑의열매 사회복지공동모금회에 이웃돕기 성금 1억원을 전달했다고 24일 밝혔다.",
+      "title": "\"듣기만 해도 피곤해\"…과학적으로 '가장 짜증 나는' 크리스마스 캐럴은",
+      "summary": "연말마다 거리 곳곳에서 울려 퍼지는 크리스마스 캐럴 가운데 '가장 짜증 나는 노래'를 가리는 이색 순위가 공개돼 화제다.",
       "keyPoints": [
-        "파라다이스그룹이 연말을 맞아 사랑의열매 사회복지공동모금회에 이웃돕기 성금 1억원을 전달했다고 24일 밝혔다.",
-        "이번 성금은 ㈜파라다이스와 파라다이스세가사미가 함께 마련했으며, 지역사회 취약계층 지원과 명절 나눔 활동인 '효(孝)드림' 봉사활동 등에 사용될 예정이다.",
-        "파라다이스그룹은 임직원이 참여하는 지역사회 봉사활동도 이어가고 있다.",
-        "2014년 시작한 효드림은 서울·인천·부산 등 주요 사업장 인근 어르신들에게 명절 음식과 선물을 전달하는 활동이다.",
-        "올해 추석에는 550가정에 물품을 전달했다."
+        "연말마다 거리 곳곳에서 울려 퍼지는 크리스마스 캐럴 가운데 '가장 짜증 나는 노래'를 가리는 이색 순위가 공개돼 화제다.",
+        "지난 22일(현지시간) 미국 매체 뉴욕포스트에 따르면 공연 티켓 플랫폼 시트픽(SeatPick)은 애플뮤직 차트 등을 참고해 인기 있는 크리스마스 캐럴 99곡을 선정하고, 각 곡의 음악적 특성을 분석해 '짜증지수'를 산출했다.",
+        "평가 항목은 반복성, 음의 날카로움, 화성적 단조로움, 추임새 사용 빈도 등 네 가지다.",
+        "각 항목을 10점 만점으로 평가한 뒤 점수를 종합해 노래별 짜증지수를 매겼다.",
+        "반복성·화성적 단조로움 등 평가 1위는 데스티니스 차일드 캐럴 대중적 인기와는 엇갈려…\"과학은 과학일 뿐\""
       ],
-      "fullContent": "파라다이스그룹이 연말을 맞아 사랑의열매 사회복지공동모금회에 이웃돕기 성금 1억원을 전달했다고 24일 밝혔다.\n이번 성금은 ㈜파라다이스와 파라다이스세가사미가 함께 마련했으며, 지역사회 취약계층 지원과 명절 나눔 활동인 '효(孝)드림' 봉사활동 등에 사용될 예정이다.\n파라다이스그룹은 임직원이 참여하는 지역사회 봉사활동도 이어가고 있다.\n2014년 시작한 효드림은 서울·인천·부산 등 주요 사업장 인근 어르신들에게 명절 음식과 선물을 전달하는 활동이다.\n올해 추석에는 550가정에 물품을 전달했다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122408274357431_1798068464.jpg",
+      "fullContent": "연말마다 거리 곳곳에서 울려 퍼지는 크리스마스 캐럴 가운데 '가장 짜증 나는 노래'를 가리는 이색 순위가 공개돼 화제다.\n지난 22일(현지시간) 미국 매체 뉴욕포스트에 따르면 공연 티켓 플랫폼 시트픽(SeatPick)은 애플뮤직 차트 등을 참고해 인기 있는 크리스마스 캐럴 99곡을 선정하고, 각 곡의 음악적 특성을 분석해 '짜증지수'를 산출했다.\n평가 항목은 반복성, 음의 날카로움, 화성적 단조로움, 추임새 사용 빈도 등 네 가지다.\n각 항목을 10점 만점으로 평가한 뒤 점수를 종합해 노래별 짜증지수를 매겼다.\n반복성·화성적 단조로움 등 평가 1위는 데스티니스 차일드 캐럴 대중적 인기와는 엇갈려…\"과학은 과학일 뿐\"",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2025121917342563601_1766133265.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122408283499506"
+      "url": "https://view.asiae.co.kr/article/2026122409464130929"
     },
     {
       "id": "kr-08",
@@ -6724,24 +6789,24 @@
       "badgeNum": "08",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "호빵의 변신은 '무죄'…칸초 초코호빵 '품절대란', 주문량 10배 폭증",
-      "summary": "겨울철 대표 간식인 호빵이 이색적인 맛으로 변신을 시도하고 흥행몰이 중이다.",
+      "title": "[포토] 선관위 특검 출석하는 노태악 전 중앙선관위원장",
+      "summary": "노태악 전 중앙선거관리위원장이 24일 외유성 출장 의혹과 관련해 업무상 횡령과 허위공문서 작성·행사 혐의 등에 대한 피의자 조사를 위해 서울 서초구 이태한 선거관리위원회 특별검사팀 사무실로 출석하고 있다.",
       "keyPoints": [
-        "겨울철 대표 간식인 호빵이 이색적인 맛으로 변신을 시도하고 흥행몰이 중이다.",
-        "1인 가구를 겨냥한 낱개 포장과 퀵커머스 주문 등 소비 방식이 달라진 점이 호빵의 인기를 견인하고 있다는 분석이다.",
-        "25일 업계에 따르면 이달 1일부터 22일까지 롯데마트 호빵 판매량은 전년 같은 기간 대비 53.6%, 단팥 호빵 이외의 호빵은 104% 증가했다.",
-        "이마트도 같은 기간 호빵 판매량은 8.1% 늘어났는데, 단팥 이외의 호빵 판매 신장률은 237%에 달했다.",
-        "편의점도 마트와 유사한 증가세를 보였는데, 특히 1입(낱개) 호빵의 매출이 크게 늘고 있"
+        "노태악 전 중앙선거관리위원장이 24일 외유성 출장 의혹과 관련해 업무상 횡령과 허위공문서 작성·행사 혐의 등에 대한 피의자 조사를 위해 서울 서초구 이태한 선거관리위원회 특별검사팀 사무실로 출석하고 있다.",
+        "2026.12.24 김현민 기자",
+        "경기북부·제주에 첫 '상급종합병원'…강남세브란스·이대목동 등 5곳은 탈락",
+        "트럼프 \"이란 정권 죽어가…추가 공습 시급하지 않아\"",
+        "유엔, 캐서린 폴라드 임시 사무총장 임명…첫 여성 수장"
       ],
-      "fullContent": "겨울철 대표 간식인 호빵이 이색적인 맛으로 변신을 시도하고 흥행몰이 중이다.\n1인 가구를 겨냥한 낱개 포장과 퀵커머스 주문 등 소비 방식이 달라진 점이 호빵의 인기를 견인하고 있다는 분석이다.\n25일 업계에 따르면 이달 1일부터 22일까지 롯데마트 호빵 판매량은 전년 같은 기간 대비 53.6%, 단팥 호빵 이외의 호빵은 104% 증가했다.\n이마트도 같은 기간 호빵 판매량은 8.1% 늘어났는데, 단팥 이외의 호빵 판매 신장률은 237%에 달했다.\n편의점도 마트와 유사한 증가세를 보였는데, 특히 1입(낱개) 호빵의 매출이 크게 늘고 있",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122315220056725_1798006920.png",
+      "fullContent": "노태악 전 중앙선거관리위원장이 24일 외유성 출장 의혹과 관련해 업무상 횡령과 허위공문서 작성·행사 혐의 등에 대한 피의자 조사를 위해 서울 서초구 이태한 선거관리위원회 특별검사팀 사무실로 출석하고 있다.\n2026.12.24 김현민 기자\n경기북부·제주에 첫 '상급종합병원'…강남세브란스·이대목동 등 5곳은 탈락\n트럼프 \"이란 정권 죽어가…추가 공습 시급하지 않아\"\n유엔, 캐서린 폴라드 임시 사무총장 임명…첫 여성 수장",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122409411857666_1798072878.jpg",
       "keywords": [
         "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122315360691599"
+      "url": "https://view.asiae.co.kr/article/2026122409472539422"
     },
     {
       "id": "kr-09",
@@ -6750,24 +6815,24 @@
       "badgeNum": "09",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "하나증권 \"보험사 해약환급금준비금 제도개선시 배당확대 기대\"",
-      "summary": "하나증권은 정부가 검토 중인 것으로 알려진 보험사 해약환급금준비금 제도 개선이 이뤄질 경우 배당 여력을 확대해...",
+      "title": "강원 고성군, 분산 에너지 특구 선정…에너지 자립 기반 마련",
+      "summary": "강원 고성군 죽왕면 가진리 일원이 정부의 분산 에너지 특화지역(분산 특구)으로 선정됐다.",
       "keyPoints": [
-        "하나증권은 정부가 검토 중인 것으로 알려진 보험사 해약환급금준비금 제도 개선이 이뤄질 경우 배당 여력을 확대해...",
-        "고연수 연구원은 이날 보고서에서 \"해약환급금준비금 제도 개선은 보험사의 이익 창출력 대비 제한적이었던 배당 여력을 확대한다는 점에서 긍정적\"이라며 이처럼 기대했다.",
-        "해약환급금준비금제도는 보험부채가 계약자에게 돌려줘야 할 해약환급금보다 작을 경우 그 차액을 준비금으로 쌓도록 하는 것으로, 이 돈은 배당 등에 사용할 수 없어 주식시장에선 일종의 제약 조건으로 인식돼왔다.",
-        "금융권에선 금융당국이 해약환급금준비금 산식에서 '음수(-)'인 시가부채를 '0'으로 처리하는 방향으로 제도 개선하는 방안을 검토하는 것으로 보고 있다.",
-        "시가부채가 음수면 그 절댓값만큼 준비금 산정액이 커지는 구조였는데, 이 방안이 적용되면 음수 부분이 반영되지 않아 적립 부담이 작아지게 된다."
+        "강원 고성군 죽왕면 가진리 일원이 정부의 분산 에너지 특화지역(분산 특구)으로 선정됐다.",
+        "지역서 생산한 전력 지역서 소비…주민 전기요금 절감 기대",
+        "군은 가진리 일원을 대상으로 신청한 분산 에너지 특화지역 공모사업이 지난 22일 기후에너지환경부 장관 주재 제39차 에너지위원회 심의·의결을 거쳐 최종 선정됐다고 24일 밝혔다.",
+        "이번 사업은 지역에서 생산한 전력을 지역에서 소비하는 지산지소(地産地消)형 에너지 모델을 구축하는 것이다.",
+        "태양광 발전설비와 에너지저장장치(ESS)를 연계해 가진리 일원 공공시설 22곳에 청정에너지를 직접 공급하는 방식이다."
       ],
-      "fullContent": "하나증권은 정부가 검토 중인 것으로 알려진 보험사 해약환급금준비금 제도 개선이 이뤄질 경우 배당 여력을 확대해...\n고연수 연구원은 이날 보고서에서 \"해약환급금준비금 제도 개선은 보험사의 이익 창출력 대비 제한적이었던 배당 여력을 확대한다는 점에서 긍정적\"이라며 이처럼 기대했다.\n해약환급금준비금제도는 보험부채가 계약자에게 돌려줘야 할 해약환급금보다 작을 경우 그 차액을 준비금으로 쌓도록 하는 것으로, 이 돈은 배당 등에 사용할 수 없어 주식시장에선 일종의 제약 조건으로 인식돼왔다.\n금융권에선 금융당국이 해약환급금준비금 산식에서 '음수(-)'인 시가부채를 '0'으로 처리하는 방향으로 제도 개선하는 방안을 검토하는 것으로 보고 있다.\n시가부채가 음수면 그 절댓값만큼 준비금 산정액이 커지는 구조였는데, 이 방안이 적용되면 음수 부분이 반영되지 않아 적립 부담이 작아지게 된다.",
-      "image": "https://img.yna.co.kr/photo/cms/2019/09/02/89/PCM20190902000189990_P2.jpg",
+      "fullContent": "강원 고성군 죽왕면 가진리 일원이 정부의 분산 에너지 특화지역(분산 특구)으로 선정됐다.\n지역서 생산한 전력 지역서 소비…주민 전기요금 절감 기대\n군은 가진리 일원을 대상으로 신청한 분산 에너지 특화지역 공모사업이 지난 22일 기후에너지환경부 장관 주재 제39차 에너지위원회 심의·의결을 거쳐 최종 선정됐다고 24일 밝혔다.\n이번 사업은 지역에서 생산한 전력을 지역에서 소비하는 지산지소(地産地消)형 에너지 모델을 구축하는 것이다.\n태양광 발전설비와 에너지저장장치(ESS)를 연계해 가진리 일원 공공시설 22곳에 청정에너지를 직접 공급하는 방식이다.",
+      "image": "https://img.yna.co.kr/photo/cms/2026/07/28/44/PCM20260728000044990_P2.jpg",
       "keywords": [
         "글로벌·산업",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224022600008"
+      "url": "https://www.yna.co.kr/view/AKR20261224045800062"
     },
     {
       "id": "kr-10",
@@ -6776,24 +6841,24 @@
       "badgeNum": "10",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "IBK증권 \"티앤엘, 역대 최대실적 전망…계단식 성장의 정석\"",
-      "summary": "IBK투자증권은 티앤엘[340570]에 대해 투자의견 '매수'와 목표주가 4만3천원을 제시하며 커버리지(기업분...",
+      "title": "삼척시, 실습 중심 직업교육시설 건립…지역 인재 양성",
+      "summary": "강원 삼척시가 지역주민의 재취업을 지원하고 산업현장에 필요한 전문기술 인력을 양성하기 위한 기술훈련 교육센터 ...",
       "keyPoints": [
-        "IBK투자증권은 티앤엘[340570]에 대해 투자의견 '매수'와 목표주가 4만3천원을 제시하며 커버리지(기업분...",
-        "조은애 연구원은 \"2026년 매출은 전년 대비 21% 증가한 1천986억원, 영업이익은 59% 증가한 737억원으로 역대 최대실적을 경신할 전망\"이라며 티앤엘이 '계단식 성장의 정석'을 보여주고 있다고 평가했다.",
-        "그는 \"재고 소진과 관세 영향으로 감소했던 미국향 여드름 패치 매출이 약 1,100억원으로 회복된 덕분\"이라며 \"생산 효율화와 영업 레버리지로 영업이익률은 전년보다 9%포인트 높은 37%로 상승할 전망이라고 말했다.",
-        "이어 \"미국 내 (핵심 고객사) 히어로의 침투율은 약 10%로 추가 성장 여력도 충분하다\"면서 \"10월 중국 법인 설립에 이어 2027년 일본 법인 설립도 예정돼 있어, 아시아향 매출은 내년 상반기부터 가시화될 전망\"이라고 덧붙였다.",
-        "조 연구원은 티앤엘이 2027년에는 글로벌 헬스케어 기업에 상처치료재·트러블케어 원단을 공급하며 고객사를 다변화할 것으로 보인다면서 \"신규 고객사향 매출은 2027년 30억원, 2028년 200억원을 예상한다\"고 말했다."
+        "강원 삼척시가 지역주민의 재취업을 지원하고 산업현장에 필요한 전문기술 인력을 양성하기 위한 기술훈련 교육센터 ...",
+        "한국폴리텍대학 강릉 캠퍼스와 협력…상시 교육 인프라 구축",
+        "시는 산업구조 변화에 대응하고 직업교육 기반을 강화하기 위해 사직동 근로자종합복지회관 부지에 기술훈련 교육센터를 조성한다고 24일 밝혔다.",
+        "센터는 총사업비 32억원을 들여 지상 2층, 연면적 634㎡ 규모로 건립된다.",
+        "공작실과 교육실, 공유압실, 사무실 등을 갖춰 이론교육과 실습을 병행할 수 있는 시설로 조성할 예정이다."
       ],
-      "fullContent": "IBK투자증권은 티앤엘[340570]에 대해 투자의견 '매수'와 목표주가 4만3천원을 제시하며 커버리지(기업분...\n조은애 연구원은 \"2026년 매출은 전년 대비 21% 증가한 1천986억원, 영업이익은 59% 증가한 737억원으로 역대 최대실적을 경신할 전망\"이라며 티앤엘이 '계단식 성장의 정석'을 보여주고 있다고 평가했다.\n그는 \"재고 소진과 관세 영향으로 감소했던 미국향 여드름 패치 매출이 약 1,100억원으로 회복된 덕분\"이라며 \"생산 효율화와 영업 레버리지로 영업이익률은 전년보다 9%포인트 높은 37%로 상승할 전망이라고 말했다.\n이어 \"미국 내 (핵심 고객사) 히어로의 침투율은 약 10%로 추가 성장 여력도 충분하다\"면서 \"10월 중국 법인 설립에 이어 2027년 일본 법인 설립도 예정돼 있어, 아시아향 매출은 내년 상반기부터 가시화될 전망\"이라고 덧붙였다.\n조 연구원은 티앤엘이 2027년에는 글로벌 헬스케어 기업에 상처치료재·트러블케어 원단을 공급하며 고객사를 다변화할 것으로 보인다면서 \"신규 고객사향 매출은 2027년 30억원, 2028년 200억원을 예상한다\"고 말했다.",
-      "image": "https://img.yna.co.kr/photo/cms/2020/09/26/30/PCM20200926000030002_P2.jpg",
+      "fullContent": "강원 삼척시가 지역주민의 재취업을 지원하고 산업현장에 필요한 전문기술 인력을 양성하기 위한 기술훈련 교육센터 ...\n한국폴리텍대학 강릉 캠퍼스와 협력…상시 교육 인프라 구축\n시는 산업구조 변화에 대응하고 직업교육 기반을 강화하기 위해 사직동 근로자종합복지회관 부지에 기술훈련 교육센터를 조성한다고 24일 밝혔다.\n센터는 총사업비 32억원을 들여 지상 2층, 연면적 634㎡ 규모로 건립된다.\n공작실과 교육실, 공유압실, 사무실 등을 갖춰 이론교육과 실습을 병행할 수 있는 시설로 조성할 예정이다.",
+      "image": "https://img.yna.co.kr/photo/cms/2026/07/06/32/PCM20260706000032990_P2.jpg",
       "keywords": [
         "증시·금융",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224021600008"
+      "url": "https://www.yna.co.kr/view/AKR20261224043400062"
     },
     {
       "id": "kr-11",
@@ -6802,23 +6867,21 @@
       "badgeNum": "11",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "“내년 원가 부담 줄고 수익성 개선”…키움증권, 롯데칠성 목표가 16만원 유지",
-      "summary": "키움증권은 24일 롯데칠성이 내년 국제 유가와 알루미늄 가격 안정에 따른 원가 부담 완화에 힘입어 두 자릿수 영업이익 증가율을 기록할 것으로 전망했다.",
+      "title": "[MK 골든크로스 돌파종목 : 대우건설(047040) & 디지아이(043360)]",
+      "summary": "국내 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’ 입니다.",
       "keyPoints": [
-        "키움증권은 24일 롯데칠성이 내년 국제 유가와 알루미늄 가격 안정에 따른 원가 부담 완화에 힘입어 두 자릿수 영업이익 증가율을 기록할 것으로 전망했다.",
-        "목표주가 16만원과 투자의견..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목"
+        "국내 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’ 입니다.",
+        "MK시그널이 오늘 분석한 핫 이슈 골든크로스 종목은 대우건설 & 디지아이 입니다."
       ],
-      "fullContent": "키움증권은 24일 롯데칠성이 내년 국제 유가와 알루미늄 가격 안정에 따른 원가 부담 완화에 힘입어 두 자릿수 영업이익 증가율을 기록할 것으로 전망했다.\n목표주가 16만원과 투자의견..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.8f6abfd9b4514994befe71ab23190ba2_R.jpg",
+      "fullContent": "국내 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’ 입니다.\nMK시그널이 오늘 분석한 핫 이슈 골든크로스 종목은 대우건설 & 디지아이 입니다.",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.23b6a454d41145a99b0710cf71b93512_R.png",
       "keywords": [
         "거시·정책",
         "매일경제 증권",
         "DailyBriefing"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12241903"
+      "url": "https://www.mk.co.kr/news/stock/12241962"
     },
     {
       "id": "kr-12",
@@ -6827,49 +6890,47 @@
       "badgeNum": "12",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
-      "summary": "토스證 2026 개인투자자 보고서 수익률 성과 따라 회전율 13배 차 저수익 투자자 계좌 8바퀴 갈아치워 유형별 수익률 1위는 ‘美 지수추종형’고수익 투자자일수록 ‘샀다 팔았다’를..",
+      "title": "1.6조 부담에도 램프 판다…현대모비스 ‘비싼 결단’에 주주들 웃는 이유 [오늘 나온 보고서]",
+      "summary": "신한투증 “목표가 62만원 매수” 저부가 사업 축소 본격화 기대감 내년 영업익 3.8조원 개선 전망현대모비스가 대규모 주식매수청구권 행사에 따른 재무 부담을 감수하면서까지 램프 사..",
       "keyPoints": [
-        "토스證 2026 개인투자자 보고서 수익률 성과 따라 회전율 13배 차 저수익 투자자 계좌 8바퀴 갈아치워 유형별 수익률 1위는 ‘美 지수추종형’고수익 투자자일수록 ‘샀다 팔았다’를..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
-        "입력 : 2026.12.24 06:14"
+        "신한투증 “목표가 62만원 매수” 저부가 사업 축소 본격화 기대감 내년 영업익 3.8조원 개선 전망현대모비스가 대규모 주식매수청구권 행사에 따른 재무 부담을 감수하면서까지 램프 사..",
+        "입력 : 2026.12.24 09:09 업데이트 : 2026.12.24 09:20 닫기"
       ],
-      "fullContent": "토스證 2026 개인투자자 보고서 수익률 성과 따라 회전율 13배 차 저수익 투자자 계좌 8바퀴 갈아치워 유형별 수익률 1위는 ‘美 지수추종형’고수익 투자자일수록 ‘샀다 팔았다’를..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n입력 : 2026.12.24 06:14",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.6b08dee33ebb4c289fda0b3dbeb76bc1_R.png",
+      "fullContent": "신한투증 “목표가 62만원 매수” 저부가 사업 축소 본격화 기대감 내년 영업익 3.8조원 개선 전망현대모비스가 대규모 주식매수청구권 행사에 따른 재무 부담을 감수하면서까지 램프 사..\n입력 : 2026.12.24 09:09 업데이트 : 2026.12.24 09:20 닫기",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261014.5080469c22d746f18c5c96cc837531eb_R.png",
       "keywords": [
         "반도체·AI",
         "매일경제 증권",
         "DailyBriefing"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12241829"
+      "url": "https://www.mk.co.kr/news/stock/12241936"
     },
     {
       "id": "kr-13",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "13",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "엔비디아 4%대 반등에…삼전닉스 2% 안팎 상승 [코주부]",
-      "summary": "삼성전자와 SK하이닉스가 프리마켓에서 2% 안팎 오르고 있다.",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "한투운용, ACE ETF 분배금 지급일 하루 앞당긴다",
+      "summary": "한투운용, ACE ETF 분배금 지급일 하루 앞당긴다",
       "keyPoints": [
-        "삼성전자와 SK하이닉스가 프리마켓에서 2% 안팎 오르고 있다.",
-        "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 강화 법안에 거부권을 행사할 수 있다는 기대에 엔비디아 등 미국 반도체주가 반등하면서 국내 대형 반도체주도 강세를 보였다.",
-        "24일 넥스트레이드에 따르면 오전 8시 5분 기준 삼성전자는 전 거래일보다 3600원(1.99%) 오른 18만 4400원에 거래됐다.",
-        "SK하이닉스는 2만 2000원(1.87%) 오른 119만 9000원을 나타냈다.",
-        "삼성전기와 SK스퀘어도 각각 2.05%, 2.02% 상승한 94만 8000원, 70만 8000원에 거래됐다."
+        "한투운용, ACE ETF 분배금 지급일 하루 앞당긴다",
+        "한국투자신탁운용이 상장지수펀드(ETF) 투자자의 현금 흐름과 재투자 편의를 높이기 위해 분배금 지급 주기를 하루 앞당긴다.",
+        "월배당 상품을 중심으로 분배금 수령 수요가 커진 만큼, 지급 대기 기간을 줄여 자금 운용 효율성을 끌어올린다는 취지다.",
+        "한국투자신탁운용은 ACE ETF의 분배금 지급일을 기존 지급기준일 후 2영업일(T+2)에서 1영업일(T+1)로 단축한다고 24일 밝혔다.",
+        "변경된 기준은 28일 분배금 공시가 이뤄지는 상품부터 적용된다."
       ],
-      "fullContent": "삼성전자와 SK하이닉스가 프리마켓에서 2% 안팎 오르고 있다.\n도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 강화 법안에 거부권을 행사할 수 있다는 기대에 엔비디아 등 미국 반도체주가 반등하면서 국내 대형 반도체주도 강세를 보였다.\n24일 넥스트레이드에 따르면 오전 8시 5분 기준 삼성전자는 전 거래일보다 3600원(1.99%) 오른 18만 4400원에 거래됐다.\nSK하이닉스는 2만 2000원(1.87%) 오른 119만 9000원을 나타냈다.\n삼성전기와 SK스퀘어도 각각 2.05%, 2.02% 상승한 94만 8000원, 70만 8000원에 거래됐다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.1854ec7ff0f440babc9d09f0875d6925_P1.png",
+      "fullContent": "한투운용, ACE ETF 분배금 지급일 하루 앞당긴다\n한국투자신탁운용이 상장지수펀드(ETF) 투자자의 현금 흐름과 재투자 편의를 높이기 위해 분배금 지급 주기를 하루 앞당긴다.\n월배당 상품을 중심으로 분배금 수령 수요가 커진 만큼, 지급 대기 기간을 줄여 자금 운용 효율성을 끌어올린다는 취지다.\n한국투자신탁운용은 ACE ETF의 분배금 지급일을 기존 지급기준일 후 2영업일(T+2)에서 1영업일(T+1)로 단축한다고 24일 밝혔다.\n변경된 기준은 28일 분배금 공시가 이뤄지는 상품부터 적용된다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.967d8ac384dc442689c757930ed27d7a_P1.jpg",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "서울경제 마켓시그널",
         "DailyBriefing"
       ],
       "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20130541"
+      "url": "https://m.sedaily.com/article/20130603"
     },
     {
       "id": "kr-14",
@@ -6878,30 +6939,53 @@
       "badgeNum": "14",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "아르테미스파트너스, 금융당국 GP 등록…민병철호 출항 본격화 [시그널]",
-      "summary": "아르테미스파트너스, 금융당국 GP 등록…민병철호 출항 본격화 [시그널]",
+      "title": "삼성액티브운용, KoAct ETF 분배금 하루 앞당긴다…새해 첫날 지급",
+      "summary": "삼성액티브운용, KoAct ETF 분배금 하루 앞당긴다…새해 첫날 지급",
       "keyPoints": [
-        "아르테미스파트너스, 금융당국 GP 등록…민병철호 출항 본격화 [시그널]",
-        "글로벌 사모펀드(PEF) 운용사 어피니티에쿼티파트너스(EP)를 떠난 민병철 대표가 창업한 아르테미스파트너스가 금융당국의 PEF 운용사로 정식 등록됐다.",
-        "아르테미스파트너스는 내년 상반기까지 조직 규모를 키우는 동시에 기관투자가(LP)와 접점을 넓히면서 투자처 발굴에 주력하고 있다.",
-        "GP 등록은 허가제가 아닌 신고제로 운영된다.",
-        "일정 요건을 갖추면 등록이 가능하다."
+        "삼성액티브운용, KoAct ETF 분배금 하루 앞당긴다…새해 첫날 지급",
+        "삼성액티브자산운용이 KoAct 상장지수펀드(ETF)의 분배금 지급 일정을 하루 앞당겨 투자자의 월초 현금흐름과 재투자 편의를 높인다.",
+        "삼성액티브자산운용은 ‘KoAct 배당성장액티브’ 등 KoAct ETF의 분배금 지급 시기를 지급기준일 이후 2영업일(T+2)에서 1영업일(T+1)로 단축한다고 24일 밝혔다.",
+        "변경된 일정은 이달 말 분배금부터 적용한다.",
+        "이달 28일까지 월말 분배금 지급 대상 KoAct ETF를 매수하면 새해 첫 영업일인 내년 1월 4일에 분배금을 받을 수 있다."
       ],
-      "fullContent": "아르테미스파트너스, 금융당국 GP 등록…민병철호 출항 본격화 [시그널]\n글로벌 사모펀드(PEF) 운용사 어피니티에쿼티파트너스(EP)를 떠난 민병철 대표가 창업한 아르테미스파트너스가 금융당국의 PEF 운용사로 정식 등록됐다.\n아르테미스파트너스는 내년 상반기까지 조직 규모를 키우는 동시에 기관투자가(LP)와 접점을 넓히면서 투자처 발굴에 주력하고 있다.\nGP 등록은 허가제가 아닌 신고제로 운영된다.\n일정 요건을 갖추면 등록이 가능하다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20260826.d53d84b413d14869ace13133156f1313_P1.jpg",
+      "fullContent": "삼성액티브운용, KoAct ETF 분배금 하루 앞당긴다…새해 첫날 지급\n삼성액티브자산운용이 KoAct 상장지수펀드(ETF)의 분배금 지급 일정을 하루 앞당겨 투자자의 월초 현금흐름과 재투자 편의를 높인다.\n삼성액티브자산운용은 ‘KoAct 배당성장액티브’ 등 KoAct ETF의 분배금 지급 시기를 지급기준일 이후 2영업일(T+2)에서 1영업일(T+1)로 단축한다고 24일 밝혔다.\n변경된 일정은 이달 말 분배금부터 적용한다.\n이달 28일까지 월말 분배금 지급 대상 KoAct ETF를 매수하면 새해 첫 영업일인 내년 1월 4일에 분배금을 받을 수 있다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/24/news-p.v1.20261224.d8eb293849ec4f1c91982b25450ead4c_P1.jpg",
       "keywords": [
         "글로벌·산업",
         "서울경제 마켓시그널",
         "DailyBriefing"
       ],
       "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20130332"
+      "url": "https://m.sedaily.com/article/20130602"
     },
     {
       "id": "kr-15",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "15",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
+      "summary": "증시 조정·반도체 불확실성에 소비심리 3개월 연속으로 하락 8개월 만에 가장 낮은 수준 기록국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했..",
+      "keyPoints": [
+        "증시 조정·반도체 불확실성에 소비심리 3개월 연속으로 하락 8개월 만에 가장 낮은 수준 기록국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했..",
+        "입력 : 2026.12.24 06:28 업데이트 : 2026.12.24 08:13 닫기"
+      ],
+      "fullContent": "증시 조정·반도체 불확실성에 소비심리 3개월 연속으로 하락 8개월 만에 가장 낮은 수준 기록국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했..\n입력 : 2026.12.24 06:28 업데이트 : 2026.12.24 08:13 닫기",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.431558160a444d24ac72e82f454e9243_R.jpg",
+      "keywords": [
+        "반도체·AI",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12241839"
+    },
+    {
+      "id": "kr-16",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "16",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
@@ -6921,10 +7005,10 @@
       "url": "https://www.mk.co.kr/news/economy/12241817"
     },
     {
-      "id": "kr-16",
+      "id": "kr-17",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "16",
+      "badgeNum": "17",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
@@ -6946,10 +7030,10 @@
       "url": "https://www.mk.co.kr/news/economy/12241777"
     },
     {
-      "id": "kr-17",
+      "id": "kr-18",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "17",
+      "badgeNum": "18",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
@@ -6969,12 +7053,12 @@
       "url": "https://www.mk.co.kr/news/economy/12241757"
     },
     {
-      "id": "kr-18",
+      "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "18",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
+      "badgeNum": "19",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
       "summary": "미래사업·생산적금융·시너지총괄 이은형·강성묵·이호성 3부회장 체제로 시너지총괄 아래 그룹손님본부 신설하나금융그룹이 사업 부문을 미래사업·생산적금융·시너지 등 ‘3총괄’ 체제로 재편..",
       "keyPoints": [
@@ -6984,7 +7068,7 @@
       "fullContent": "미래사업·생산적금융·시너지총괄 이은형·강성묵·이호성 3부회장 체제로 시너지총괄 아래 그룹손님본부 신설하나금융그룹이 사업 부문을 미래사업·생산적금융·시너지 등 ‘3총괄’ 체제로 재편..\n입력 : 2026.12.23 21:08",
       "image": "https://pimg.mk.co.kr/news/cms/202612/23/rcv.YNA.20261002.PYH2026100211500006500_R.jpg",
       "keywords": [
-        "증시·금융",
+        "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
@@ -6992,10 +7076,10 @@
       "url": "https://www.mk.co.kr/news/economy/12241720"
     },
     {
-      "id": "kr-19",
+      "id": "kr-20",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "19",
+      "badgeNum": "20",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
       "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
@@ -7015,52 +7099,28 @@
       "url": "https://www.mk.co.kr/news/economy/12241696"
     },
     {
-      "id": "kr-20",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "20",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
-      "summary": "“나라손실 커” 공공기관 이전 원점 재검토 촉구 “盧정부때도 실패…서울 대응 도시 육성 안돼 금융 같이 있어야…한은·금융위 왜 이전하나”정부가 한국은행을 비롯한 174개 공공기관의..",
-      "keyPoints": [
-        "“나라손실 커” 공공기관 이전 원점 재검토 촉구 “盧정부때도 실패…서울 대응 도시 육성 안돼 금융 같이 있어야…한은·금융위 왜 이전하나”정부가 한국은행을 비롯한 174개 공공기관의..",
-        "입력 : 2026.12.23 20:15 업데이트 : 2026.12.23 21:44 닫기"
-      ],
-      "fullContent": "“나라손실 커” 공공기관 이전 원점 재검토 촉구 “盧정부때도 실패…서울 대응 도시 육성 안돼 금융 같이 있어야…한은·금융위 왜 이전하나”정부가 한국은행을 비롯한 174개 공공기관의..\n입력 : 2026.12.23 20:15 업데이트 : 2026.12.23 21:44 닫기",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.3d3df751ccf342499b82611f9fcaf036_R.png",
-      "keywords": [
-        "환율·채권",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12241694"
-    },
-    {
       "id": "gl-01",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "title": "US-China trade truce extended by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "keyPoints": [
-        "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-        "By Jemma Crew Business reporter",
-        "Published 23 December 2026, 10:39 GMT Updated 8 hours ago",
-        "Topic: Pet owners given more information on vet costs as reforms kick in."
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "By Osmond Chia and Jonathan Josephs , Business reporters",
+        "Published 23 December 2026 Updated 10 minutes ago"
       ],
-      "fullContent": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans\nBy Jemma Crew Business reporter\nPublished 23 December 2026, 10:39 GMT Updated 8 hours ago\nTopic: Pet owners given more information on vet costs as reforms kick in.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+      "fullContent": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.\nBy Osmond Chia and Jonathan Josephs , Business reporters\nPublished 23 December 2026 Updated 10 minutes ago",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
       "keywords": [
         "거시·정책",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-02",
@@ -7069,18 +7129,41 @@
       "badgeNum": "02",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "keyPoints": [
+        "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+        "By Jemma Crew Business reporter",
+        "Topic: Pet owners given more information on vet costs as reforms kick in."
+      ],
+      "fullContent": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans\nBy Jemma Crew Business reporter\nTopic: Pet owners given more information on vet costs as reforms kick in.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+      "keywords": [
+        "반도체·AI",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-03",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "03",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "Why new US chip controls will be all but impossible to enforce",
       "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
       "keyPoints": [
         "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
         "By Katie Silver Asia business correspondent",
-        "Asia business correspondent",
-        "Published 23 December 2026, 09:57 GMT"
+        "Asia business correspondent"
       ],
-      "fullContent": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.\nBy Katie Silver Asia business correspondent\nAsia business correspondent\nPublished 23 December 2026, 09:57 GMT",
+      "fullContent": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.\nBy Katie Silver Asia business correspondent\nAsia business correspondent",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "BBC Business",
         "DailyBriefing"
       ],
@@ -7088,10 +7171,10 @@
       "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gl-03",
+      "id": "gl-04",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "03",
+      "badgeNum": "04",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -7099,10 +7182,9 @@
       "keyPoints": [
         "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
         "By Laura Cress Technology",
-        "Published 23 December 2026, 12:36 GMT",
         "Topic: Anthropic's internal AI agents could cheat safety controls, report says."
       ],
-      "fullContent": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.\nBy Laura Cress Technology\nPublished 23 December 2026, 12:36 GMT\nTopic: Anthropic's internal AI agents could cheat safety controls, report says.",
+      "fullContent": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.\nBy Laura Cress Technology\nTopic: Anthropic's internal AI agents could cheat safety controls, report says.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "keywords": [
         "반도체·AI",
@@ -7111,31 +7193,6 @@
       ],
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-04",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "04",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "keyPoints": [
-        "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-        "By Osmond Chia Business reporter",
-        "Published 23 December 2026, 03:03 GMT",
-        "Topic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic."
-      ],
-      "fullContent": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\nBy Osmond Chia Business reporter\nPublished 23 December 2026, 03:03 GMT\nTopic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-05",
@@ -7330,6 +7387,52 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "keyPoints": [
+        "“Her employer does not offer any retirement plan.”",
+        "Topic: My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?."
+      ],
+      "fullContent": "“Her employer does not offer any retirement plan.”\nTopic: My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?.",
+      "image": "https://images.mktw.net/im-85577589",
+      "keywords": [
+        "환율·채권",
+        "MarketWatch",
+        "DailyBriefing"
+      ],
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+    },
+    {
+      "id": "gl-14",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "14",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "keyPoints": [
+        "“I have no other income beyond Social Security, which I started receiving at 62.”",
+        "Topic: ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?."
+      ],
+      "fullContent": "“I have no other income beyond Social Security, which I started receiving at 62.”\nTopic: ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?.",
+      "image": "https://images.mktw.net/im-81259084",
+      "keywords": [
+        "글로벌·산업",
+        "MarketWatch",
+        "DailyBriefing"
+      ],
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+    },
+    {
+      "id": "gl-15",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "15",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
       "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan t...",
       "keyPoints": [
@@ -7339,58 +7442,12 @@
       "fullContent": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.\nTopic: As Trump signs farm bill into law, there’s a boost in it for grocery stocks.",
       "image": "https://images.mktw.net/im-06786767",
       "keywords": [
-        "환율·채권",
-        "MarketWatch",
-        "DailyBriefing"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
-    },
-    {
-      "id": "gl-14",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-      "keyPoints": [
-        "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-        "Topic: U.S. and China extend trade truce by six months as tensions mount over chip-export bill."
-      ],
-      "fullContent": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.\nTopic: U.S. and China extend trade truce by six months as tensions mount over chip-export bill.",
-      "image": "https://images.mktw.net/im-19985744",
-      "keywords": [
-        "글로벌·산업",
-        "MarketWatch",
-        "DailyBriefing"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-    },
-    {
-      "id": "gl-15",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "15",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "summary": "“He’s promised to pay me back in full by the end of March.”",
-      "keyPoints": [
-        "“He’s promised to pay me back in full by the end of March.”",
-        "Topic: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?."
-      ],
-      "fullContent": "“He’s promised to pay me back in full by the end of March.”\nTopic: ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?.",
-      "image": "https://images.mktw.net/im-73075737",
-      "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7399,14 +7456,14 @@
       "badgeNum": "16",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
-      "summary": "Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweigh...",
+      "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+      "summary": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip exp...",
       "keyPoints": [
-        "Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.",
+        "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.",
         "Source: Bloomberg Markets (증시·금융).",
-        "Topic: Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap."
+        "Topic: Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap."
       ],
-      "fullContent": "Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.\nSource: Bloomberg Markets (증시·금융).\nTopic: Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap.",
+      "fullContent": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.\nSource: Bloomberg Markets (증시·금융).\nTopic: Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap.",
       "image": "",
       "keywords": [
         "증시·금융",
@@ -7421,24 +7478,24 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "17",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "summary": "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East.",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "summary": "Gold held a modest gain, as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
       "keyPoints": [
-        "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Latest Oil Market News and Analysis for Dec. 24."
+        "Gold held a modest gain, as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
+        "Source: Bloomberg Markets (환율·채권).",
+        "Topic: Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path."
       ],
-      "fullContent": "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Latest Oil Market News and Analysis for Dec. 24.",
+      "fullContent": "Gold held a modest gain, as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.\nSource: Bloomberg Markets (환율·채권).\nTopic: Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path.",
       "image": "",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path"
     },
     {
       "id": "gl-18",
@@ -7447,6 +7504,30 @@
       "badgeNum": "18",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "keyPoints": [
+        "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+        "By Osmond Chia Business reporter",
+        "Topic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic."
+      ],
+      "fullContent": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.\nBy Osmond Chia Business reporter\nTopic: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+      "keywords": [
+        "반도체·AI",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-19",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "19",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "keyPoints": [
@@ -7458,7 +7539,7 @@
       "fullContent": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.\nBy Malcolm Prior Rural affairs producer\nRural affairs producer\nPublished 22 December 2026",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "BBC Business",
         "DailyBriefing"
       ],
@@ -7466,54 +7547,28 @@
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gl-19",
+      "id": "gl-20",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "19",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
+      "badgeNum": "20",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "Why TV prices are beating inflation",
       "summary": "When most things are getting more expensive, televisions have become better value.",
       "keyPoints": [
         "When most things are getting more expensive, televisions have become better value.",
         "By Chris Baraniuk Technology reporter",
-        "Published 23 December 2026, 00:01 GMT",
         "Topic: Why TV prices are beating inflation."
       ],
-      "fullContent": "When most things are getting more expensive, televisions have become better value.\nBy Chris Baraniuk Technology reporter\nPublished 23 December 2026, 00:01 GMT\nTopic: Why TV prices are beating inflation.",
+      "fullContent": "When most things are getting more expensive, televisions have become better value.\nBy Chris Baraniuk Technology reporter\nTopic: Why TV prices are beating inflation.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
       "keywords": [
-        "환율·채권",
+        "글로벌·산업",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-20",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "20",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "keyPoints": [
-        "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-        "By Ana Faguy , Washington DC and Jonathan Josephs",
-        "Published 21 December 2026 Updated 22 December 2026",
-        "Published 21 December 2026"
-      ],
-      "fullContent": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.\nBy Ana Faguy , Washington DC and Jonathan Josephs\nPublished 21 December 2026 Updated 22 December 2026\nPublished 21 December 2026",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "keywords": [
-        "반도체·AI",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schedule": [
