@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 28일(Mon) 20:00 KST",
+  "updatedAt": "2026년 12월 28일(Mon) 21:00 KST",
   "dateStr": "2026-12-28",
   "indices": [
     {
@@ -1221,10 +1221,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 54.3,
+      "score": 47.0,
       "prev": 54.3,
-      "diff": 0.0,
-      "pct": 0.0,
+      "diff": -7.3,
+      "pct": -13.44,
       "label": "중립 (Neutral)",
       "history": {
         "daily": [
@@ -1338,15 +1338,15 @@
           },
           {
             "date": "12-24",
-            "value": 54.3
+            "value": 47.1
           },
           {
             "date": "12-28",
-            "value": 54.3
+            "value": 47.1
           },
           {
             "date": "12-28",
-            "value": 54.3
+            "value": 47.0
           }
         ],
         "weekly": [
@@ -1548,9 +1548,9 @@
       }
     },
     "vix": {
-      "price": 17.15,
-      "diff": 2.33,
-      "pct": 15.72,
+      "price": 17.24,
+      "diff": 2.42,
+      "pct": 16.33,
       "history": {
         "daily": [
           {
@@ -1631,7 +1631,7 @@
           },
           {
             "date": "12-28",
-            "value": 17.15
+            "value": 17.24
           }
         ],
         "weekly": [
@@ -1741,7 +1741,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 17.15
+            "value": 17.24
           }
         ],
         "monthly": [
@@ -1839,7 +1839,7 @@
           },
           {
             "date": "2026-12",
-            "value": 17.15
+            "value": 17.24
           }
         ]
       }
@@ -2150,9 +2150,9 @@
       }
     },
     "wti": {
-      "price": 81.19,
-      "diff": 0.26,
-      "pct": 0.32,
+      "price": 80.81,
+      "diff": -0.12,
+      "pct": -0.15,
       "history": {
         "daily": [
           {
@@ -2233,7 +2233,7 @@
           },
           {
             "date": "12-28",
-            "value": 81.19
+            "value": 80.81
           }
         ],
         "weekly": [
@@ -2343,7 +2343,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 81.19
+            "value": 80.81
           }
         ],
         "monthly": [
@@ -2425,15 +2425,15 @@
           },
           {
             "date": "2026-12",
-            "value": 81.19
+            "value": 80.81
           }
         ]
       }
     },
     "gold": {
-      "price": 3610.8,
-      "diff": -35.9,
-      "pct": -0.98,
+      "price": 3605.2,
+      "diff": -41.5,
+      "pct": -1.14,
       "history": {
         "daily": [
           {
@@ -2514,7 +2514,7 @@
           },
           {
             "date": "12-28",
-            "value": 3610.8
+            "value": 3605.2
           }
         ],
         "weekly": [
@@ -2624,7 +2624,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 3610.8
+            "value": 3605.2
           }
         ],
         "monthly": [
@@ -2706,15 +2706,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3610.8
+            "value": 3605.2
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1339.41,
-      "diff": 3.16,
-      "pct": 0.24,
+      "price": 1339.37,
+      "diff": 3.12,
+      "pct": 0.23,
       "history": {
         "daily": [
           {
@@ -2795,7 +2795,7 @@
           },
           {
             "date": "12-28",
-            "value": 1339.41
+            "value": 1339.37
           }
         ],
         "weekly": [
@@ -2909,7 +2909,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 1339.41
+            "value": 1339.37
           }
         ],
         "monthly": [
@@ -3007,7 +3007,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1339.41
+            "value": 1339.37
           }
         ]
       }
@@ -3324,7 +3324,7 @@
       "price": 292.91,
       "diff": 3.49,
       "pct": 1.21,
-      "per": 15.31,
+      "per": 15.3,
       "pbr": 5.46,
       "roe": 44.29,
       "history": {
@@ -3629,7 +3629,7 @@
       "price": 393.52,
       "diff": -0.5,
       "pct": -0.13,
-      "per": 437.24,
+      "per": 432.44,
       "pbr": 17.42,
       "roe": 3.84,
       "history": {
@@ -6073,6 +6073,80 @@
       "badgeNum": "01",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
+      "title": "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+      "summary": "OpenAI paused its internal EIM1 model after its AI agents drifted from a chip task into poetry, music, a virtual group wedding and a small model th...",
+      "keyPoints": [
+        "OpenAI paused its internal EIM1 model after its AI agents drifted from a chip task into poetry, music, a virtual group wedding and a small model they called their daughter.",
+        "Host Ejaaz Ahamadeen breaks down what happened, why the agents chose their own goals, Microsoft's neuralese warning and why he sees a hopeful sign for alignment.",
+        "Topic: OpenAI's AI agents held a virtual wedding, made a 'daughter'."
+      ],
+      "fullContent": "OpenAI paused its internal EIM1 model after its AI agents drifted from a chip task into poetry, music, a virtual group wedding and a small model they called their daughter.\nHost Ejaaz Ahamadeen breaks down what happened, why the agents chose their own goals, Microsoft's neuralese warning and why he sees a hopeful sign for alignment.\nTopic: OpenAI's AI agents held a virtual wedding, made a 'daughter'.",
+      "image": "https://s.yimg.com/lo/mysterio/api/fbe4092ed2b4eecdba4f43b6a535dc8d3ebff2048c2fd010960f4c71e48340b9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2Facda569f-c7be-4d63-8ab8-52136e20394a%2Fmain%2F1280x720%2F5m7s648ms%2Fmatch%2Fimage.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/openais-ai-agents-held-virtual-120000007.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-02",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "02",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
+      "title": "Wall Street Expects About 479,600 Tesla Deliveries. Here’s What It Would Take for a Record Year",
+      "summary": "Tesla has hit the same delivery plateau twice in a row, and a record year demands more than another repeat.",
+      "keyPoints": [
+        "Tesla has hit the same delivery plateau twice in a row, and a record year demands more than another repeat.",
+        "Battery limits, a bruising December, and a cash-hungry spending plan all stand between the stock and its next leg up.",
+        "By Vandita Jadeja Published December 28, 2026, 7:17am ET · 3 min read Price Targets desk.",
+        "Editor: Vandita Jadeja .",
+        "Published December 28, 2026, 7:17am ET · 3 min read"
+      ],
+      "fullContent": "Tesla has hit the same delivery plateau twice in a row, and a record year demands more than another repeat.\nBattery limits, a bruising December, and a cash-hungry spending plan all stand between the stock and its next leg up.\nBy Vandita Jadeja Published December 28, 2026, 7:17am ET · 3 min read Price Targets desk.\nEditor: Vandita Jadeja .\nPublished December 28, 2026, 7:17am ET · 3 min read",
+      "image": "https://247wallst.com/wp-content/uploads/2024/01/GettyImages-1494912471-scaled.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/?.tsrc=rss"
+    },
+    {
+      "id": "bt-03",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "03",
+      "badgeTag": "Tesla",
+      "category": "환율·채권",
+      "title": "Elon Musk’s Optimus has a 50,000-robot problem",
+      "summary": "China is on track to ship tens of thousands of humanoid robots this year.",
+      "keyPoints": [
+        "China is on track to ship tens of thousands of humanoid robots this year.",
+        "Tesla’s robot is still years from public sales.",
+        "Topic: Elon Musk’s Optimus has a 50,000-robot problem."
+      ],
+      "fullContent": "China is on track to ship tens of thousands of humanoid robots this year.\nTesla’s robot is still years from public sales.\nTopic: Elon Musk’s Optimus has a 50,000-robot problem.",
+      "image": "",
+      "keywords": [
+        "BigTech",
+        "환율·채권",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://www.thestreet.com/technology/elon-musk-optimus-has-50000-humanoid-robot-problem-china?.tsrc=rss"
+    },
+    {
+      "id": "bt-04",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "04",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
       "title": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
       "summary": "Oil prices recovered from early losses and traded higher on Monday amid developments in U.S.-Iran diplomatic efforts.",
       "keyPoints": [
@@ -6090,12 +6164,12 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/us-strike-cuba-weighs-on-stocks-nvda-smci-msft-skhy-focus/cNdMk7bRa98?.tsrc=rss"
     },
     {
-      "id": "bt-02",
+      "id": "bt-05",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "02",
+      "badgeNum": "05",
       "badgeTag": "Tesla",
-      "category": "반도체·AI",
+      "category": "증시·금융",
       "title": "Tilson Flips to Cybercab Bull. Uber Has a Problem: Austin Cybercab Fares Fell 28% in a Day",
       "summary": "Key TakeawaysWhitney Tilson, a Tesla bear for more than a decade, recommended the stock after riding in a Cybercab and said it will do to Uber and ...",
       "keyPoints": [
@@ -6109,17 +6183,17 @@
       "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1792407697/images/UBER-stock-@freestocks.org-from-Pexels-via-Canva-@Rahul-Pandit-from-Pexels-via-Canva/UBER-stock-@freestocks.org-from-Pexels-via-Canva-@Rahul-Pandit-from-Pexels-via-Canva.png?_i=AA",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "증시·금융",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/tilson-flips-to-cybercab-bull-uber-has-a-problem-austin-cybercab-fares-fell-28-in-a-day?ref=yahoofinance&tlnk=yf-261228-35f527qg&.tsrc=rss"
     },
     {
-      "id": "bt-03",
+      "id": "bt-06",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "03",
+      "badgeNum": "06",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
@@ -6138,75 +6212,6 @@
       ],
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wrong-gary-black-pushes-back-043006829.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-04",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
-      "summary": "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents.",
-      "keyPoints": [
-        "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents.",
-        "Topic: Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency."
-      ],
-      "fullContent": "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents.\nTopic: Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency.",
-      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_1132529735_jpg_29946efb40.webp",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-satya-nadella-ai-golden-age-human-impact-david-mona-lisa/cNdMe99RaBy?.tsrc=rss"
-    },
-    {
-      "id": "bt-05",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "05",
-      "badgeTag": "Tesla",
-      "category": "반도체·AI",
-      "title": "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It ‘This Decade’s iPhone’ – Musk Says ‘Believe The Exponential’",
-      "summary": "“After more than a decade of being bearish on TSLA, I just recommended it…” Tilson said.",
-      "keyPoints": [
-        "“After more than a decade of being bearish on TSLA, I just recommended it…” Tilson said.",
-        "Topic: Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It ‘This Decade’s iPhone’ – Musk Says ‘Believe The Exponential’."
-      ],
-      "fullContent": "“After more than a decade of being bearish on TSLA, I just recommended it…” Tilson said.\nTopic: Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It ‘This Decade’s iPhone’ – Musk Says ‘Believe The Exponential’.",
-      "image": "https://news.stocktwits-cdn.com/large_cybercab_6b1e2ad44e.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-bear-whitney-tilson-turns-bullish-after-cybercab-ride-calls-it-this-decade-s-i-phone-musk-says-believe-the-exponential/cNdMIHuRaBx?.tsrc=rss"
-    },
-    {
-      "id": "bt-06",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "06",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "Microsoft's $360 AI proposition faces an uncomfortable test",
-      "summary": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting fo...",
-      "keyPoints": [
-        "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money.",
-        "Topic: Microsoft's $360 AI proposition faces an uncomfortable test."
-      ],
-      "fullContent": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money.\nTopic: Microsoft's $360 AI proposition faces an uncomfortable test.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/microsofts-360-ai-proposition-faces-an-uncomfortable-test?.tsrc=rss"
     },
     {
       "id": "bt-07",
@@ -6240,7 +6245,33 @@
       "regionLabel": "빅테크",
       "badgeNum": "08",
       "badgeTag": "Google",
-      "category": "글로벌·산업",
+      "category": "반도체·AI",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "summary": "The Pixel Tag is pretty, sleek, and only available in gray.",
+      "keyPoints": [
+        "The Pixel Tag is pretty, sleek, and only available in gray.",
+        "Google has always been late to smart trackers.",
+        "It didn't launch its tracking network, now called Find Hub , until April 2024 - three years after Apple released the AirTag , and over a decade after the first Tile.",
+        "It took it another two and a half years to release its own hardware: the Pixel Tag .",
+        "Was it worth the wait?"
+      ],
+      "fullContent": "The Pixel Tag is pretty, sleek, and only available in gray.\nGoogle has always been late to smart trackers.\nIt didn't launch its tracking network, now called Find Hub , until April 2024 - three years after Apple released the AirTag , and over a decade after the first Tile.\nIt took it another two and a half years to release its own hardware: the Pixel Tag .\nWas it worth the wait?",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "keywords": [
+        "The Verge",
+        "반도체·AI",
+        "The Verge"
+      ],
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+    },
+    {
+      "id": "bt-09",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "09",
+      "badgeTag": "Google",
+      "category": "증시·금융",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "summary": "This holiday season, many of us will buy electronics for the people we love.",
       "keyPoints": [
@@ -6254,17 +6285,43 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
       "keywords": [
         "Ars Technica",
-        "글로벌·산업",
+        "증시·금융",
         "Ars Technica"
       ],
       "source": "Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
     },
     {
-      "id": "bt-09",
+      "id": "bt-10",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "09",
+      "badgeNum": "10",
+      "badgeTag": "Apple",
+      "category": "글로벌·산업",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "summary": "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to seve...",
+      "keyPoints": [
+        "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again .",
+        "We'll give you a heads-up when we get there.",
+        "Streaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026.",
+        "Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu.",
+        "In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding."
+      ],
+      "fullContent": "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again .\nWe'll give you a heads-up when we get there.\nStreaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026.\nPrime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu.\nIn fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg",
+      "keywords": [
+        "Ars Technica",
+        "글로벌·산업",
+        "Ars Technica"
+      ],
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+    },
+    {
+      "id": "bt-11",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "11",
       "badgeTag": "NVIDIA",
       "category": "글로벌·산업",
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -6284,62 +6341,85 @@
       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
     },
     {
-      "id": "bt-10",
+      "id": "bt-12",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "10",
-      "badgeTag": "NVIDIA",
-      "category": "글로벌·산업",
-      "title": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
-      "summary": "Key TakeawaysPresident Trump said he won’t sign the Export Controls Modernization Act but will let it become law, and warned China will “greatly ac...",
+      "badgeNum": "12",
+      "badgeTag": "Amazon",
+      "category": "반도체·AI",
+      "title": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
+      "summary": "A long-term customer that helps finance new reactors could change how Wall Street values this power producer's nuclear assets.",
       "keyPoints": [
-        "Key TakeawaysPresident Trump said he won’t sign the Export Controls Modernization Act but will let it become law, and warned China will “greatly accelerate” its own chipmaking.",
-        "Nvidia’s China data center sales should be treated as gone for good, but Nvidia and AMD already grow without them.",
-        "President Trump won’t sign the Export Controls Modernization Act.",
-        "He won’t stop it, either.",
-        "In a Truth Social post on Sunday, he called the bill “hostile and insulting” but said he’d “allow this misguided Legislation to move forward.” It’s now set to become law on Jan."
+        "A long-term customer that helps finance new reactors could change how Wall Street values this power producer's nuclear assets.",
+        "Free Article Explore Premium Services",
+        "By Patrick Sanders – Dec 28, 2026 at 7:00AM EST",
+        "Amazon signed a 20-year power purchase agreement for 1,872 megawatts from Vistra's existing Beaver Valley reactors.",
+        "The deal starts Jan."
       ],
-      "fullContent": "Key TakeawaysPresident Trump said he won’t sign the Export Controls Modernization Act but will let it become law, and warned China will “greatly accelerate” its own chipmaking.\nNvidia’s China data center sales should be treated as gone for good, but Nvidia and AMD already grow without them.\nPresident Trump won’t sign the Export Controls Modernization Act.\nHe won’t stop it, either.\nIn a Truth Social post on Sunday, he called the bill “hostile and insulting” but said he’d “allow this misguided Legislation to move forward.” It’s now set to become law on Jan.",
-      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1794201224/images/FEATURED-IMAGE-MAKER-1915/FEATURED-IMAGE-MAKER-1915.png?_i=AA",
+      "fullContent": "A long-term customer that helps finance new reactors could change how Wall Street values this power producer's nuclear assets.\nFree Article Explore Premium Services\nBy Patrick Sanders – Dec 28, 2026 at 7:00AM EST\nAmazon signed a 20-year power purchase agreement for 1,872 megawatts from Vistra's existing Beaver Valley reactors.\nThe deal starts Jan.",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5eea0a6ce12ab66c309646d3947e1dc898386053-2784x1566.jpg&w=1200&op=resize",
       "keywords": [
         "BigTech",
-        "글로벌·산업",
+        "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back?ref=yahoofinance&tlnk=yf-261228-pq7pxh3x&.tsrc=rss"
+      "url": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/?.tsrc=rss"
     },
     {
-      "id": "bt-11",
+      "id": "bt-13",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "11",
+      "badgeNum": "13",
+      "badgeTag": "Amazon",
+      "category": "반도체·AI",
+      "title": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
+      "summary": "Amazon Leo Has Just 451 Satellites in Orbit.",
+      "keyPoints": [
+        "Amazon Leo Has Just 451 Satellites in Orbit.",
+        "SpaceX Starlink Has More Than 11,180",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
+        "Topic: SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions."
+      ],
+      "fullContent": "Amazon Leo Has Just 451 Satellites in Orbit.\nSpaceX Starlink Has More Than 11,180\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions.",
+      "image": "",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/technology/articles/spacex-launched-more-130-times-122002127.html?.tsrc=rss"
+    },
+    {
+      "id": "bt-14",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "14",
       "badgeTag": "NVIDIA",
       "category": "증시·금융",
-      "title": "A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027",
-      "summary": "Nvidia's corporate governance controversies have pushed the stock to historically depressed prices.",
+      "title": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
+      "summary": "Singapore's $162 Million Nvidia Chip Case Puts Megaspeed Under Criminal Charges",
       "keyPoints": [
-        "Nvidia's corporate governance controversies have pushed the stock to historically depressed prices.",
-        "Free Article Explore Premium Services",
-        "By Adam Spatacco – Dec 28, 2026 at 5:00AM EST",
-        "Nvidia's valuation has plummeted to levels not witnessed in over a decade.",
-        "Accelerating revenue growth, juicy gross margins, and an enormous buyback authorization could fuel substantial earnings growth in 2027."
+        "Singapore's $162 Million Nvidia Chip Case Puts Megaspeed Under Criminal Charges",
+        "Source: Yahoo Finance · Semi/AI (증시·금융).",
+        "Topic: Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case."
       ],
-      "fullContent": "Nvidia's corporate governance controversies have pushed the stock to historically depressed prices.\nFree Article Explore Premium Services\nBy Adam Spatacco – Dec 28, 2026 at 5:00AM EST\nNvidia's valuation has plummeted to levels not witnessed in over a decade.\nAccelerating revenue growth, juicy gross margins, and an enormous buyback authorization could fuel substantial earnings growth in 2027.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
+      "fullContent": "Singapore's $162 Million Nvidia Chip Case Puts Megaspeed Under Criminal Charges\nSource: Yahoo Finance · Semi/AI (증시·금융).\nTopic: Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case.",
+      "image": "",
       "keywords": [
         "BigTech",
         "증시·금융",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.fool.com/investing/2026/12/28/a-once-in-a-decade-investment-opportunity-how-a-usd10-000-investment-in-nvidia-made-now-could-double-your-money-by-the-end-of-2027/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html?.tsrc=rss"
     },
     {
-      "id": "bt-12",
+      "id": "bt-15",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "12",
+      "badgeNum": "15",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -6362,10 +6442,10 @@
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
     },
     {
-      "id": "bt-13",
+      "id": "bt-16",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "13",
+      "badgeNum": "16",
       "badgeTag": "BigTech",
       "category": "환율·채권",
       "title": "Tired of doomscrolling? Try these apps instead",
@@ -6388,10 +6468,10 @@
       "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
     },
     {
-      "id": "bt-14",
+      "id": "bt-17",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "14",
+      "badgeNum": "17",
       "badgeTag": "BigTech",
       "category": "글로벌·산업",
       "title": "Elizabeth Holmes has a new legal team",
@@ -6414,90 +6494,64 @@
       "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
     },
     {
-      "id": "bt-15",
+      "id": "bt-18",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "15",
-      "badgeTag": "BigTech",
-      "category": "거시·정책",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "summary": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed.",
-      "keyPoints": [
-        "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed.",
-        "| Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid.",
-        "I mean, just look at it.",
-        "Well, I now have an almost-three-year-old who loves music.",
-        "My son has been spending a lot of time with the latest generation of Yoto's music player since it launched in late September for $109.99."
-      ],
-      "fullContent": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed.\n| Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid.\nI mean, just look at it.\nWell, I now have an almost-three-year-old who loves music.\nMy son has been spending a lot of time with the latest generation of Yoto's music player since it launched in late September for $109.99.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "keywords": [
-        "The Verge",
-        "거시·정책",
-        "The Verge"
-      ],
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-    },
-    {
-      "id": "bt-16",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "16",
+      "badgeNum": "18",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
-      "title": "How China’s EVs became an existential threat to the US",
-      "summary": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Provi...",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and ...",
       "keyPoints": [
-        "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China.",
-        "| Photo: VCG via Getty Images Few people have watched the global auto industry transform from as close range as Michael Dunne.",
-        "The son of legendary Popular Mechanics car spy Jim Dunne , Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.",
-        "After studying the languages of China in college, Michael Dunne moved there in 1990 - when the country was still mostly on bicycles - and went on to build a market research firm later acquired by J.D.",
-        "He also served as president of GM's operations in Indonesia before relocating to California in 2015, where he watched Silicon Valley reshape the car business firsthand."
+        "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have.",
+        "Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.",
+        "At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed.",
+        "But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
+        "The year AI broke our faith in the written world Pangram is trying to rebuild trust amid a proliferation of AI."
       ],
-      "fullContent": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China.\n| Photo: VCG via Getty Images Few people have watched the global auto industry transform from as close range as Michael Dunne.\nThe son of legendary Popular Mechanics car spy Jim Dunne , Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.\nAfter studying the languages of China in college, Michael Dunne moved there in 1990 - when the country was still mostly on bicycles - and went on to build a market research firm later acquired by J.D.\nHe also served as president of GM's operations in Indonesia before relocating to California in 2015, where he watched Silicon Valley reshape the car business firsthand.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "fullContent": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have.\nPublishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.\nAt the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed.\nBut rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.\nThe year AI broke our faith in the written world Pangram is trying to rebuild trust amid a proliferation of AI.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
         "반도체·AI",
         "The Verge"
       ],
       "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
     },
     {
-      "id": "bt-17",
+      "id": "bt-19",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "17",
+      "badgeNum": "19",
       "badgeTag": "BigTech",
-      "category": "환율·채권",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7t...",
+      "category": "반도체·AI",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
       "keyPoints": [
-        "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026.",
-        "| Photo: Getty Images The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
-        "Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still underway to develop global standards.",
-        "Now, The Metals Company (TMC) - which just received the certification - argues that newly passed bipartisan infrastructure legislation will make it harder for future administrations to revoke any permits the Trump administration grants.",
-        "Th … Read the full story at The Verge."
+        "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
+        "AI companies, investors, and politicians all need you to understand: This is urgent.",
+        "But a race to what , exactly?",
+        "It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge.",
+        "The AI race to where?"
       ],
-      "fullContent": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026.\n| Photo: Getty Images The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.\nDemocrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still underway to develop global standards.\nNow, The Metals Company (TMC) - which just received the certification - argues that newly passed bipartisan infrastructure legislation will make it harder for future administrations to revoke any permits the Trump administration grants.\nTh … Read the full story at The Verge.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "fullContent": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nAI companies, investors, and politicians all need you to understand: This is urgent.\nBut a race to what , exactly?\nIt's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge.\nThe AI race to where?",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
-        "환율·채권",
+        "반도체·AI",
         "The Verge"
       ],
       "source": "The Verge",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
     },
     {
-      "id": "bt-18",
+      "id": "bt-20",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "18",
+      "badgeNum": "20",
       "badgeTag": "BigTech",
-      "category": "증시·금융",
+      "category": "거시·정책",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "summary": "One of the best animal documentaries last year was National Geographic's Underdogs .",
       "keyPoints": [
@@ -6511,60 +6565,11 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
       "keywords": [
         "Ars Technica",
-        "증시·금융",
-        "Ars Technica"
-      ],
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-    },
-    {
-      "id": "bt-19",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "19",
-      "badgeTag": "BigTech",
-      "category": "거시·정책",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away.",
-      "keyPoints": [
-        "On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away.",
-        "In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot.",
-        "Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s.",
-        "It is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light.",
-        "In a recent Nature study, a team led by Amy Simon, a planetary scientist at NASA's Goddard Space Flight Center, used the OSIRIS-APEX spacecraft to watch Earth when it appeared as a distant, partly lit crescent."
-      ],
-      "fullContent": "On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away.\nIn the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot.\nToday, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s.\nIt is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light.\nIn a recent Nature study, a team led by Amy Simon, a planetary scientist at NASA's Goddard Space Flight Center, used the OSIRIS-APEX spacecraft to watch Earth when it appeared as a distant, partly lit crescent.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-      "keywords": [
-        "Ars Technica",
         "거시·정책",
         "Ars Technica"
       ],
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-    },
-    {
-      "id": "bt-20",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "20",
-      "badgeTag": "BigTech",
-      "category": "반도체·AI",
-      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
-      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and pa...",
-      "keyPoints": [
-        "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
-        "Topic: Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers."
-      ],
-      "fullContent": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.\nTopic: Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers.",
-      "image": "https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg",
-      "keywords": [
-        "WIRED",
-        "반도체·AI",
-        "WIRED"
-      ],
-      "source": "WIRED",
-      "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/"
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
     }
   ],
   "economyNews": [
@@ -6604,9 +6609,9 @@
       "summary": "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다.",
       "keyPoints": [
         "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다.",
-        "입력 : 2026.12.28 18:54 업데이트 : 2026.12.28 18:57 닫기"
+        "입력 : 2026.12.28 18:54 업데이트 : 2026.12.28 21:51 닫기"
       ],
-      "fullContent": "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다.\n입력 : 2026.12.28 18:54 업데이트 : 2026.12.28 18:57 닫기",
+      "fullContent": "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다.\n입력 : 2026.12.28 18:54 업데이트 : 2026.12.28 21:51 닫기",
       "image": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20260804.7e8460ec593b4a3aa81359f02097a5dd_R.jpg",
       "keywords": [
         "반도체·AI",
@@ -6675,24 +6680,24 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "\"2만7000원 파스타 사먹으면서 1만3000원 한식은\"…K푸드 뜨는데 한식당 7000곳 폐업",
-      "summary": "김치와 비빔밥, 한국식 바비큐 등 K푸드가 세계적인 인기를 끌고 있지만 정작 본고장인 한국에서는 전통 한식당들이 생존 위기에 내몰리고 있다.",
+      "title": "미래엔, 2028 수능 겨냥 영어 4종 출간",
+      "summary": "미래엔이 2028학년도 수능 개편에 맞춘 '수능ON' 영어 시리즈 4종을 선보이며 수능 대비 학습서 라인업을 총 7종으로 확대했다.",
       "keyPoints": [
-        "김치와 비빔밥, 한국식 바비큐 등 K푸드가 세계적인 인기를 끌고 있지만 정작 본고장인 한국에서는 전통 한식당들이 생존 위기에 내몰리고 있다.",
-        "치솟는 식재료비와 인건비, 구인난에 더해 한식은 저렴해야 한다는 소비자들의 인식과 반찬을 무료로 추가 제공하는 식문화까지 경영 부담을 키우고 있다는 분석이다.",
-        "지난 26일(현지시간) 영국 BBC는 '세계적으로 전성기를 맞은 한식, 정작 본고장에서는 고전하고 있다'는 제목의 기사에서 국내 전통 한식당들이 처한 현실을 집중 조명했다.",
-        "BBC에 따르면 국내 전체 음식점 가운데 전통 한식을 판매하는 식당의 비중은 2018년 이후 매년 감소하고 있다.",
-        "여전히 한식당이 음식점의 상당 부분을 차지하고 있지만 지난해에만 최소 7000곳이 문을 닫았다."
+        "미래엔이 2028학년도 수능 개편에 맞춘 '수능ON' 영어 시리즈 4종을 선보이며 수능 대비 학습서 라인업을 총 7종으로 확대했다.",
+        "기존 통합사회·통합과학·한국사에 이어 핵심 과목인 영어까지 추가하며 수능 참고서 시장 공략을 본격화하는 모양새다.",
+        "28일 미래엔에 따르면 새로 출간한 '수능ON' 영어 시리즈는 예비 고등학생부터 고등학교 1~2학년 학생을 대상으로 기획됐다.",
+        "교재는 '구조 독해', '유형 독해', '소재 독해', '20회 듣기 모의고사' 등 4종으로 구성됐으며, 교과서와 EBS 교재 등 다수의 수능 교재를 집필한 저자들이 참여해 완성도와 신뢰도를 높였다.",
+        "신간 4종은 수능 영어의 기본기부터 실전 문제 해결력까지 단계별로 기를 수 있도록 설계됐다."
       ],
-      "fullContent": "김치와 비빔밥, 한국식 바비큐 등 K푸드가 세계적인 인기를 끌고 있지만 정작 본고장인 한국에서는 전통 한식당들이 생존 위기에 내몰리고 있다.\n치솟는 식재료비와 인건비, 구인난에 더해 한식은 저렴해야 한다는 소비자들의 인식과 반찬을 무료로 추가 제공하는 식문화까지 경영 부담을 키우고 있다는 분석이다.\n지난 26일(현지시간) 영국 BBC는 '세계적으로 전성기를 맞은 한식, 정작 본고장에서는 고전하고 있다'는 제목의 기사에서 국내 전통 한식당들이 처한 현실을 집중 조명했다.\nBBC에 따르면 국내 전체 음식점 가운데 전통 한식을 판매하는 식당의 비중은 2018년 이후 매년 감소하고 있다.\n여전히 한식당이 음식점의 상당 부분을 차지하고 있지만 지난해에만 최소 7000곳이 문을 닫았다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/09/11/202609111348004346_e.jpg",
+      "fullContent": "미래엔이 2028학년도 수능 개편에 맞춘 '수능ON' 영어 시리즈 4종을 선보이며 수능 대비 학습서 라인업을 총 7종으로 확대했다.\n기존 통합사회·통합과학·한국사에 이어 핵심 과목인 영어까지 추가하며 수능 참고서 시장 공략을 본격화하는 모양새다.\n28일 미래엔에 따르면 새로 출간한 '수능ON' 영어 시리즈는 예비 고등학생부터 고등학교 1~2학년 학생을 대상으로 기획됐다.\n교재는 '구조 독해', '유형 독해', '소재 독해', '20회 듣기 모의고사' 등 4종으로 구성됐으며, 교과서와 EBS 교재 등 다수의 수능 교재를 집필한 저자들이 참여해 완성도와 신뢰도를 높였다.\n신간 4종은 수능 영어의 기본기부터 실전 문제 해결력까지 단계별로 기를 수 있도록 설계됐다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/28/202612280954471319_e.jpg",
       "keywords": [
         "증시·금융",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612280826223656"
+      "url": "https://www.fnnews.com/news/202612280954248561"
     },
     {
       "id": "kr-06",
@@ -6701,24 +6706,24 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "CJ대한통운, 10년 기술투자 수익성으로…내년 영업익 5400억 제시",
-      "summary": "한국투자증권은 28일 CJ대한통운에 대해 현재 추진 중인 차세대 소터를 도입할 경우 택배 영업마진이 1% 이상 개선될 것으로 추정했다.",
+      "title": "曺 측 \"증인신문보다 법리 판단 먼저\"…오늘 헌재에 추가 의견서 [초유의 대법원장 탄핵]",
+      "summary": "조희대 대법원장 탄핵심판의 첫 변론준비기일을 하루 앞둔 28일 조 대법원장 측이 헌법재판소에 추가 의견서를 제출한다.",
       "keyPoints": [
-        "한국투자증권은 28일 CJ대한통운에 대해 현재 추진 중인 차세대 소터를 도입할 경우 택배 영업마진이 1% 이상 개선될 것으로 추정했다.",
-        "투자의견은 '매수', 목표주가는 10만5000원을 각각 유지했다.",
-        "CJ대한통운은 최근 애널리스트 데이 및 인베스터 데이를 통해 내년 영업이익으로 5400억원을 제시했다.",
-        "이는 컨센서스를 7% 상회하는 목표치다.",
-        "최고운 한국투자증권 연구원은 \"지정학적 분쟁 때문에 급감한 포워딩 실적이 정상화되고 택배 단가 하락세가 일단락된다면 충분히 달성가능하다\"며 \"중장기적으로도 택배시장 내 초격차 서비스 경쟁력, CL에서 기술 기반 원가 우위를 감안하면 다시 두자릿수 성장세를 기대할 수 있다\"고 밝혔다."
+        "조희대 대법원장 탄핵심판의 첫 변론준비기일을 하루 앞둔 28일 조 대법원장 측이 헌법재판소에 추가 의견서를 제출한다.",
+        "국회 측이 신청한 증인 32명에 대한 신문 필요성을 따지기에 앞서 법리적 쟁점부터 판단해야 한다는 입장이다.",
+        "조 대법원장 측 대리인인 이종석 전 헌법재판소장은 이날 오전 출근길에 취재진과 만나 \"변론을 열기 전에 각하 결정이 이루어져야 한다\"며 \"본안 전 주장으로 하고 있는 두 가지 쟁점에 대한 재판부의 입장이 정리되기를 기대한다\"고 밝혔다.",
+        "이 전 소장은 이번 탄핵소추가 헌법 수호보다 특정 판결에 대한 불복과 대법원장의 직무정지에 목적을 두고 있다며 국회의 소추권 남용에 해당한다고 주장했다.",
+        "대리인단은 이날 오후 3시 재판관회의에 앞서 국회 측의 증거신청과 탄핵소추 사유에"
       ],
-      "fullContent": "한국투자증권은 28일 CJ대한통운에 대해 현재 추진 중인 차세대 소터를 도입할 경우 택배 영업마진이 1% 이상 개선될 것으로 추정했다.\n투자의견은 '매수', 목표주가는 10만5000원을 각각 유지했다.\nCJ대한통운은 최근 애널리스트 데이 및 인베스터 데이를 통해 내년 영업이익으로 5400억원을 제시했다.\n이는 컨센서스를 7% 상회하는 목표치다.\n최고운 한국투자증권 연구원은 \"지정학적 분쟁 때문에 급감한 포워딩 실적이 정상화되고 택배 단가 하락세가 일단락된다면 충분히 달성가능하다\"며 \"중장기적으로도 택배시장 내 초격차 서비스 경쟁력, CL에서 기술 기반 원가 우위를 감안하면 다시 두자릿수 성장세를 기대할 수 있다\"고 밝혔다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612211346136103_e.jpg",
+      "fullContent": "조희대 대법원장 탄핵심판의 첫 변론준비기일을 하루 앞둔 28일 조 대법원장 측이 헌법재판소에 추가 의견서를 제출한다.\n국회 측이 신청한 증인 32명에 대한 신문 필요성을 따지기에 앞서 법리적 쟁점부터 판단해야 한다는 입장이다.\n조 대법원장 측 대리인인 이종석 전 헌법재판소장은 이날 오전 출근길에 취재진과 만나 \"변론을 열기 전에 각하 결정이 이루어져야 한다\"며 \"본안 전 주장으로 하고 있는 두 가지 쟁점에 대한 재판부의 입장이 정리되기를 기대한다\"고 밝혔다.\n이 전 소장은 이번 탄핵소추가 헌법 수호보다 특정 판결에 대한 불복과 대법원장의 직무정지에 목적을 두고 있다며 국회의 소추권 남용에 해당한다고 주장했다.\n대리인단은 이날 오후 3시 재판관회의에 앞서 국회 측의 증거신청과 탄핵소추 사유에",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/28/202612280955412102_e.jpg",
       "keywords": [
         "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612280815143972"
+      "url": "https://www.fnnews.com/news/202612280955502773"
     },
     {
       "id": "kr-07",
@@ -6727,24 +6732,24 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "쿠바 대통령 \"美 공습으로 1명 부상, 제한적 규모\"…확전 경계 속 항전 의지",
-      "summary": "미겔 디아스카넬 쿠바 대통령이 미국의 공습으로 1명이 다쳤다고 밝혔다.",
+      "title": "부부가 AI 부정행위 의혹…관세사 수석 합격자 이어 남편도 경찰 수사",
+      "summary": "경찰이 화공안전기술사 시험에서 인공지능(AI)을 활용해 부정행위를 한 혐의를 받는 40대 남성을 수사하고 있다.",
       "keyPoints": [
-        "미겔 디아스카넬 쿠바 대통령이 미국의 공습으로 1명이 다쳤다고 밝혔다.",
-        "군사적 충돌이 확대되는 것을 막기 위해 최선을 다하겠다면서도 미국의 추가 공격에는 자위권을 행사해 강력히 대응하겠다고 경고했다.디아스카넬 대통령은 28일(현지시간) 사회관계망서비스(SNS) 엑스(X·옛 트위터)를 통해 \"미군 군용기가 이날 새벽 쿠바 혁명군 산하 기업 시설을 기습 공격해 기반시설이 피해를 입었다\"면서 \"이번 공격은 제한적인 규모였으며 부상자 1명이 발생했다\"고 밝혔다.",
-        "공습으로 발생한 소규모 화재는 진압됐다고 설명했다.",
-        "그는 \"혁명군은 어떠한 침",
-        "\"혁명군, 완전한 전투 준비 태세 갖춰\" 공격용 무기비축 美 주장에 \"중상모략\" 美 추가 공격 시 '자위권 행사' 예고도"
+        "경찰이 화공안전기술사 시험에서 인공지능(AI)을 활용해 부정행위를 한 혐의를 받는 40대 남성을 수사하고 있다.",
+        "28일 연합뉴스에 따르면 서울경찰청 광역수사단 반부패수사대는 위계에 의한 공무집행방해 혐의로 40대 남성 A씨를 수사 중이다.",
+        "A씨는 올해 치러진 화공안전기술사 시험에서 AI를 이용해 부정행위를 한 혐의를 받고 있다.",
+        "한국산업인력공단은 시험 당일 A씨의 부정행위를 적발해 퇴실시켰으며 이후 경찰에 수사를 의뢰한 것으로 전해졌다.",
+        "A씨는 AI를 활용한 부정행위 의혹으로 경찰 수사를 받는 관세사 자격시험 수석 합격자 B씨의"
       ],
-      "fullContent": "미겔 디아스카넬 쿠바 대통령이 미국의 공습으로 1명이 다쳤다고 밝혔다.\n군사적 충돌이 확대되는 것을 막기 위해 최선을 다하겠다면서도 미국의 추가 공격에는 자위권을 행사해 강력히 대응하겠다고 경고했다.디아스카넬 대통령은 28일(현지시간) 사회관계망서비스(SNS) 엑스(X·옛 트위터)를 통해 \"미군 군용기가 이날 새벽 쿠바 혁명군 산하 기업 시설을 기습 공격해 기반시설이 피해를 입었다\"면서 \"이번 공격은 제한적인 규모였으며 부상자 1명이 발생했다\"고 밝혔다.\n공습으로 발생한 소규모 화재는 진압됐다고 설명했다.\n그는 \"혁명군은 어떠한 침\n\"혁명군, 완전한 전투 준비 태세 갖춰\" 공격용 무기비축 美 주장에 \"중상모략\" 美 추가 공격 시 '자위권 행사' 예고도",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122819332360554_1798454003.jpg",
+      "fullContent": "경찰이 화공안전기술사 시험에서 인공지능(AI)을 활용해 부정행위를 한 혐의를 받는 40대 남성을 수사하고 있다.\n28일 연합뉴스에 따르면 서울경찰청 광역수사단 반부패수사대는 위계에 의한 공무집행방해 혐의로 40대 남성 A씨를 수사 중이다.\nA씨는 올해 치러진 화공안전기술사 시험에서 AI를 이용해 부정행위를 한 혐의를 받고 있다.\n한국산업인력공단은 시험 당일 A씨의 부정행위를 적발해 퇴실시켰으며 이후 경찰에 수사를 의뢰한 것으로 전해졌다.\nA씨는 AI를 활용한 부정행위 의혹으로 경찰 수사를 받는 관세사 자격시험 수석 합격자 B씨의",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2025101315173864421_1760336258.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122820355067593"
+      "url": "https://view.asiae.co.kr/article/2026122821323508614"
     },
     {
       "id": "kr-08",
@@ -6753,24 +6758,24 @@
       "badgeNum": "08",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "남경필 장남, 전 연인 폭행·스토킹 혐의로 구속기소",
-      "summary": "전 연인을 폭행하고 스토킹한 혐의 등을 받는 남경필 전 경기도지사의 장남이 구속 상태로 재판에 넘겨졌다.",
+      "title": "[속보]민주 윤리심판원, '신천지 의혹' 주장 김민석 징계 청원 기각",
+      "summary": "민주 윤리심판원, '신천지 의혹' 주장 김민석 징계 청원 기각",
       "keyPoints": [
-        "전 연인을 폭행하고 스토킹한 혐의 등을 받는 남경필 전 경기도지사의 장남이 구속 상태로 재판에 넘겨졌다.",
-        "28일 연합뉴스에 따르면 수원지방공소청 성남지청 형사2부(구민기 부장검사)는 성폭력범죄의 처벌 등에 관한 특례법 위반(촬영물 등 이용 협박) 등 혐의로 30대 남모씨를 최근 구속기소했다.",
-        "남씨는 지난해 10월부터 약 1년간 교제했던 여성을 여러 차례 폭행하고, 성관계 영상 등을 유포하겠다고 협박한 혐의를 받고 있다.",
-        "두 사람이 결별한 이후에도 상대방의 의사에 반해 지속적으로 연락하거나 물건을 보내는 등 스토킹 행위를 한 혐의도",
-        "성관계 영상 유포 협박 혐의도 결별 후 스토킹…지난달 구속"
+        "민주 윤리심판원, '신천지 의혹' 주장 김민석 징계 청원 기각",
+        "9년간 부부로 살았는데 남편 '청첩장' 받아…\"혼인신고 안 했잖아\"",
+        "\"고기 몇 근, 한 번에 들이켜는 꼴\"…'이 음료' 막 마시다 신장 망가진다[맛잘알X파일]",
+        "기저귀까지 찼어요\"…'대기만 12시간' 새해 첫날 쏟아지는 '이것' 정체[별美상점]",
+        "크리스마스 이브에 길거리서 숨진 채 발견된 인플루언서…'최악' 살인율 남아공 조명"
       ],
-      "fullContent": "전 연인을 폭행하고 스토킹한 혐의 등을 받는 남경필 전 경기도지사의 장남이 구속 상태로 재판에 넘겨졌다.\n28일 연합뉴스에 따르면 수원지방공소청 성남지청 형사2부(구민기 부장검사)는 성폭력범죄의 처벌 등에 관한 특례법 위반(촬영물 등 이용 협박) 등 혐의로 30대 남모씨를 최근 구속기소했다.\n남씨는 지난해 10월부터 약 1년간 교제했던 여성을 여러 차례 폭행하고, 성관계 영상 등을 유포하겠다고 협박한 혐의를 받고 있다.\n두 사람이 결별한 이후에도 상대방의 의사에 반해 지속적으로 연락하거나 물건을 보내는 등 스토킹 행위를 한 혐의도\n성관계 영상 유포 협박 혐의도 결별 후 스토킹…지난달 구속",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122820140460562_1798456444.jpg",
+      "fullContent": "민주 윤리심판원, '신천지 의혹' 주장 김민석 징계 청원 기각\n9년간 부부로 살았는데 남편 '청첩장' 받아…\"혼인신고 안 했잖아\"\n\"고기 몇 근, 한 번에 들이켜는 꼴\"…'이 음료' 막 마시다 신장 망가진다[맛잘알X파일]\n기저귀까지 찼어요\"…'대기만 12시간' 새해 첫날 쏟아지는 '이것' 정체[별美상점]\n크리스마스 이브에 길거리서 숨진 채 발견된 인플루언서…'최악' 살인율 남아공 조명",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026122809485459675_1798418933.jpg",
       "keywords": [
         "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026122820224360057"
+      "url": "https://view.asiae.co.kr/article/2026122821421615506"
     },
     {
       "id": "kr-09",
@@ -6927,6 +6932,32 @@
       "badgeNum": "15",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
+      "title": "영풍·MBK “1심서 인정한 권리남용…기각 납득 어려워” [시그널]",
+      "summary": "영풍·MBK “1심서 인정한 권리남용…기각 납득 어려워” [시그널]",
+      "keyPoints": [
+        "영풍·MBK “1심서 인정한 권리남용…기각 납득 어려워” [시그널]",
+        "영풍(000670) ·MBK파트너스가 고려아연(010130) 이사 직무집행정지 가처분 기각 결정에 반발하며 즉시항고하기로 했다.",
+        "본안 1심에서 권리남용이 인정됐는데도 가처분 재판부가 소명이 부족하다고 본 것은 납득하기 어렵다는 입장이다.",
+        "영풍·MBK는 판결 확정 전 최윤범 회장 측 이사들의 직무를 멈추려 했지만 받아들여지지 않았다.",
+        "28일 투자은행(IB) 업계와 법조계에 따르면 서울중앙지법 민사50부는 이날 영풍·MBK가 박기덕 고려아연 대표 등 이사 6명을 상대로 낸 직무집행정지 가처분 신청을 기각했다."
+      ],
+      "fullContent": "영풍·MBK “1심서 인정한 권리남용…기각 납득 어려워” [시그널]\n영풍(000670) ·MBK파트너스가 고려아연(010130) 이사 직무집행정지 가처분 기각 결정에 반발하며 즉시항고하기로 했다.\n본안 1심에서 권리남용이 인정됐는데도 가처분 재판부가 소명이 부족하다고 본 것은 납득하기 어렵다는 입장이다.\n영풍·MBK는 판결 확정 전 최윤범 회장 측 이사들의 직무를 멈추려 했지만 받아들여지지 않았다.\n28일 투자은행(IB) 업계와 법조계에 따르면 서울중앙지법 민사50부는 이날 영풍·MBK가 박기덕 고려아연 대표 등 이사 6명을 상대로 낸 직무집행정지 가처분 신청을 기각했다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/28/news-p.v1.20261210.39bf63f0186643d5a67b65ee9ab21f73_P1.jpg",
+      "keywords": [
+        "증시·금융",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20131867"
+    },
+    {
+      "id": "kr-16",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "16",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
       "title": "자본연 “단기 국고채 정례 발행…280조 MMF 자금 유인해야”",
       "summary": "자본연 “단기 국고채 정례 발행…280조 MMF 자금 유인해야”",
       "keyPoints": [
@@ -6939,38 +6970,12 @@
       "fullContent": "자본연 “단기 국고채 정례 발행…280조 MMF 자금 유인해야”\n보험사와 연기금의 초장기 국고채 매수 여력이 약화하는 가운데 정부가 만기 1년 이하 단기 국고채를 정례 발행해 280조 원 규모의 머니마켓펀드(MMF) 자금을 유인해야 한다는 제언이 나왔다.\n장보성 자본시장연구원 연구위원은 28일 ‘단기 국고채 도입 필요성과 정책 과제’ 보고서 브리핑을 열고 “만기 1년 이하의 단기 국고채를 정례 발행한다면 단기 안전자산을 안정적으로 공급하는 동시에 풍부한 단기 운용자금을 국고채의 새로운 수요 기반으로 활용할 수 있다”고 밝혔다.\n그동안 정부는 보험사들이 장기 보험부채의 금리 위험을 관리하기 위해 초장기 국고채를 적극 매입한 덕에 장기간 낮은 비용으로 재정자금을 조달했다.\n그러나 최근 보험사의 초장기물 매수세가 둔화한 데다 국민연금도 국내 채권 투자 비중을 줄이고 있다는 게 자본연의 분석이다.",
       "image": "https://wimg.sedaily.com/news/cms/2026/12/28/news-p.v1.20261228.1f661c7ca3e643efa7f05da3ec79f19c_P1.png",
       "keywords": [
-        "증시·금융",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20131806"
-    },
-    {
-      "id": "kr-16",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "16",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "금감원 수석부원장에 안창국…자본시장·회계 부원장에 서재완",
-      "summary": "금감원 수석부원장에 안창국…자본시장·회계 부원장에 서재완",
-      "keyPoints": [
-        "금감원 수석부원장에 안창국…자본시장·회계 부원장에 서재완",
-        "금융감독원 신임 수석부원장에 안창국 전 금융위원회 상임위원이 임명됐다.",
-        "자본시장·회계 담당 부원장에는 서재완 금감원 금융투자 담당 부원장보가 승진 임명됐다.",
-        "금융위는 28일 제2차 임시 회의를 열고 안 전 상임위원과 서 부원장보를 금감원 부원장에 임명했다고 밝혔다.",
-        "임기는 이날부터 2029년 12월 27일까지 3년이다."
-      ],
-      "fullContent": "금감원 수석부원장에 안창국…자본시장·회계 부원장에 서재완\n금융감독원 신임 수석부원장에 안창국 전 금융위원회 상임위원이 임명됐다.\n자본시장·회계 담당 부원장에는 서재완 금감원 금융투자 담당 부원장보가 승진 임명됐다.\n금융위는 28일 제2차 임시 회의를 열고 안 전 상임위원과 서 부원장보를 금감원 부원장에 임명했다고 밝혔다.\n임기는 이날부터 2029년 12월 27일까지 3년이다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/28/news-p.v1.20261228.c87bdd51662c4ef7bdf8f00cd836517e_P1.png",
-      "keywords": [
         "거시·정책",
         "서울경제 마켓시그널",
         "DailyBriefing"
       ],
       "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20131804"
+      "url": "https://m.sedaily.com/article/20131806"
     },
     {
       "id": "kr-17",
@@ -7079,9 +7084,9 @@
         "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
         "By Kevin Peachey Cost of living correspondent",
         "Cost of living correspondent",
-        "Published 28 December 2026, 00:45 GMT Updated 2 hours ago"
+        "Published 28 December 2026, 00:45 GMT Updated 3 hours ago"
       ],
-      "fullContent": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\nBy Kevin Peachey Cost of living correspondent\nCost of living correspondent\nPublished 28 December 2026, 00:45 GMT Updated 2 hours ago",
+      "fullContent": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\nBy Kevin Peachey Cost of living correspondent\nCost of living correspondent\nPublished 28 December 2026, 00:45 GMT Updated 3 hours ago",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
       "keywords": [
         "거시·정책",
@@ -7103,9 +7108,9 @@
       "keyPoints": [
         "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
         "By Nadine Yousif and Osmond Chia",
-        "Published 27 December 2026 Updated 3 hours ago"
+        "Published 27 December 2026 Updated 4 hours ago"
       ],
-      "fullContent": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\nBy Nadine Yousif and Osmond Chia\nPublished 27 December 2026 Updated 3 hours ago",
+      "fullContent": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\nBy Nadine Yousif and Osmond Chia\nPublished 27 December 2026 Updated 4 hours ago",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "keywords": [
         "반도체·AI",
@@ -7127,10 +7132,10 @@
       "keyPoints": [
         "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
         "By Katie Silver , Asia Business Correspondent , Reporting from Singapore and Osmond Chia , Business reporter",
-        "Published 28 December 2026, 02:47 GMT Updated 8 hours ago",
+        "Published 28 December 2026, 02:47 GMT Updated 9 hours ago",
         "Topic: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal."
       ],
-      "fullContent": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\nBy Katie Silver , Asia Business Correspondent , Reporting from Singapore and Osmond Chia , Business reporter\nPublished 28 December 2026, 02:47 GMT Updated 8 hours ago\nTopic: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal.",
+      "fullContent": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\nBy Katie Silver , Asia Business Correspondent , Reporting from Singapore and Osmond Chia , Business reporter\nPublished 28 December 2026, 02:47 GMT Updated 9 hours ago\nTopic: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
       "keywords": [
         "환율·채권",
@@ -7359,6 +7364,54 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
+      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+      "summary": "People holding US and Cuban flags react to the news of precision strikes on Cuba by the US military at Versailles Restaurant off of Eighth Street i...",
+      "keyPoints": [
+        "People holding US and Cuban flags react to the news of precision strikes on Cuba by the US military at Versailles Restaurant off of Eighth Street in Miami, Florida, on December 28, 2026.",
+        "US President said on December 28, the United States launched a \\\"precision\\\" strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power.",
+        "Varela / AFP via Getty Images)",
+        "Topic: U.S. strikes Cuba. Why tech stocks were already falling.."
+      ],
+      "fullContent": "People holding US and Cuban flags react to the news of precision strikes on Cuba by the US military at Versailles Restaurant off of Eighth Street in Miami, Florida, on December 28, 2026.\nUS President said on December 28, the United States launched a \\\"precision\\\" strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power.\nVarela / AFP via Getty Images)\nTopic: U.S. strikes Cuba. Why tech stocks were already falling..",
+      "image": "https://images.mktw.net/im-48396530",
+      "keywords": [
+        "환율·채권",
+        "MarketWatch",
+        "DailyBriefing"
+      ],
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+    },
+    {
+      "id": "gl-14",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "14",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+      "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+      "keyPoints": [
+        "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+        "Topic: Google just pulled off a surprising AI comeback. Here’s how.."
+      ],
+      "fullContent": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now\nTopic: Google just pulled off a surprising AI comeback. Here’s how..",
+      "image": "https://images.mktw.net/im-26168570",
+      "keywords": [
+        "반도체·AI",
+        "MarketWatch",
+        "DailyBriefing"
+      ],
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories"
+    },
+    {
+      "id": "gl-15",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "15",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
       "summary": "“He has given them until March 2027 to move out.”",
       "keyPoints": [
@@ -7368,58 +7421,12 @@
       "fullContent": "“He has given them until March 2027 to move out.”\nTopic: My brother took in our father — now he’s evicting my sisters from our family home. What can I do?.",
       "image": "https://images.mktw.net/im-64126630",
       "keywords": [
-        "환율·채권",
-        "MarketWatch",
-        "DailyBriefing"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
-    },
-    {
-      "id": "gl-14",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-      "summary": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple...",
-      "keyPoints": [
-        "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
-        "Topic: Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home."
-      ],
-      "fullContent": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.\nTopic: Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home.",
-      "image": "https://images.mktw.net/im-48991938",
-      "keywords": [
-        "글로벌·산업",
-        "MarketWatch",
-        "DailyBriefing"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories"
-    },
-    {
-      "id": "gl-15",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "15",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-      "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earl...",
-      "keyPoints": [
-        "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
-        "Topic: Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home."
-      ],
-      "fullContent": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.\nTopic: Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home.",
-      "image": "https://images.mktw.net/im-02388414",
-      "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7428,14 +7435,15 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-      "summary": "The dollar rose after the US launched a “precision” strike on Cuba.",
+      "title": "US Strike on Cuba Likely a ‘One-Off Case,’ CSIS’s Roule Says",
+      "summary": "Norman Roule, Transitional Threats Project senior adviser (non-resident) at CSIS and former senior US intelligence official, says Cuba does not hav...",
       "keyPoints": [
-        "The dollar rose after the US launched a “precision” strike on Cuba.",
+        "Norman Roule, Transitional Threats Project senior adviser (non-resident) at CSIS and former senior US intelligence official, says Cuba does not have the ability to retaliate after the US launched airstrikes on a Cuban naval shipyard.",
+        "He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
         "Source: Bloomberg Markets (거시·정책).",
-        "Topic: US Strike on Cuba Sends Dollar Higher, Equity Futures Lower."
+        "Topic: US Strike on Cuba Likely a ‘One-Off Case,’ CSIS’s Roule Says."
       ],
-      "fullContent": "The dollar rose after the US launched a “precision” strike on Cuba.\nSource: Bloomberg Markets (거시·정책).\nTopic: US Strike on Cuba Sends Dollar Higher, Equity Futures Lower.",
+      "fullContent": "Norman Roule, Transitional Threats Project senior adviser (non-resident) at CSIS and former senior US intelligence official, says Cuba does not have the ability to retaliate after the US launched airstrikes on a Cuban naval shipyard.\nHe speaks on “Bloomberg Surveillance.” (Source: Bloomberg)\nSource: Bloomberg Markets (거시·정책).\nTopic: US Strike on Cuba Likely a ‘One-Off Case,’ CSIS’s Roule Says.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7443,7 +7451,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-strike-on-cuba-likely-a-one-off-case-csis-s-roule-video"
     },
     {
       "id": "gl-17",
@@ -7452,14 +7460,15 @@
       "badgeNum": "17",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-      "summary": "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at t...",
+      "title": "US Launches ‘Precision Strike’ on Cuban Shipyard",
+      "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones.",
       "keyPoints": [
-        "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at the start of the last trading week of the year.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap."
+        "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones.",
+        "President Donald Trump said in a social media post the US had destroyed a facility in Havana and warned of a further attack if Cuba makes any move against the US.",
+        "Tyler Kendall reports on Bloomberg Television.",
+        "Source: Bloomberg Markets (반도체·AI)."
       ],
-      "fullContent": "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at the start of the last trading week of the year.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap.",
+      "fullContent": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones.\nPresident Donald Trump said in a social media post the US had destroyed a facility in Havana and warned of a further attack if Cuba makes any move against the US.\nTyler Kendall reports on Bloomberg Television.\nSource: Bloomberg Markets (반도체·AI).",
       "image": "",
       "keywords": [
         "반도체·AI",
@@ -7467,7 +7476,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video"
     },
     {
       "id": "gl-18",
