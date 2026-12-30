@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 30일(Wed) 10:00 KST",
+  "updatedAt": "2026년 12월 30일(Wed) 11:00 KST",
   "dateStr": "2026-12-30",
   "indices": [
     {
@@ -2150,9 +2150,9 @@
       }
     },
     "wti": {
-      "price": 78.45,
-      "diff": -1.44,
-      "pct": -1.8,
+      "price": 78.25,
+      "diff": -1.64,
+      "pct": -2.05,
       "history": {
         "daily": [
           {
@@ -2237,7 +2237,7 @@
           },
           {
             "date": "12-29",
-            "value": 78.45
+            "value": 78.25
           }
         ],
         "weekly": [
@@ -2347,7 +2347,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 78.45
+            "value": 78.25
           }
         ],
         "monthly": [
@@ -2429,15 +2429,15 @@
           },
           {
             "date": "2026-12",
-            "value": 78.45
+            "value": 78.25
           }
         ]
       }
     },
     "gold": {
-      "price": 3559.4,
-      "diff": -43.7,
-      "pct": -1.21,
+      "price": 3562.7,
+      "diff": -40.4,
+      "pct": -1.12,
       "history": {
         "daily": [
           {
@@ -2522,7 +2522,7 @@
           },
           {
             "date": "12-29",
-            "value": 3559.4
+            "value": 3562.7
           }
         ],
         "weekly": [
@@ -2632,7 +2632,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 3559.4
+            "value": 3562.6
           }
         ],
         "monthly": [
@@ -2714,15 +2714,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3559.4
+            "value": 3562.7
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1336.48,
-      "diff": -0.66,
-      "pct": -0.05,
+      "price": 1335.28,
+      "diff": -1.86,
+      "pct": -0.14,
       "history": {
         "daily": [
           {
@@ -2811,7 +2811,7 @@
           },
           {
             "date": "12-30",
-            "value": 1336.48
+            "value": 1335.28
           }
         ],
         "weekly": [
@@ -2921,7 +2921,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 1336.55
+            "value": 1335.28
           }
         ],
         "monthly": [
@@ -3019,7 +3019,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1336.55
+            "value": 1335.28
           }
         ]
       }
@@ -3028,9 +3028,9 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 463.73,
-      "diff": -2.9,
-      "pct": -0.62,
+      "price": 461.84,
+      "diff": -1.89,
+      "pct": -0.41,
       "per": 24.1,
       "pbr": 7.29,
       "roe": 34.22,
@@ -3115,6 +3115,10 @@
           {
             "date": "12-28",
             "value": 463.73
+          },
+          {
+            "date": "12-29",
+            "value": 461.84
           }
         ],
         "weekly": [
@@ -3329,10 +3333,10 @@
     },
     {
       "ticker": "GOOGL",
-      "price": 290.16,
-      "diff": -2.75,
-      "pct": -0.94,
-      "per": 14.93,
+      "price": 285.55,
+      "diff": -4.61,
+      "pct": -1.59,
+      "per": 14.91,
       "pbr": 5.32,
       "roe": 44.29,
       "history": {
@@ -3416,6 +3420,10 @@
           {
             "date": "12-28",
             "value": 290.16
+          },
+          {
+            "date": "12-29",
+            "value": 285.55
           }
         ],
         "weekly": [
@@ -3630,10 +3638,10 @@
     },
     {
       "ticker": "TSLA",
-      "price": 385.83,
-      "diff": -7.69,
-      "pct": -1.95,
-      "per": 426.93,
+      "price": 384.24,
+      "diff": -1.59,
+      "pct": -0.41,
+      "per": 422.24,
       "pbr": 17.01,
       "roe": 3.84,
       "history": {
@@ -3717,6 +3725,10 @@
           {
             "date": "12-28",
             "value": 385.83
+          },
+          {
+            "date": "12-29",
+            "value": 384.24
           }
         ],
         "weekly": [
@@ -3931,9 +3943,9 @@
     },
     {
       "ticker": "AAPL",
-      "price": 343.76,
-      "diff": -1.91,
-      "pct": -0.55,
+      "price": 343.4,
+      "diff": -0.36,
+      "pct": -0.1,
       "per": 38.24,
       "pbr": 44.52,
       "roe": 142.26,
@@ -4018,6 +4030,10 @@
           {
             "date": "12-28",
             "value": 343.76
+          },
+          {
+            "date": "12-29",
+            "value": 343.4
           }
         ],
         "weekly": [
@@ -4232,9 +4248,9 @@
     },
     {
       "ticker": "NVDA",
-      "price": 141.85,
-      "diff": 0.02,
-      "pct": 0.01,
+      "price": 140.11,
+      "diff": -1.74,
+      "pct": -1.23,
       "per": 15.05,
       "pbr": 12.64,
       "roe": 117.36,
@@ -4319,6 +4335,10 @@
           {
             "date": "12-28",
             "value": 141.85
+          },
+          {
+            "date": "12-29",
+            "value": 140.11
           }
         ],
         "weekly": [
@@ -4450,7 +4470,7 @@
           },
           {
             "date": "2025-05",
-            "value": 134.57
+            "value": 134.58
           },
           {
             "date": "2025-06",
@@ -4533,10 +4553,10 @@
     },
     {
       "ticker": "AMZN",
-      "price": 274.04,
-      "diff": -0.17,
-      "pct": -0.06,
-      "per": 22.13,
+      "price": 273.99,
+      "diff": -0.05,
+      "pct": -0.02,
+      "per": 22.15,
       "pbr": 4.83,
       "roe": 27.42,
       "history": {
@@ -4620,6 +4640,10 @@
           {
             "date": "12-28",
             "value": 274.04
+          },
+          {
+            "date": "12-29",
+            "value": 273.99
           }
         ],
         "weekly": [
@@ -4834,9 +4858,9 @@
     },
     {
       "ticker": "META",
-      "price": 729.11,
-      "diff": -7.78,
-      "pct": -1.06,
+      "price": 722.07,
+      "diff": -7.04,
+      "pct": -0.97,
       "per": 24.64,
       "pbr": 6.78,
       "roe": 32.26,
@@ -4921,6 +4945,10 @@
           {
             "date": "12-28",
             "value": 729.11
+          },
+          {
+            "date": "12-29",
+            "value": 722.07
           }
         ],
         "weekly": [
@@ -5135,9 +5163,9 @@
     },
     {
       "ticker": "AVGO",
-      "price": 404.12,
-      "diff": 5.74,
-      "pct": 1.44,
+      "price": 397.98,
+      "diff": -6.14,
+      "pct": -1.52,
       "per": 42.75,
       "pbr": 16.93,
       "roe": 46.92,
@@ -5222,6 +5250,10 @@
           {
             "date": "12-28",
             "value": 404.12
+          },
+          {
+            "date": "12-29",
+            "value": 397.98
           }
         ],
         "weekly": [
@@ -5436,9 +5468,9 @@
     },
     {
       "ticker": "MU",
-      "price": 746.26,
-      "diff": -13.78,
-      "pct": -1.81,
+      "price": 712.35,
+      "diff": -33.91,
+      "pct": -4.54,
       "per": 6.43,
       "pbr": 4.39,
       "roe": 104.48,
@@ -5523,6 +5555,10 @@
           {
             "date": "12-28",
             "value": 746.26
+          },
+          {
+            "date": "12-29",
+            "value": 712.35
           }
         ],
         "weekly": [
@@ -5737,9 +5773,9 @@
     },
     {
       "ticker": "AMD",
-      "price": 484.13,
-      "diff": 3.03,
-      "pct": 0.63,
+      "price": 476.95,
+      "diff": -7.18,
+      "pct": -1.48,
       "per": 101.91,
       "pbr": 11.44,
       "roe": 11.96,
@@ -5824,6 +5860,10 @@
           {
             "date": "12-28",
             "value": 484.13
+          },
+          {
+            "date": "12-29",
+            "value": 476.95
           }
         ],
         "weekly": [
@@ -6045,6 +6085,29 @@
       "badgeNum": "01",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
+      "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+      "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+      "keyPoints": [
+        "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+        "Topic: Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi."
+      ],
+      "fullContent": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.\nTopic: Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi.",
+      "image": "https://news.stocktwits-cdn.com/large_tom_lee_e7ebe1f126.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS?.tsrc=rss"
+    },
+    {
+      "id": "bt-02",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "02",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
       "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
       "summary": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates.",
       "keyPoints": [
@@ -6062,12 +6125,12 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW?.tsrc=rss"
     },
     {
-      "id": "bt-02",
+      "id": "bt-03",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "02",
+      "badgeNum": "03",
       "badgeTag": "Tesla",
-      "category": "환율·채권",
+      "category": "글로벌·산업",
       "title": "Elon Musk Says Manually Driving a Gas Car Will Be ‘Like Riding a Horse While Using a Flip Phone’ as Autonomous EVs Take Over Nearly 100% of Miles",
       "summary": "Quick Read Elon Musk predicts fully autonomous electric vehicles will eventually account for nearly 100% of miles driven, comparing manually drivin...",
       "keyPoints": [
@@ -6079,19 +6142,19 @@
       "image": "https://s.yimg.com/lo/mysterio/api/e97c38d8b67effadc71b59ae311c159fbd80ebda1a5edbc4e83154d83bbf6a48/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F68a960a8d894109a08d5347b4c4319df.jpg",
       "keywords": [
         "BigTech",
-        "환율·채권",
+        "글로벌·산업",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-manually-driving-223005397.html?.tsrc=rss"
     },
     {
-      "id": "bt-03",
+      "id": "bt-04",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "03",
+      "badgeNum": "04",
       "badgeTag": "Tesla",
-      "category": "증시·금융",
+      "category": "거시·정책",
       "title": "Elon Musk Gets Major Court Decision After 8 Years",
       "summary": "Musk's controversial 2018 announcement reaches a legal milestone.",
       "keyPoints": [
@@ -6102,35 +6165,11 @@
       "image": "",
       "keywords": [
         "BigTech",
-        "증시·금융",
+        "거시·정책",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-gets-major-court-213201463.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-04",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Tesla",
-      "category": "반도체·AI",
-      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-      "summary": "Quick Read Tesla delivered two Cybercabs to private buyers for a reported base price of $29,990, appearing to meet Elon Musk’s promise to sell one ...",
-      "keyPoints": [
-        "Quick Read Tesla delivered two Cybercabs to private buyers for a reported base price of $29,990, appearing to meet Elon Musk’s promise to sell one for $30,000 or less before 2027.",
-        "The sales have sparked a dispute on Polymarket over...",
-        "Topic: Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?."
-      ],
-      "fullContent": "Quick Read Tesla delivered two Cybercabs to private buyers for a reported base price of $29,990, appearing to meet Elon Musk’s promise to sell one for $30,000 or less before 2027.\nThe sales have sparked a dispute on Polymarket over...\nTopic: Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?.",
-      "image": "https://s.yimg.com/lo/mysterio/api/b540d05eb39dc5fc55db9a1b109d1fb05152d644b669df4f31782144f6543a36/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F49b7bd51f39a28265d2e8896c45d4b8a.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-delivers-two-cybercabs-did-213009200.html?.tsrc=rss"
     },
     {
       "id": "bt-05",
@@ -6186,30 +6225,6 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "07",
-      "badgeTag": "Google",
-      "category": "반도체·AI",
-      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-      "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential.",
-      "keyPoints": [
-        "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential.",
-        "Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public.",
-        "Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss."
-      ],
-      "fullContent": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential.\nDeirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public.\nPatrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss.",
-      "image": "https://s.yimg.com/lo/mysterio/api/a37836e5f5caf8ca67573bc29c715825ab126c9056dcdfd770a8e267f5049544/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdbl-episode-thumb-template-122926_2963.png",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-08",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "08",
       "badgeTag": "Meta",
       "category": "반도체·AI",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -6232,10 +6247,10 @@
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
-      "id": "bt-09",
+      "id": "bt-08",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "09",
+      "badgeNum": "08",
       "badgeTag": "Meta",
       "category": "반도체·AI",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -6258,12 +6273,62 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     },
     {
+      "id": "bt-09",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "09",
+      "badgeTag": "NVIDIA",
+      "category": "반도체·AI",
+      "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+      "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Met...",
+      "keyPoints": [
+        "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow.",
+        "The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow.",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
+        "Topic: Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal."
+      ],
+      "fullContent": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow.\nThe move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow.\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal.",
+      "image": "https://s.yimg.com/lo/mysterio/api/5ff9296b85a1c1f09f3352f623ab9fa9390130bbd0084a23742bf9a9295707e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F635c45e47b5fcaf3e73667b1bbb826a4.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss"
+    },
+    {
       "id": "bt-10",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "10",
       "badgeTag": "NVIDIA",
-      "category": "반도체·AI",
+      "category": "글로벌·산업",
+      "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+      "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan.",
+      "keyPoints": [
+        "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan.",
+        "7, amid strong AI demand.",
+        "Source: Yahoo Finance · Semi/AI (글로벌·산업).",
+        "Topic: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes."
+      ],
+      "fullContent": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan.\n7, amid strong AI demand.\nSource: Yahoo Finance · Semi/AI (글로벌·산업).\nTopic: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes.",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_1795093710_jpg_660551b220.webp",
+      "keywords": [
+        "BigTech",
+        "글로벌·산업",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss"
+    },
+    {
+      "id": "bt-11",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "11",
+      "badgeTag": "NVIDIA",
+      "category": "증시·금융",
       "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
       "summary": "In 2027, Nvidia stock has huge upside in a best-case scenario.",
       "keyPoints": [
@@ -6277,35 +6342,11 @@
       "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6f5a59159f5819ca5f35d05325b204bd32263990-1290x860.jpg&w=1200&op=resize",
       "keywords": [
         "BigTech",
-        "반도체·AI",
+        "증시·금융",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
       "url": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss"
-    },
-    {
-      "id": "bt-11",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "11",
-      "badgeTag": "Amazon",
-      "category": "반도체·AI",
-      "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-      "summary": "Quick Read Sen.",
-      "keyPoints": [
-        "Quick Read Sen.",
-        "Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect.",
-        "Amazon reportedly received approximately $640 million in..."
-      ],
-      "fullContent": "Quick Read Sen.\nElizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect.\nAmazon reportedly received approximately $640 million in...",
-      "image": "https://s.yimg.com/lo/mysterio/api/1274a52047fcd26dcf8731caa22a5627b8d9f7332212812ef087af92dc11b073/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F14761b976ad450abdac2f109e33ce454.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss"
     },
     {
       "id": "bt-12",
@@ -6313,7 +6354,7 @@
       "regionLabel": "빅테크",
       "badgeNum": "12",
       "badgeTag": "BigTech",
-      "category": "거시·정책",
+      "category": "반도체·AI",
       "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
       "summary": "Speaking on CNBC about the global auto industry, Fields said automakers with broad hybrid lineups—Toyota, Honda, and Hyundai—have already gained U.S.",
       "keyPoints": [
@@ -6324,7 +6365,7 @@
       "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2309374559_39342c8337.jpg",
       "keywords": [
         "BigTech",
-        "거시·정책",
+        "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
@@ -6336,7 +6377,7 @@
       "regionLabel": "빅테크",
       "badgeNum": "13",
       "badgeTag": "BigTech",
-      "category": "글로벌·산업",
+      "category": "증시·금융",
       "title": "Cathie Wood Bet $5 Million on Herself at an Age When Most Americans Are Planning for Retirement",
       "summary": "At 57, Cathie Wood walked away from a Wall Street career to gamble her own savings on a new firm.",
       "keyPoints": [
@@ -6350,7 +6391,7 @@
       "image": "https://247wallst.com/wp-content/uploads/2024/07/GettyImages-1483364244-scaled.jpg",
       "keywords": [
         "BigTech",
-        "글로벌·산업",
+        "증시·금융",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
@@ -6547,6 +6588,403 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
+      "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+      "summary": "중소기업에는 우대금리 제공 5극3특 특별자금도 신규출시한국산업은행이 반도체, 피지컬AI, AI데이터센터를 집중 육성하는 ‘3대 메가프로젝트’에 대한 특별 자금을 4조원 규모로 신규..",
+      "keyPoints": [
+        "중소기업에는 우대금리 제공 5극3특 특별자금도 신규출시한국산업은행이 반도체, 피지컬AI, AI데이터센터를 집중 육성하는 ‘3대 메가프로젝트’에 대한 특별 자금을 4조원 규모로 신규..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목",
+        "입력 : 2026.12.30 11:14 업데이트 : 2026.12.30 11:18 닫기"
+      ],
+      "fullContent": "중소기업에는 우대금리 제공 5극3특 특별자금도 신규출시한국산업은행이 반도체, 피지컬AI, AI데이터센터를 집중 육성하는 ‘3대 메가프로젝트’에 대한 특별 자금을 4조원 규모로 신규..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목\n입력 : 2026.12.30 11:14 업데이트 : 2026.12.30 11:18 닫기",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.7c9a22b6063e483ca94ebee877b3e5e0_R.jpg",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12245880"
+    },
+    {
+      "id": "kr-02",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "02",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "보신각 등장한 ‘굿리치’ 캐릭터…“종신보험의 ‘종’을 드립니다”",
+      "summary": "31일 연말 이벤트 예고국내 대표 법인보험대리점(GA)인 굿리치가 연말을 맞이해 시민들에게 특별한 이벤트를 선보인다.",
+      "keyPoints": [
+        "31일 연말 이벤트 예고국내 대표 법인보험대리점(GA)인 굿리치가 연말을 맞이해 시민들에게 특별한 이벤트를 선보인다.",
+        "30일 굿리치는 제야의 종 타종 행사를 하루 앞두고 서울 종로..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문"
+      ],
+      "fullContent": "31일 연말 이벤트 예고국내 대표 법인보험대리점(GA)인 굿리치가 연말을 맞이해 시민들에게 특별한 이벤트를 선보인다.\n30일 굿리치는 제야의 종 타종 행사를 하루 앞두고 서울 종로..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.563c0c698b614c739edbad9175e125e9_R.jpg",
+      "keywords": [
+        "반도체·AI",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12245877"
+    },
+    {
+      "id": "kr-03",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "03",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "삼성전자 개미들 소리 지를 ‘초대박’ 전망…“2028년까지 HBM 수요 35배 폭증”",
+      "summary": "삼성전자 개미들 소리 지를 ‘초대박’ 전망…“2028년까지 HBM 수요 35배 폭증”",
+      "keyPoints": [
+        "삼성전자 개미들 소리 지를 ‘초대박’ 전망…“2028년까지 HBM 수요 35배 폭증”",
+        "인공지능(AI) 서버용 맞춤형 반도체에 들어가는 고대역폭메모리(HBM) 수요가 4년 새 35배로 커지고, 삼성전자는 내년 HBM 출하량에서 SK하이닉스를 제치고 세계 1위에 오를 것이라는 전망이 나왔다.",
+        "29일 시장조사업체 카운터포인트리서치에 따르면 2028년 빅테크들의 맞춤형 AI칩(ASIC)에 필요한 메모리 수요는 2024년의 약 35배에 달할 것으로 전망된다.",
+        "수요를 끌어올리는 힘은 AI 추론 서비스의 확산이다.",
+        "AI가 이전 대화를 기억하고 답하려면 앞선 연산 결과를 담아두는 키-값(KV) 캐시가 필요한데 대화가 길어질수록 이 캐시가 커진다."
+      ],
+      "fullContent": "삼성전자 개미들 소리 지를 ‘초대박’ 전망…“2028년까지 HBM 수요 35배 폭증”\n인공지능(AI) 서버용 맞춤형 반도체에 들어가는 고대역폭메모리(HBM) 수요가 4년 새 35배로 커지고, 삼성전자는 내년 HBM 출하량에서 SK하이닉스를 제치고 세계 1위에 오를 것이라는 전망이 나왔다.\n29일 시장조사업체 카운터포인트리서치에 따르면 2028년 빅테크들의 맞춤형 AI칩(ASIC)에 필요한 메모리 수요는 2024년의 약 35배에 달할 것으로 전망된다.\n수요를 끌어올리는 힘은 AI 추론 서비스의 확산이다.\nAI가 이전 대화를 기억하고 답하려면 앞선 연산 결과를 담아두는 키-값(KV) 캐시가 필요한데 대화가 길어질수록 이 캐시가 커진다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.be7d97ca7e824b5ab6b0a2d414efde79_P1.png",
+      "keywords": [
+        "반도체·AI",
+        "서울경제",
+        "DailyBriefing"
+      ],
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20132530"
+    },
+    {
+      "id": "kr-04",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "04",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "석화 재편 결국 해 넘긴다…종합지원대책도 내년 1분기로",
+      "summary": "석화 재편 결국 해 넘긴다…종합지원대책도 내년 1분기로",
+      "keyPoints": [
+        "석화 재편 결국 해 넘긴다…종합지원대책도 내년 1분기로",
+        "국내 석유화학 산업의 구조조정이 사실상 해를 넘기게 됐다.",
+        "정부는 당초 올해 1분기까지 업계의 구조조정 최종안이 마련될 것으로 예상했지만 기업 간 협의가 길어지면서 연말까지도 전체 사업 재편 프로젝트 5건 중 3건은 마무리되지 못했다.",
+        "산업통상부는 30일 여수 2호와 대산 2호, 울산 프로젝트에 참여하는 기업들이 그간의 협의 내용과 향후 추진 계획을 모두 제출했다고 밝혔다.",
+        "그러나 이들 기업은 정부의 승인 심사에 필요한 최종 사업재편계획서를 아직 제출하지 못했다."
+      ],
+      "fullContent": "석화 재편 결국 해 넘긴다…종합지원대책도 내년 1분기로\n국내 석유화학 산업의 구조조정이 사실상 해를 넘기게 됐다.\n정부는 당초 올해 1분기까지 업계의 구조조정 최종안이 마련될 것으로 예상했지만 기업 간 협의가 길어지면서 연말까지도 전체 사업 재편 프로젝트 5건 중 3건은 마무리되지 못했다.\n산업통상부는 30일 여수 2호와 대산 2호, 울산 프로젝트에 참여하는 기업들이 그간의 협의 내용과 향후 추진 계획을 모두 제출했다고 밝혔다.\n그러나 이들 기업은 정부의 승인 심사에 필요한 최종 사업재편계획서를 아직 제출하지 못했다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.c91af288b3d64bb684fb76783784d6ce_P1.png",
+      "keywords": [
+        "글로벌·산업",
+        "서울경제",
+        "DailyBriefing"
+      ],
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20132520"
+    },
+    {
+      "id": "kr-05",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "05",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "충남대, 23년 만의 학생총회서 '曺탄핵 규탄안' 95.4% 찬성 가결",
+      "summary": "충남대학교 학생들이 23년 만에 성사된 학생총회에서 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 압도적 찬성으로 채택했다.",
+      "keyPoints": [
+        "충남대학교 학생들이 23년 만에 성사된 학생총회에서 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 압도적 찬성으로 채택했다.",
+        "충남대 학생들의 규탄 결의가 이어지면서 대전·충남·세종 지역 대학가에서도 찬반 공방과 함께 학생총회 소집 움직임이 확산하고 있다.",
+        "■ 1호 안건 95.4% 찬성 통과…입장 대기 학생 배려해 개회 선언 조율 29일 충남대 제57대 총학생회 비상대책위원회(비대위)에 따르면 비대위는 이날 오후 대전 유성구 교내 정심화광장(정문 정심화홀·백마홀 앞)에서 학생총회를 열고 1호 안건인 '대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 안건'을 무기명 투표에 부쳐 가결했다.",
+        "밤 11시 8분께 발표된 개표 결과 재석 인원 2193명 가운데 2092명(95.4%)이 찬성했고, 반대 35명·기권",
+        "찬성표가 의결 정족수인 참석 정회원 과반수를 크게 웃돌며 안건이 통과됨에 따라 대법원장 탄핵소추 규탄은 충남대 학생들의 공식 입장이 됐다."
+      ],
+      "fullContent": "충남대학교 학생들이 23년 만에 성사된 학생총회에서 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 압도적 찬성으로 채택했다.\n충남대 학생들의 규탄 결의가 이어지면서 대전·충남·세종 지역 대학가에서도 찬반 공방과 함께 학생총회 소집 움직임이 확산하고 있다.\n■ 1호 안건 95.4% 찬성 통과…입장 대기 학생 배려해 개회 선언 조율 29일 충남대 제57대 총학생회 비상대책위원회(비대위)에 따르면 비대위는 이날 오후 대전 유성구 교내 정심화광장(정문 정심화홀·백마홀 앞)에서 학생총회를 열고 1호 안건인 '대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 안건'을 무기명 투표에 부쳐 가결했다.\n밤 11시 8분께 발표된 개표 결과 재석 인원 2193명 가운데 2092명(95.4%)이 찬성했고, 반대 35명·기권\n찬성표가 의결 정족수인 참석 정회원 과반수를 크게 웃돌며 안건이 통과됨에 따라 대법원장 탄핵소추 규탄은 충남대 학생들의 공식 입장이 됐다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/29/202612292147446824_e.jpg",
+      "keywords": [
+        "증시·금융",
+        "파이낸셜뉴스",
+        "DailyBriefing"
+      ],
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612292347101798"
+    },
+    {
+      "id": "kr-06",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "06",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색",
+      "summary": "경찰이 지난해 경북지역 대형산불 피해목 벌목사업 등 산림사업 과정의 비위 의혹과 관련해 영덕군청을 압수수색했다.",
+      "keyPoints": [
+        "경찰이 지난해 경북지역 대형산불 피해목 벌목사업 등 산림사업 과정의 비위 의혹과 관련해 영덕군청을 압수수색했다.",
+        "29일 영덕군과 경찰 등에 따르면 경북경찰청 반부패경제범죄수사대는 이날 영덕군청 산림과에 수사관들을 보내 압수수색을 실시했다.",
+        "경찰은 압수수색을 통해 관련 사업 서류와 담당 공무원의 휴대전화 등을 확보한 것으로 전해졌다.",
+        "경찰은 영덕군이 지난해 실시한 경북 대형산불 피해목 벌목(산불 피해지 위험목 제거) 사업과 올해 진행한 소나무재선충병 예방 나무주사 사업 추진 과정에서 공무원과 업체 관계자 간 뇌물 수수 혐의를 포착해 자금 흐름 등을 들여다보고 있는 것으로 파악됐다.",
+        "경찰 관계자는 \"압수수색을 실시한 것은 맞으며 구체적인 입건 대상자와 금품 수수 규모 등은 확인해 줄 수 없다&"
+      ],
+      "fullContent": "경찰이 지난해 경북지역 대형산불 피해목 벌목사업 등 산림사업 과정의 비위 의혹과 관련해 영덕군청을 압수수색했다.\n29일 영덕군과 경찰 등에 따르면 경북경찰청 반부패경제범죄수사대는 이날 영덕군청 산림과에 수사관들을 보내 압수수색을 실시했다.\n경찰은 압수수색을 통해 관련 사업 서류와 담당 공무원의 휴대전화 등을 확보한 것으로 전해졌다.\n경찰은 영덕군이 지난해 실시한 경북 대형산불 피해목 벌목(산불 피해지 위험목 제거) 사업과 올해 진행한 소나무재선충병 예방 나무주사 사업 추진 과정에서 공무원과 업체 관계자 간 뇌물 수수 혐의를 포착해 자금 흐름 등을 들여다보고 있는 것으로 파악됐다.\n경찰 관계자는 \"압수수색을 실시한 것은 맞으며 구체적인 입건 대상자와 금품 수수 규모 등은 확인해 줄 수 없다&",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/17/202612171639546589_e.jpg",
+      "keywords": [
+        "거시·정책",
+        "파이낸셜뉴스",
+        "DailyBriefing"
+      ],
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612292352195193"
+    },
+    {
+      "id": "kr-07",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "07",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "[인사]동국씨엠",
+      "summary": "[인사]동국씨엠",
+      "keyPoints": [
+        "[인사]동국씨엠"
+      ],
+      "fullContent": "[인사]동국씨엠",
+      "image": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png",
+      "keywords": [
+        "반도체·AI",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026123011401164540"
+    },
+    {
+      "id": "kr-08",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "08",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "[인사] 기후에너지환경부",
+      "summary": "[인사] 기후에너지환경부",
+      "keyPoints": [
+        "[인사] 기후에너지환경부"
+      ],
+      "fullContent": "[인사] 기후에너지환경부",
+      "image": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png",
+      "keywords": [
+        "환율·채권",
+        "아시아경제",
+        "DailyBriefing"
+      ],
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026123011375058403"
+    },
+    {
+      "id": "kr-09",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "09",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "가축분뇨로 전기 만든다…여수발전본부 석탄 일부 대체",
+      "summary": "가축분뇨를 고체연료로 만들어 석탄 일부를 대체하는 상업발전이 전남광주통합특별시 여수에서 시작됐다.",
+      "keyPoints": [
+        "가축분뇨를 고체연료로 만들어 석탄 일부를 대체하는 상업발전이 전남광주통합특별시 여수에서 시작됐다.",
+        "한국남동발전 여수발전본부 2호기는 원물 기준으로 연간 약 40만 5000톤(t)의 가축분뇨를 연료로 활용할 수 있도록 인허가를 받았다.",
+        "주로 퇴비나 액체비료로 처리해 온 가축분뇨에 대형 발전소라는 새 수요처가 생겼다.농림축산식품부는 30일 남동발전 여수발전본...",
+        "보도 출처는 이데일리이며 주요 분류는 글로벌·산업입니다."
+      ],
+      "fullContent": "가축분뇨를 고체연료로 만들어 석탄 일부를 대체하는 상업발전이 전남광주통합특별시 여수에서 시작됐다.\n한국남동발전 여수발전본부 2호기는 원물 기준으로 연간 약 40만 5000톤(t)의 가축분뇨를 연료로 활용할 수 있도록 인허가를 받았다.\n주로 퇴비나 액체비료로 처리해 온 가축분뇨에 대형 발전소라는 새 수요처가 생겼다.농림축산식품부는 30일 남동발전 여수발전본...\n보도 출처는 이데일리이며 주요 분류는 글로벌·산업입니다.",
+      "image": "",
+      "keywords": [
+        "글로벌·산업",
+        "이데일리",
+        "DailyBriefing"
+      ],
+      "source": "이데일리",
+      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03194726645683768"
+    },
+    {
+      "id": "kr-10",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "10",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "동국씨엠 새 대표에 '영업통' 이현식 사장 선임…생산·영업·구매 연결해 경쟁력 강화\"",
+      "summary": "동국씨엠이 ‘영업통’ 이현식 사장을 대표이사로 선임했다.동국제강그룹의 냉연도금·컬러강판 전문기업 동국씨엠은 29일 서울 중구 을지로 본사 페럼타워에서 임시주주총회를 열고 이현식 사장의 사내이사 선임안건을 상정해 원안대로 승인받았다.",
+      "keyPoints": [
+        "동국씨엠이 ‘영업통’ 이현식 사장을 대표이사로 선임했다.동국제강그룹의 냉연도금·컬러강판 전문기업 동국씨엠은 29일 서울 중구 을지로 본사 페럼타워에서 임시주주총회를 열고 이현식 사장의 사내이사 선임안건을 상정해 원안대로 승인받았다.",
+        "동국씨엠 이사회는 이현식 사내이사를 대표이사로 선임했다.이현식 대표이사 주주총회 사진.(사진=동국홀딩스)이 대표는 컬러강판 ...",
+        "보도 출처는 이데일리이며 주요 분류는 증시·금융입니다.",
+        "핵심 주제는 '동국씨엠 새 대표에 '영업통' 이현식 사장 선임…생산·영업·구매 연결해 경쟁력 강화\"'으로 관련 동향과 시장 반응이 주목됩니다."
+      ],
+      "fullContent": "동국씨엠이 ‘영업통’ 이현식 사장을 대표이사로 선임했다.동국제강그룹의 냉연도금·컬러강판 전문기업 동국씨엠은 29일 서울 중구 을지로 본사 페럼타워에서 임시주주총회를 열고 이현식 사장의 사내이사 선임안건을 상정해 원안대로 승인받았다.\n동국씨엠 이사회는 이현식 사내이사를 대표이사로 선임했다.이현식 대표이사 주주총회 사진.(사진=동국홀딩스)이 대표는 컬러강판 ...\n보도 출처는 이데일리이며 주요 분류는 증시·금융입니다.\n핵심 주제는 '동국씨엠 새 대표에 '영업통' 이현식 사장 선임…생산·영업·구매 연결해 경쟁력 강화\"'으로 관련 동향과 시장 반응이 주목됩니다.",
+      "image": "",
+      "keywords": [
+        "증시·금융",
+        "이데일리",
+        "DailyBriefing"
+      ],
+      "source": "이데일리",
+      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03171766645683768"
+    },
+    {
+      "id": "kr-11",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "11",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "노란우산, 정보유출 내용 추가 확인…주민번호·여권번호 포함",
+      "summary": "지난달 36만여건 규모의 개인정보 유출 사고가 발생한 중소기업중앙회의 노란우산에서 주민등록번호와 여권번호, 상...",
+      "keyPoints": [
+        "지난달 36만여건 규모의 개인정보 유출 사고가 발생한 중소기업중앙회의 노란우산에서 주민등록번호와 여권번호, 상...",
+        "폐업일자 및 연평균 매출금액 등 사업장 정보도 탈취 당해",
+        "30일 노란우산 홈페이지 공지에 따르면 중기중앙회는 이날 '개인정보 추가 유출 확인 안내'를 통해 기존 침해사고에 대한 정밀검사 과정에서 유출 대상과 항목이 추가로 확인됐다고 밝혔다.",
+        "이날 추가 확인된 유출 항목에는 주민등록번호와 운전면허번호, 여권번호, 외국인등록번호, 신분증 발급일자, 여권 만료일자, 외국인 일련번호가 포함됐다.",
+        "또 폐업일자와 연평균 매출금액 등이 포함된 사업장 정보와 긴급연락처, 개인정보·수신 동의 여부도 추가 유출 항목에 올랐다."
+      ],
+      "fullContent": "지난달 36만여건 규모의 개인정보 유출 사고가 발생한 중소기업중앙회의 노란우산에서 주민등록번호와 여권번호, 상...\n폐업일자 및 연평균 매출금액 등 사업장 정보도 탈취 당해\n30일 노란우산 홈페이지 공지에 따르면 중기중앙회는 이날 '개인정보 추가 유출 확인 안내'를 통해 기존 침해사고에 대한 정밀검사 과정에서 유출 대상과 항목이 추가로 확인됐다고 밝혔다.\n이날 추가 확인된 유출 항목에는 주민등록번호와 운전면허번호, 여권번호, 외국인등록번호, 신분증 발급일자, 여권 만료일자, 외국인 일련번호가 포함됐다.\n또 폐업일자와 연평균 매출금액 등이 포함된 사업장 정보와 긴급연락처, 개인정보·수신 동의 여부도 추가 유출 항목에 올랐다.",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/15/PYH2026111504370001300_P2.jpg",
+      "keywords": [
+        "거시·정책",
+        "연합뉴스",
+        "DailyBriefing"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230091051030"
+    },
+    {
+      "id": "kr-12",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "12",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
+      "summary": "30일 국고채 금리가 일제히 하락하고 있다.",
+      "keyPoints": [
+        "30일 국고채 금리가 일제히 하락하고 있다.",
+        "이날 오전 서울 채권시장에서 3년 만기 국고채 금리는 전 거래일보다 0.4bp(1bp=0.01%포인트) 내린 연 3.507%를 기록했다.",
+        "10년물 금리는 연 3.681%로 0.7bp 하락했다.",
+        "5년물과 2년물은 각각 1.7bp, 1.5bp 하락해 연 3.576%, 연 3.600%에 거래되고 있다.",
+        "20년물은 연 3.948%로 0.2bp 내렸다."
+      ],
+      "fullContent": "30일 국고채 금리가 일제히 하락하고 있다.\n이날 오전 서울 채권시장에서 3년 만기 국고채 금리는 전 거래일보다 0.4bp(1bp=0.01%포인트) 내린 연 3.507%를 기록했다.\n10년물 금리는 연 3.681%로 0.7bp 하락했다.\n5년물과 2년물은 각각 1.7bp, 1.5bp 하락해 연 3.576%, 연 3.600%에 거래되고 있다.\n20년물은 연 3.948%로 0.2bp 내렸다.",
+      "image": "",
+      "keywords": [
+        "환율·채권",
+        "연합뉴스",
+        "DailyBriefing"
+      ],
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230091900008"
+    },
+    {
+      "id": "kr-13",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "13",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
+      "title": "브레인즈컴퍼니, ‘2027년 청년일자리 강소기업’ 선정…유연근무·AI 지원 호평",
+      "summary": "IT 인프라 통합관리 기업 브레인즈컴퍼니는 고용노동부와 중소벤처기업부가 공동 주관하는 ‘2027년 청년일자리 강소기업’에 선정됐다고 30일 밝혔다.",
+      "keyPoints": [
+        "IT 인프라 통합관리 기업 브레인즈컴퍼니는 고용노동부와 중소벤처기업부가 공동 주관하는 ‘2027년 청년일자리 강소기업’에 선정됐다고 30일 밝혔다.",
+        "청년일자리 강소기업은 청년 고용.."
+      ],
+      "fullContent": "IT 인프라 통합관리 기업 브레인즈컴퍼니는 고용노동부와 중소벤처기업부가 공동 주관하는 ‘2027년 청년일자리 강소기업’에 선정됐다고 30일 밝혔다.\n청년일자리 강소기업은 청년 고용..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.b5ef7f66666946a8970a7a0f6c8acc9f_R.png",
+      "keywords": [
+        "반도체·AI",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12245862"
+    },
+    {
+      "id": "kr-14",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "14",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
+      "title": "제테마, ‘에피티크’ 필러 3종 유럽 CE MDR 인증 획득…글로벌 공략 가속",
+      "summary": "글로벌 메디컬 에스테틱 전문기업 제테마는 히알루론산(HA) 필러 브랜드 ‘에피티크(e.p.t.q.)’의 리도카인 비함유 제품 3종(S100·S300·S500)이 지난 28일 유럽 ..",
+      "keyPoints": [
+        "글로벌 메디컬 에스테틱 전문기업 제테마는 히알루론산(HA) 필러 브랜드 ‘에피티크(e.p.t.q.)’의 리도카인 비함유 제품 3종(S100·S300·S500)이 지난 28일 유럽 ..",
+        "입력 : 2026.12.30 10:50"
+      ],
+      "fullContent": "글로벌 메디컬 에스테틱 전문기업 제테마는 히알루론산(HA) 필러 브랜드 ‘에피티크(e.p.t.q.)’의 리도카인 비함유 제품 3종(S100·S300·S500)이 지난 28일 유럽 ..\n입력 : 2026.12.30 10:50",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.f51f5bfb8498476b87f2797ea63a9351_R.jpg",
+      "keywords": [
+        "글로벌·산업",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12245861"
+    },
+    {
+      "id": "kr-15",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "15",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급",
+      "summary": "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급",
+      "keyPoints": [
+        "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급",
+        "공모주 청약을 위해 증권사에 맡긴 청약증거금에도 이용료가 지급된다.",
+        "증권사별로 지급기준과 전산시스템을 마련한 뒤 내년 1분기 중 준비를 마친 회사부터 순차적으로 지급에 나설 전망이다.",
+        "금융투자협회는 증권업계와 함께 공모주 청약증거금을 예탁한 투자자에게 이용료 지급을 추진하기로 했다고 30일 밝혔다.",
+        "각 증권사가 자율적으로 지급기준을 정하고 관련 시스템을 개발할 예정이다."
+      ],
+      "fullContent": "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급\n공모주 청약을 위해 증권사에 맡긴 청약증거금에도 이용료가 지급된다.\n증권사별로 지급기준과 전산시스템을 마련한 뒤 내년 1분기 중 준비를 마친 회사부터 순차적으로 지급에 나설 전망이다.\n금융투자협회는 증권업계와 함께 공모주 청약증거금을 예탁한 투자자에게 이용료 지급을 추진하기로 했다고 30일 밝혔다.\n각 증권사가 자율적으로 지급기준을 정하고 관련 시스템을 개발할 예정이다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.a0e15d916e2840568b780f19c4e5e2a9_P1.png",
+      "keywords": [
+        "증시·금융",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20132526"
+    },
+    {
+      "id": "kr-16",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "16",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "[인사] DB증권",
+      "summary": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"016610\",\"PRE_GAP\":-110,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPI...",
+      "keyPoints": [
+        "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"016610\",\"PRE_GAP\":-110,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"DB증권\"}]",
+        "◇DB증권(016610) △WM·지원 총괄 최종천 △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장 한정호 △전략금융팀장 김동선 △고객자산부문장 이병진 △영업부장 공우진 △DB알파클럽센터장 이의현 △강남금융센터장 신혜정 ◇DB자산운용 △경영지원부문장(CFO) 김찬구",
+        "◇ DB증권(016610) <임원선임> △WM·지원 총괄 최종천 <보임> △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장 한정호 △전략금융팀장 김동선 <전보> △고객자산부문장 이병진 △영업부장 공우진 △DB알파클럽센터장 이의현 △강남금융센터장 신혜정 ◇DB자산운용 <임원선임> △경영지원부문장(CFO) 김찬구",
+        "신지민 기자 마켓시그널부 키움證, MTS ‘연금영웅전’ 개시…변동성도 평가 신한투자증권"
+      ],
+      "fullContent": "[{\"CODE_TYPE\":\"T\",\"CODE_ID\":\"016610\",\"PRE_GAP\":-110,\"MIDDLE_CODE_ID\":\"\",\"ISSUE_URL\":null,\"MIDDLE_CODE_NM\":\"\",\"MAPPING_CODE_ID\":\"\",\"ORD_NO\":1,\"MAPPING_CODE_NAME\":\"\",\"CATEGORY\":null,\"LARGE_CODE_ID\":\"\",\"MAPPING_URL\":\"\",\"LARGE_CODE_NM\":\"\",\"CODE_NM\":\"DB증권\"}]\n◇DB증권(016610) △WM·지원 총괄 최종천 △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장 한정호 △전략금융팀장 김동선 △고객자산부문장 이병진 △영업부장 공우진 △DB알파클럽센터장 이의현 △강남금융센터장 신혜정 ◇DB자산운용 △경영지원부문장(CFO) 김찬구\n◇ DB증권(016610) <임원선임> △WM·지원 총괄 최종천 <보임> △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장 한정호 △전략금융팀장 김동선 <전보> △고객자산부문장 이병진 △영업부장 공우진 △DB알파클럽센터장 이의현 △강남금융센터장 신혜정 ◇DB자산운용 <임원선임> △경영지원부문장(CFO) 김찬구\n신지민 기자 마켓시그널부 키움證, MTS ‘연금영웅전’ 개시…변동성도 평가 신한투자증권",
+      "image": "https://static.sedaily.com/web/common/facebookblank.jpg",
+      "keywords": [
+        "거시·정책",
+        "서울경제 마켓시그널",
+        "DailyBriefing"
+      ],
+      "source": "서울경제 마켓시그널",
+      "url": "https://m.sedaily.com/article/20132524"
+    },
+    {
+      "id": "kr-17",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "17",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "‘중고차는 현기차’ 국룰 올해도 통했다…아들은 아반떼, 아빠는 그랜저",
       "summary": "현대차·기아 판매 상위 5위 싹쓸이 카니발 조회 10건 중 7건은 3040올해 중고차 시장에서 가장 많이 팔린 차량은 현대자동차 그랜저로 나타났다.",
       "keyPoints": [
@@ -6556,7 +6994,7 @@
       "fullContent": "현대차·기아 판매 상위 5위 싹쓸이 카니발 조회 10건 중 7건은 3040올해 중고차 시장에서 가장 많이 팔린 차량은 현대자동차 그랜저로 나타났다.\n중고차를 찾는 소비자들의 관심은..",
       "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.ac3eac27763c4521aa2023809cca6d8c_R.png",
       "keywords": [
-        "거시·정책",
+        "글로벌·산업",
         "매일경제",
         "DailyBriefing"
       ],
@@ -6564,10 +7002,10 @@
       "url": "https://www.mk.co.kr/news/economy/12245824"
     },
     {
-      "id": "kr-02",
+      "id": "kr-18",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "02",
+      "badgeNum": "18",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "가계 예대금리차 석 달 만에 다시 확대",
@@ -6587,370 +7025,12 @@
       "url": "https://www.mk.co.kr/news/economy/12245823"
     },
     {
-      "id": "kr-03",
+      "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "03",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "김성환 “가정용 전기요금, 아직까지 올릴 계획 없다”",
-      "summary": "김성환 “가정용 전기요금, 아직까지 올릴 계획 없다”",
-      "keyPoints": [
-        "김성환 “가정용 전기요금, 아직까지 올릴 계획 없다”",
-        "김성환 기후에너지환경부 장관이 지금으로서는 주택용 전기요금을 인상할 계획이 없다고 밝혔다.",
-        "내년 1분기 중 주택용 전기요금이 오를 것이라는 전망이 확산되자 진화에 나선 것으로 보인다.",
-        "김 장관은 30일 한 라디오 방송에 출연해 “아직까지 가정용(주택용) 전기요금을 올릴 계획이 없다”고 말했다.",
-        "앞서 김 장관은 산업용 지역요금제를 발표하며 “생산단가보다 싸게 공급하는 전기요금을 단계적으로 현실화하는 방안을 검토하겠다”고 언급한 바 있다."
-      ],
-      "fullContent": "김성환 “가정용 전기요금, 아직까지 올릴 계획 없다”\n김성환 기후에너지환경부 장관이 지금으로서는 주택용 전기요금을 인상할 계획이 없다고 밝혔다.\n내년 1분기 중 주택용 전기요금이 오를 것이라는 전망이 확산되자 진화에 나선 것으로 보인다.\n김 장관은 30일 한 라디오 방송에 출연해 “아직까지 가정용(주택용) 전기요금을 올릴 계획이 없다”고 말했다.\n앞서 김 장관은 산업용 지역요금제를 발표하며 “생산단가보다 싸게 공급하는 전기요금을 단계적으로 현실화하는 방안을 검토하겠다”고 언급한 바 있다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/rcv.YNA.20261222.PYH2026122205000001300_P1.jpg",
-      "keywords": [
-        "환율·채권",
-        "서울경제",
-        "DailyBriefing"
-      ],
-      "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20132475"
-    },
-    {
-      "id": "kr-04",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "04",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "11월 생산 0.6% 반등…소비·설비투자는 두 달 연속 감소",
-      "summary": "11월 생산 0.6% 반등…소비·설비투자는 두 달 연속 감소",
-      "keyPoints": [
-        "11월 생산 0.6% 반등…소비·설비투자는 두 달 연속 감소",
-        "지난달 국내 산업생산이 한 달 만에 반등했지만 소비와 설비투자는 두 달 연속 뒷걸음질 쳤다.",
-        "특히 소매판매 전 품목군이 두 달 내리 동반 감소한 것은 코로나19 확산 초기 이후 6년 9개월 만이다.",
-        "금리와 물가 상승에 주가 하락까지 겹치면서 내수 회복세가 둔화하는 모습이다.",
-        "국가데이터처가 30일 발표한 ‘11월 산업활동동향’에 따르면 지난달 전산업생산지수(계절조정·2020년=100)는 121.6으로 전월 대비 0.6% 상승했다."
-      ],
-      "fullContent": "11월 생산 0.6% 반등…소비·설비투자는 두 달 연속 감소\n지난달 국내 산업생산이 한 달 만에 반등했지만 소비와 설비투자는 두 달 연속 뒷걸음질 쳤다.\n특히 소매판매 전 품목군이 두 달 내리 동반 감소한 것은 코로나19 확산 초기 이후 6년 9개월 만이다.\n금리와 물가 상승에 주가 하락까지 겹치면서 내수 회복세가 둔화하는 모습이다.\n국가데이터처가 30일 발표한 ‘11월 산업활동동향’에 따르면 지난달 전산업생산지수(계절조정·2020년=100)는 121.6으로 전월 대비 0.6% 상승했다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.696309f456e9480cab46b4c3878abe31_P1.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "서울경제",
-        "DailyBriefing"
-      ],
-      "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20132396"
-    },
-    {
-      "id": "kr-05",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "05",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "울산대·유니스트 학생총회, 탄핵소추안 가결 반대 결의안 채택[초유의 대법원장 탄핵]",
-      "summary": "울산지역 대학생들이 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 채택했다.",
-      "keyPoints": [
-        "울산지역 대학생들이 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 채택했다.",
-        "울산대학교 '여백' 총학생회는 29일 교내 중앙정원에서 학생총회를 열고 '대법원장 탄핵소추안 가결 규탄 결의의 건'을 가결했다.",
-        "오후 9시 58분 진행된 표결에서 재석 1505명 가운데 1495명이 찬성했다.",
-        "반대는 1명, 기권은 9명이었다.",
-        "이날 총회는 오후 3시부터 입장을 시작했다."
-      ],
-      "fullContent": "울산지역 대학생들이 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 결의안을 채택했다.\n울산대학교 '여백' 총학생회는 29일 교내 중앙정원에서 학생총회를 열고 '대법원장 탄핵소추안 가결 규탄 결의의 건'을 가결했다.\n오후 9시 58분 진행된 표결에서 재석 1505명 가운데 1495명이 찬성했다.\n반대는 1명, 기권은 9명이었다.\n이날 총회는 오후 3시부터 입장을 시작했다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/29/202612292302189469_e.jpg",
-      "keywords": [
-        "증시·금융",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612292220434666"
-    },
-    {
-      "id": "kr-06",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "06",
+      "badgeNum": "19",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "튀르키예 \"美 쿠바 공습 원칙적 반대\"…쿠바 지도부 망명 제안설도 일축 [美, 쿠바 공습]",
-      "summary": "튀르키예가 미국의 쿠바 공습에 원칙적으로 반대한다는 입장을 밝히고 대화를 통한 해결을 촉구했다.",
-      "keyPoints": [
-        "튀르키예가 미국의 쿠바 공습에 원칙적으로 반대한다는 입장을 밝히고 대화를 통한 해결을 촉구했다.",
-        "동시에 미국이 쿠바 최고위 지도부의 튀르키예 망명을 압박했다는 언론 보도도 전면 부인했다.",
-        "■ \"쿠바 지도부 망명 제안 받은 적 없어\"…NYT 보도 '허위 정보' 일축 28일(현지시간) 러시아 리아노보스티통신, 중동 전문 매체 알모니터 등에 따르면 튀르키예 정부 당국자들은 쿠바 지도부의 망명 문제와 관련해 미국과 논의한 바 없다고 선을 그었다.",
-        "튀르키예 정부 관계자는 \"미국이 쿠바 지도부의 튀르키예 망명을 추진했다는 보도는 사실이 아니다\"라며 \"쿠바 지도자들의 망명과 관련해 미국으로부터 어떠한 제안도 받은 적이 없다\"고 밝혔다.",
-        "또 다른 정부 소식통은 미국이 튀르키예에 쿠바 지도부 망명을"
-      ],
-      "fullContent": "튀르키예가 미국의 쿠바 공습에 원칙적으로 반대한다는 입장을 밝히고 대화를 통한 해결을 촉구했다.\n동시에 미국이 쿠바 최고위 지도부의 튀르키예 망명을 압박했다는 언론 보도도 전면 부인했다.\n■ \"쿠바 지도부 망명 제안 받은 적 없어\"…NYT 보도 '허위 정보' 일축 28일(현지시간) 러시아 리아노보스티통신, 중동 전문 매체 알모니터 등에 따르면 튀르키예 정부 당국자들은 쿠바 지도부의 망명 문제와 관련해 미국과 논의한 바 없다고 선을 그었다.\n튀르키예 정부 관계자는 \"미국이 쿠바 지도부의 튀르키예 망명을 추진했다는 보도는 사실이 아니다\"라며 \"쿠바 지도자들의 망명과 관련해 미국으로부터 어떠한 제안도 받은 적이 없다\"고 밝혔다.\n또 다른 정부 소식통은 미국이 튀르키예에 쿠바 지도부 망명을",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/29/202612290445233019_e.jpg",
-      "keywords": [
-        "거시·정책",
-        "파이낸셜뉴스",
-        "DailyBriefing"
-      ],
-      "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612292337462943"
-    },
-    {
-      "id": "kr-07",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "07",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "머스크·올트먼·저커버그 한자리에…美의회, AI 청문회 소환",
-      "summary": "이번 청문회는 민주당이 주도하는 새 의회의 AI 규제 방향성을 가늠할 시험대가 될 전망이다.",
-      "keyPoints": [
-        "이번 청문회는 민주당이 주도하는 새 의회의 AI 규제 방향성을 가늠할 시험대가 될 전망이다.",
-        "민주당 소속 프랭크 팰런 차기 미 하원 에너지·상무위원장은 29일(현지시간) 성명을 통해 내년 2월9일 주요 AI 기업 CEO들을 대상으로 청문회를 개최한다고 밝혔다.",
-        "증인에는 일론 머스크 테슬라·스페이스X CEO, 샘 올트먼 오픈AI CEO, 마크 저커버그 메타 CEO, 순다르 피차이 구글·알파벳 CEO, 다리오 아모데이 앤스로픽 CEO",
-        "2025년 2월 백악관 집무실 행사에서 발언하고 있는 일론 머스크 테슬라·스페이스X 최고경영자(CEO).",
-        "AP연합뉴스 AD 원본보기 아이콘"
-      ],
-      "fullContent": "이번 청문회는 민주당이 주도하는 새 의회의 AI 규제 방향성을 가늠할 시험대가 될 전망이다.\n민주당 소속 프랭크 팰런 차기 미 하원 에너지·상무위원장은 29일(현지시간) 성명을 통해 내년 2월9일 주요 AI 기업 CEO들을 대상으로 청문회를 개최한다고 밝혔다.\n증인에는 일론 머스크 테슬라·스페이스X CEO, 샘 올트먼 오픈AI CEO, 마크 저커버그 메타 CEO, 순다르 피차이 구글·알파벳 CEO, 다리오 아모데이 앤스로픽 CEO\n2025년 2월 백악관 집무실 행사에서 발언하고 있는 일론 머스크 테슬라·스페이스X 최고경영자(CEO).\nAP연합뉴스 AD 원본보기 아이콘",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026112014120517730_1795151526.jpg",
-      "keywords": [
-        "반도체·AI",
-        "아시아경제",
-        "DailyBriefing"
-      ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026123009163076706"
-    },
-    {
-      "id": "kr-08",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "08",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "'檢 직접수사' 오늘 막 내린다…미처분 사건 중수청·경찰 등으로 이송",
-      "summary": "검찰청 폐지 후 한시 허용됐던 검사의 직접수사가 30일로 막을 내린다.",
-      "keyPoints": [
-        "검찰청 폐지 후 한시 허용됐던 검사의 직접수사가 30일로 막을 내린다.",
-        "피의자 조사 등을 모두 마쳤더라도 이날까지 기소 여부를 결정하지 못한 직접수사 사건은 중대범죄수사청(중수청)이나 경찰 등에 넘겨야 한다.",
-        "법조계에 따르면 공소청 본청은 최근 일선 청에 처분하지 못한 직접수사 사건을 원칙적으로 이날까지 이송하라는 업무연락을 보냈다.",
-        "검사가 고소·고발을 받아 직접 수사에 착수하거나 범죄 혐의를 인지해 수사한 사건이 대상이다.",
-        "지난 10월2일 개정 형사소송법 시행으로 검사의 직접수사권과 보완수사권은 폐지됐다."
-      ],
-      "fullContent": "검찰청 폐지 후 한시 허용됐던 검사의 직접수사가 30일로 막을 내린다.\n피의자 조사 등을 모두 마쳤더라도 이날까지 기소 여부를 결정하지 못한 직접수사 사건은 중대범죄수사청(중수청)이나 경찰 등에 넘겨야 한다.\n법조계에 따르면 공소청 본청은 최근 일선 청에 처분하지 못한 직접수사 사건을 원칙적으로 이날까지 이송하라는 업무연락을 보냈다.\n검사가 고소·고발을 받아 직접 수사에 착수하거나 범죄 혐의를 인지해 수사한 사건이 대상이다.\n지난 10월2일 개정 형사소송법 시행으로 검사의 직접수사권과 보완수사권은 폐지됐다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026100209284448814_1790900924.jpg",
-      "keywords": [
-        "환율·채권",
-        "아시아경제",
-        "DailyBriefing"
-      ],
-      "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026123009082818718"
-    },
-    {
-      "id": "kr-09",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "09",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "우리금융, AI로 계열사 내부통제 점검…잠재위험 선제 대응",
-      "summary": "우리금융그룹이 인공지능(AI)을 활용해 계열사의 내부통제 활동을 점검하고 잠재위험을 사전에 파악하는 통합관리 체계를 구축했다.",
-      "keyPoints": [
-        "우리금융그룹이 인공지능(AI)을 활용해 계열사의 내부통제 활동을 점검하고 잠재위험을 사전에 파악하는 통합관리 체계를 구축했다.",
-        "금융권 제재 사례와 계열사별 업무 현황을 비교·분석해 유사한 금융사고 위험을 식별하고 필요한 점검과 개선조치까지 제안하는 방식이다.우리금융의 AI 기반 그룹 내부통제 통합관리 플랫폼 ‘우리 WON 컴플라이’ 특별점검 예시다.(사진...",
-        "보도 출처는 이데일리이며 주요 분류는 반도체·AI입니다.",
-        "핵심 주제는 '우리금융, AI로 계열사 내부통제 점검…잠재위험 선제 대응'으로 관련 동향과 시장 반응이 주목됩니다."
-      ],
-      "fullContent": "우리금융그룹이 인공지능(AI)을 활용해 계열사의 내부통제 활동을 점검하고 잠재위험을 사전에 파악하는 통합관리 체계를 구축했다.\n금융권 제재 사례와 계열사별 업무 현황을 비교·분석해 유사한 금융사고 위험을 식별하고 필요한 점검과 개선조치까지 제안하는 방식이다.우리금융의 AI 기반 그룹 내부통제 통합관리 플랫폼 ‘우리 WON 컴플라이’ 특별점검 예시다.(사진...\n보도 출처는 이데일리이며 주요 분류는 반도체·AI입니다.\n핵심 주제는 '우리금융, AI로 계열사 내부통제 점검…잠재위험 선제 대응'으로 관련 동향과 시장 반응이 주목됩니다.",
-      "image": "",
-      "keywords": [
-        "반도체·AI",
-        "이데일리",
-        "DailyBriefing"
-      ],
-      "source": "이데일리",
-      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03089766645683768"
-    },
-    {
-      "id": "kr-10",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "10",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "소비 덮친 고물가·고금리·주가 하락…가계 지갑 닫혔다(종합)",
-      "summary": "반도체 수출 호황에도 가계의 지갑은 좀처럼 열리지 않고 있다.",
-      "keyPoints": [
-        "반도체 수출 호황에도 가계의 지갑은 좀처럼 열리지 않고 있다.",
-        "누적된 고물가와 잇따른 금리 인상에 주가 하락까지 겹치면서 소비심리가 위축된 영향으로 풀이된다.지난달 국내 산업생산은 한 달 만에 반등했지만, 소비와 설비투자는 두 달 연속 뒷걸음질 쳤다.",
-        "특히 재화 소비는 코로나19 확산 초기 이후 6년 9개월 만에 전 부문에서 두 달 연속 감소했다.",
-        "보도 출처는 이데일리이며 주요 분류는 환율·채권입니다."
-      ],
-      "fullContent": "반도체 수출 호황에도 가계의 지갑은 좀처럼 열리지 않고 있다.\n누적된 고물가와 잇따른 금리 인상에 주가 하락까지 겹치면서 소비심리가 위축된 영향으로 풀이된다.지난달 국내 산업생산은 한 달 만에 반등했지만, 소비와 설비투자는 두 달 연속 뒷걸음질 쳤다.\n특히 재화 소비는 코로나19 확산 초기 이후 6년 9개월 만에 전 부문에서 두 달 연속 감소했다.\n보도 출처는 이데일리이며 주요 분류는 환율·채권입니다.",
-      "image": "",
-      "keywords": [
-        "환율·채권",
-        "이데일리",
-        "DailyBriefing"
-      ],
-      "source": "이데일리",
-      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03053686645683768"
-    },
-    {
-      "id": "kr-11",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "11",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "[신년사] 저축은행중앙회장 \"고금리 속 서민금융 확대…보안 강화\"",
-      "summary": "오화경 저축은행중앙회 회장은 30일 \"2027년도에는 시장금리 인상으로 커진 자금 조달 부담 속에서 생산적·포...",
-      "keyPoints": [
-        "오화경 저축은행중앙회 회장은 30일 \"2027년도에는 시장금리 인상으로 커진 자금 조달 부담 속에서 생산적·포...",
-        "자산규모별 차등 규제·신규 정책보증대출 도입 추진",
-        "오 회장은 이날 신년사에서 업권의 새로운 성장 기반을 갖추겠다며 \"자산규모에 따른 합리적 차등 규제 체계 도입을 추진하는 등 제도를 개선하고, 신규 정책보증대출 상품 도입을 추진해 서민금융 공급 여력을 늘리겠다\"고 전했다.",
-        "또 온랜딩 대출 등 조달 경로를 다양화하고, 디지털 금융 환경에 맞는 신규 사업 모델도 발굴하겠다고 부연했다.",
-        "업권 여러 회사를 덮친 사이버 위협에 대비해 \"차세대 전산 시스템을 안정적으로 구축하고, 외부의 위협에 대응할 수 있도록 정보보호체계를 강화하겠다\"고 강조했다."
-      ],
-      "fullContent": "오화경 저축은행중앙회 회장은 30일 \"2027년도에는 시장금리 인상으로 커진 자금 조달 부담 속에서 생산적·포...\n자산규모별 차등 규제·신규 정책보증대출 도입 추진\n오 회장은 이날 신년사에서 업권의 새로운 성장 기반을 갖추겠다며 \"자산규모에 따른 합리적 차등 규제 체계 도입을 추진하는 등 제도를 개선하고, 신규 정책보증대출 상품 도입을 추진해 서민금융 공급 여력을 늘리겠다\"고 전했다.\n또 온랜딩 대출 등 조달 경로를 다양화하고, 디지털 금융 환경에 맞는 신규 사업 모델도 발굴하겠다고 부연했다.\n업권 여러 회사를 덮친 사이버 위협에 대비해 \"차세대 전산 시스템을 안정적으로 구축하고, 외부의 위협에 대응할 수 있도록 정보보호체계를 강화하겠다\"고 강조했다.",
-      "image": "https://img.yna.co.kr/photo/cms/2023/12/30/16/PCM20231230000316002_P2.jpg",
-      "keywords": [
-        "환율·채권",
-        "연합뉴스",
-        "DailyBriefing"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230076700002"
-    },
-    {
-      "id": "kr-12",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "소비자원 \"전기차 휴대용 충전기, 멀티탭 연결 시 화재 위험\"",
-      "summary": "전기차 휴대용 충전기(ICCB)를 가정용 멀티탭에 연결해 사용하면 과열로 인한 화재 위험이 커지는 것으로 나타...",
-      "keyPoints": [
-        "전기차 휴대용 충전기(ICCB)를 가정용 멀티탭에 연결해 사용하면 과열로 인한 화재 위험이 커지는 것으로 나타...",
-        "노후 멀티탭 연결 30분 만에 연기 발생…벽면 콘센트 직접 연결해야",
-        "한국소비자원은 한국교통안전공단·서울소방재난본부와 함께 자동차 화재 예방을 위한 공동 캠페인을 실시한다고 30일 밝혔다.",
-        "한국교통안전공단이 2020∼2025년 수행한 자동차 화재 사고조사 데이터 280건을 분석한 결과 취급 부주의, 유지관리 소홀, 외부 장착물 개조 등 차량 사용·관리로 인해 발생한 화재가 전체의 31.4%(88건)를 차지했다.",
-        "특히 전용 충전시설 이용이 어려운 단독주택이나 노후 공동주택 등에서 전기차 휴대용 충전기를 가정용 일반 전원에 상시 연결해 사용하는 사례가 늘고 있다."
-      ],
-      "fullContent": "전기차 휴대용 충전기(ICCB)를 가정용 멀티탭에 연결해 사용하면 과열로 인한 화재 위험이 커지는 것으로 나타...\n노후 멀티탭 연결 30분 만에 연기 발생…벽면 콘센트 직접 연결해야\n한국소비자원은 한국교통안전공단·서울소방재난본부와 함께 자동차 화재 예방을 위한 공동 캠페인을 실시한다고 30일 밝혔다.\n한국교통안전공단이 2020∼2025년 수행한 자동차 화재 사고조사 데이터 280건을 분석한 결과 취급 부주의, 유지관리 소홀, 외부 장착물 개조 등 차량 사용·관리로 인해 발생한 화재가 전체의 31.4%(88건)를 차지했다.\n특히 전용 충전시설 이용이 어려운 단독주택이나 노후 공동주택 등에서 전기차 휴대용 충전기를 가정용 일반 전원에 상시 연결해 사용하는 사례가 늘고 있다.",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230057400030_02_i_P2.jpg",
-      "keywords": [
-        "반도체·AI",
-        "연합뉴스",
-        "DailyBriefing"
-      ],
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230057400030"
-    },
-    {
-      "id": "kr-13",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "13",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "[MK시그널] 전동공구 기업 스탠리 블랙 & 데커, 매수신호 발생",
-      "summary": "미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다.",
-      "keyPoints": [
-        "미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다.",
-        "MK시그널에 따르면 스탠리 블랙 & .."
-      ],
-      "fullContent": "미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다.\nMK시그널에 따르면 스탠리 블랙 & ..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.2920ddd2a60f44ce8ed7c1028f906d86_R.png",
-      "keywords": [
-        "환율·채권",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12245822"
-    },
-    {
-      "id": "kr-14",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "신영證 리서치 다섯번째 반성문… “의심에도 편견 있었다”",
-      "summary": "연구원 17명 ‘2026년 나의 실수’ 반도체 쏠림·금리에 전망 빗나가 이익 맞히고 주가 흐름 놓치기도 별세한 버핏 ‘겸손’ 다시 새겨신영증권 리서치센터가 30일 연구원 17명의 ..",
-      "keyPoints": [
-        "연구원 17명 ‘2026년 나의 실수’ 반도체 쏠림·금리에 전망 빗나가 이익 맞히고 주가 흐름 놓치기도 별세한 버핏 ‘겸손’ 다시 새겨신영증권 리서치센터가 30일 연구원 17명의 ..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
-        "입력 : 2026.12.30 09:58"
-      ],
-      "fullContent": "연구원 17명 ‘2026년 나의 실수’ 반도체 쏠림·금리에 전망 빗나가 이익 맞히고 주가 흐름 놓치기도 별세한 버핏 ‘겸손’ 다시 새겨신영증권 리서치센터가 30일 연구원 17명의 ..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n입력 : 2026.12.30 09:58",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.db97c5d3250f4a5da94f4da665b7ec15_R.png",
-      "keywords": [
-        "글로벌·산업",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12245819"
-    },
-    {
-      "id": "kr-15",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "15",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "반도체 내리는데 2차전지 강세…LG엔솔 4%대 상승 [코주부]",
-      "summary": "반도체 내리는데 2차전지 강세…LG엔솔 4%대 상승 [코주부]",
-      "keyPoints": [
-        "반도체 내리는데 2차전지 강세…LG엔솔 4%대 상승 [코주부]",
-        "중국 정부가 배터리 과잉 생산을 바로잡겠다고 밝히면서 국내 업체들이 반사이익을 볼 것이라는 기대가 커진 영향으로 풀이된다.",
-        "30일 한국거래소에 따르면 오전 9시 59분 기준 LG에너지솔루션은 전 거래일 대비 4.23% 오른 36만 9500원에 거래되고 있다.",
-        "에코프로비엠은 6.70% 상승한 11만 1400원, 에코프로는 5.98% 오른 7만 8000원을 기록 중이다.",
-        "같은 시각 삼성전자와 SK하이닉스는 각각 2.13%, 3.03% 내리고 있다."
-      ],
-      "fullContent": "반도체 내리는데 2차전지 강세…LG엔솔 4%대 상승 [코주부]\n중국 정부가 배터리 과잉 생산을 바로잡겠다고 밝히면서 국내 업체들이 반사이익을 볼 것이라는 기대가 커진 영향으로 풀이된다.\n30일 한국거래소에 따르면 오전 9시 59분 기준 LG에너지솔루션은 전 거래일 대비 4.23% 오른 36만 9500원에 거래되고 있다.\n에코프로비엠은 6.70% 상승한 11만 1400원, 에코프로는 5.98% 오른 7만 8000원을 기록 중이다.\n같은 시각 삼성전자와 SK하이닉스는 각각 2.13%, 3.03% 내리고 있다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20260721.c58502a65a7740f886e54d716eb391f6_P1.png",
-      "keywords": [
-        "반도체·AI",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20132488"
-    },
-    {
-      "id": "kr-16",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "16",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "미래에셋운용, 내년 ETF 투자 키워드 ‘SEVEN’ 제시",
-      "summary": "미래에셋운용, 내년 ETF 투자 키워드 ‘SEVEN’ 제시",
-      "keyPoints": [
-        "미래에셋운용, 내년 ETF 투자 키워드 ‘SEVEN’ 제시",
-        "미래에셋자산운용이 내년 상장지수펀드(ETF) 투자 전략으로 미국 대표지수 적립식 투자와 인공지능(AI) 생태계 확장에 따른 수혜 업종 발굴 등을 제시했다.",
-        "시장 변동성에 대응하면서 장기투자를 지속하고 국내 자본시장의 구조적 변화에도 주목해야 한다는 분석이다.",
-        "미래에셋자산운용은 2027년 ETF 투자 키워드로 ‘SEVEN’을 선정했다고 30일 밝혔다.",
-        "장기 자산 형성의 기본으로는 미국 대표지수 투자를 꼽았다."
-      ],
-      "fullContent": "미래에셋운용, 내년 ETF 투자 키워드 ‘SEVEN’ 제시\n미래에셋자산운용이 내년 상장지수펀드(ETF) 투자 전략으로 미국 대표지수 적립식 투자와 인공지능(AI) 생태계 확장에 따른 수혜 업종 발굴 등을 제시했다.\n시장 변동성에 대응하면서 장기투자를 지속하고 국내 자본시장의 구조적 변화에도 주목해야 한다는 분석이다.\n미래에셋자산운용은 2027년 ETF 투자 키워드로 ‘SEVEN’을 선정했다고 30일 밝혔다.\n장기 자산 형성의 기본으로는 미국 대표지수 투자를 꼽았다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.6f8fe4807c584bdcb560d281b3412758_P1.png",
-      "keywords": [
-        "거시·정책",
-        "서울경제 마켓시그널",
-        "DailyBriefing"
-      ],
-      "source": "서울경제 마켓시그널",
-      "url": "https://m.sedaily.com/article/20132485"
-    },
-    {
-      "id": "kr-17",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "17",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
       "title": "현대모비스, 중국 사업 탄력받는다…한국씨티은행과 ‘묶인 자금’ 활용길 열어",
       "summary": "中 해외 송금 문턱 낮추며 韓기업 자금운용 폭 넓어져 현대모비스·한국씨티 협업 톈진 시범사업 첫 승인받아중국 정부가 국경을 넘는 자금 이동을 죄던 외환 규제를 풀면서 현지에 진출한..",
       "keyPoints": [
@@ -6960,58 +7040,12 @@
       "fullContent": "中 해외 송금 문턱 낮추며 韓기업 자금운용 폭 넓어져 현대모비스·한국씨티 협업 톈진 시범사업 첫 승인받아중국 정부가 국경을 넘는 자금 이동을 죄던 외환 규제를 풀면서 현지에 진출한..\n입력 : 2026.12.30 10:02",
       "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.26e9957e661a4c6f95bf077376c18a26_R.png",
       "keywords": [
-        "글로벌·산업",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12245820"
-    },
-    {
-      "id": "kr-18",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "18",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "푸본현대생명, 양성종양부터 항암치료까지 보장 ‘100세까지 암케어보험’ 선봬",
-      "summary": "텔레마케팅 전용 상품 해약환급금 미지급형푸본현대생명은 암 전조 단계부터 주요 치료까지 폭넓게 보장하는 ‘푸본현대 100세까지 암케어보험(무배당)’을 내놓았다고 20일 밝혔다.",
-      "keyPoints": [
-        "텔레마케팅 전용 상품 해약환급금 미지급형푸본현대생명은 암 전조 단계부터 주요 치료까지 폭넓게 보장하는 ‘푸본현대 100세까지 암케어보험(무배당)’을 내놓았다고 20일 밝혔다.",
-        "입력 : 2026.12.30 09:07"
-      ],
-      "fullContent": "텔레마케팅 전용 상품 해약환급금 미지급형푸본현대생명은 암 전조 단계부터 주요 치료까지 폭넓게 보장하는 ‘푸본현대 100세까지 암케어보험(무배당)’을 내놓았다고 20일 밝혔다.\n입력 : 2026.12.30 09:07",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.1fdc735fc1ff4a838039c5da35934864_R.jpg",
-      "keywords": [
-        "증시·금융",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12245727"
-    },
-    {
-      "id": "kr-19",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "19",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
-      "summary": "11월 산업생산이 한 달 만에 증가세로 돌아섰지만, 소매 판매는 두 달 연속 감소했다.",
-      "keyPoints": [
-        "11월 산업생산이 한 달 만에 증가세로 돌아섰지만, 소매 판매는 두 달 연속 감소했다.",
-        "서비스 소비는 개선된 반면 상품 소비가 위축되는 등 소비 부문별로 엇갈린 흐름이 나타났다."
-      ],
-      "fullContent": "11월 산업생산이 한 달 만에 증가세로 돌아섰지만, 소매 판매는 두 달 연속 감소했다.\n서비스 소비는 개선된 반면 상품 소비가 위축되는 등 소비 부문별로 엇갈린 흐름이 나타났다.",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261019.8359575eb4484ef88ae0253c8ab317cd_R.jpg",
-      "keywords": [
         "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12245690"
+      "url": "https://www.mk.co.kr/news/economy/12245820"
     },
     {
       "id": "kr-20",
@@ -7020,24 +7054,23 @@
       "badgeNum": "20",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
-      "summary": "직원 인증정보 허점 파고들어 클라우드 침입 하이드로젠·카본 등 AI 모델 2종 코드 탈취 구글 “고객·학습 데이터 접근 흔적 없어” 美 FBI 수사 착수…AI 기술 탈취 경쟁 격화..",
+      "title": "푸본현대생명, 양성종양부터 항암치료까지 보장 ‘100세까지 암케어보험’ 선봬",
+      "summary": "텔레마케팅 전용 상품 해약환급금 미지급형푸본현대생명은 암 전조 단계부터 주요 치료까지 폭넓게 보장하는 ‘푸본현대 100세까지 암케어보험(무배당)’을 내놓았다고 20일 밝혔다.",
       "keyPoints": [
-        "직원 인증정보 허점 파고들어 클라우드 침입 하이드로젠·카본 등 AI 모델 2종 코드 탈취 구글 “고객·학습 데이터 접근 흔적 없어” 美 FBI 수사 착수…AI 기술 탈취 경쟁 격화..",
-        "커리어&컬처 구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
-        "구글이 해커의 공격을 받아 자사 인공지능(AI) 모델 ‘제미나이4’의 코드를 도난당했다.",
-        "글로벌 빅테크가 개발한 최첨단 AI 모델의 코드가 해킹으로 유출된 사실이 공개된 것은 이번이 처음에 가깝다.",
-        "AI 개발 경쟁이 치열해지면서 경쟁사의 기술을 빼내려는 시도가 잇따르는 가운데 세계 최고 수준의 보안 역량을 갖춘 구글마저 뚫리면서 AI 핵심 기술 유출에 대한 우려가 커지고 있다."
+        "텔레마케팅 전용 상품 해약환급금 미지급형푸본현대생명은 암 전조 단계부터 주요 치료까지 폭넓게 보장하는 ‘푸본현대 100세까지 암케어보험(무배당)’을 내놓았다고 20일 밝혔다.",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
+        "입력 : 2026.12.30 09:07"
       ],
-      "fullContent": "직원 인증정보 허점 파고들어 클라우드 침입 하이드로젠·카본 등 AI 모델 2종 코드 탈취 구글 “고객·학습 데이터 접근 흔적 없어” 美 FBI 수사 착수…AI 기술 탈취 경쟁 격화..\n커리어&컬처 구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난\n구글이 해커의 공격을 받아 자사 인공지능(AI) 모델 ‘제미나이4’의 코드를 도난당했다.\n글로벌 빅테크가 개발한 최첨단 AI 모델의 코드가 해킹으로 유출된 사실이 공개된 것은 이번이 처음에 가깝다.\nAI 개발 경쟁이 치열해지면서 경쟁사의 기술을 빼내려는 시도가 잇따르는 가운데 세계 최고 수준의 보안 역량을 갖춘 구글마저 뚫리면서 AI 핵심 기술 유출에 대한 우려가 커지고 있다.",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.2bd2800d1ef64bd2ad5da773b0f88dcc_R.png",
+      "fullContent": "텔레마케팅 전용 상품 해약환급금 미지급형푸본현대생명은 암 전조 단계부터 주요 치료까지 폭넓게 보장하는 ‘푸본현대 100세까지 암케어보험(무배당)’을 내놓았다고 20일 밝혔다.\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n입력 : 2026.12.30 09:07",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.1fdc735fc1ff4a838039c5da35934864_R.jpg",
       "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/it/12245656"
+      "url": "https://www.mk.co.kr/news/economy/12245727"
     },
     {
       "id": "gl-01",
@@ -7076,11 +7109,11 @@
       "keyPoints": [
         "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
         "By Osmond Chia Business reporter",
-        "Published 35 minutes ago",
+        "Published 30 December 2026, 01:21 GMT Updated 43 minutes ago",
         "Topic: Google says cutting-edge AI code stolen in Christmas hack."
       ],
-      "fullContent": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\nBy Osmond Chia Business reporter\nPublished 35 minutes ago\nTopic: Google says cutting-edge AI code stolen in Christmas hack.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
+      "fullContent": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\nBy Osmond Chia Business reporter\nPublished 30 December 2026, 01:21 GMT Updated 43 minutes ago\nTopic: Google says cutting-edge AI code stolen in Christmas hack.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
       "keywords": [
         "반도체·AI",
         "BBC Business",
@@ -7096,6 +7129,31 @@
       "badgeNum": "03",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "keyPoints": [
+        "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+        "By Rachita Prasad BBC News, Mumbai",
+        "Published 1 hour ago",
+        "Topic: India's biggest corporate feuds that went public in 2026."
+      ],
+      "fullContent": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.\nBy Rachita Prasad BBC News, Mumbai\nPublished 1 hour ago\nTopic: India's biggest corporate feuds that went public in 2026.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+      "keywords": [
+        "환율·채권",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-04",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "04",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
       "keyPoints": [
@@ -7106,36 +7164,12 @@
       "fullContent": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.\nBy Kevin Peachey Cost of living correspondent\nCost of living correspondent",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
       "keywords": [
-        "환율·채권",
+        "글로벌·산업",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-04",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "04",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "keyPoints": [
-        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-        "By Nadine Yousif and Osmond Chia",
-        "Published 27 December 2026 Updated 28 December 2026"
-      ],
-      "fullContent": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\nBy Nadine Yousif and Osmond Chia\nPublished 27 December 2026 Updated 28 December 2026",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "keywords": [
-        "반도체·AI",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "gl-05",
@@ -7403,14 +7437,14 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-      "summary": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
+      "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+      "summary": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
       "keyPoints": [
-        "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
+        "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
         "Source: Bloomberg Markets (거시·정책).",
-        "Topic: Modi’s Political Comeback Faces a Crucial Electoral Test in 2027."
+        "Topic: Pharma Leads India’s 2026 Winners as IT Takes a Hit."
       ],
-      "fullContent": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.\nSource: Bloomberg Markets (거시·정책).\nTopic: Modi’s Political Comeback Faces a Crucial Electoral Test in 2027.",
+      "fullContent": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.\nSource: Bloomberg Markets (거시·정책).\nTopic: Pharma Leads India’s 2026 Winners as IT Takes a Hit.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7418,26 +7452,27 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027"
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit"
     },
     {
       "id": "gl-17",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "17",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
-      "summary": "Asian stocks fell as the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the A...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "Stocks Pare Losses as Investors Rotate Out of Tech: Markets Wrap",
+      "summary": "Asian equities pared their losses as buying interest emerged in defensive stocks, offsetting declines in technology shares.",
       "keyPoints": [
-        "Asian stocks fell as the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the AI trade, which powered much of this year’s stock market rally.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Asian Equities Decline, Treasuries Hold Losses: Markets Wrap."
+        "Asian equities pared their losses as buying interest emerged in defensive stocks, offsetting declines in technology shares.",
+        "Treasuries steadied.",
+        "Source: Bloomberg Markets (증시·금융).",
+        "Topic: Stocks Pare Losses as Investors Rotate Out of Tech: Markets Wrap."
       ],
-      "fullContent": "Asian stocks fell as the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the AI trade, which powered much of this year’s stock market rally.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Asian Equities Decline, Treasuries Hold Losses: Markets Wrap.",
+      "fullContent": "Asian equities pared their losses as buying interest emerged in defensive stocks, offsetting declines in technology shares.\nTreasuries steadied.\nSource: Bloomberg Markets (증시·금융).\nTopic: Stocks Pare Losses as Investors Rotate Out of Tech: Markets Wrap.",
       "image": "",
       "keywords": [
-        "반도체·AI",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
@@ -7451,6 +7486,30 @@
       "badgeNum": "18",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "keyPoints": [
+        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+        "By Nadine Yousif and Osmond Chia",
+        "Published 27 December 2026 Updated 28 December 2026"
+      ],
+      "fullContent": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\nBy Nadine Yousif and Osmond Chia\nPublished 27 December 2026 Updated 28 December 2026",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "keywords": [
+        "반도체·AI",
+        "BBC Business",
+        "DailyBriefing"
+      ],
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "gl-19",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "19",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "keyPoints": [
@@ -7461,7 +7520,7 @@
       "fullContent": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\nBy Katie Silver , Asia Business Correspondent , Reporting from Singapore and Osmond Chia , Business reporter\nTopic: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
       "keywords": [
-        "반도체·AI",
+        "환율·채권",
         "BBC Business",
         "DailyBriefing"
       ],
@@ -7469,12 +7528,12 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "gl-19",
+      "id": "gl-20",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "19",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
+      "badgeNum": "20",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "keyPoints": [
@@ -7486,37 +7545,12 @@
       "fullContent": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.\nRail passengers have been asked not to travel in northern England on Sunday with \"severe disruption\" expected.\nNational Rail and London North Eastern Railway (LNER) have issued advisories warning of \"extremely busy\" services in the region and routes into Scotland.\nThe problems have been caused by a mixture of staffing shortages, engineering works and industrial action.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
       "keywords": [
-        "환율·채권",
-        "BBC Business",
-        "DailyBriefing"
-      ],
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "gl-20",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "20",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "keyPoints": [
-        "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-        "By Olivia Ireland and Tara Mewawalla",
-        "Published 26 December 2026",
-        "Topic: Boxing Day sales footfall down 11% year on year."
-      ],
-      "fullContent": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.\nBy Olivia Ireland and Tara Mewawalla\nPublished 26 December 2026\nTopic: Boxing Day sales footfall down 11% year on year.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-      "keywords": [
         "글로벌·산업",
         "BBC Business",
         "DailyBriefing"
       ],
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schedule": [
