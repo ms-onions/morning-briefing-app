@@ -1,20 +1,16 @@
 {
-  "updatedAt": "2027년 01월 01일(Fri) 00:00 KST",
+  "updatedAt": "2027년 01월 01일(Fri) 06:00 KST",
   "dateStr": "2027-01-01",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7263.93,
-      "diff": -67.51,
-      "pct": -0.92,
+      "price": 7265.61,
+      "diff": -65.83,
+      "pct": -0.9,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 7344.73
-          },
           {
             "date": "12-01",
             "value": 7404.2
@@ -101,7 +97,7 @@
           },
           {
             "date": "12-31",
-            "value": 7263.93
+            "value": 7265.61
           }
         ],
         "weekly": [
@@ -211,7 +207,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 7263.93
+            "value": 7265.61
           }
         ],
         "monthly": [
@@ -309,7 +305,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7263.93
+            "value": 7265.61
           }
         ]
       }
@@ -318,15 +314,11 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24454.96,
-      "diff": -274.86,
-      "pct": -1.11,
+      "price": 24493.17,
+      "diff": -236.65,
+      "pct": -0.96,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 24479.21
-          },
           {
             "date": "12-01",
             "value": 24800.05
@@ -413,7 +405,7 @@
           },
           {
             "date": "12-31",
-            "value": 24454.96
+            "value": 24493.17
           }
         ],
         "weekly": [
@@ -523,7 +515,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 24454.96
+            "value": 24493.17
           }
         ],
         "monthly": [
@@ -621,7 +613,7 @@
           },
           {
             "date": "2026-12",
-            "value": 24454.96
+            "value": 24493.17
           }
         ]
       }
@@ -630,15 +622,11 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 49506.38,
-      "diff": -456.13,
-      "pct": -0.91,
+      "price": 49520.78,
+      "diff": -441.73,
+      "pct": -0.88,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 50823.73
-          },
           {
             "date": "12-01",
             "value": 50935.33
@@ -725,7 +713,7 @@
           },
           {
             "date": "12-31",
-            "value": 49506.02
+            "value": 49520.78
           }
         ],
         "weekly": [
@@ -835,7 +823,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 49506.38
+            "value": 49520.78
           }
         ],
         "monthly": [
@@ -933,7 +921,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49506.02
+            "value": 49520.78
           }
         ]
       }
@@ -942,15 +930,11 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2621.91,
-      "diff": -23.27,
-      "pct": -0.88,
+      "price": 2621.44,
+      "diff": -23.74,
+      "pct": -0.9,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 2751.26
-          },
           {
             "date": "12-01",
             "value": 2766.06
@@ -1037,7 +1021,7 @@
           },
           {
             "date": "12-31",
-            "value": 2621.91
+            "value": 2621.44
           }
         ],
         "weekly": [
@@ -1147,7 +1131,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 2621.91
+            "value": 2621.44
           }
         ],
         "monthly": [
@@ -1245,7 +1229,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2621.91
+            "value": 2621.44
           }
         ]
       }
@@ -1253,10 +1237,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 41.3,
+      "score": 40.8,
       "prev": 44.4,
-      "diff": -3.1,
-      "pct": -6.98,
+      "diff": -3.6,
+      "pct": -8.11,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
@@ -1374,11 +1358,11 @@
           },
           {
             "date": "12-31",
-            "value": 41.5
+            "value": 40.8
           },
           {
             "date": "01-01",
-            "value": 41.3
+            "value": 40.8
           }
         ],
         "weekly": [
@@ -1580,9 +1564,9 @@
       }
     },
     "vix": {
-      "price": 17.93,
-      "diff": 1.11,
-      "pct": 6.6,
+      "price": 17.69,
+      "diff": 0.87,
+      "pct": 5.17,
       "history": {
         "daily": [
           {
@@ -1675,7 +1659,7 @@
           },
           {
             "date": "12-31",
-            "value": 17.93
+            "value": 17.69
           }
         ],
         "weekly": [
@@ -1785,7 +1769,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 17.93
+            "value": 17.69
           }
         ],
         "monthly": [
@@ -1883,15 +1867,15 @@
           },
           {
             "date": "2026-12",
-            "value": 17.93
+            "value": 17.69
           }
         ]
       }
     },
     "us10y": {
-      "price": 5.179,
-      "diff": 0.123,
-      "pct": 2.43,
+      "price": 5.2,
+      "diff": 0.144,
+      "pct": 2.85,
       "history": {
         "daily": [
           {
@@ -1984,7 +1968,7 @@
           },
           {
             "date": "12-31",
-            "value": 5.179
+            "value": 5.2
           }
         ],
         "weekly": [
@@ -2094,7 +2078,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 5.179
+            "value": 5.2
           }
         ],
         "monthly": [
@@ -2192,7 +2176,7 @@
           },
           {
             "date": "2026-12",
-            "value": 5.179
+            "value": 5.2
           }
         ]
       }
@@ -2293,7 +2277,7 @@
           },
           {
             "date": "12-31",
-            "value": 81.27
+            "value": 80.63
           }
         ],
         "weekly": [
@@ -2403,7 +2387,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 81.27
+            "value": 80.63
           }
         ],
         "monthly": [
@@ -2485,7 +2469,7 @@
           },
           {
             "date": "2026-12",
-            "value": 81.27
+            "value": 80.63
           }
         ]
       }
@@ -2586,7 +2570,7 @@
           },
           {
             "date": "12-31",
-            "value": 3603.2
+            "value": 3584.8
           }
         ],
         "weekly": [
@@ -2696,7 +2680,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 3603.2
+            "value": 3584.8
           }
         ],
         "monthly": [
@@ -2778,15 +2762,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3603.2
+            "value": 3584.8
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1328.44,
-      "diff": -2.11,
-      "pct": -0.16,
+      "price": 1331.06,
+      "diff": 0.51,
+      "pct": 0.04,
       "history": {
         "daily": [
           {
@@ -2879,7 +2863,7 @@
           },
           {
             "date": "12-31",
-            "value": 1328.44
+            "value": 1331.06
           }
         ],
         "weekly": [
@@ -2989,7 +2973,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 1328.44
+            "value": 1331.06
           }
         ],
         "monthly": [
@@ -3087,7 +3071,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1328.44
+            "value": 1331.06
           }
         ]
       }
@@ -3096,18 +3080,14 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 456.84,
-      "diff": -5.33,
-      "pct": -1.15,
-      "per": 23.84,
-      "pbr": 7.21,
+      "price": 457.31,
+      "diff": -4.86,
+      "pct": -1.05,
+      "per": 23.87,
+      "pbr": 7.22,
       "roe": 34.22,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 487.2
-          },
           {
             "date": "12-01",
             "value": 475.46
@@ -3194,7 +3174,7 @@
           },
           {
             "date": "12-31",
-            "value": 456.84
+            "value": 457.31
           }
         ],
         "weekly": [
@@ -3304,7 +3284,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 456.84
+            "value": 457.31
           }
         ],
         "monthly": [
@@ -3402,25 +3382,21 @@
           },
           {
             "date": "2026-12",
-            "value": 456.84
+            "value": 457.31
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 279.51,
-      "diff": -2.54,
-      "pct": -0.9,
-      "per": 14.61,
-      "pbr": 5.21,
+      "price": 281.25,
+      "diff": -0.8,
+      "pct": -0.28,
+      "per": 14.7,
+      "pbr": 5.24,
       "roe": 44.29,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 294.93
-          },
           {
             "date": "12-01",
             "value": 299.75
@@ -3507,7 +3483,7 @@
           },
           {
             "date": "12-31",
-            "value": 279.51
+            "value": 281.25
           }
         ],
         "weekly": [
@@ -3617,7 +3593,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 279.51
+            "value": 281.25
           }
         ],
         "monthly": [
@@ -3715,25 +3691,21 @@
           },
           {
             "date": "2026-12",
-            "value": 279.51
+            "value": 281.25
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 386.18,
-      "diff": -1.36,
-      "pct": -0.35,
-      "per": 429.09,
-      "pbr": 17.1,
+      "price": 389.99,
+      "diff": 2.45,
+      "pct": 0.63,
+      "per": 433.32,
+      "pbr": 17.27,
       "roe": 3.84,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 413.73
-          },
           {
             "date": "12-01",
             "value": 424.46
@@ -3820,7 +3792,7 @@
           },
           {
             "date": "12-31",
-            "value": 386.18
+            "value": 389.99
           }
         ],
         "weekly": [
@@ -3930,7 +3902,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 386.18
+            "value": 389.99
           }
         ],
         "monthly": [
@@ -4028,25 +4000,21 @@
           },
           {
             "date": "2026-12",
-            "value": 386.18
+            "value": 389.99
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 337.61,
-      "diff": -2.37,
-      "pct": -0.7,
-      "per": 37.6,
-      "pbr": 43.77,
+      "price": 337.33,
+      "diff": -2.65,
+      "pct": -0.78,
+      "per": 37.56,
+      "pbr": 43.74,
       "roe": 142.26,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 354.0
-          },
           {
             "date": "12-01",
             "value": 351.19
@@ -4133,7 +4101,7 @@
           },
           {
             "date": "12-31",
-            "value": 337.61
+            "value": 337.33
           }
         ],
         "weekly": [
@@ -4243,7 +4211,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 337.61
+            "value": 337.33
           }
         ],
         "monthly": [
@@ -4341,25 +4309,21 @@
           },
           {
             "date": "2026-12",
-            "value": 337.61
+            "value": 337.33
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 135.25,
-      "diff": -1.42,
-      "pct": -1.04,
-      "per": 14.53,
-      "pbr": 12.2,
+      "price": 134.85,
+      "diff": -1.82,
+      "pct": -1.33,
+      "per": 14.48,
+      "pbr": 12.17,
       "roe": 117.36,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 152.31
-          },
           {
             "date": "12-01",
             "value": 156.42
@@ -4446,7 +4410,7 @@
           },
           {
             "date": "12-31",
-            "value": 135.25
+            "value": 134.85
           }
         ],
         "weekly": [
@@ -4556,7 +4520,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 135.25
+            "value": 134.85
           }
         ],
         "monthly": [
@@ -4654,25 +4618,21 @@
           },
           {
             "date": "2026-12",
-            "value": 135.25
+            "value": 134.85
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 269.26,
-      "diff": -2.58,
-      "pct": -0.95,
-      "per": 21.75,
-      "pbr": 4.74,
+      "price": 270.02,
+      "diff": -1.82,
+      "pct": -0.67,
+      "per": 21.81,
+      "pbr": 4.76,
       "roe": 27.42,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 258.74
-          },
           {
             "date": "12-01",
             "value": 262.48
@@ -4759,7 +4719,7 @@
           },
           {
             "date": "12-31",
-            "value": 269.26
+            "value": 270.02
           }
         ],
         "weekly": [
@@ -4869,7 +4829,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 269.26
+            "value": 270.02
           }
         ],
         "monthly": [
@@ -4967,25 +4927,21 @@
           },
           {
             "date": "2026-12",
-            "value": 269.26
+            "value": 270.02
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 698.42,
-      "diff": -6.77,
-      "pct": -0.96,
-      "per": 23.83,
-      "pbr": 6.55,
+      "price": 703.13,
+      "diff": -2.06,
+      "pct": -0.29,
+      "per": 23.99,
+      "pbr": 6.6,
       "roe": 32.26,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 632.99
-          },
           {
             "date": "12-01",
             "value": 647.48
@@ -5072,7 +5028,7 @@
           },
           {
             "date": "12-31",
-            "value": 698.42
+            "value": 703.13
           }
         ],
         "weekly": [
@@ -5182,7 +5138,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 698.42
+            "value": 703.13
           }
         ],
         "monthly": [
@@ -5280,25 +5236,21 @@
           },
           {
             "date": "2026-12",
-            "value": 698.42
+            "value": 703.13
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 387.65,
-      "diff": -6.04,
-      "pct": -1.53,
-      "per": 41.64,
-      "pbr": 16.49,
+      "price": 386.85,
+      "diff": -6.84,
+      "pct": -1.74,
+      "per": 41.55,
+      "pbr": 16.45,
       "roe": 46.92,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 323.7
-          },
           {
             "date": "12-01",
             "value": 341.23
@@ -5385,7 +5337,7 @@
           },
           {
             "date": "12-31",
-            "value": 387.65
+            "value": 386.85
           }
         ],
         "weekly": [
@@ -5495,7 +5447,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 387.65
+            "value": 386.85
           }
         ],
         "monthly": [
@@ -5593,25 +5545,21 @@
           },
           {
             "date": "2026-12",
-            "value": 387.65
+            "value": 386.85
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 687.43,
-      "diff": -10.79,
-      "pct": -1.54,
-      "per": 6.2,
-      "pbr": 4.24,
+      "price": 680.03,
+      "diff": -18.19,
+      "pct": -2.61,
+      "per": 6.13,
+      "pbr": 4.19,
       "roe": 104.48,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 690.32
-          },
           {
             "date": "12-01",
             "value": 731.44
@@ -5698,7 +5646,7 @@
           },
           {
             "date": "12-31",
-            "value": 687.59
+            "value": 680.03
           }
         ],
         "weekly": [
@@ -5808,7 +5756,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 687.59
+            "value": 680.03
           }
         ],
         "monthly": [
@@ -5906,25 +5854,21 @@
           },
           {
             "date": "2026-12",
-            "value": 687.59
+            "value": 680.03
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 464.27,
-      "diff": -8.78,
-      "pct": -1.86,
-      "per": 99.2,
-      "pbr": 11.13,
+      "price": 466.37,
+      "diff": -6.68,
+      "pct": -1.41,
+      "per": 99.65,
+      "pbr": 11.18,
       "roe": 11.96,
       "history": {
         "daily": [
-          {
-            "date": "11-30",
-            "value": 427.78
-          },
           {
             "date": "12-01",
             "value": 463.7
@@ -6011,7 +5955,7 @@
           },
           {
             "date": "12-31",
-            "value": 464.27
+            "value": 466.37
           }
         ],
         "weekly": [
@@ -6121,7 +6065,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 464.27
+            "value": 466.37
           }
         ],
         "monthly": [
@@ -6219,7 +6163,7 @@
           },
           {
             "date": "2026-12",
-            "value": 464.31
+            "value": 466.37
           }
         ]
       }
@@ -6231,23 +6175,24 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "01",
-      "badgeTag": "Microsoft",
+      "badgeTag": "Tesla",
       "category": "반도체·AI",
-      "title": "Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows",
-      "summary": "The analyst believes Wall Street is underestimating Microsoft's cloud computing opportunity.",
+      "title": "Tesla debuts Optimus V3 in action",
+      "summary": "Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time, nine months after the company had planned to unv...",
       "keyPoints": [
-        "The analyst believes Wall Street is underestimating Microsoft's cloud computing opportunity.",
-        "Topic: Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows."
+        "Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time, nine months after the company had planned to unveil it.",
+        "Topic: Tesla debuts Optimus V3 in action.",
+        "Full article details are available via the original source link below."
       ],
-      "fullContent": "The analyst believes Wall Street is underestimating Microsoft's cloud computing opportunity.\nTopic: Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows.",
-      "image": "",
+      "fullContent": "Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time, nine months after the company had planned to unveil it.\nTopic: Tesla debuts Optimus V3 in action.\nFull article details are available via the original source link below.",
+      "image": "https://s.yimg.com/lo/mysterio/api/85e36b2064b2fb1d3dc71819c0cccfab00ac036b95203c7aa9083f1abcba9d51/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798739681778_7758.jpg_a7556ba877d14985677ba823eb851f4a275fe342bd392ab1fc8bfbdb125bf32c.jpg",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-microsoft-stock-153336225.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss"
     },
     {
       "id": "bt-02",
@@ -6256,22 +6201,24 @@
       "badgeNum": "02",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
-      "title": "How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
-      "summary": "Bitcoin lost about 44% of its value in 2026.",
+      "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+      "summary": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robota...",
       "keyPoints": [
-        "Bitcoin lost about 44% of its value in 2026.",
-        "Here’s what its biggest holders, from BlackRock to Tesla, did with their coins.",
-        "Topic: How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026."
+        "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robotaxi revenue separately.",
+        "Alphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2.",
+        "Tesla’s Robotaxi mileage is accelerating, but investors still don’t know what the fleet earns.",
+        "On December 29, Pacific time, Tesla’s official Robotaxi account announced on X :",
+        "“Robotaxi fleet has now driven over 20 million autonomous miles.”"
       ],
-      "fullContent": "Bitcoin lost about 44% of its value in 2026.\nHere’s what its biggest holders, from BlackRock to Tesla, did with their coins.\nTopic: How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026.",
-      "image": "",
+      "fullContent": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robotaxi revenue separately.\nAlphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2.\nTesla’s Robotaxi mileage is accelerating, but investors still don’t know what the fleet earns.\nOn December 29, Pacific time, Tesla’s official Robotaxi account announced on X :\n“Robotaxi fleet has now driven over 20 million autonomous miles.”",
+      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1787871902/images/6-17_12706611945/6-17_12706611945.png?_i=AA",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://www.thestreet.com/crypto/markets/how-microstrategy-blackrock-and-tesla-handled-bitcoin-crash-in-2026?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss"
     },
     {
       "id": "bt-03",
@@ -6280,48 +6227,49 @@
       "badgeNum": "03",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?",
-      "summary": "Microsoft has delivered a 52.2% gain over the past 5 years, yet the stock has recently cooled, which puts a fresh spotlight on a simple issue for i...",
+      "title": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
+      "summary": "NexusTek is one of 53 partners in the United States, and one of 100 worldwide, to hold the specialization on Microsoft MarketplaceDENVER, Dec.",
       "keyPoints": [
-        "Microsoft has delivered a 52.2% gain over the past 5 years, yet the stock has recently cooled, which puts a fresh spotlight on a simple issue for investors to weigh up, whether the current US$462.17 share price is supported by the cash the business can generate over time.",
-        "A 52.2% return over 5 years means anyone holding Microsoft for the long haul has seen meaningful value created on paper, so the key issue now is whether the underlying cash flows keep pace with that share price...",
-        "Topic: Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?."
+        "NexusTek is one of 53 partners in the United States, and one of 100 worldwide, to hold the specialization on Microsoft MarketplaceDENVER, Dec.",
+        "31, 2026 (GLOBE NEWSWIRE) -- NexusTek, a leading provider of secure, scalable IT solutions, today announced that it has earned the Microsoft Secure AI Productivity advanced specialization.",
+        "NexusTek is one of 53 U.S.",
+        "partners and one of 100 partners globally listed on Microsoft Marketplace with this specialization, setting it up to deliver even more busine"
       ],
-      "fullContent": "Microsoft has delivered a 52.2% gain over the past 5 years, yet the stock has recently cooled, which puts a fresh spotlight on a simple issue for investors to weigh up, whether the current US$462.17 share price is supported by the cash the business can generate over time.\nA 52.2% return over 5 years means anyone holding Microsoft for the long haul has seen meaningful value created on paper, so the key issue now is whether the underlying cash flows keep pace with that share price...\nTopic: Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?.",
-      "image": "https://s.yimg.com/lo/mysterio/api/4205389b03e9daf5966a72f44d3be0f854ed1910ad971c2406adc619eb0ee5e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2fb89ed01f3911d46e18d848163ce4ef.jpg",
+      "fullContent": "NexusTek is one of 53 partners in the United States, and one of 100 worldwide, to hold the specialization on Microsoft MarketplaceDENVER, Dec.\n31, 2026 (GLOBE NEWSWIRE) -- NexusTek, a leading provider of secure, scalable IT solutions, today announced that it has earned the Microsoft Secure AI Productivity advanced specialization.\nNexusTek is one of 53 U.S.\npartners and one of 100 partners globally listed on Microsoft Marketplace with this specialization, setting it up to deliver even more busine",
+      "image": "https://s.yimg.com/lo/mysterio/api/ded54316a9dd5c61c53b1a2a261100bd4807c35b67556bbbd6d0b10eac1b5296/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Ffcdbecb104a3189efdc265a29f9c9743.png",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-undervalued-ai-spending-150944278.html?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "04",
-      "badgeTag": "Tesla",
+      "badgeTag": "Microsoft",
       "category": "반도체·AI",
-      "title": "Whitney Tilson Lost Money Shorting Tesla More Than a Decade Ago. Now the Former Hedge Fund Manager Likes That the Stock Is Down 13% This Year",
-      "summary": "He once lost money betting against Elon Musk's company and called it a bad short at any price.",
+      "title": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
+      "summary": "7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion.",
       "keyPoints": [
-        "He once lost money betting against Elon Musk's company and called it a bad short at any price.",
-        "Now one value investor says a Dallas ride convinced him Tesla's ugly year is exactly what he wants to see.",
-        "By David Moadel Published December 31, 2026, 9:50am ET · 4 min read Market Movers desk.",
-        "Editor: David Moadel .",
-        "Published December 31, 2026, 9:50am ET · 4 min read"
+        "7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion.",
+        "In December 2025, NYU Stern professor Scott Galloway warned that the enormous financial expectations surrounding artificial intelligence could eventually require government intervention.",
+        "On the December 29, 2026, episode of Pivot , co-host Kara Swisher replayed that forecast.",
+        "“The next bailout is going to be the bailout of Sam Altman, Jensen Huang, Satya Nadella,” Galloway said in his original remarks.",
+        "“There is no way they can keep up with these expectations.”"
       ],
-      "fullContent": "He once lost money betting against Elon Musk's company and called it a bad short at any price.\nNow one value investor says a Dallas ride convinced him Tesla's ugly year is exactly what he wants to see.\nBy David Moadel Published December 31, 2026, 9:50am ET · 4 min read Market Movers desk.\nEditor: David Moadel .\nPublished December 31, 2026, 9:50am ET · 4 min read",
-      "image": "https://247wallst.com/wp-content/uploads/2025/01/GettyImages-1347936819-scaled.jpg",
+      "fullContent": "7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion.\nIn December 2025, NYU Stern professor Scott Galloway warned that the enormous financial expectations surrounding artificial intelligence could eventually require government intervention.\nOn the December 29, 2026, episode of Pivot , co-host Kara Swisher replayed that forecast.\n“The next bailout is going to be the bailout of Sam Altman, Jensen Huang, Satya Nadella,” Galloway said in his original remarks.\n“There is no way they can keep up with these expectations.”",
+      "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1793194111/images/serious-man-hands-clasped-computer-chip/serious-man-hands-clasped-computer-chip.png?_i=AA",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/31/whitney-tilson-lost-money-shorting-tesla-more-than-a-decade-ago-now-the-former-hedge-fund-manager-likes-that-the-stock-is-down-13-this-year/?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c&.tsrc=rss"
     },
     {
       "id": "bt-05",
@@ -6329,25 +6277,25 @@
       "regionLabel": "빅테크",
       "badgeNum": "05",
       "badgeTag": "Tesla",
-      "category": "거시·정책",
-      "title": "Who Will Use The 100,000 Robots Made Next Year?",
-      "summary": "Microsoft's AI chief says a wave of humanoid machines is coming, and the jobs at UPS, GM, and Amazon sit directly in its path.",
+      "category": "증시·금융",
+      "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+      "summary": "Key TakeawaysOn Dec.",
       "keyPoints": [
-        "Microsoft's AI chief says a wave of humanoid machines is coming, and the jobs at UPS, GM, and Amazon sit directly in its path.",
-        "The unemployment math shows how fast the economy could crack, and Elon Musk's forecast makes it look tame.",
-        "McIntyre Published December 31, 2026, 9:42am ET ┬Ę 2 min read ­ØĢÅ f",
-        "Published December 31, 2026, 9:42am ET ┬Ę 2 min read",
-        "SuleymanŌĆÖs robot comments, if correct, mean a new foundation for both productivity and unemployment."
+        "Key TakeawaysOn Dec.",
+        "30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks.",
+        "SpaceX ( SPCX ) has a new flagship AI model, or at least a new name for one.",
+        "29, Elon Musk said Grok 4.8 was “ just beta testing within SpaceX, Tesla and trusted partners .” A day later, he posted on X :",
+        "“The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better."
       ],
-      "fullContent": "Microsoft's AI chief says a wave of humanoid machines is coming, and the jobs at UPS, GM, and Amazon sit directly in its path.\nThe unemployment math shows how fast the economy could crack, and Elon Musk's forecast makes it look tame.\nMcIntyre Published December 31, 2026, 9:42am ET ┬Ę 2 min read ­ØĢÅ f\nPublished December 31, 2026, 9:42am ET ┬Ę 2 min read\nSuleymanŌĆÖs robot comments, if correct, mean a new foundation for both productivity and unemployment.",
-      "image": "https://247wallst.com/wp-content/uploads/2021/11/imageForEntry30-3Zl.jpg",
+      "fullContent": "Key TakeawaysOn Dec.\n30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks.\nSpaceX ( SPCX ) has a new flagship AI model, or at least a new name for one.\n29, Elon Musk said Grok 4.8 was “ just beta testing within SpaceX, Tesla and trusted partners .” A day later, he posted on X :\n“The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better.",
+      "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1798597719/images/elon-musk-seated-onstage-falcon-9-night-launch/elon-musk-seated-onstage-falcon-9-night-launch.png?_i=AA",
       "keywords": [
         "BigTech",
-        "거시·정책",
+        "증시·금융",
         "Yahoo Finance"
       ],
       "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/31/who-will-use-the-100000-robots-made-next-year/?.tsrc=rss"
+      "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss"
     },
     {
       "id": "bt-06",
@@ -6355,7 +6303,33 @@
       "regionLabel": "빅테크",
       "badgeNum": "06",
       "badgeTag": "Apple",
-      "category": "거시·정책",
+      "category": "반도체·AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "keyPoints": [
+        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "Vibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation.",
+        "(The startup had also spent $2 million acquiring the Anything.com domain in 2025.)",
+        "The Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December 2026.",
+        "The decision came after investors backed out of a planned funding round after co-founder and CEO Vishal Virani experienced a serious medical condition."
+      ],
+      "fullContent": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.\nVibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation.\n(The startup had also spent $2 million acquiring the Anything.com domain in 2025.)\nThe Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December 2026.\nThe decision came after investors backed out of a planned funding round after co-founder and CEO Vishal Virani experienced a serious medical condition.",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "keywords": [
+        "TechCrunch",
+        "반도체·AI",
+        "TechCrunch"
+      ],
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "id": "bt-07",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "07",
+      "badgeTag": "Apple",
+      "category": "반도체·AI",
       "title": "2026: a year in art on The Verge",
       "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake...",
       "keyPoints": [
@@ -6369,19 +6343,19 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
-        "거시·정책",
+        "반도체·AI",
         "The Verge"
       ],
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1063368/art-2026-best"
     },
     {
-      "id": "bt-07",
+      "id": "bt-08",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "07",
+      "badgeNum": "08",
       "badgeTag": "Meta",
-      "category": "반도체·AI",
+      "category": "환율·채권",
       "title": "2026’s biggest power play",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the C...",
       "keyPoints": [
@@ -6395,17 +6369,17 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
-        "반도체·AI",
+        "환율·채권",
         "The Verge"
       ],
       "source": "The Verge",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     },
     {
-      "id": "bt-08",
+      "id": "bt-09",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "08",
+      "badgeNum": "09",
       "badgeTag": "Amazon",
       "category": "반도체·AI",
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -6428,105 +6402,80 @@
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
     },
     {
-      "id": "bt-09",
+      "id": "bt-10",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "09",
+      "badgeNum": "10",
       "badgeTag": "Amazon",
       "category": "반도체·AI",
-      "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-      "summary": "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Tr...",
+      "title": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
+      "summary": "Tiger Global went opposite ways on two emerging-market e-commerce giants that collide in Brazil.",
       "keyPoints": [
-        "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Trainium AI chips help fuel momentum.",
-        "Yahoo Finance Executive Editor Brian Sozzi highlights three things he's watching to determine whether Amazon can build on its momentum and deliver another winning year for investors in 2027.",
-        "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027 Yahoo Finance Video and Brian Sozzi Thu, December 31, 2026 at 9:58 AM EST",
-        "Yahoo Finance Video and Brian Sozzi Thu, December 31, 2026 at 9:58 AM EST"
+        "Tiger Global went opposite ways on two emerging-market e-commerce giants that collide in Brazil.",
+        "One has the faster growth and cheaper valuation, the other carries thinner margins and heavier debt.",
+        "Which side of the bet looks riskier heading into 2027?",
+        "By David Beren Published December 31, 2026, 4:24pm ET · 3 min read 𝕏 f",
+        "Published December 31, 2026, 4:24pm ET · 3 min read"
       ],
-      "fullContent": "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Trainium AI chips help fuel momentum.\nYahoo Finance Executive Editor Brian Sozzi highlights three things he's watching to determine whether Amazon can build on its momentum and deliver another winning year for investors in 2027.\nAmazon is outperforming its hyperscaler rivals: 3 things to watch in 2027 Yahoo Finance Video and Brian Sozzi Thu, December 31, 2026 at 9:58 AM EST\nYahoo Finance Video and Brian Sozzi Thu, December 31, 2026 at 9:58 AM EST",
-      "image": "https://s.yimg.com/lo/mysterio/api/f6f4f037f33226f8a75bca3391232001f5804f88b93a03bdb5e8ff96993e888e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798729104300_5392.jpg_00d17f9822f6636ae5c94fbea4af4dcc434d064b899744c4589723a8dca5a973.jpg",
+      "fullContent": "Tiger Global went opposite ways on two emerging-market e-commerce giants that collide in Brazil.\nOne has the faster growth and cheaper valuation, the other carries thinner margins and heavier debt.\nWhich side of the bet looks riskier heading into 2027?\nBy David Beren Published December 31, 2026, 4:24pm ET · 3 min read 𝕏 f\nPublished December 31, 2026, 4:24pm ET · 3 min read",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/billionaire-chase-coleman-s-fund-cut-its-stake-in-featured-1798726002604.webp",
       "keywords": [
         "BigTech",
         "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-10",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "10",
-      "badgeTag": "NVIDIA",
-      "category": "환율·채권",
-      "title": "Samsung Made Almost as Much as Nvidia Last Quarter",
-      "summary": "Samsung just posted a record quarter that nearly matched Nvidia's, yet its stock suffered its worst stretch in 26 years.",
-      "keyPoints": [
-        "Samsung just posted a record quarter that nearly matched Nvidia's, yet its stock suffered its worst stretch in 26 years.",
-        "The reason lies in one chip business, and it shapes what Korea ETF holders actually own.",
-        "By Omor Ibne Ehsan Published December 31, 2026, 10:23am ET · 3 min read 𝕏 f",
-        "Published December 31, 2026, 10:23am ET · 3 min read",
-        "The record failed to lift the stock."
-      ],
-      "fullContent": "Samsung just posted a record quarter that nearly matched Nvidia's, yet its stock suffered its worst stretch in 26 years.\nThe reason lies in one chip business, and it shapes what Korea ETF holders actually own.\nBy Omor Ibne Ehsan Published December 31, 2026, 10:23am ET · 3 min read 𝕏 f\nPublished December 31, 2026, 10:23am ET · 3 min read\nThe record failed to lift the stock.",
-      "image": "https://247wallst.com/wp-content/uploads/2022/10/imageForEntry46-xg5.jpg",
-      "keywords": [
-        "BigTech",
-        "환율·채권",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://247wallst.com/investing/2026/12/31/samsung-made-almost-as-much-as-nvidia-last-quarter/?.tsrc=rss"
+      "url": "https://247wallst.com/investing/2026/12/31/billionaire-chase-colemans-fund-cut-its-stake-in-one-amazon-rival-by-43-and-increased-another-by-nearly-60/?.tsrc=rss"
     },
     {
       "id": "bt-11",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "11",
-      "badgeTag": "BigTech",
-      "category": "증시·금융",
-      "title": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban",
-      "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban.",
+      "badgeTag": "Broadcom",
+      "category": "반도체·AI",
+      "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+      "summary": "Broadcom (NasdaqGS: AVGO) and Marvell are facing severe supply constraints for AI data center chips produced by TSMC.",
       "keyPoints": [
-        "3 US auto stocks to watch after Trump's 15-year Chinese car ban.",
-        "Each gains a shielded home market but keeps China risk.",
-        "Topic: 3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban."
+        "Broadcom (NasdaqGS: AVGO) and Marvell are facing severe supply constraints for AI data center chips produced by TSMC.",
+        "Customers are reportedly being quoted delivery lead times of up to two years for certain Broadcom and Marvell AI accelerators.",
+        "The bottleneck is linked to limited high end capacity at TSMC and slower than expected expansion of advanced manufacturing facilities.",
+        "The extended Broadcom AI chip wait times matter, but investors should weigh them alongside the rest of the..."
       ],
-      "fullContent": "3 US auto stocks to watch after Trump's 15-year Chinese car ban.\nEach gains a shielded home market but keeps China risk.\nTopic: 3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban.",
-      "image": "",
+      "fullContent": "Broadcom (NasdaqGS: AVGO) and Marvell are facing severe supply constraints for AI data center chips produced by TSMC.\nCustomers are reportedly being quoted delivery lead times of up to two years for certain Broadcom and Marvell AI accelerators.\nThe bottleneck is linked to limited high end capacity at TSMC and slower than expected expansion of advanced manufacturing facilities.\nThe extended Broadcom AI chip wait times matter, but investors should weigh them alongside the rest of the...",
+      "image": "https://s.yimg.com/lo/mysterio/api/b89421f9011ece0273515ef1c718a79c56e17089f66ebaf3617c14ae7c298333/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F43ef39adaa15b6235cdf06c81bbbe758.jpg",
       "keywords": [
         "BigTech",
-        "증시·금융",
-        "Yahoo Finance"
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
       ],
-      "source": "Yahoo Finance",
-      "url": "https://beincrypto.com/3-us-auto-stocks-to-watch/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html?.tsrc=rss"
     },
     {
       "id": "bt-12",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "12",
-      "badgeTag": "BigTech",
+      "badgeTag": "AMD",
       "category": "반도체·AI",
-      "title": "Is Kalshi stacked against the little guy?",
-      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+      "summary": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors...",
       "keyPoints": [
-        "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-        "The messaging of prediction market Kalshi has been simple from the start.",
-        "It’s a place to trade, not gamble, and unlike sportsbooks, it doesn’t ban winners.",
-        "Kalshi flatly rejects the idea that its biggest traders have a leg up.",
-        "“There’s no structural advantage for any one counterparty,” spokeswoman Elisabeth Diana told the Journal."
+        "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate.",
+        "Over the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today.",
+        "Recent AI focused partnerships, software gains on existing GPUs, and record data center demand all feed into...",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI)."
       ],
-      "fullContent": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.\nThe messaging of prediction market Kalshi has been simple from the start.\nIt’s a place to trade, not gamble, and unlike sportsbooks, it doesn’t ban winners.\nKalshi flatly rejects the idea that its biggest traders have a leg up.\n“There’s no structural advantage for any one counterparty,” spokeswoman Elisabeth Diana told the Journal.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+      "fullContent": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate.\nOver the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today.\nRecent AI focused partnerships, software gains on existing GPUs, and record data center demand all feed into...\nSource: Yahoo Finance · Semi/AI (반도체·AI).",
+      "image": "https://s.yimg.com/lo/mysterio/api/088b4b683f15dc42d170c7411d95ae6dc0ad459f3f7e25db23768cb3b4ca20d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff1716bae095cc56d6b753ec29493a67a.jpg",
       "keywords": [
-        "TechCrunch",
+        "BigTech",
         "반도체·AI",
-        "TechCrunch"
+        "Yahoo Finance · Semi/AI"
       ],
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html?.tsrc=rss"
     },
     {
       "id": "bt-13",
@@ -6534,25 +6483,25 @@
       "regionLabel": "빅테크",
       "badgeNum": "13",
       "badgeTag": "BigTech",
-      "category": "환율·채권",
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging securit...",
+      "category": "증시·금융",
+      "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
+      "summary": "IonQ’s (IONQ) index inclusion is not why I’m Bullish on the stock, even if its recent rally suggests Wall Street is treating it like the main event.",
       "keyPoints": [
-        "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-        "Are we alright?",
-        "Is anyone alright?",
-        "After a bruising year in cybersecurity, not even the cybersecurity leaders are OK .",
-        "Thanks to a massive uptick in cyberattacks, 2026 has made clear that cyber is no longer a background concern."
+        "IonQ’s (IONQ) index inclusion is not why I’m Bullish on the stock, even if its recent rally suggests Wall Street is treating it like the main event.",
+        "The U.S.-based quantum computing company is set to join the S&P MidCap 400 Index before the market opens on January 4, 2027, per an S&P Dow Jones Indices press release on December 28.",
+        "This sent IONQ shares jumping 8.4% to close at $32.05 in regular trading on December 29, before adding another 5.8% to close at $33.92 on December 30, a roughly 15% tw",
+        "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock TipRanks Thu, December 31, 2026 at 3:07 PM EST • 6 min read",
+        "TipRanks Thu, December 31, 2026 at 3:07 PM EST • 6 min read"
       ],
-      "fullContent": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.\nAre we alright?\nIs anyone alright?\nAfter a bruising year in cybersecurity, not even the cybersecurity leaders are OK .\nThanks to a massive uptick in cyberattacks, 2026 has made clear that cyber is no longer a background concern.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
+      "fullContent": "IonQ’s (IONQ) index inclusion is not why I’m Bullish on the stock, even if its recent rally suggests Wall Street is treating it like the main event.\nThe U.S.-based quantum computing company is set to join the S&P MidCap 400 Index before the market opens on January 4, 2027, per an S&P Dow Jones Indices press release on December 28.\nThis sent IONQ shares jumping 8.4% to close at $32.05 in regular trading on December 29, before adding another 5.8% to close at $33.92 on December 30, a roughly 15% tw\nIonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock TipRanks Thu, December 31, 2026 at 3:07 PM EST • 6 min read\nTipRanks Thu, December 31, 2026 at 3:07 PM EST • 6 min read",
+      "image": "https://s.yimg.com/lo/mysterio/api/f5685e5bedc0ed0951978801813b243cd51137480b7a0a756352634135c1b266/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2Fc59ab982418ff45bc842295e1f2e73bf.png_up.jpg",
       "keywords": [
-        "TechCrunch",
-        "환율·채권",
-        "TechCrunch"
+        "BigTech",
+        "증시·금융",
+        "Yahoo Finance"
       ],
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html?.tsrc=rss"
     },
     {
       "id": "bt-14",
@@ -6560,25 +6509,25 @@
       "regionLabel": "빅테크",
       "badgeNum": "14",
       "badgeTag": "BigTech",
-      "category": "글로벌·산업",
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "category": "반도체·AI",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "keyPoints": [
-        "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-        "Geothermal energy has made tremendous strides in the last year, with startups drilling deeper into the earth, tapping ever hotter rocks in the quest for clean, 24/7 power.",
-        "The coming year is shaping up to be a breakout one for geothermal.",
-        "Little wonder that the tech industry, currently struggling to find power for its AI data centers, has rallied behind it.",
-        "Few companies tell the story of geothermal’s emergence better than Fervo Energy."
+        "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "AI might actually be coming up with new ideas now.",
+        "Credit where it’s due, though: humans still came up with the big questions.",
+        "And if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world.",
+        "His point is that even remixed ideas can be new, and that if that remix is useful, “then you have to see it as a new idea.”"
       ],
-      "fullContent": "Geothermal power made big strides in the past year, setting it up for a big 2027.\nGeothermal energy has made tremendous strides in the last year, with startups drilling deeper into the earth, tapping ever hotter rocks in the quest for clean, 24/7 power.\nThe coming year is shaping up to be a breakout one for geothermal.\nLittle wonder that the tech industry, currently struggling to find power for its AI data centers, has rallied behind it.\nFew companies tell the story of geothermal’s emergence better than Fervo Energy.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675",
+      "fullContent": "AI may be coming up with ideas of its own now, including a strange new kind of math.\nAI might actually be coming up with new ideas now.\nCredit where it’s due, though: humans still came up with the big questions.\nAnd if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world.\nHis point is that even remixed ideas can be new, and that if that remix is useful, “then you have to see it as a new idea.”",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
       "keywords": [
         "TechCrunch",
-        "글로벌·산업",
+        "반도체·AI",
         "TechCrunch"
       ],
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     },
     {
       "id": "bt-15",
@@ -6586,25 +6535,25 @@
       "regionLabel": "빅테크",
       "badgeNum": "15",
       "badgeTag": "BigTech",
-      "category": "증시·금융",
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "category": "글로벌·산업",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
       "keyPoints": [
-        "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-        "Got some holiday cash burning a hole in your pocket?",
-        "A smart ring is an investment, so choose one that suits your lifestyle and budget before you spend it.",
-        "I spent several months testing two of 2026’s biggest releases: the Oura Ring 5 and the RingConn Gen 3 .",
-        "There’s a lot to consider, from comfort and battery life to sleep tracking and health insights."
+        "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+        "In Brief Posted: 10:13 AM PST · December 31, 2026",
+        "Posted: 10:13 AM PST · December 31, 2026",
+        "10:13 AM PST · December 31, 2026",
+        "A lot of us spend New Year’s Eve thinking about fresh starts."
       ],
-      "fullContent": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.\nGot some holiday cash burning a hole in your pocket?\nA smart ring is an investment, so choose one that suits your lifestyle and budget before you spend it.\nI spent several months testing two of 2026’s biggest releases: the Oura Ring 5 and the RingConn Gen 3 .\nThere’s a lot to consider, from comfort and battery life to sleep tracking and health insights.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900",
+      "fullContent": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.\nIn Brief Posted: 10:13 AM PST · December 31, 2026\nPosted: 10:13 AM PST · December 31, 2026\n10:13 AM PST · December 31, 2026\nA lot of us spend New Year’s Eve thinking about fresh starts.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
       "keywords": [
         "TechCrunch",
-        "증시·금융",
+        "글로벌·산업",
         "TechCrunch"
       ],
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
     },
     {
       "id": "bt-16",
@@ -6612,31 +6561,57 @@
       "regionLabel": "빅테크",
       "badgeNum": "16",
       "badgeTag": "BigTech",
-      "category": "환율·채권",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG'...",
+      "category": "증시·금융",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "keyPoints": [
-        "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8.",
-        "Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Theft Auto VI .",
-        "Tossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resounding across the track.",
-        "Moving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend … Read the full story at The Verge.",
-        "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas Purists on both sides may scoff at its simulated engine noise, but this oil-cooled, axial-flux monster is the most convincing — and fun — EV performance experiment yet."
+        "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+        "The fusion industry had a gangbuster 2026, but future years could make it look tame by comparison if a pair of emerging trends take hold.",
+        "One member of the incoming class is Starforge , a company co-founded by Ana Koller, former diagnostic systems lead at Commonwealth Fusion Systems (CFS).",
+        "Her startup focuses on bringing costs down by planning for the manufacturability and maintenance of its reactors from day one.",
+        "“As a field, we keep designing our reactors as one of a kind, built on site."
       ],
-      "fullContent": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8.\nDialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Theft Auto VI .\nTossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resounding across the track.\nMoving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend … Read the full story at The Verge.\nMercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas Purists on both sides may scoff at its simulated engine noise, but this oil-cooled, axial-flux monster is the most convincing — and fun — EV performance experiment yet.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "fullContent": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.\nThe fusion industry had a gangbuster 2026, but future years could make it look tame by comparison if a pair of emerging trends take hold.\nOne member of the incoming class is Starforge , a company co-founded by Ana Koller, former diagnostic systems lead at Commonwealth Fusion Systems (CFS).\nHer startup focuses on bringing costs down by planning for the manufacturability and maintenance of its reactors from day one.\n“As a field, we keep designing our reactors as one of a kind, built on site.",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
       "keywords": [
-        "The Verge",
-        "환율·채권",
-        "The Verge"
+        "TechCrunch",
+        "증시·금융",
+        "TechCrunch"
       ],
-      "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
     },
     {
       "id": "bt-17",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "17",
+      "badgeTag": "BigTech",
+      "category": "거시·정책",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "summary": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026.",
+      "keyPoints": [
+        "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026.",
+        "| Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day.",
+        "\"We have determined that hosting the parade that day is not a safe or viable option,\" Rose Parade organizers determined on Wednesday.",
+        "The storm system has been supercharged by a record-breaking El Niño event , which - along with climate change - ha … Read the full story at The Verge.",
+        "What made California storms bad enough to postpone the Rose Parade This is no ordinary storm system."
+      ],
+      "fullContent": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026.\n| Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day.\n\"We have determined that hosting the parade that day is not a safe or viable option,\" Rose Parade organizers determined on Wednesday.\nThe storm system has been supercharged by a record-breaking El Niño event , which - along with climate change - ha … Read the full story at The Verge.\nWhat made California storms bad enough to postpone the Rose Parade This is no ordinary storm system.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "keywords": [
+        "The Verge",
+        "거시·정책",
+        "The Verge"
+      ],
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+    },
+    {
+      "id": "bt-18",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "18",
       "badgeTag": "BigTech",
       "category": "증시·금융",
       "title": "The best cars Ars Technica drove in 2026",
@@ -6659,10 +6634,10 @@
       "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
     },
     {
-      "id": "bt-18",
+      "id": "bt-19",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "18",
+      "badgeNum": "19",
       "badgeTag": "BigTech",
       "category": "거시·정책",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
@@ -6670,11 +6645,11 @@
       "keyPoints": [
         "But does the Grim Reaper really single out heavy metal drummers more than other band members?",
         "Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal.",
-        "(Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked the process.) Read full article Comments",
+        "(Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked through the process.) Read full article Comments",
         "DOI: BMJ, 2026.",
         "10.1136/bmj-2026-101536 ( About DOIs )."
       ],
-      "fullContent": "But does the Grim Reaper really single out heavy metal drummers more than other band members?\nInquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal.\n(Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked the process.) Read full article Comments\nDOI: BMJ, 2026.\n10.1136/bmj-2026-101536 ( About DOIs ).",
+      "fullContent": "But does the Grim Reaper really single out heavy metal drummers more than other band members?\nInquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal.\n(Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked through the process.) Read full article Comments\nDOI: BMJ, 2026.\n10.1136/bmj-2026-101536 ( About DOIs ).",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
       "keywords": [
         "Ars Technica",
@@ -6685,10 +6660,10 @@
       "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
     },
     {
-      "id": "bt-19",
+      "id": "bt-20",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "19",
+      "badgeNum": "20",
       "badgeTag": "BigTech",
       "category": "반도체·AI",
       "title": "6 App Settings I Changed for a Better New Year",
@@ -6707,29 +6682,6 @@
       ],
       "source": "WIRED",
       "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"
-    },
-    {
-      "id": "bt-20",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "20",
-      "badgeTag": "BigTech",
-      "category": "환율·채권",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "keyPoints": [
-        "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-        "Topic: Razer Basilisk V4 Pro Review: Excellent for Work and Play."
-      ],
-      "fullContent": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.\nTopic: Razer Basilisk V4 Pro Review: Excellent for Work and Play.",
-      "image": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG",
-      "keywords": [
-        "WIRED",
-        "환율·채권",
-        "WIRED"
-      ],
-      "source": "WIRED",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/"
     }
   ],
   "economyNews": [
@@ -6740,21 +6692,23 @@
       "badgeNum": "01",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
-      "summary": "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다.",
+      "title": "은퇴 코앞인데 ‘한달 310만원’ 어디서 나오나…적정 생활비라는데",
+      "summary": "국민연금 노후생활 인식 조사 최소한 月 230만5000원 필요 은퇴 시점 67.8세로 더 늦어져50대 이상 중고령자가 생각하는 부부의 한 달 적정 생활비는 310만원인 것으로 나..",
       "keyPoints": [
-        "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다.",
-        "입력 : 2026.12.31 18:00 업데이트 : 2026.12.31 19:04 닫기"
+        "국민연금 노후생활 인식 조사 최소한 月 230만5000원 필요 은퇴 시점 67.8세로 더 늦어져50대 이상 중고령자가 생각하는 부부의 한 달 적정 생활비는 310만원인 것으로 나..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문",
+        "입력 : 2027.01.01 06:14"
       ],
-      "fullContent": "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다.\n입력 : 2026.12.31 18:00 업데이트 : 2026.12.31 19:04 닫기",
-      "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01160105000001_L00.jpg",
+      "fullContent": "국민연금 노후생활 인식 조사 최소한 月 230만5000원 필요 은퇴 시점 67.8세로 더 늦어져50대 이상 중고령자가 생각하는 부부의 한 달 적정 생활비는 310만원인 것으로 나..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문\n입력 : 2027.01.01 06:14",
+      "image": "https://pimg.mk.co.kr/news/cms/202701/01/news-p.v1.20261231.37bee2942fe045a0b5e9be2318625283_R.png",
       "keywords": [
         "거시·정책",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12247195"
+      "url": "https://www.mk.co.kr/news/economy/12247571"
     },
     {
       "id": "kr-02",
@@ -6763,27 +6717,55 @@
       "badgeNum": "02",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "“생활비 월 78만원 줄어 좋아했더니”…자녀 떠난 집 저축액은 32% ‘뚝’ [데이터로 읽는 머니 무브]",
-      "summary": "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..",
+      "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
+      "summary": "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다.",
       "keyPoints": [
-        "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..",
-        "입력 : 2026.12.31 17:38"
+        "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다.",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
+        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
+        "입력 : 2026.12.31 18:00 업데이트 : 2026.12.31 19:04 닫기 지면 A5"
       ],
-      "fullContent": "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..\n입력 : 2026.12.31 17:38",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261230.ab919eb74f684ad28b7d66a7611d8a98_R.png",
+      "fullContent": "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다.\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n입력 : 2026.12.31 18:00 업데이트 : 2026.12.31 19:04 닫기 지면 A5",
+      "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01160105000001_L00.jpg",
       "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12247257"
+      "url": "https://www.mk.co.kr/news/economy/12247195"
     },
     {
       "id": "kr-03",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "03",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "김성환 “지구 온도 3℃ 상승 멀지않아…재생에너지와 원전 조화”",
+      "summary": "김성환 “지구 온도 3℃ 상승 멀지않아…재생에너지와 원전 조화”",
+      "keyPoints": [
+        "김성환 “지구 온도 3℃ 상승 멀지않아…재생에너지와 원전 조화”",
+        "김성환 기후에너지환경부 장관이 기후위기 대응을 위해 올해부터 에너지 생산·소비 체계와 산업·생활방식을 바꾸는 대전환을 본격화하겠다고 밝혔다.",
+        "조만간 발표할 12차 전력수급기본계획에는 재생에너지와 원전을 조화롭게 담겠다고 말했다.",
+        "김 장관은 1일 신년사에서 “지난해 11월에는 관측 이래 처음으로 지구 온도가 산업화 이전 대비 2℃ 상승했다는 관측 결과가 나왔다”며 말문을 열었다.",
+        "김 장관은 “아직 파리협정의 목표가 무너졌다고 할 수는 없지만 이 흐름을 꺾지 못하면 3℃ 상승의 세계도 멀지 않았다”고 경고했다."
+      ],
+      "fullContent": "김성환 “지구 온도 3℃ 상승 멀지않아…재생에너지와 원전 조화”\n김성환 기후에너지환경부 장관이 기후위기 대응을 위해 올해부터 에너지 생산·소비 체계와 산업·생활방식을 바꾸는 대전환을 본격화하겠다고 밝혔다.\n조만간 발표할 12차 전력수급기본계획에는 재생에너지와 원전을 조화롭게 담겠다고 말했다.\n김 장관은 1일 신년사에서 “지난해 11월에는 관측 이래 처음으로 지구 온도가 산업화 이전 대비 2℃ 상승했다는 관측 결과가 나왔다”며 말문을 열었다.\n김 장관은 “아직 파리협정의 목표가 무너졌다고 할 수는 없지만 이 흐름을 꺾지 못하면 3℃ 상승의 세계도 멀지 않았다”고 경고했다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/31/rcv.YNA.20261230.PYH2026123017260001300_P1.jpg",
+      "keywords": [
+        "환율·채권",
+        "서울경제",
+        "DailyBriefing"
+      ],
+      "source": "서울경제",
+      "url": "https://m.sedaily.com/article/20133304"
+    },
+    {
+      "id": "kr-04",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "04",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "AI에 대체된다고? “저희 월 900만원은 벌죠”…개발자 제치고 몸값 1위 오른 ‘이 직무’",
@@ -6804,32 +6786,6 @@
       ],
       "source": "서울경제",
       "url": "https://m.sedaily.com/article/20133330"
-    },
-    {
-      "id": "kr-04",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "04",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "김정관 “오늘의 성과가 내일의 경쟁력 되도록…정책 성공 기준은 국민 체감”",
-      "summary": "김정관 “오늘의 성과가 내일의 경쟁력 되도록…정책 성공 기준은 국민 체감”",
-      "keyPoints": [
-        "김정관 “오늘의 성과가 내일의 경쟁력 되도록…정책 성공 기준은 국민 체감”",
-        "김정관 산업통상부 장관이 “오늘의 성과가 내일의 경쟁력으로 확대되도록 하겠다”고 밝혔다.",
-        "반도체 호황에 힘입어 달성한 수출 1조 달러의 혜택이 수도권·비수도권, 대기업·중소기업을 가리지 않고 고루 돌아가도록 정책 노력을 기울이겠다는 이야기다.",
-        "김 장관은 31일 신년사를 통해 “지난 한 해를 돌아보면 어떻게 헤쳐왔나 생각만으로도 아직 간담이 서늘해진다”며 “통상의 격랑 속에서, 중동 전쟁의 포화 속에서, 인공지능(AI) 혁명의 대격변 속에서 ‘생존’ 두 글자가 머릿속에서 떠난 적이 없었다”고 말했다.",
-        "김 장관은 “수출 1조 달러를 달성했어도 경영난을 호소하는 기업이 있고 경제지표가 좋아져도 그 변화를 느끼지 못하는 국민들이 있다”며 “국민과 기업의 체감을 정책 성공의 판단 기준으로 삼겠다”고 강조했다."
-      ],
-      "fullContent": "김정관 “오늘의 성과가 내일의 경쟁력 되도록…정책 성공 기준은 국민 체감”\n김정관 산업통상부 장관이 “오늘의 성과가 내일의 경쟁력으로 확대되도록 하겠다”고 밝혔다.\n반도체 호황에 힘입어 달성한 수출 1조 달러의 혜택이 수도권·비수도권, 대기업·중소기업을 가리지 않고 고루 돌아가도록 정책 노력을 기울이겠다는 이야기다.\n김 장관은 31일 신년사를 통해 “지난 한 해를 돌아보면 어떻게 헤쳐왔나 생각만으로도 아직 간담이 서늘해진다”며 “통상의 격랑 속에서, 중동 전쟁의 포화 속에서, 인공지능(AI) 혁명의 대격변 속에서 ‘생존’ 두 글자가 머릿속에서 떠난 적이 없었다”고 말했다.\n김 장관은 “수출 1조 달러를 달성했어도 경영난을 호소하는 기업이 있고 경제지표가 좋아져도 그 변화를 느끼지 못하는 국민들이 있다”며 “국민과 기업의 체감을 정책 성공의 판단 기준으로 삼겠다”고 강조했다.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/31/rcv.YNA.20261231.PYH2026123108020001300_P1.jpg",
-      "keywords": [
-        "거시·정책",
-        "서울경제",
-        "DailyBriefing"
-      ],
-      "source": "서울경제",
-      "url": "https://m.sedaily.com/article/20133303"
     },
     {
       "id": "kr-05",
@@ -6890,50 +6846,50 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출 지원\"",
-      "summary": "오유경 식품의약품안전처장이 2027년 새해를 맞아 인공지능(AI)을 활용한 식의약 안전관리와 의료제품 허가·심사 혁신에 속도를 내겠다고 밝혔다.",
+      "title": "[신년사]김민석 \"성장의 과실 나누는 민생 최우선 정치 실현\"",
+      "summary": "김민석 더불어민주당 대표는 1일 \"민주당이 성장의 과실을 함께 나누는 민생 최우선 정치를 실현하겠다\"고 밝혔다.",
       "keyPoints": [
-        "오유경 식품의약품안전처장이 2027년 새해를 맞아 인공지능(AI)을 활용한 식의약 안전관리와 의료제품 허가·심사 혁신에 속도를 내겠다고 밝혔다.",
-        "국내 제약바이오 기업의 위탁개발생산(CDMO) 수출 지원을 본격화하고 실제 의료현장 데이터(RWD)를 활용한 허가·심사 체계 개선에도 나선다.",
-        "오 처장은 1일 신년사를 통해 \"2027년은 국민들이 실제 체감할 수 있는 정책 성과를 구현하기 위해 일상의 안심은 채우고 성장의 길은 넓히는 더 큰 도약을 하고자 한다\"며 ▲빈틈없는 안심 ▲함께하는 안전 ▲막힘없는 성장 등 3대 핵심 전략을 제시했",
-        "AI 에이전트 모니터링센터서 온라인 부당광고 실시간 감시 GMO 완전표시제 시행·임신중지 의약품 안전관리 강화",
-        "오유경 식품의약품안전처장 AD 원본보기 아이콘"
+        "김민석 더불어민주당 대표는 1일 \"민주당이 성장의 과실을 함께 나누는 민생 최우선 정치를 실현하겠다\"고 밝혔다.",
+        "김 대표는 2027년 신년사를 통해 \"일자리 창출, 주거 안정, 서민 금융 지원의 3대 민생 프로젝트와 함께, 5극 3특 국가 균형발전 전략, 3대 메가 프로젝트, AI대전환 등 이재명 정부의 국정과제들을 적극 뒷받침하겠다\"며 이같이 말했다.",
+        "그러면서 \"국민 가까이에서 민생을 세심히 살피며 국민이 체감하는 '모두의 성장'이 될 수 있도록 총력을 다하겠다\"고 했다.",
+        "그는 \"이재명 정부 3년차, 많은 성과가 민주 정부의 실력",
+        "일자리·주거·서민금융 3대 민생 프로젝트 \"국민이 체감하는 '모두의 성장'\""
       ],
-      "fullContent": "오유경 식품의약품안전처장이 2027년 새해를 맞아 인공지능(AI)을 활용한 식의약 안전관리와 의료제품 허가·심사 혁신에 속도를 내겠다고 밝혔다.\n국내 제약바이오 기업의 위탁개발생산(CDMO) 수출 지원을 본격화하고 실제 의료현장 데이터(RWD)를 활용한 허가·심사 체계 개선에도 나선다.\n오 처장은 1일 신년사를 통해 \"2027년은 국민들이 실제 체감할 수 있는 정책 성과를 구현하기 위해 일상의 안심은 채우고 성장의 길은 넓히는 더 큰 도약을 하고자 한다\"며 ▲빈틈없는 안심 ▲함께하는 안전 ▲막힘없는 성장 등 3대 핵심 전략을 제시했\nAI 에이전트 모니터링센터서 온라인 부당광고 실시간 감시 GMO 완전표시제 시행·임신중지 의약품 안전관리 강화\n오유경 식품의약품안전처장 AD 원본보기 아이콘",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026123121043364561_1798718673.jpg",
+      "fullContent": "김민석 더불어민주당 대표는 1일 \"민주당이 성장의 과실을 함께 나누는 민생 최우선 정치를 실현하겠다\"고 밝혔다.\n김 대표는 2027년 신년사를 통해 \"일자리 창출, 주거 안정, 서민 금융 지원의 3대 민생 프로젝트와 함께, 5극 3특 국가 균형발전 전략, 3대 메가 프로젝트, AI대전환 등 이재명 정부의 국정과제들을 적극 뒷받침하겠다\"며 이같이 말했다.\n그러면서 \"국민 가까이에서 민생을 세심히 살피며 국민이 체감하는 '모두의 성장'이 될 수 있도록 총력을 다하겠다\"고 했다.\n그는 \"이재명 정부 3년차, 많은 성과가 민주 정부의 실력\n일자리·주거·서민금융 3대 민생 프로젝트 \"국민이 체감하는 '모두의 성장'\"",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026102413325672801_1792816375.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026123121095399708"
+      "url": "https://view.asiae.co.kr/article/2026123119533833488"
     },
     {
       "id": "kr-08",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "08",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "[신년사]김영훈 노동장관 \"정년연장 더는 미룰 수 없어…세대 상생 고용 방안 마련\"",
-      "summary": "김영훈 고용노동부 장관은 2027년 정년연장과 인공지능(AI) 시대 일자리 전환, 노동시장 양극화 해소 등을 핵심 과제로 제시했다.",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "[신년사]장동혁 \"청년 거리로 나서지 않게 헌법·민주수호 \"",
+      "summary": "장동혁 국민의힘 대표는 1일 새해를 맞아 \"우리 청년, 우리 청소년이 다시는 거리로 나설 일이 없도록 만들고 행동으로 잘못된 정치를 바꾸겠다\"면서 \"무너진 법치를 다시 세우고 헌법과 민주주의를 수호하겠다\"고 했다.",
       "keyPoints": [
-        "김영훈 고용노동부 장관은 2027년 정년연장과 인공지능(AI) 시대 일자리 전환, 노동시장 양극화 해소 등을 핵심 과제로 제시했다.",
-        "특히 정년연장과 함께 임금체계와 노동시간, 직무를 재설계해 청년과 중장년이 함께 성장하는 상생 고용 방안을 마련하겠다고 밝혔다.",
-        "김 장관은 1일 발표한 2027년 신년사에서 \"정년연장은 더 이상 미룰 수 없는 과제\"라며 \"중장년의 소득 크레바스를 줄이고 동시에 청년들이 겪을 숙련 크레바스를 막아 청년이 암묵지를 이어받아 성장할 수 있는 기회를 만들어야 한다\"고 말했다.",
-        "이를 위해 국회의 입법 논의를 적",
-        "이를 위해 국회의 입법 논의를 적극적으로 뒷받침하고 범정부 '상생고용 추진단'을 통해 세대 간 상생 고용 방안을 마련하겠다는 계획이다."
+        "장동혁 국민의힘 대표는 1일 새해를 맞아 \"우리 청년, 우리 청소년이 다시는 거리로 나설 일이 없도록 만들고 행동으로 잘못된 정치를 바꾸겠다\"면서 \"무너진 법치를 다시 세우고 헌법과 민주주의를 수호하겠다\"고 했다.",
+        "장 대표는 이날 신년사를 통해 \"새해 국민의힘은 신발 끈을 다시 동여매고 국민 속으로 더 깊이 들어가겠다.",
+        "국민의 자유를 지키고 나라의 번영을 이끌고 미래세대의 희망찬 내일을 열겠다\"면서 이같이 밝혔다.",
+        "장 대표는 \"2027년 새해를 회복과 희망의 한 해로 만들겠다\"면서 \"국민의 삶을 다시 일으키고 대한민국의 민주주의를",
+        "장동혁 국민의힘 대표가 31일 서울 종로구 청와대 사랑채 분수대에서 열린 현장 최고위원회의에서 발언하고 있다."
       ],
-      "fullContent": "김영훈 고용노동부 장관은 2027년 정년연장과 인공지능(AI) 시대 일자리 전환, 노동시장 양극화 해소 등을 핵심 과제로 제시했다.\n특히 정년연장과 함께 임금체계와 노동시간, 직무를 재설계해 청년과 중장년이 함께 성장하는 상생 고용 방안을 마련하겠다고 밝혔다.\n김 장관은 1일 발표한 2027년 신년사에서 \"정년연장은 더 이상 미룰 수 없는 과제\"라며 \"중장년의 소득 크레바스를 줄이고 동시에 청년들이 겪을 숙련 크레바스를 막아 청년이 암묵지를 이어받아 성장할 수 있는 기회를 만들어야 한다\"고 말했다.\n이를 위해 국회의 입법 논의를 적\n이를 위해 국회의 입법 논의를 적극적으로 뒷받침하고 범정부 '상생고용 추진단'을 통해 세대 간 상생 고용 방안을 마련하겠다는 계획이다.",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026111310142998361_1794532469.jpg",
+      "fullContent": "장동혁 국민의힘 대표는 1일 새해를 맞아 \"우리 청년, 우리 청소년이 다시는 거리로 나설 일이 없도록 만들고 행동으로 잘못된 정치를 바꾸겠다\"면서 \"무너진 법치를 다시 세우고 헌법과 민주주의를 수호하겠다\"고 했다.\n장 대표는 이날 신년사를 통해 \"새해 국민의힘은 신발 끈을 다시 동여매고 국민 속으로 더 깊이 들어가겠다.\n국민의 자유를 지키고 나라의 번영을 이끌고 미래세대의 희망찬 내일을 열겠다\"면서 이같이 밝혔다.\n장 대표는 \"2027년 새해를 회복과 희망의 한 해로 만들겠다\"면서 \"국민의 삶을 다시 일으키고 대한민국의 민주주의를\n장동혁 국민의힘 대표가 31일 서울 종로구 청와대 사랑채 분수대에서 열린 현장 최고위원회의에서 발언하고 있다.",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026123109432063941_1798677800.jpg",
       "keywords": [
-        "거시·정책",
+        "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026123114413506720"
+      "url": "https://view.asiae.co.kr/article/2026123118094152942"
     },
     {
       "id": "kr-09",
@@ -6992,50 +6948,50 @@
       "badgeNum": "11",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-      "summary": "송미령 농림축산식품부 장관은 1일 \"농정 대전환의 성과를 구체화해 더 많은 농업인과 국민이 결실을 함께 누리는...",
+      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
+      "summary": "연간 기준 브렌트유 48%·WTI 41% 올라…5년 만에 최대 상승률",
       "keyPoints": [
-        "송미령 농림축산식품부 장관은 1일 \"농정 대전환의 성과를 구체화해 더 많은 농업인과 국민이 결실을 함께 누리는...",
-        "\"K-푸드 수출 확산 지원…농어촌 기본소득 36개 군으로 확대\"",
-        "송 장관은 신년사를 통해 \"정부 출범 3년 차인 올해는 '무엇을 바꿀 것인가'에서 나아가 '무엇이 달라졌는가', '얼마나 나아졌는가'에 답하는 해\"라며 5대 중점과제를 중심으로 현장에서 체감할 수 있는 성과를 내겠다고 말했다.",
-        "이를 위해 ▲ 기후 적응형 농업 전환 및 먹거리 공급체계 혁신 ▲ 농산업 혁신기업 지원 ▲ 농업인 소득·경영안전망 구축 ▲ 농촌 중심의 지역균형성장 ▲ 동물복지 정책 고도화 등을 제시했다.",
-        "송 장관은 \"식량안보법 제정을 추진하고, 평시 수급 상황점검부터 위기 대응까지 범정부 차원의 대응체계를 구축하겠다\"며 \"농림 위성과 인공지능(AI)을 활용해 농·축산물 수급 관리도 더욱 세밀하게 추진하겠다\"고 밝혔다."
+        "연간 기준 브렌트유 48%·WTI 41% 올라…5년 만에 최대 상승률",
+        "미국이 이란에 대한 공습을 재개하고 있다는 보도가 나오면서 중동 지정학적 위험이 부각된 영향이다.",
+        "런던 ICE 선물거래소에서 내년 3월 인도분 브렌트유 선물은 전장보다 3.79% 오른 배럴당 90.33달러에 마감했다.",
+        "뉴욕상업거래소에서 내년 2월 인도분 서부텍사스산원유(WTI)는 전장보다 5.91% 상승한 배럴당 80.87달러에 거래를 마쳤다.",
+        "WTI의 상승률은 지난 9월 10일 이후 최대 수준이다."
       ],
-      "fullContent": "송미령 농림축산식품부 장관은 1일 \"농정 대전환의 성과를 구체화해 더 많은 농업인과 국민이 결실을 함께 누리는...\n\"K-푸드 수출 확산 지원…농어촌 기본소득 36개 군으로 확대\"\n송 장관은 신년사를 통해 \"정부 출범 3년 차인 올해는 '무엇을 바꿀 것인가'에서 나아가 '무엇이 달라졌는가', '얼마나 나아졌는가'에 답하는 해\"라며 5대 중점과제를 중심으로 현장에서 체감할 수 있는 성과를 내겠다고 말했다.\n이를 위해 ▲ 기후 적응형 농업 전환 및 먹거리 공급체계 혁신 ▲ 농산업 혁신기업 지원 ▲ 농업인 소득·경영안전망 구축 ▲ 농촌 중심의 지역균형성장 ▲ 동물복지 정책 고도화 등을 제시했다.\n송 장관은 \"식량안보법 제정을 추진하고, 평시 수급 상황점검부터 위기 대응까지 범정부 차원의 대응체계를 구축하겠다\"며 \"농림 위성과 인공지능(AI)을 활용해 농·축산물 수급 관리도 더욱 세밀하게 추진하겠다\"고 밝혔다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/10/PYH2026091017580001300_P2.jpg",
+      "fullContent": "연간 기준 브렌트유 48%·WTI 41% 올라…5년 만에 최대 상승률\n미국이 이란에 대한 공습을 재개하고 있다는 보도가 나오면서 중동 지정학적 위험이 부각된 영향이다.\n런던 ICE 선물거래소에서 내년 3월 인도분 브렌트유 선물은 전장보다 3.79% 오른 배럴당 90.33달러에 마감했다.\n뉴욕상업거래소에서 내년 2월 인도분 서부텍사스산원유(WTI)는 전장보다 5.91% 상승한 배럴당 80.87달러에 거래를 마쳤다.\nWTI의 상승률은 지난 9월 10일 이후 최대 수준이다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101010800072_02_i_P2.jpg",
       "keywords": [
         "거시·정책",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231082300030"
+      "url": "https://www.yna.co.kr/view/AKR20270101010800072"
     },
     {
       "id": "kr-12",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "12",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
-      "summary": "김영훈 고용노동부 장관은 1일 국회의 법정 정년 연장 입법 논의를 적극적으로 지원하고 상생 고용 방안을 만들겠...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "summary": "지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...",
       "keyPoints": [
-        "김영훈 고용노동부 장관은 1일 국회의 법정 정년 연장 입법 논의를 적극적으로 지원하고 상생 고용 방안을 만들겠...",
-        "노란봉투법 시행 1년 맞아 교섭지원…상생 원청 인센티브 강화",
-        "김 장관은 이날 배포한 신년사에서 \"정년 연장은 더 이상 미룰 수 없는 과제\"라며 \"범정부 '상생 고용 추진단'을 통해 중장년의 경험은 더 오래 살리고 미래 세대는 그 경험을 이어받아 자라게 하는 상생 고용 방안을 마련하겠다\"고 말했다.",
-        "김 장관은 \"정년 연장과 함께 임금체계, 노동시간, 직무를 합리적으로 재설계해 중장년의 '소득 크레바스(공백)'를 줄여야 한다\"며 \"동시에 청년들의 '숙련 크레바스'도 막아 청년이 암묵지를 이어받고 성장할 기회를 만들어야 한다\"고 설명했다.",
-        "그는 나아가 \"인구·산업구조 변화에 적극 대응해 청년과 중장년, 수도권과 비수도권이 함께 일하고 성장하는 '세대·지역 상생 고용 프로젝트'를 추진하겠다\"며 청년 인공지능(AI) 첫 일자리 경력 지원사업, 'K-뉴딜 아카데미', 청년 일자리 도약장려금 등을 제시했다."
+        "지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...",
+        "지난해 5대 증권사 합산 순이익, 상반기 8조원→하반기 2조원 KRX 증권 지수 연간 3% 상승 그쳐…코스피 수익률 하회 3년만 올해 합산 순이익 전망치 7.5조…\"증시 불확실성·고금리 부담\"",
+        "증시 불확실성, 고금리 부담이 계속될 것으로 보이는 가운데 올해 지배주주 순이익도 지난해보다 24% 가까이 급감할 것으로 예상된다.",
+        "1일 코스콤CHECK에 따르면 미래에셋증권·한국금융지주·삼성증권·NH투자증권·키움증권 등 5대 증권사의 지난해 4분기 합산 지배주주 순이익(연결 기준) 컨센서스는 1조2천50억원으로 집계됐다.",
+        "전망대로라면 지난해 하반기 합산 지배주주 순이익은 약 2조80억원을 기록할 것으로 보인다."
       ],
-      "fullContent": "김영훈 고용노동부 장관은 1일 국회의 법정 정년 연장 입법 논의를 적극적으로 지원하고 상생 고용 방안을 만들겠...\n노란봉투법 시행 1년 맞아 교섭지원…상생 원청 인센티브 강화\n김 장관은 이날 배포한 신년사에서 \"정년 연장은 더 이상 미룰 수 없는 과제\"라며 \"범정부 '상생 고용 추진단'을 통해 중장년의 경험은 더 오래 살리고 미래 세대는 그 경험을 이어받아 자라게 하는 상생 고용 방안을 마련하겠다\"고 말했다.\n김 장관은 \"정년 연장과 함께 임금체계, 노동시간, 직무를 합리적으로 재설계해 중장년의 '소득 크레바스(공백)'를 줄여야 한다\"며 \"동시에 청년들의 '숙련 크레바스'도 막아 청년이 암묵지를 이어받고 성장할 기회를 만들어야 한다\"고 설명했다.\n그는 나아가 \"인구·산업구조 변화에 적극 대응해 청년과 중장년, 수도권과 비수도권이 함께 일하고 성장하는 '세대·지역 상생 고용 프로젝트'를 추진하겠다\"며 청년 인공지능(AI) 첫 일자리 경력 지원사업, 'K-뉴딜 아카데미', 청년 일자리 도약장려금 등을 제시했다.",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/24/PYH2026112407110001300_P2.jpg",
+      "fullContent": "지난해 상반기 8조원에 육박했던 국내 5대 증권사의 합산 지배주주 순이익이 하반기에는 2조원 안팎에 그칠 것으...\n지난해 5대 증권사 합산 순이익, 상반기 8조원→하반기 2조원 KRX 증권 지수 연간 3% 상승 그쳐…코스피 수익률 하회 3년만 올해 합산 순이익 전망치 7.5조…\"증시 불확실성·고금리 부담\"\n증시 불확실성, 고금리 부담이 계속될 것으로 보이는 가운데 올해 지배주주 순이익도 지난해보다 24% 가까이 급감할 것으로 예상된다.\n1일 코스콤CHECK에 따르면 미래에셋증권·한국금융지주·삼성증권·NH투자증권·키움증권 등 5대 증권사의 지난해 4분기 합산 지배주주 순이익(연결 기준) 컨센서스는 1조2천50억원으로 집계됐다.\n전망대로라면 지난해 하반기 합산 지배주주 순이익은 약 2조80억원을 기록할 것으로 보인다.",
+      "image": "https://img.yna.co.kr/photo/cms/2022/09/14/92/PCM20220914000092990_P2.jpg",
       "keywords": [
-        "거시·정책",
+        "증시·금융",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231108500530"
+      "url": "https://www.yna.co.kr/view/AKR20261231077600008"
     },
     {
       "id": "kr-13",
@@ -7044,21 +7000,22 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "'백상 주관' HLL중앙, 하이브가 품는다",
-      "summary": "연예기획사 하이브가 백상예술대상을 주관하고 패션 잡지 엘르 한국판을 내는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매각 우선협상대상자로 선정됐다.",
+      "title": "불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유",
+      "summary": "“台灣♡Jensen.” 지난 11월 16일 오후 6시, 대만의 상징 타이베이101 외벽에 하트가 등장했습니다.",
       "keyPoints": [
-        "연예기획사 하이브가 백상예술대상을 주관하고 패션 잡지 엘르 한국판을 내는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매각 우선협상대상자로 선정됐다.",
-        "하이브는 백상예술대상을 비롯한 .."
+        "“台灣♡Jensen.” 지난 11월 16일 오후 6시, 대만의 상징 타이베이101 외벽에 하트가 등장했습니다.",
+        "‘대만은 젠슨을 사랑한다’는 문구를 비롯해 ..",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 이코노미 > 글로벌 한중일 톺아보기 불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유 신윤재 기자 입력 : 2027.01.01 05:20 구글 검색 선호 추가 한중일 톺아보기 최신 글 AI 써도 되는 입시 vs 안경도 못 쓰는 시험장 … 세계는 양분됐다 일본시장 눈독 들이는 한국 톱 증권사 … ‘3000만 절세계좌’에 담긴 기회"
       ],
-      "fullContent": "연예기획사 하이브가 백상예술대상을 주관하고 패션 잡지 엘르 한국판을 내는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매각 우선협상대상자로 선정됐다.\n하이브는 백상예술대상을 비롯한 ..",
-      "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01110117000005_L00.jpg",
+      "fullContent": "“台灣♡Jensen.” 지난 11월 16일 오후 6시, 대만의 상징 타이베이101 외벽에 하트가 등장했습니다.\n‘대만은 젠슨을 사랑한다’는 문구를 비롯해 ..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 이코노미 > 글로벌 한중일 톺아보기 불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유 신윤재 기자 입력 : 2027.01.01 05:20 구글 검색 선호 추가 한중일 톺아보기 최신 글 AI 써도 되는 입시 vs 안경도 못 쓰는 시험장 … 세계는 양분됐다 일본시장 눈독 들이는 한국 톱 증권사 … ‘3000만 절세계좌’에 담긴 기회",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-a.v1.20261230.3aea7dd2a95c4c35bec7a5423e79e69f_R.png",
       "keywords": [
         "환율·채권",
         "매일경제 증권",
         "DailyBriefing"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12247140"
+      "url": "https://www.mk.co.kr/news/stock/12246976"
     },
     {
       "id": "kr-14",
@@ -7067,21 +7024,22 @@
       "badgeNum": "14",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "황성엽 “내년 대한민국 자본시장 ‘코리아 프리미엄’ 시대 열 것”",
-      "summary": "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다.",
+      "title": "“돈 아끼려고 마트 갔더니 입장료 내라?” … 전 세계 홀린 변호사의 장사법",
+      "summary": "코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다.",
       "keyPoints": [
-        "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다.",
-        "금투협은 31일 황성엽 회장의 .."
+        "코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다.",
+        "큰맘 먹고 소고기를 산 것도, 비싼 와인을 한 병 담은 것도 아닌데 말이다.",
+        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 이코노미 > 기업 흥부전 “돈 아끼려고 마트 갔더니 입장료 내라?” … 전 세계 홀린 변호사의 장사법 추동훈 기자 입력 : 2027.01.01 04:30 구글 검색 선호 추가 흥부전 최신 글 현대차도 베팅한 인도 시장 … 150조원 기부한 ‘인도 이병철’의 꿈 창업 후 ‘쫄딱’ 망했던 청년 … 토마토 하나로 세계인의 식탁을 점령"
       ],
-      "fullContent": "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다.\n금투협은 31일 황성엽 회장의 ..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20260409.6c78bacc29514fd48c4bdb8ac83d02bb_R.jpg",
+      "fullContent": "코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다.\n큰맘 먹고 소고기를 산 것도, 비싼 와인을 한 병 담은 것도 아닌데 말이다.\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 맞춤기사 핵심요약 추천질문 관련종목 AI해설 이코노미 > 기업 흥부전 “돈 아끼려고 마트 갔더니 입장료 내라?” … 전 세계 홀린 변호사의 장사법 추동훈 기자 입력 : 2027.01.01 04:30 구글 검색 선호 추가 흥부전 최신 글 현대차도 베팅한 인도 시장 … 150조원 기부한 ‘인도 이병철’의 꿈 창업 후 ‘쫄딱’ 망했던 청년 … 토마토 하나로 세계인의 식탁을 점령",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-a.v1.20261230.2b90a04b8ab646e38d71f376bffdbbbd_R.png",
       "keywords": [
         "글로벌·산업",
         "매일경제 증권",
         "DailyBriefing"
       ],
       "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/stock/12246897"
+      "url": "https://www.mk.co.kr/news/stock/12246977"
     },
     {
       "id": "kr-15",
@@ -7122,10 +7080,10 @@
         "◇삼성선물 ▷상무 △리테일영업본부장 김상훈",
         "◇삼성선물 <신규 임원 선임> ▷상무 △리테일영업본부장 김상훈",
         "변수연 기자 마켓시그널부 우리투자증권 유진투자증권, 세대 간 자산 이전 돕는 ‘가족안심 증여랩’ 출시",
-        "1 영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제 2 단독 “한은 세종으로 옮기면 정부 세입 5000억 이상 감소” 경제 3 영상 차승원도 “3년 넘게 안 먹어” 하나만 먹어도 ‘나트륨 폭발’…한국인 소울푸드 ‘이것’ 기업 4 영상 “너무 힘들어” 대장내시경 꺼렸는데 韓 연구진 일냈다…대변 DNA 검사 주목 기업 5 “나라에서 주는 건데 못 타면 바보” 10만원 내고 13만원 챙긴다…31일 전에 해야 할 ‘이것’ 사회",
+        "1 영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제 2 단독 “한은 세종으로 옮기면 정부 세입 5000억 이상 감소” 경제 3 영상 차승원도 “3년 넘게 안 먹어” 하나만 먹어도 ‘나트륨 폭발’…한국인 소울푸드 ‘이것’ 기업 4 영상 “너무 힘들어” 대장내시경 꺼렸는데 韓 연구진 일냈다…대변 DNA 검사 주목 기업 5 영상 한국 남자와 결혼했는데 “11개월째 같이 못 살아”…日 여성에게 무슨 일이 국제",
         "영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제"
       ],
-      "fullContent": "◇삼성선물 ▷상무 △리테일영업본부장 김상훈\n◇삼성선물 <신규 임원 선임> ▷상무 △리테일영업본부장 김상훈\n변수연 기자 마켓시그널부 우리투자증권 유진투자증권, 세대 간 자산 이전 돕는 ‘가족안심 증여랩’ 출시\n1 영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제 2 단독 “한은 세종으로 옮기면 정부 세입 5000억 이상 감소” 경제 3 영상 차승원도 “3년 넘게 안 먹어” 하나만 먹어도 ‘나트륨 폭발’…한국인 소울푸드 ‘이것’ 기업 4 영상 “너무 힘들어” 대장내시경 꺼렸는데 韓 연구진 일냈다…대변 DNA 검사 주목 기업 5 “나라에서 주는 건데 못 타면 바보” 10만원 내고 13만원 챙긴다…31일 전에 해야 할 ‘이것’ 사회\n영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제",
+      "fullContent": "◇삼성선물 ▷상무 △리테일영업본부장 김상훈\n◇삼성선물 <신규 임원 선임> ▷상무 △리테일영업본부장 김상훈\n변수연 기자 마켓시그널부 우리투자증권 유진투자증권, 세대 간 자산 이전 돕는 ‘가족안심 증여랩’ 출시\n1 영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제 2 단독 “한은 세종으로 옮기면 정부 세입 5000억 이상 감소” 경제 3 영상 차승원도 “3년 넘게 안 먹어” 하나만 먹어도 ‘나트륨 폭발’…한국인 소울푸드 ‘이것’ 기업 4 영상 “너무 힘들어” 대장내시경 꺼렸는데 韓 연구진 일냈다…대변 DNA 검사 주목 기업 5 영상 한국 남자와 결혼했는데 “11개월째 같이 못 살아”…日 여성에게 무슨 일이 국제\n영상 중국이 찍어내자 완전 ‘똥값’ 됐다…90% 싸게 파는 인조 다이아몬드에 속수무책 경제",
       "image": "https://static.sedaily.com/web/common/facebookblank.jpg",
       "keywords": [
         "거시·정책",
@@ -7142,6 +7100,29 @@
       "badgeNum": "17",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
+      "title": "“생활비 월 78만원 줄어 좋아했더니”…자녀 떠난 집 저축액은 32% ‘뚝’ [데이터로 읽는 머니 무브]",
+      "summary": "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..",
+      "keyPoints": [
+        "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..",
+        "입력 : 2026.12.31 17:38"
+      ],
+      "fullContent": "자녀 독립한 5060 가구 92곳 분석하니“애들만 다 키워놓으면 우리 노후 준비를 할 수 있지 않을까.” 자녀가 독립하면 매달 나가던 용돈과 교육비가 줄어든 만큼 부부의 노후를 위..\n입력 : 2026.12.31 17:38",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261230.ab919eb74f684ad28b7d66a7611d8a98_R.png",
+      "keywords": [
+        "글로벌·산업",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12247257"
+    },
+    {
+      "id": "kr-18",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "18",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "'전세의 월세화' 가속 … 서울 오피스텔 가격은 나홀로 상승",
       "summary": "금융비용 부담과 수요 위축으로 전국 오피스텔 기준시가가 4년 연속 하락했지만 서울은 오히려 상승했다.",
       "keyPoints": [
@@ -7151,7 +7132,7 @@
       "fullContent": "금융비용 부담과 수요 위축으로 전국 오피스텔 기준시가가 4년 연속 하락했지만 서울은 오히려 상승했다.\n서울에서 전세의 월세화 현상으로 월세가 가파르게 오르면서 오피스텔 가격도 강세..",
       "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01160104000001_L00.jpg",
       "keywords": [
-        "글로벌·산업",
+        "증시·금융",
         "매일경제",
         "DailyBriefing"
       ],
@@ -7159,10 +7140,10 @@
       "url": "https://www.mk.co.kr/news/economy/12247199"
     },
     {
-      "id": "kr-18",
+      "id": "kr-19",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "18",
+      "badgeNum": "19",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
       "title": "[표] 외국환율고시표",
@@ -7181,12 +7162,12 @@
       "url": "https://www.mk.co.kr/news/economy/12247191"
     },
     {
-      "id": "kr-19",
+      "id": "kr-20",
       "region": "domestic",
       "regionLabel": "국내",
-      "badgeNum": "19",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
+      "badgeNum": "20",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "[표] 당좌거래정지",
       "summary": "[표] 당좌거래정지",
       "keyPoints": [
@@ -7195,34 +7176,12 @@
       "fullContent": "[표] 당좌거래정지",
       "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01110110000010_L00.jpg",
       "keywords": [
-        "거시·정책",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12247192"
-    },
-    {
-      "id": "kr-20",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "20",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "[포토] 산은·기은, 서금원에 상록수 수익금 기부",
-      "summary": "[포토] 산은·기은, 서금원에 상록수 수익금 기부",
-      "keyPoints": [
-        "[포토] 산은·기은, 서금원에 상록수 수익금 기부"
-      ],
-      "fullContent": "[포토] 산은·기은, 서금원에 상록수 수익금 기부",
-      "image": "https://pimg.mk.co.kr/news/cms/202701/01/20270101_01110110000008_L00.jpg",
-      "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12247190"
+      "url": "https://www.mk.co.kr/news/economy/12247192"
     },
     {
       "id": "gl-01",
@@ -7235,10 +7194,10 @@
       "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
       "keyPoints": [
         "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-        "Published 25 minutes ago",
+        "Published 6 hours ago",
         "Topic: Why has the US banned Chinese cars?."
       ],
-      "fullContent": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?\nPublished 25 minutes ago\nTopic: Why has the US banned Chinese cars?.",
+      "fullContent": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?\nPublished 6 hours ago\nTopic: Why has the US banned Chinese cars?.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
       "keywords": [
         "거시·정책",
@@ -7259,10 +7218,10 @@
       "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
       "keyPoints": [
         "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-        "Published 3 hours ago",
+        "Published 9 hours ago",
         "Topic: From Gucci to Lululemon: How a boss's blunder can hurt a business."
       ],
-      "fullContent": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.\nPublished 3 hours ago\nTopic: From Gucci to Lululemon: How a boss's blunder can hurt a business.",
+      "fullContent": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.\nPublished 9 hours ago\nTopic: From Gucci to Lululemon: How a boss's blunder can hurt a business.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
       "keywords": [
         "반도체·AI",
@@ -7284,11 +7243,11 @@
       "keyPoints": [
         "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
         "By Dearbail Jordan , Business reporter and Faarea Masud , Business reporter",
-        "Published 31 December 2026, 08:11 GMT Updated 5 hours ago",
+        "Published 31 December 2026, 08:11 GMT Updated 09:21 GMT",
         "Topic: Household energy bills forecast to fall in spring - but by just 1%."
       ],
-      "fullContent": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.\nBy Dearbail Jordan , Business reporter and Faarea Masud , Business reporter\nPublished 31 December 2026, 08:11 GMT Updated 5 hours ago\nTopic: Household energy bills forecast to fall in spring - but by just 1%.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+      "fullContent": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.\nBy Dearbail Jordan , Business reporter and Faarea Masud , Business reporter\nPublished 31 December 2026, 08:11 GMT Updated 09:21 GMT\nTopic: Household energy bills forecast to fall in spring - but by just 1%.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
       "keywords": [
         "환율·채권",
         "BBC Business",
@@ -7309,10 +7268,10 @@
       "keyPoints": [
         "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
         "By Peter Hoskins Business reporter",
-        "Published 31 December 2026, 04:30 GMT Updated 8 hours ago",
+        "Published 31 December 2026, 04:30 GMT Updated 07:20 GMT",
         "Topic: Trump signs legislation to ban Chinese cars from US market."
       ],
-      "fullContent": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\nBy Peter Hoskins Business reporter\nPublished 31 December 2026, 04:30 GMT Updated 8 hours ago\nTopic: Trump signs legislation to ban Chinese cars from US market.",
+      "fullContent": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\nBy Peter Hoskins Business reporter\nPublished 31 December 2026, 04:30 GMT Updated 07:20 GMT\nTopic: Trump signs legislation to ban Chinese cars from US market.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
       "keywords": [
         "글로벌·산업",
@@ -7329,22 +7288,21 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran ‘locked and loaded’ after reports Trump i...",
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "summary": "Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%.",
       "keyPoints": [
-        "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran ‘locked and loaded’ after reports Trump is planning large-scale attack Today’s jump means the price of Brent crude has gained around 46% so far this year.",
-        "That would be its biggest annual rise since 2021, when it rose by 50%.",
-        "Topic: FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live."
+        "Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%.",
+        "Topic: FTSE 100 ends the year 10% up despite war and rising interest rates."
       ],
-      "fullContent": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran ‘locked and loaded’ after reports Trump is planning large-scale attack Today’s jump means the price of Brent crude has gained around 46% so far this year.\nThat would be its biggest annual rise since 2021, when it rose by 50%.\nTopic: FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live.",
-      "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d",
+      "fullContent": "Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%.\nTopic: FTSE 100 ends the year 10% up despite war and rising interest rates.",
+      "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
       "keywords": [
         "증시·금융",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
     },
     {
       "id": "gl-06",
@@ -7353,14 +7311,14 @@
       "badgeNum": "06",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Millions of UK households face ‘intolerable’ rise in energy bills",
-      "summary": "Price cap hike will wipe out government’s £100 energy support payments as typical gas and electricity bills climb by £440 a year Business live – la...",
+      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+      "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and...",
       "keyPoints": [
-        "Price cap hike will wipe out government’s £100 energy support payments as typical gas and electricity bills climb by £440 a year Business live – latest updates Energy bills jump: how to switch providers and is it worth it?",
-        "Millions of households are braced for an “intolerable” winter paying some of the highest gas charges on record, as the new year’s day rise in energy bills wipes out the government’s £100 energy support payments.",
-        "With UK costs now among the highest in any developed nation, the energy secretary vowed to take action and “go further to fix our energy market” and bring prices in line with Europe by restoring public control."
+        "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it?",
+        "Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in energy bills wipes out the government’s £100 energy support payments.",
+        "With UK costs now among the highest in any developed economy, the energy secretary, Miatta Fahnbulleh, vowed to take action and “go further to fix our energy market” and bring prices in line with Europe by restoring public control."
       ],
-      "fullContent": "Price cap hike will wipe out government’s £100 energy support payments as typical gas and electricity bills climb by £440 a year Business live – latest updates Energy bills jump: how to switch providers and is it worth it?\nMillions of households are braced for an “intolerable” winter paying some of the highest gas charges on record, as the new year’s day rise in energy bills wipes out the government’s £100 energy support payments.\nWith UK costs now among the highest in any developed nation, the energy secretary vowed to take action and “go further to fix our energy market” and bring prices in line with Europe by restoring public control.",
+      "fullContent": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it?\nMillions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in energy bills wipes out the government’s £100 energy support payments.\nWith UK costs now among the highest in any developed economy, the energy secretary, Miatta Fahnbulleh, vowed to take action and “go further to fix our energy market” and bring prices in line with Europe by restoring public control.",
       "image": "https://i.guim.co.uk/img/media/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/master/6577.jpg?width=140&quality=85&auto=format&fit=max&s=1476e05c00211d97f7648353e37a7826",
       "keywords": [
         "거시·정책",
@@ -7377,21 +7335,21 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automoti...",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "summary": "The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested ...",
       "keyPoints": [
-        "The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea .",
-        "Topic: Trump signs bill banning Chinese car sales in US until at least 2042."
+        "The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran.",
+        "Topic: Oil price jumps after Trump said to be weighing up fresh strikes on Iran."
       ],
-      "fullContent": "The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea .\nTopic: Trump signs bill banning Chinese car sales in US until at least 2042.",
-      "image": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
+      "fullContent": "The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran.\nTopic: Oil price jumps after Trump said to be weighing up fresh strikes on Iran.",
+      "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
       "keywords": [
         "반도체·AI",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
     },
     {
       "id": "gl-08",
@@ -7400,23 +7358,22 @@
       "badgeNum": "08",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-      "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane.",
+      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will ...",
       "keyPoints": [
-        "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane.",
-        "The 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemouth since 2025.",
-        "“I eventually had to let my home out for a year and rent in my new location,” she says of a financial balancing act that left her with a £300-a-month shortfall.",
-        "“The tenant then refused to leave … despite me telling him this was my plan when he moved in."
+        "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.",
+        "Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.",
+        "Topic: End of the payphone? BT to scrap charges at all 10,000 UK phone boxes."
       ],
-      "fullContent": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane.\nThe 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemouth since 2025.\n“I eventually had to let my home out for a year and rent in my new location,” she says of a financial balancing act that left her with a £300-a-month shortfall.\n“The tenant then refused to leave … despite me telling him this was my plan when he moved in.",
-      "image": "https://i.guim.co.uk/img/media/84fdbf3656c169746d1433f849b4b15246ab7b9c/500_29_3244_2597/master/3244.jpg?width=140&quality=85&auto=format&fit=max&s=d5c4478031a46b63c9d327fae2c4035e",
+      "fullContent": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.\nCalls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.\nTopic: End of the payphone? BT to scrap charges at all 10,000 UK phone boxes.",
+      "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6",
       "keywords": [
         "환율·채권",
         "The Guardian",
         "DailyBriefing"
       ],
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates"
+      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes"
     },
     {
       "id": "gl-09",
@@ -7518,22 +7475,21 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-      "summary": "The last time jobless claims were this low was in 1969, when the U.S.",
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
       "keyPoints": [
-        "The last time jobless claims were this low was in 1969, when the U.S.",
-        "population was much smaller.",
-        "Topic: U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.."
+        "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+        "Topic: Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026."
       ],
-      "fullContent": "The last time jobless claims were this low was in 1969, when the U.S.\npopulation was much smaller.\nTopic: U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news..",
-      "image": "https://images.mktw.net/im-68418490",
+      "fullContent": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security\nTopic: Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026.",
+      "image": "https://images.mktw.net/im-79525034",
       "keywords": [
         "환율·채권",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
     },
     {
       "id": "gl-14",
@@ -7542,44 +7498,44 @@
       "badgeNum": "14",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to tu...",
       "keyPoints": [
-        "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-        "Topic: Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way."
+        "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+        "Topic: Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.."
       ],
-      "fullContent": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.\nTopic: Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way.",
-      "image": "https://images.mktw.net/im-86912469",
+      "fullContent": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.\nTopic: Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback..",
+      "image": "https://images.mktw.net/im-65317343",
       "keywords": [
         "글로벌·산업",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
     },
     {
       "id": "gl-15",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "15",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-      "summary": "Critics are raising concerns about denials of care and lack of information about appeals.",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
       "keyPoints": [
-        "Critics are raising concerns about denials of care and lack of information about appeals.",
-        "Topic: Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations."
+        "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+        "Topic: My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?."
       ],
-      "fullContent": "Critics are raising concerns about denials of care and lack of information about appeals.\nTopic: Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations.",
-      "image": "https://images.mktw.net/im-63047451",
+      "fullContent": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”\nTopic: My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?.",
+      "image": "https://images.mktw.net/im-17085806",
       "keywords": [
-        "반도체·AI",
+        "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7588,15 +7544,14 @@
       "badgeNum": "16",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
-      "summary": "US stocks extended losses on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and o...",
+      "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+      "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, f...",
       "keyPoints": [
-        "US stocks extended losses on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran.",
-        "Advancing Treasury yields added to pressure on equities.",
-        "Source: Bloomberg Markets (증시·금융).",
-        "Topic: Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears."
+        "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran.",
+        "A spike in Treasury yields added to pressures.",
+        "Topic: Stocks Close Out Year With Worst Final Trading Day Since 2015."
       ],
-      "fullContent": "US stocks extended losses on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran.\nAdvancing Treasury yields added to pressure on equities.\nSource: Bloomberg Markets (증시·금융).\nTopic: Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears.",
+      "fullContent": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran.\nA spike in Treasury yields added to pressures.\nTopic: Stocks Close Out Year With Worst Final Trading Day Since 2015.",
       "image": "",
       "keywords": [
         "증시·금융",
@@ -7611,24 +7566,23 @@
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "17",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-      "summary": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fu...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
+      "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sec...",
       "keyPoints": [
-        "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
-        "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West."
+        "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+        "Topic: Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap."
       ],
-      "fullContent": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.\nSource: Bloomberg Markets (반도체·AI).\nTopic: BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West.",
+      "fullContent": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.\nTopic: Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap.",
       "image": "",
       "keywords": [
-        "반도체·AI",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
     },
     {
       "id": "gl-18",
@@ -7641,12 +7595,12 @@
       "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
       "keyPoints": [
         "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "Published 7 hours ago",
+        "Published 31 December 2026, 08:11 GMT",
+        "31 December 2026, 08:11 GMT",
         "The boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.",
-        "Billionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.",
-        "But they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations."
+        "Billionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year."
       ],
-      "fullContent": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.\nPublished 7 hours ago\nThe boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.\nBillionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.\nBut they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations.",
+      "fullContent": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.\nPublished 31 December 2026, 08:11 GMT\n31 December 2026, 08:11 GMT\nThe boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.\nBillionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
       "keywords": [
         "반도체·AI",
