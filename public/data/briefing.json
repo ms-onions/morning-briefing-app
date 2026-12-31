@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026년 12월 31일(Thu) 22:00 KST",
+  "updatedAt": "2026년 12월 31일(Thu) 23:00 KST",
   "dateStr": "2026-12-31",
   "indices": [
     {
       "id": "^GSPC",
       "name": "S&P 500",
       "sub": "대형주",
-      "price": 7331.44,
-      "diff": -61.96,
-      "pct": -0.84,
+      "price": 7286.19,
+      "diff": -45.25,
+      "pct": -0.62,
       "history": {
         "daily": [
           {
@@ -98,6 +98,10 @@
           {
             "date": "12-30",
             "value": 7331.44
+          },
+          {
+            "date": "12-31",
+            "value": 7286.35
           }
         ],
         "weekly": [
@@ -207,7 +211,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 7331.44
+            "value": 7286.35
           }
         ],
         "monthly": [
@@ -305,7 +309,7 @@
           },
           {
             "date": "2026-12",
-            "value": 7331.44
+            "value": 7286.19
           }
         ]
       }
@@ -314,9 +318,9 @@
       "id": "^IXIC",
       "name": "NASDAQ Composite",
       "sub": "기술주",
-      "price": 24729.82,
-      "diff": -206.51,
-      "pct": -0.83,
+      "price": 24551.32,
+      "diff": -178.5,
+      "pct": -0.72,
       "history": {
         "daily": [
           {
@@ -406,6 +410,10 @@
           {
             "date": "12-30",
             "value": 24729.82
+          },
+          {
+            "date": "12-31",
+            "value": 24551.32
           }
         ],
         "weekly": [
@@ -515,7 +523,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 24729.82
+            "value": 24551.32
           }
         ],
         "monthly": [
@@ -613,7 +621,7 @@
           },
           {
             "date": "2026-12",
-            "value": 24729.82
+            "value": 24551.32
           }
         ]
       }
@@ -622,9 +630,9 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 49962.51,
-      "diff": -493.43,
-      "pct": -0.98,
+      "price": 49640.02,
+      "diff": -322.49,
+      "pct": -0.65,
       "history": {
         "daily": [
           {
@@ -714,6 +722,10 @@
           {
             "date": "12-30",
             "value": 49962.51
+          },
+          {
+            "date": "12-31",
+            "value": 49640.02
           }
         ],
         "weekly": [
@@ -823,7 +835,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 49962.51
+            "value": 49640.02
           }
         ],
         "monthly": [
@@ -921,7 +933,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49962.51
+            "value": 49641.66
           }
         ]
       }
@@ -930,9 +942,9 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2645.18,
-      "diff": -41.15,
-      "pct": -1.53,
+      "price": 2632.05,
+      "diff": -13.13,
+      "pct": -0.5,
       "history": {
         "daily": [
           {
@@ -1022,6 +1034,10 @@
           {
             "date": "12-30",
             "value": 2645.18
+          },
+          {
+            "date": "12-31",
+            "value": 2631.99
           }
         ],
         "weekly": [
@@ -1131,7 +1147,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 2645.17
+            "value": 2632.05
           }
         ],
         "monthly": [
@@ -1229,7 +1245,7 @@
           },
           {
             "date": "2026-12",
-            "value": 2645.17
+            "value": 2631.99
           }
         ]
       }
@@ -1237,10 +1253,10 @@
   ],
   "macro": {
     "fearGreed": {
-      "score": 47.3,
+      "score": 47.5,
       "prev": 44.4,
-      "diff": 2.9,
-      "pct": 6.53,
+      "diff": 3.1,
+      "pct": 6.98,
       "label": "중립 (Neutral)",
       "history": {
         "daily": [
@@ -1354,15 +1370,15 @@
           },
           {
             "date": "12-30",
-            "value": 47.3
+            "value": 47.2
           },
           {
             "date": "12-31",
-            "value": 47.3
+            "value": 47.5
           },
           {
             "date": "12-31",
-            "value": 47.3
+            "value": 47.5
           }
         ],
         "weekly": [
@@ -1564,9 +1580,9 @@
       }
     },
     "vix": {
-      "price": 17.88,
-      "diff": 1.06,
-      "pct": 6.3,
+      "price": 18.05,
+      "diff": 1.23,
+      "pct": 7.31,
       "history": {
         "daily": [
           {
@@ -1659,7 +1675,7 @@
           },
           {
             "date": "12-31",
-            "value": 17.88
+            "value": 18.05
           }
         ],
         "weekly": [
@@ -1769,7 +1785,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 17.88
+            "value": 18.05
           }
         ],
         "monthly": [
@@ -1867,15 +1883,15 @@
           },
           {
             "date": "2026-12",
-            "value": 17.88
+            "value": 18.05
           }
         ]
       }
     },
     "us10y": {
-      "price": 5.146,
-      "diff": 0.09,
-      "pct": 1.78,
+      "price": 5.179,
+      "diff": 0.123,
+      "pct": 2.43,
       "history": {
         "daily": [
           {
@@ -1968,7 +1984,7 @@
           },
           {
             "date": "12-31",
-            "value": 5.146
+            "value": 5.179
           }
         ],
         "weekly": [
@@ -2078,7 +2094,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 5.146
+            "value": 5.179
           }
         ],
         "monthly": [
@@ -2176,7 +2192,7 @@
           },
           {
             "date": "2026-12",
-            "value": 5.146
+            "value": 5.179
           }
         ]
       }
@@ -2277,7 +2293,7 @@
           },
           {
             "date": "12-31",
-            "value": 80.71
+            "value": 80.39
           }
         ],
         "weekly": [
@@ -2387,7 +2403,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 80.71
+            "value": 80.39
           }
         ],
         "monthly": [
@@ -2469,7 +2485,7 @@
           },
           {
             "date": "2026-12",
-            "value": 80.71
+            "value": 80.39
           }
         ]
       }
@@ -2570,7 +2586,7 @@
           },
           {
             "date": "12-31",
-            "value": 3564.0
+            "value": 3583.6
           }
         ],
         "weekly": [
@@ -2680,7 +2696,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 3564.0
+            "value": 3583.6
           }
         ],
         "monthly": [
@@ -2762,15 +2778,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3564.0
+            "value": 3583.6
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1328.28,
-      "diff": -2.27,
-      "pct": -0.17,
+      "price": 1326.94,
+      "diff": -3.61,
+      "pct": -0.27,
       "history": {
         "daily": [
           {
@@ -2863,7 +2879,7 @@
           },
           {
             "date": "12-31",
-            "value": 1328.28
+            "value": 1327.13
           }
         ],
         "weekly": [
@@ -2973,7 +2989,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 1328.28
+            "value": 1326.94
           }
         ],
         "monthly": [
@@ -3071,7 +3087,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1328.28
+            "value": 1326.94
           }
         ]
       }
@@ -3080,11 +3096,11 @@
   "bigTech": [
     {
       "ticker": "MSFT",
-      "price": 462.17,
-      "diff": 0.33,
-      "pct": 0.07,
-      "per": 24.12,
-      "pbr": 7.3,
+      "price": 458.99,
+      "diff": -3.18,
+      "pct": -0.69,
+      "per": 23.96,
+      "pbr": 7.25,
       "roe": 34.22,
       "history": {
         "daily": [
@@ -3175,6 +3191,10 @@
           {
             "date": "12-30",
             "value": 462.17
+          },
+          {
+            "date": "12-31",
+            "value": 458.99
           }
         ],
         "weekly": [
@@ -3284,7 +3304,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 462.17
+            "value": 458.99
           }
         ],
         "monthly": [
@@ -3382,18 +3402,18 @@
           },
           {
             "date": "2026-12",
-            "value": 462.17
+            "value": 458.93
           }
         ]
       }
     },
     {
       "ticker": "GOOGL",
-      "price": 282.05,
-      "diff": -3.5,
-      "pct": -1.23,
-      "per": 14.74,
-      "pbr": 5.26,
+      "price": 280.68,
+      "diff": -1.37,
+      "pct": -0.49,
+      "per": 14.67,
+      "pbr": 5.23,
       "roe": 44.29,
       "history": {
         "daily": [
@@ -3484,6 +3504,10 @@
           {
             "date": "12-30",
             "value": 282.05
+          },
+          {
+            "date": "12-31",
+            "value": 280.68
           }
         ],
         "weekly": [
@@ -3593,7 +3617,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 282.05
+            "value": 280.68
           }
         ],
         "monthly": [
@@ -3691,18 +3715,18 @@
           },
           {
             "date": "2026-12",
-            "value": 282.05
+            "value": 280.68
           }
         ]
       }
     },
     {
       "ticker": "TSLA",
-      "price": 387.54,
-      "diff": 3.3,
-      "pct": 0.86,
-      "per": 430.6,
-      "pbr": 17.16,
+      "price": 387.25,
+      "diff": -0.29,
+      "pct": -0.07,
+      "per": 430.19,
+      "pbr": 17.14,
       "roe": 3.84,
       "history": {
         "daily": [
@@ -3793,6 +3817,10 @@
           {
             "date": "12-30",
             "value": 387.54
+          },
+          {
+            "date": "12-31",
+            "value": 387.25
           }
         ],
         "weekly": [
@@ -3902,7 +3930,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 387.54
+            "value": 387.17
           }
         ],
         "monthly": [
@@ -4000,18 +4028,18 @@
           },
           {
             "date": "2026-12",
-            "value": 387.54
+            "value": 387.17
           }
         ]
       }
     },
     {
       "ticker": "AAPL",
-      "price": 339.98,
-      "diff": -3.42,
-      "pct": -1.0,
-      "per": 37.86,
-      "pbr": 44.08,
+      "price": 337.95,
+      "diff": -2.03,
+      "pct": -0.6,
+      "per": 37.63,
+      "pbr": 43.82,
       "roe": 142.26,
       "history": {
         "daily": [
@@ -4102,6 +4130,10 @@
           {
             "date": "12-30",
             "value": 339.98
+          },
+          {
+            "date": "12-31",
+            "value": 337.95
           }
         ],
         "weekly": [
@@ -4211,7 +4243,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 339.98
+            "value": 337.95
           }
         ],
         "monthly": [
@@ -4309,18 +4341,18 @@
           },
           {
             "date": "2026-12",
-            "value": 339.98
+            "value": 337.95
           }
         ]
       }
     },
     {
       "ticker": "NVDA",
-      "price": 136.67,
-      "diff": -3.44,
-      "pct": -2.46,
-      "per": 14.68,
-      "pbr": 12.33,
+      "price": 135.61,
+      "diff": -1.06,
+      "pct": -0.78,
+      "per": 14.57,
+      "pbr": 12.24,
       "roe": 117.36,
       "history": {
         "daily": [
@@ -4411,6 +4443,10 @@
           {
             "date": "12-30",
             "value": 136.67
+          },
+          {
+            "date": "12-31",
+            "value": 135.61
           }
         ],
         "weekly": [
@@ -4520,7 +4556,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 136.67
+            "value": 135.61
           }
         ],
         "monthly": [
@@ -4618,18 +4654,18 @@
           },
           {
             "date": "2026-12",
-            "value": 136.67
+            "value": 135.61
           }
         ]
       }
     },
     {
       "ticker": "AMZN",
-      "price": 271.84,
-      "diff": -2.15,
-      "pct": -0.78,
-      "per": 21.96,
-      "pbr": 4.79,
+      "price": 269.27,
+      "diff": -2.57,
+      "pct": -0.94,
+      "per": 21.75,
+      "pbr": 4.74,
       "roe": 27.42,
       "history": {
         "daily": [
@@ -4720,6 +4756,10 @@
           {
             "date": "12-30",
             "value": 271.84
+          },
+          {
+            "date": "12-31",
+            "value": 269.27
           }
         ],
         "weekly": [
@@ -4829,7 +4869,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 271.84
+            "value": 269.27
           }
         ],
         "monthly": [
@@ -4927,18 +4967,18 @@
           },
           {
             "date": "2026-12",
-            "value": 271.84
+            "value": 269.27
           }
         ]
       }
     },
     {
       "ticker": "META",
-      "price": 705.19,
-      "diff": -16.88,
-      "pct": -2.34,
-      "per": 24.06,
-      "pbr": 6.62,
+      "price": 698.08,
+      "diff": -7.11,
+      "pct": -1.01,
+      "per": 23.82,
+      "pbr": 6.55,
       "roe": 32.26,
       "history": {
         "daily": [
@@ -5029,6 +5069,10 @@
           {
             "date": "12-30",
             "value": 705.19
+          },
+          {
+            "date": "12-31",
+            "value": 698.08
           }
         ],
         "weekly": [
@@ -5138,7 +5182,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 705.19
+            "value": 698.08
           }
         ],
         "monthly": [
@@ -5236,18 +5280,18 @@
           },
           {
             "date": "2026-12",
-            "value": 705.19
+            "value": 698.08
           }
         ]
       }
     },
     {
       "ticker": "AVGO",
-      "price": 393.69,
-      "diff": -4.29,
-      "pct": -1.08,
-      "per": 42.29,
-      "pbr": 16.74,
+      "price": 389.37,
+      "diff": -4.32,
+      "pct": -1.1,
+      "per": 41.82,
+      "pbr": 16.56,
       "roe": 46.92,
       "history": {
         "daily": [
@@ -5338,6 +5382,10 @@
           {
             "date": "12-30",
             "value": 393.69
+          },
+          {
+            "date": "12-31",
+            "value": 389.37
           }
         ],
         "weekly": [
@@ -5447,7 +5495,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 393.69
+            "value": 389.27
           }
         ],
         "monthly": [
@@ -5545,18 +5593,18 @@
           },
           {
             "date": "2026-12",
-            "value": 393.69
+            "value": 389.27
           }
         ]
       }
     },
     {
       "ticker": "MU",
-      "price": 698.22,
-      "diff": -14.13,
-      "pct": -1.98,
-      "per": 6.3,
-      "pbr": 4.3,
+      "price": 687.35,
+      "diff": -10.86,
+      "pct": -1.56,
+      "per": 6.2,
+      "pbr": 4.24,
       "roe": 104.48,
       "history": {
         "daily": [
@@ -5647,6 +5695,10 @@
           {
             "date": "12-30",
             "value": 698.22
+          },
+          {
+            "date": "12-31",
+            "value": 687.35
           }
         ],
         "weekly": [
@@ -5756,7 +5808,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 698.22
+            "value": 687.35
           }
         ],
         "monthly": [
@@ -5854,18 +5906,18 @@
           },
           {
             "date": "2026-12",
-            "value": 698.22
+            "value": 687.35
           }
         ]
       }
     },
     {
       "ticker": "AMD",
-      "price": 473.05,
-      "diff": -3.9,
-      "pct": -0.82,
-      "per": 101.08,
-      "pbr": 11.34,
+      "price": 465.19,
+      "diff": -7.86,
+      "pct": -1.66,
+      "per": 99.4,
+      "pbr": 11.16,
       "roe": 11.96,
       "history": {
         "daily": [
@@ -5956,6 +6008,10 @@
           {
             "date": "12-30",
             "value": 473.05
+          },
+          {
+            "date": "12-31",
+            "value": 465.19
           }
         ],
         "weekly": [
@@ -6065,7 +6121,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 473.05
+            "value": 465.19
           }
         ],
         "monthly": [
@@ -6163,7 +6219,7 @@
           },
           {
             "date": "2026-12",
-            "value": 473.05
+            "value": 465.19
           }
         ]
       }
@@ -6198,6 +6254,84 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "02",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+      "summary": "Say you are 60 and just retired from Microsoft.",
+      "keyPoints": [
+        "Say you are 60 and just retired from Microsoft.",
+        "Your 401(k), the retirement account your employer runs, holds $800,000 of Microsoft stock.",
+        "MSFT YTD -3.6% SPY YTD +8.2% QQQ YTD +9.6% Analyze MSFT →",
+        "You could roll it over.",
+        "That means moving it to an IRA, an account you open yourself."
+      ],
+      "fullContent": "Say you are 60 and just retired from Microsoft.\nYour 401(k), the retirement account your employer runs, holds $800,000 of Microsoft stock.\nMSFT YTD -3.6% SPY YTD +8.2% QQQ YTD +9.6% Analyze MSFT →\nYou could roll it over.\nThat means moving it to an IRA, an account you open yourself.",
+      "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/06/05011405/cloud-6181051_1920.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/msft/articles/640543/retiring-from-microsoft-don-t-roll-your-shares-over-yet/2026-12-31?.tsrc=rss"
+    },
+    {
+      "id": "bt-03",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "03",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
+      "summary": "Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure c...",
+      "keyPoints": [
+        "Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure customers haven't even started.",
+        "Does the math behind his bold range hold up?",
+        "By Omor Ibne Ehsan Published December 31, 2026, 8:52am ET · 4 min read 𝕏 f",
+        "Published December 31, 2026, 8:52am ET · 4 min read",
+        "Both ends of that range are above the record close of $555.80, set Wednesday, Nov."
+      ],
+      "fullContent": "Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure customers haven't even started.\nDoes the math behind his bold range hold up?\nBy Omor Ibne Ehsan Published December 31, 2026, 8:52am ET · 4 min read 𝕏 f\nPublished December 31, 2026, 8:52am ET · 4 min read\nBoth ends of that range are above the record close of $555.80, set Wednesday, Nov.",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/dan-ives-sees-up-to-51-upside-in-microsoft-from-he-featured-1798702684185-scaled.webp",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/?.tsrc=rss"
+    },
+    {
+      "id": "bt-04",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "04",
+      "badgeTag": "Tesla",
+      "category": "반도체·AI",
+      "title": "Musk: “Solid State Transformers Are the Future.” Tesla’s Powercore Wants a Piece of the AI Data Center Build",
+      "summary": "Key TakeawaysElon Musk replied “Solid state transformers are the future” to a post arguing that Tesla’s Powercore can decide how fast AI data cente...",
+      "keyPoints": [
+        "Key TakeawaysElon Musk replied “Solid state transformers are the future” to a post arguing that Tesla’s Powercore can decide how fast AI data centers get built.",
+        "Powercore puts a transformer, an inverter and a breaker in one unit.",
+        "Tesla ( TSLA ) unveiled Powercore on Nov.",
+        "17, and Elon Musk just took the pitch well beyond Tesla’s own battery sites.",
+        "Musk’s response ?"
+      ],
+      "fullContent": "Key TakeawaysElon Musk replied “Solid state transformers are the future” to a post arguing that Tesla’s Powercore can decide how fast AI data centers get built.\nPowercore puts a transformer, an inverter and a breaker in one unit.\nTesla ( TSLA ) unveiled Powercore on Nov.\n17, and Elon Musk just took the pitch well beyond Tesla’s own battery sites.\nMusk’s response ?",
+      "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1798597609/images/elon-musk-electric-car-charging/elon-musk-electric-car-charging.png?_i=AA",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-solid-state-transformers-are-the-future-teslas-powercore-wants-a-piece-of-the-ai-data-center-build?ref=yahoofinance&tlnk=yf-261231-894j6rwj&.tsrc=rss"
+    },
+    {
+      "id": "bt-05",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "05",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
@@ -6217,10 +6351,10 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html?.tsrc=rss"
     },
     {
-      "id": "bt-03",
+      "id": "bt-06",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "03",
+      "badgeNum": "06",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
       "title": "Why Rates Are The Wrong Guide To Microsoft Stock",
@@ -6243,36 +6377,10 @@
       "url": "https://www.trefis.com/stock/msft/articles/640754/why-rates-are-the-wrong-guide-to-microsoft-stock/2026-12-31?.tsrc=rss"
     },
     {
-      "id": "bt-04",
+      "id": "bt-07",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "04",
-      "badgeTag": "Google",
-      "category": "반도체·AI",
-      "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
-      "summary": "Cloud computing is a driving force behind all three.",
-      "keyPoints": [
-        "Cloud computing is a driving force behind all three.",
-        "Free Article Explore Premium Services",
-        "By Keithen Drury – Dec 31, 2026 at 7:25AM EST",
-        "Google Cloud is the third-largest cloud infrastructure platform, but it's growing faster than the other two leaders.",
-        "Amazon management projects strong, multiyear growth."
-      ],
-      "fullContent": "Cloud computing is a driving force behind all three.\nFree Article Explore Premium Services\nBy Keithen Drury – Dec 31, 2026 at 7:25AM EST\nGoogle Cloud is the third-largest cloud infrastructure platform, but it's growing faster than the other two leaders.\nAmazon management projects strong, multiyear growth.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c85a8dbc9e3397b3ab915335f30858c15e4ecb6-2120x1414.jpg&w=1200&op=resize",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/?.tsrc=rss"
-    },
-    {
-      "id": "bt-05",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "05",
+      "badgeNum": "07",
       "badgeTag": "Apple",
       "category": "거시·정책",
       "title": "2026: a year in art on The Verge",
@@ -6295,10 +6403,10 @@
       "url": "https://www.theverge.com/tech/1063368/art-2026-best"
     },
     {
-      "id": "bt-06",
+      "id": "bt-08",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "06",
+      "badgeNum": "08",
       "badgeTag": "Meta",
       "category": "반도체·AI",
       "title": "2026’s biggest power play",
@@ -6321,10 +6429,10 @@
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     },
     {
-      "id": "bt-07",
+      "id": "bt-09",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "07",
+      "badgeNum": "09",
       "badgeTag": "Amazon",
       "category": "반도체·AI",
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -6347,123 +6455,81 @@
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
     },
     {
-      "id": "bt-08",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "08",
-      "badgeTag": "Amazon",
-      "category": "반도체·AI",
-      "title": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
-      "summary": "NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026.",
-      "keyPoints": [
-        "NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026.",
-        "It also gave college athletes new ways to earn without an agent and added partners that help with mental health and money.",
-        "The work was built around the athletes who make up most college rosters but get no share of school revenue-sharing payments."
-      ],
-      "fullContent": "NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026.\nIt also gave college athletes new ways to earn without an agent and added partners that help with mental health and money.\nThe work was built around the athletes who make up most college rosters but get no share of school revenue-sharing payments.",
-      "image": "https://s.yimg.com/lo/mysterio/api/fa1d3a6e9181f4f24904a508c6f17916ecc1ad9ff9e1fd4e145c64db8807baa4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ffe2dd511017564ec7ed28fa1326d21c1.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://finance.yahoo.com/small-business/articles/nil-club-brought-subway-meta-134300711.html?.tsrc=rss"
-    },
-    {
-      "id": "bt-09",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "09",
-      "badgeTag": "Amazon",
-      "category": "반도체·AI",
-      "title": "Amazon Removes Some Ad-Pacing Metrics, Says Data Is Unreliable",
-      "summary": "As industry insiders struggle to find data within campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from...",
-      "keyPoints": [
-        "As industry insiders struggle to find data within campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.",
-        "Topic: Amazon Removes Some Ad-Pacing Metrics, Says Data Is Unreliable."
-      ],
-      "fullContent": "As industry insiders struggle to find data within campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.\nTopic: Amazon Removes Some Ad-Pacing Metrics, Says Data Is Unreliable.",
-      "image": "https://s3.amazonaws.com/media.mediapost.com/dam/cropped/2026/12/31/newcharttempdecember26-22_NiDhW94.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.mediapost.com/publications/article/420427/amazon-removes-some-ad-pacing-metrics-says-data-i.html?.tsrc=rss"
-    },
-    {
       "id": "bt-10",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "10",
-      "badgeTag": "Broadcom",
-      "category": "증시·금융",
-      "title": "One Mystery Customer Accounts for 68% of What Broadcom Is Owed",
-      "summary": "Broadcom's annual report hides a buyer it refuses to name, and that buyer's unpaid bills have ballooned in a single year.",
+      "badgeTag": "Apple",
+      "category": "반도체·AI",
+      "title": "What Apple needs to do — and not just say — about AI in 2027",
+      "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years.",
       "keyPoints": [
-        "Broadcom's annual report hides a buyer it refuses to name, and that buyer's unpaid bills have ballooned in a single year.",
-        "Wall Street shrugged, but the next filing could decide whether the calm was justified.",
-        "By Omor Ibne Ehsan Published December 31, 2026, 8:37am ET · 3 min read 𝕏 f",
-        "Published December 31, 2026, 8:37am ET · 3 min read",
-        "Receivables also grew faster than sales."
+        "On its last earnings call, Apple talked about artificial intelligence more than it has in years.",
+        "In 2027, the tech giant will have to prove it can do more than talk.",
+        "Source: Yahoo Finance · Semi/AI (반도체·AI).",
+        "Topic: What Apple needs to do — and not just say — about AI in 2027."
       ],
-      "fullContent": "Broadcom's annual report hides a buyer it refuses to name, and that buyer's unpaid bills have ballooned in a single year.\nWall Street shrugged, but the next filing could decide whether the calm was justified.\nBy Omor Ibne Ehsan Published December 31, 2026, 8:37am ET · 3 min read 𝕏 f\nPublished December 31, 2026, 8:37am ET · 3 min read\nReceivables also grew faster than sales.",
-      "image": "https://247wallst.com/wp-content/uploads/2022/03/imageForEntry28-Acg.jpg",
+      "fullContent": "On its last earnings call, Apple talked about artificial intelligence more than it has in years.\nIn 2027, the tech giant will have to prove it can do more than talk.\nSource: Yahoo Finance · Semi/AI (반도체·AI).\nTopic: What Apple needs to do — and not just say — about AI in 2027.",
+      "image": "https://s.yimg.com/lo/mysterio/api/4833c4ca793a63133bef961f1fb3dfd25d7dee17767c92ce361660fbe3fa2e3e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2023-09%2Fb1bad380-58b5-11ee-97ff-e96a9e358278",
       "keywords": [
         "BigTech",
-        "증시·금융",
+        "반도체·AI",
         "Yahoo Finance · Semi/AI"
       ],
       "source": "Yahoo Finance · Semi/AI",
-      "url": "https://247wallst.com/investing/2026/12/31/one-mystery-customer-accounts-for-68-of-what-broadcom-is-owed/?.tsrc=rss"
+      "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss"
     },
     {
       "id": "bt-11",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "11",
-      "badgeTag": "BigTech",
+      "badgeTag": "NVIDIA",
       "category": "증시·금융",
-      "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
-      "summary": "From next-generation EVs to advanced LiDAR systems, RIVN, LI and AEVA offer exposure to key technologies shaping the future of transportation.",
+      "title": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
+      "summary": "The FTSE 100 has beaten the returns of the main stock market on Wall Street for a second year in a row as doubts grow about the ongoing AI spending...",
       "keyPoints": [
-        "From next-generation EVs to advanced LiDAR systems, RIVN, LI and AEVA offer exposure to key technologies shaping the future of transportation.",
-        "Topic: Top EV and AV Bets to Turbocharge Your Portfolio in 2027."
+        "The FTSE 100 has beaten the returns of the main stock market on Wall Street for a second year in a row as doubts grow about the ongoing AI spending boom.",
+        "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector Chris Price Thu, 31 December 2026 at 7:33 am GMT-7 2 min read",
+        "Chris Price Thu, 31 December 2026 at 7:33 am GMT-7 2 min read",
+        "Thu, 31 December 2026 at 7:33 am GMT-7 2 min read",
+        "NVDA -0.84% ^FTSE +0.05% ^GSPC -0.61%"
       ],
-      "fullContent": "From next-generation EVs to advanced LiDAR systems, RIVN, LI and AEVA offer exposure to key technologies shaping the future of transportation.\nTopic: Top EV and AV Bets to Turbocharge Your Portfolio in 2027.",
-      "image": "https://s.yimg.com/lo/mysterio/api/c0d6f5d696811243db6c55c0d19bdd48a75ee95057cc167a72303b52d560af6c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F104c6ff223dfa3c17789b9808987b771.jpg_up.jpg",
+      "fullContent": "The FTSE 100 has beaten the returns of the main stock market on Wall Street for a second year in a row as doubts grow about the ongoing AI spending boom.\nFTSE 100 beats Wall Street as Nvidia scandal roils tech sector Chris Price Thu, 31 December 2026 at 7:33 am GMT-7 2 min read\nChris Price Thu, 31 December 2026 at 7:33 am GMT-7 2 min read\nThu, 31 December 2026 at 7:33 am GMT-7 2 min read\nNVDA -0.84% ^FTSE +0.05% ^GSPC -0.61%",
+      "image": "",
       "keywords": [
         "BigTech",
         "증시·금융",
-        "Yahoo Finance"
+        "Yahoo Finance · Semi/AI"
       ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html?.tsrc=rss"
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://uk.finance.yahoo.com/news/ftse-100-beats-wall-street-143352592.html?.tsrc=rss"
     },
     {
       "id": "bt-12",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "12",
-      "badgeTag": "BigTech",
-      "category": "거시·정책",
-      "title": "Before 2027 Begins: This Year's Unpredictable Moments",
-      "summary": "Let's look back at 2026's wildest advertising moments and most-read stories, beginning with buzz around possible initial public offerings and ads a...",
+      "badgeTag": "NVIDIA",
+      "category": "증시·금융",
+      "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+      "summary": "The chipmaker's stock is cheap compared to its historical valuation levels, yet its growth outlook is strong.",
       "keyPoints": [
-        "Let's look back at 2026's wildest advertising moments and most-read stories, beginning with buzz around possible initial public offerings and ads arriving in conversational assistants, triggering unexpected twists and turns throughout the industry.",
-        "Topic: Before 2027 Begins: This Year's Unpredictable Moments."
+        "The chipmaker's stock is cheap compared to its historical valuation levels, yet its growth outlook is strong.",
+        "Free Article Explore Premium Services",
+        "By Keithen Drury – Dec 31, 2026 at 9:00AM EST Key Points Nvidia's sales growth is expected to remain rapid in 2027 and beyond.",
+        "Key clients like Amazon are planning big investments in compute capacity.",
+        "10 stocks we like better than Nvidia ›"
       ],
-      "fullContent": "Let's look back at 2026's wildest advertising moments and most-read stories, beginning with buzz around possible initial public offerings and ads arriving in conversational assistants, triggering unexpected twists and turns throughout the industry.\nTopic: Before 2027 Begins: This Year's Unpredictable Moments.",
-      "image": "",
+      "fullContent": "The chipmaker's stock is cheap compared to its historical valuation levels, yet its growth outlook is strong.\nFree Article Explore Premium Services\nBy Keithen Drury – Dec 31, 2026 at 9:00AM EST Key Points Nvidia's sales growth is expected to remain rapid in 2027 and beyond.\nKey clients like Amazon are planning big investments in compute capacity.\n10 stocks we like better than Nvidia ›",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5129cc85e67acf9267c99f604e89668cf96e455d-1290x860.jpg&w=1200&op=resize",
       "keywords": [
         "BigTech",
-        "거시·정책",
-        "Yahoo Finance"
+        "증시·금융",
+        "Yahoo Finance · Semi/AI"
       ],
-      "source": "Yahoo Finance",
-      "url": "https://www.mediapost.com/publications/article/420416/before-2027-begins-this-years-unpredictable-mome.html?.tsrc=rss"
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://www.fool.com/investing/2026/12/31/wall-street-thinks-nvidia-will-hit-usd233-in-2027-i-think-it-will-go-far-higher/?.tsrc=rss"
     },
     {
       "id": "bt-13",
@@ -6778,50 +6844,50 @@
       "badgeNum": "05",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "새해부터 증권채 2兆 '격돌'…NH투자증권도 최대 6000억 조달 [fn마켓워치]",
-      "summary": "새해 벽두부터 증권사들이 공모 회사채 시장에서 기관투자자 자금 확보 경쟁에 나선 모양새다.",
+      "title": "귓가엔 미녀 배우 김희선, 눈앞엔 국민화가 이중섭",
+      "summary": "배우 김희선의 따뜻한 목소리를 들으며 국민화가 이중섭의 그림 앞에 선다.",
       "keyPoints": [
-        "새해 벽두부터 증권사들이 공모 회사채 시장에서 기관투자자 자금 확보 경쟁에 나선 모양새다.",
-        "삼성증권과 대신증권, 한화투자증권에 이어 NH투자증권이 최대 6000억원 규모의 조달에 나서면서 1월 증권채 발행 한도만 2조원을 넘어섰다.",
-        "연초 기관투자자의 자금 집행 효과를 노리는 발행사들이 늘면서 1월 전체 공모채 발행 상한도 7조원을 돌파했다.",
-        "31일 투자은행(IB) 업계에 따르면 NH투자증권은 내년 1월 19일 3000억원 규모의 공모채 수요예측을 진행한다.",
-        "만기별 모집액은 2년물 1000억원, 3년물 1500억원, 5년물 500억원이다."
+        "배우 김희선의 따뜻한 목소리를 들으며 국민화가 이중섭의 그림 앞에 선다.",
+        "김희선의 팬에게도, 이중섭의 작품을 사랑하는 관람객에게도 놓치기 아까운 전시회가 막바지로 치닫고 있다.",
+        "31일 울산시립미술관에 따르면 지난 10월 15일부터 미술관 지하 2층 제2전시실에서 열리고 있는 특별전 '끝내지 못한 이야기-국민화가 이중섭'이 내년 1월 17일로 막을 내린다.",
+        "이번 전시는 국립현대미술관 이건희 컬렉션과 대여가 쉽지 않은 개인과 유족 소장품까지 작품 140여 점이 한자리에 모였다는 점에서 큰 관심을 끌었다.",
+        "이어 미녀 배우 김희선이 이번 전시 작품 오디오 가이드를 제작하는 데 참여했다는 사실이 알려지면서 더욱 관심을 집중시켰다."
       ],
-      "fullContent": "새해 벽두부터 증권사들이 공모 회사채 시장에서 기관투자자 자금 확보 경쟁에 나선 모양새다.\n삼성증권과 대신증권, 한화투자증권에 이어 NH투자증권이 최대 6000억원 규모의 조달에 나서면서 1월 증권채 발행 한도만 2조원을 넘어섰다.\n연초 기관투자자의 자금 집행 효과를 노리는 발행사들이 늘면서 1월 전체 공모채 발행 상한도 7조원을 돌파했다.\n31일 투자은행(IB) 업계에 따르면 NH투자증권은 내년 1월 19일 3000억원 규모의 공모채 수요예측을 진행한다.\n만기별 모집액은 2년물 1000억원, 3년물 1500억원, 5년물 500억원이다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612210951416932_e.jpg",
+      "fullContent": "배우 김희선의 따뜻한 목소리를 들으며 국민화가 이중섭의 그림 앞에 선다.\n김희선의 팬에게도, 이중섭의 작품을 사랑하는 관람객에게도 놓치기 아까운 전시회가 막바지로 치닫고 있다.\n31일 울산시립미술관에 따르면 지난 10월 15일부터 미술관 지하 2층 제2전시실에서 열리고 있는 특별전 '끝내지 못한 이야기-국민화가 이중섭'이 내년 1월 17일로 막을 내린다.\n이번 전시는 국립현대미술관 이건희 컬렉션과 대여가 쉽지 않은 개인과 유족 소장품까지 작품 140여 점이 한자리에 모였다는 점에서 큰 관심을 끌었다.\n이어 미녀 배우 김희선이 이번 전시 작품 오디오 가이드를 제작하는 데 참여했다는 사실이 알려지면서 더욱 관심을 집중시켰다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/31/202612311141152523_e.png",
       "keywords": [
         "증시·금융",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612310926191070"
+      "url": "https://www.fnnews.com/news/202612311114035167"
     },
     {
       "id": "kr-06",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "06",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "SK하이닉스 여주 AI스터디랩, 올해 116회 수업…1100명 참여",
-      "summary": "SK하이닉스가 여주시 청소년수련관에 조성한 인공지능(AI) 교육 공간 '행복AI스터디랩' 여주 5호점의 올해 누적 참여자가 1100명으로 집계됐다.",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "스포츠윤리센터 이사장에 김미정 용인대 교수 임명",
+      "summary": "한국 여자 유도에 첫 올림픽 금메달을 안긴 김미정 용인대 교수가 체육계 인권침해와 비리 사건을 조사하는 스포츠윤리센터 이사장에 임명됐다.",
       "keyPoints": [
-        "SK하이닉스가 여주시 청소년수련관에 조성한 인공지능(AI) 교육 공간 '행복AI스터디랩' 여주 5호점의 올해 누적 참여자가 1100명으로 집계됐다.",
-        "지역 강사 4명이 AI 코딩과 로봇 실습 등을 가르치는 이곳은 올해 2월부터 11월까지 116회 수업을 운영했다.",
-        "하반기 참여자도 상반기의 약 2배로 늘었다.",
-        "31일 SK하이닉스에 따르면 여주 5호점은 여주시 청소년수련관 2층 미디어실에 230㎡ 규모로 조성됐으며, 회사는 공간 조성과 교육 기자재 등에 총 4억7000만원을 투입했다.",
-        "여주 5호점은 지역 내에서 수업을 이어갈 수 있도록 지역 강사를 대상으로 AI·디지털 교육 연수도 운영했다."
+        "한국 여자 유도에 첫 올림픽 금메달을 안긴 김미정 용인대 교수가 체육계 인권침해와 비리 사건을 조사하는 스포츠윤리센터 이사장에 임명됐다.",
+        "강유정 문화체육관광부 장관은 31일 서울 종로구 국립현대미술관 서울관에서 김 신임 이사장에게 임명장을 수여했다.",
+        "임기는 이날부터 2029년 12월 30일까지 3년이다.",
+        "2020년 8월 출범한 스포츠윤리센터는 문체부 산하 공공기관이다.",
+        "선수에 대한 폭력·성폭력은 물론 승부조작과 편파 판정, 체육계 입시 비리 등에 관한 신고를 받아 조사한다."
       ],
-      "fullContent": "SK하이닉스가 여주시 청소년수련관에 조성한 인공지능(AI) 교육 공간 '행복AI스터디랩' 여주 5호점의 올해 누적 참여자가 1100명으로 집계됐다.\n지역 강사 4명이 AI 코딩과 로봇 실습 등을 가르치는 이곳은 올해 2월부터 11월까지 116회 수업을 운영했다.\n하반기 참여자도 상반기의 약 2배로 늘었다.\n31일 SK하이닉스에 따르면 여주 5호점은 여주시 청소년수련관 2층 미디어실에 230㎡ 규모로 조성됐으며, 회사는 공간 조성과 교육 기자재 등에 총 4억7000만원을 투입했다.\n여주 5호점은 지역 내에서 수업을 이어갈 수 있도록 지역 강사를 대상으로 AI·디지털 교육 연수도 운영했다.",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/31/202612311029269554_e.jpg",
+      "fullContent": "한국 여자 유도에 첫 올림픽 금메달을 안긴 김미정 용인대 교수가 체육계 인권침해와 비리 사건을 조사하는 스포츠윤리센터 이사장에 임명됐다.\n강유정 문화체육관광부 장관은 31일 서울 종로구 국립현대미술관 서울관에서 김 신임 이사장에게 임명장을 수여했다.\n임기는 이날부터 2029년 12월 30일까지 3년이다.\n2020년 8월 출범한 스포츠윤리센터는 문체부 산하 공공기관이다.\n선수에 대한 폭력·성폭력은 물론 승부조작과 편파 판정, 체육계 입시 비리 등에 관한 신고를 받아 조사한다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/31/202612311152254276_e.jpg",
       "keywords": [
-        "반도체·AI",
+        "거시·정책",
         "파이낸셜뉴스",
         "DailyBriefing"
       ],
       "source": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612311029034419"
+      "url": "https://www.fnnews.com/news/202612311152028129"
     },
     {
       "id": "kr-07",
@@ -6836,10 +6902,9 @@
         "이현재 경기 하남시장이 2027년 정미년(丁未年) 새해를 맞아 '기업 유치'와 '자족 기반 확충'을 시정의 최우선 과제로 내걸었다.",
         "신도시 개발과 철도망 확충이라는 외형 성장을 넘어 양질의 일자리를 창출해 서울의 베드타운에서 벗어나겠다는 구상이다.",
         "이 시장은 신년사를 통해 \"민선 9기가 본격 시작되는 올해를 기업과 함께 성장하며 '수도권의 중심, 하남'으로 도약하는 전환점으로 만들겠다\"며 이같이 밝혔다.",
-        "이 시장은 올해 시정 운영 방향으로 ▲수도권 동부 경제 중심도시 조성 ▲교통 혁신 ▲교육 경쟁력 강화 ▲복지 확대 ▲문화·관광도시",
-        "신년사 통해 기업 유치 등 6대 시정 과제 제시 “일자리 없으면 신도시는 더 큰 베드타운 될 뿐” 교산 AI 혁신클러스터 조성·원도심 균형발전 추진 3호선 연장 착공·9월 하남교육지원청 개청 속도"
+        "이 시장은 올해 시정 운영 방향으로 ▲수도권 동부 경제 중심도시 조성 ▲교통 혁신 ▲교육 경쟁력 강화 ▲복지 확대 ▲문화·관광도시"
       ],
-      "fullContent": "이현재 경기 하남시장이 2027년 정미년(丁未年) 새해를 맞아 '기업 유치'와 '자족 기반 확충'을 시정의 최우선 과제로 내걸었다.\n신도시 개발과 철도망 확충이라는 외형 성장을 넘어 양질의 일자리를 창출해 서울의 베드타운에서 벗어나겠다는 구상이다.\n이 시장은 신년사를 통해 \"민선 9기가 본격 시작되는 올해를 기업과 함께 성장하며 '수도권의 중심, 하남'으로 도약하는 전환점으로 만들겠다\"며 이같이 밝혔다.\n이 시장은 올해 시정 운영 방향으로 ▲수도권 동부 경제 중심도시 조성 ▲교통 혁신 ▲교육 경쟁력 강화 ▲복지 확대 ▲문화·관광도시\n신년사 통해 기업 유치 등 6대 시정 과제 제시 “일자리 없으면 신도시는 더 큰 베드타운 될 뿐” 교산 AI 혁신클러스터 조성·원도심 균형발전 추진 3호선 연장 착공·9월 하남교육지원청 개청 속도",
+      "fullContent": "이현재 경기 하남시장이 2027년 정미년(丁未年) 새해를 맞아 '기업 유치'와 '자족 기반 확충'을 시정의 최우선 과제로 내걸었다.\n신도시 개발과 철도망 확충이라는 외형 성장을 넘어 양질의 일자리를 창출해 서울의 베드타운에서 벗어나겠다는 구상이다.\n이 시장은 신년사를 통해 \"민선 9기가 본격 시작되는 올해를 기업과 함께 성장하며 '수도권의 중심, 하남'으로 도약하는 전환점으로 만들겠다\"며 이같이 밝혔다.\n이 시장은 올해 시정 운영 방향으로 ▲수도권 동부 경제 중심도시 조성 ▲교통 혁신 ▲교육 경쟁력 강화 ▲복지 확대 ▲문화·관광도시",
       "image": "https://cphoto.asiae.co.kr/listimglink/6/2026123122300964601_1798723809.jpg",
       "keywords": [
         "반도체·AI",
@@ -6862,10 +6927,9 @@
         "성수석 경기 이천시장은 2027년 정미년(丁未年) 새해를 맞아 \"2027년을 시민과의 약속이 현실이 되는 해, 이천의 미래가 본격적으로 열리는 실행과 혁신의 원년으로 만들겠다\"고 밝혔다.",
         "성 시장은 신년사를 통해 올해 시정 화두로 '동심개신(同心開新)'을 제시했다.",
         "시민과 행정이 한마음으로 새로운 시대를 연다는 뜻이다.",
-        "성 시장은 \"지난해 '동심동행'이 함께 걷겠다는 약속이었다면 올해 '동심개신'은 함께 새로운 길을 열겠다는 실천의 다짐\"이라며 \"익숙하다는 이유로 낡은 방식을 고집하지 않고, 어렵다는 이유로 필요한 변화를 미루지 않",
-        "이천시, 신년사 통해 실행과 혁신의 원년 선포 반도체·AI 산업 육성 등 5대 역점과제 제시 지역화폐 2018억 발행·24시간 아이돌봄센터 확충 성 시장 \"반도체·농업 동반 성장으로 시민 삶 바꿀 것”"
+        "성 시장은 \"지난해 '동심동행'이 함께 걷겠다는 약속이었다면 올해 '동심개신'은 함께 새로운 길을 열겠다는 실천의 다짐\"이라며 \"익숙하다는 이유로 낡은 방식을 고집하지 않고, 어렵다는 이유로 필요한 변화를 미루지 않"
       ],
-      "fullContent": "성수석 경기 이천시장은 2027년 정미년(丁未年) 새해를 맞아 \"2027년을 시민과의 약속이 현실이 되는 해, 이천의 미래가 본격적으로 열리는 실행과 혁신의 원년으로 만들겠다\"고 밝혔다.\n성 시장은 신년사를 통해 올해 시정 화두로 '동심개신(同心開新)'을 제시했다.\n시민과 행정이 한마음으로 새로운 시대를 연다는 뜻이다.\n성 시장은 \"지난해 '동심동행'이 함께 걷겠다는 약속이었다면 올해 '동심개신'은 함께 새로운 길을 열겠다는 실천의 다짐\"이라며 \"익숙하다는 이유로 낡은 방식을 고집하지 않고, 어렵다는 이유로 필요한 변화를 미루지 않\n이천시, 신년사 통해 실행과 혁신의 원년 선포 반도체·AI 산업 육성 등 5대 역점과제 제시 지역화폐 2018억 발행·24시간 아이돌봄센터 확충 성 시장 \"반도체·농업 동반 성장으로 시민 삶 바꿀 것”",
+      "fullContent": "성수석 경기 이천시장은 2027년 정미년(丁未年) 새해를 맞아 \"2027년을 시민과의 약속이 현실이 되는 해, 이천의 미래가 본격적으로 열리는 실행과 혁신의 원년으로 만들겠다\"고 밝혔다.\n성 시장은 신년사를 통해 올해 시정 화두로 '동심개신(同心開新)'을 제시했다.\n시민과 행정이 한마음으로 새로운 시대를 연다는 뜻이다.\n성 시장은 \"지난해 '동심동행'이 함께 걷겠다는 약속이었다면 올해 '동심개신'은 함께 새로운 길을 열겠다는 실천의 다짐\"이라며 \"익숙하다는 이유로 낡은 방식을 고집하지 않고, 어렵다는 이유로 필요한 변화를 미루지 않",
       "image": "https://cphoto.asiae.co.kr/listimglink/6/2026123122125664596_1798722776.jpg",
       "keywords": [
         "환율·채권",
@@ -7176,10 +7240,10 @@
       "keyPoints": [
         "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
         "By Osmond Chia Business reporter",
-        "Published 1 hour ago",
+        "Published 2 hours ago",
         "Topic: From Gucci to Lululemon: How a boss's blunder can hurt a business."
       ],
-      "fullContent": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.\nBy Osmond Chia Business reporter\nPublished 1 hour ago\nTopic: From Gucci to Lululemon: How a boss's blunder can hurt a business.",
+      "fullContent": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.\nBy Osmond Chia Business reporter\nPublished 2 hours ago\nTopic: From Gucci to Lululemon: How a boss's blunder can hurt a business.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
       "keywords": [
         "거시·정책",
@@ -7201,10 +7265,10 @@
       "keyPoints": [
         "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
         "By Dearbail Jordan , Business reporter and Faarea Masud , Business reporter",
-        "Published 31 December 2026, 08:11 GMT Updated 4 hours ago",
+        "Published 31 December 2026, 08:11 GMT Updated 5 hours ago",
         "Topic: Household energy bills forecast to fall in spring - but by just 1%."
       ],
-      "fullContent": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.\nBy Dearbail Jordan , Business reporter and Faarea Masud , Business reporter\nPublished 31 December 2026, 08:11 GMT Updated 4 hours ago\nTopic: Household energy bills forecast to fall in spring - but by just 1%.",
+      "fullContent": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.\nBy Dearbail Jordan , Business reporter and Faarea Masud , Business reporter\nPublished 31 December 2026, 08:11 GMT Updated 5 hours ago\nTopic: Household energy bills forecast to fall in spring - but by just 1%.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
       "keywords": [
         "반도체·AI",
@@ -7226,10 +7290,10 @@
       "keyPoints": [
         "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
         "By Peter Hoskins Business reporter",
-        "Published 31 December 2026, 04:30 GMT Updated 6 hours ago",
+        "Published 31 December 2026, 04:30 GMT Updated 7 hours ago",
         "Topic: Trump signs legislation to ban Chinese cars from US market."
       ],
-      "fullContent": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\nBy Peter Hoskins Business reporter\nPublished 31 December 2026, 04:30 GMT Updated 6 hours ago\nTopic: Trump signs legislation to ban Chinese cars from US market.",
+      "fullContent": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\nBy Peter Hoskins Business reporter\nPublished 31 December 2026, 04:30 GMT Updated 7 hours ago\nTopic: Trump signs legislation to ban Chinese cars from US market.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
       "keywords": [
         "환율·채권",
@@ -7250,12 +7314,12 @@
       "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
       "keyPoints": [
         "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "Published 5 hours ago",
+        "Published 6 hours ago",
         "The boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.",
         "Billionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.",
         "But they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations."
       ],
-      "fullContent": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.\nPublished 5 hours ago\nThe boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.\nBillionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.\nBut they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations.",
+      "fullContent": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.\nPublished 6 hours ago\nThe boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.\nBillionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.\nBut they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
       "keywords": [
         "글로벌·산업",
@@ -7273,13 +7337,13 @@
       "badgeTag": "증시·금융",
       "category": "증시·금융",
       "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude ha...",
+      "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran ‘locked and loaded’ after reports Trump i...",
       "keyPoints": [
-        "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude has gained around 46% so far this year.",
+        "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran ‘locked and loaded’ after reports Trump is planning large-scale attack Today’s jump means the price of Brent crude has gained around 46% so far this year.",
         "That would be its biggest annual rise since 2021, when it rose by 50%.",
         "Topic: FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live."
       ],
-      "fullContent": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Today’s jump means the price of Brent crude has gained around 46% so far this year.\nThat would be its biggest annual rise since 2021, when it rose by 50%.\nTopic: FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live.",
+      "fullContent": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran ‘locked and loaded’ after reports Trump is planning large-scale attack Today’s jump means the price of Brent crude has gained around 46% so far this year.\nThat would be its biggest annual rise since 2021, when it rose by 50%.\nTopic: FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live.",
       "image": "https://i.guim.co.uk/img/media/f9db688bf307c8446a540457441a0a7d69cf286c/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=f48194cf5d8c5a1e0c09fc31f7fa069d",
       "keywords": [
         "증시·금융",
@@ -7460,21 +7524,21 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+      "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+      "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
       "keyPoints": [
-        "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-        "Topic: Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026."
+        "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
+        "Topic: Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.."
       ],
-      "fullContent": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security\nTopic: Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026.",
-      "image": "https://images.mktw.net/im-79525034",
+      "fullContent": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions\nTopic: Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026..",
+      "image": "https://images.mktw.net/im-42289524",
       "keywords": [
         "환율·채권",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories"
     },
     {
       "id": "gl-14",
@@ -7483,21 +7547,22 @@
       "badgeNum": "14",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.",
       "keyPoints": [
-        "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-        "Topic: The year’s most popular Moneyist letter came from a Walmart worker in his 70s."
+        "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.",
+        "The most popular offered readers a way to see how their wealth stacks up.",
+        "Topic: How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.."
       ],
-      "fullContent": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.\nTopic: The year’s most popular Moneyist letter came from a Walmart worker in his 70s.",
-      "image": "https://images.mktw.net/im-88436405",
+      "fullContent": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.\nThe most popular offered readers a way to see how their wealth stacks up.\nTopic: How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027..",
+      "image": "https://images.mktw.net/im-30559177",
       "keywords": [
         "글로벌·산업",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
     },
     {
       "id": "gl-15",
@@ -7506,46 +7571,46 @@
       "badgeNum": "15",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
       "keyPoints": [
-        "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-        "Topic: My financial planner is targeting a 12% return in my 60s. Is that realistic?."
+        "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+        "Topic: ‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year."
       ],
-      "fullContent": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”\nTopic: My financial planner is targeting a 12% return in my 60s. Is that realistic?.",
-      "image": "https://images.mktw.net/im-17085806",
+      "fullContent": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.\nTopic: ‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year.",
+      "image": "https://images.mktw.net/im-41093362",
       "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
       "region": "global",
       "regionLabel": "해외",
       "badgeNum": "16",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "Corporate Profitability at a Discount to Start 2027, Jablonski Says",
-      "summary": "Sylvia Jablonski, CIO at Defiance ETFs, says investors are finding compelling secular growth at more reasonable valuations as she still sees a bull...",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
+      "summary": "US stock futures and Treasuries fell as crude oil climbed on the last day of the year, with escalating tensions in the Middle East, doubts over the...",
       "keyPoints": [
-        "Sylvia Jablonski, CIO at Defiance ETFs, says investors are finding compelling secular growth at more reasonable valuations as she still sees a bull case for equities into the new year.",
-        "She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
-        "Source: Bloomberg Markets (거시·정책).",
-        "Topic: Corporate Profitability at a Discount to Start 2027, Jablonski Says."
+        "US stock futures and Treasuries fell as crude oil climbed on the last day of the year, with escalating tensions in the Middle East, doubts over the technology sector and Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+        "Cam Dawson, CIO at NewEdge Wealth, discusses the volatile year in markets for 2026 and what to expect in 2027.",
+        "Source: Bloomberg Markets (증시·금융).",
+        "Topic: S&P 500 Heads for 4th Quarter with No Winning Month."
       ],
-      "fullContent": "Sylvia Jablonski, CIO at Defiance ETFs, says investors are finding compelling secular growth at more reasonable valuations as she still sees a bull case for equities into the new year.\nShe speaks on “Bloomberg Surveillance.” (Source: Bloomberg)\nSource: Bloomberg Markets (거시·정책).\nTopic: Corporate Profitability at a Discount to Start 2027, Jablonski Says.",
+      "fullContent": "US stock futures and Treasuries fell as crude oil climbed on the last day of the year, with escalating tensions in the Middle East, doubts over the technology sector and Federal Reserve interest-rate hikes clouding the outlook for 2027.\nCam Dawson, CIO at NewEdge Wealth, discusses the volatile year in markets for 2026 and what to expect in 2027.\nSource: Bloomberg Markets (증시·금융).\nTopic: S&P 500 Heads for 4th Quarter with No Winning Month.",
       "image": "",
       "keywords": [
-        "거시·정책",
+        "증시·금융",
         "Bloomberg Markets",
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/profitability-at-a-discount-to-start-2027-jablonski-video"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video"
     },
     {
       "id": "gl-17",
@@ -7554,15 +7619,14 @@
       "badgeNum": "17",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "Trump Signs 15-Year Ban on Chinese Cars in US Market",
-      "summary": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday prohibiting Chinese automobiles from being imported, sold and manufac...",
+      "title": "'Still in Early Innings for AI,' Says Maria Llerena",
+      "summary": "Maria Llerena, Director of Research at Domini Impact Investments, discusses the AI trade in 2026 and where traders should look as they head into 2027.",
       "keyPoints": [
-        "President Donald Trump signed the Connected Vehicle Security Act on Wednesday prohibiting Chinese automobiles from being imported, sold and manufactured in the US for 15 years, according to people familiar with the matter.",
-        "David Welch reports on Bloomberg Television.",
+        "Maria Llerena, Director of Research at Domini Impact Investments, discusses the AI trade in 2026 and where traders should look as they head into 2027.",
         "Source: Bloomberg Markets (반도체·AI).",
-        "Topic: Trump Signs 15-Year Ban on Chinese Cars in US Market."
+        "Topic: 'Still in Early Innings for AI,' Says Maria Llerena."
       ],
-      "fullContent": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday prohibiting Chinese automobiles from being imported, sold and manufactured in the US for 15 years, according to people familiar with the matter.\nDavid Welch reports on Bloomberg Television.\nSource: Bloomberg Markets (반도체·AI).\nTopic: Trump Signs 15-Year Ban on Chinese Cars in US Market.",
+      "fullContent": "Maria Llerena, Director of Research at Domini Impact Investments, discusses the AI trade in 2026 and where traders should look as they head into 2027.\nSource: Bloomberg Markets (반도체·AI).\nTopic: 'Still in Early Innings for AI,' Says Maria Llerena.",
       "image": "",
       "keywords": [
         "반도체·AI",
@@ -7570,7 +7634,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/-still-in-early-innings-for-ai-says-maria-llerena-video"
     },
     {
       "id": "gl-18",
