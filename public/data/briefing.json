@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026년 12월 31일(Thu) 13:00 KST",
+  "updatedAt": "2026년 12월 31일(Thu) 14:00 KST",
   "dateStr": "2026-12-31",
   "indices": [
     {
@@ -622,8 +622,8 @@
       "id": "^DJI",
       "name": "Dow Jones",
       "sub": "우량주",
-      "price": 49962.5,
-      "diff": -493.44,
+      "price": 49962.51,
+      "diff": -493.43,
       "pct": -0.98,
       "history": {
         "daily": [
@@ -713,7 +713,7 @@
           },
           {
             "date": "12-30",
-            "value": 49962.5
+            "value": 49962.51
           }
         ],
         "weekly": [
@@ -823,7 +823,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 49962.5
+            "value": 49962.51
           }
         ],
         "monthly": [
@@ -921,7 +921,7 @@
           },
           {
             "date": "2026-12",
-            "value": 49962.5
+            "value": 49962.51
           }
         ]
       }
@@ -930,8 +930,8 @@
       "id": "^RUT",
       "name": "Russell 2000",
       "sub": "중소형주",
-      "price": 2645.17,
-      "diff": -41.16,
+      "price": 2645.18,
+      "diff": -41.15,
       "pct": -1.53,
       "history": {
         "daily": [
@@ -1021,7 +1021,7 @@
           },
           {
             "date": "12-30",
-            "value": 2645.17
+            "value": 2645.18
           }
         ],
         "weekly": [
@@ -1238,16 +1238,12 @@
   "macro": {
     "fearGreed": {
       "score": 44.4,
-      "prev": 49.2,
-      "diff": -4.8,
-      "pct": -9.76,
+      "prev": 44.4,
+      "diff": 0.0,
+      "pct": 0.0,
       "label": "공포 (Fear)",
       "history": {
         "daily": [
-          {
-            "date": "11-19",
-            "value": 15.9
-          },
           {
             "date": "11-20",
             "value": 18.6
@@ -1363,152 +1359,156 @@
           {
             "date": "12-31",
             "value": 44.4
+          },
+          {
+            "date": "12-31",
+            "value": 44.4
           }
         ],
         "weekly": [
           {
-            "date": "26.04.17",
-            "value": 68.6
+            "date": "26.04.20",
+            "value": 70.0
           },
           {
-            "date": "26.04.24",
-            "value": 65.4
+            "date": "26.04.27",
+            "value": 66.3
           },
           {
-            "date": "26.05.01",
-            "value": 71.2
+            "date": "26.05.04",
+            "value": 66.9
           },
           {
-            "date": "26.05.08",
-            "value": 67.3
+            "date": "26.05.11",
+            "value": 66.6
           },
           {
-            "date": "26.05.15",
-            "value": 63.2
+            "date": "26.05.18",
+            "value": 62.1
           },
           {
-            "date": "26.05.22",
-            "value": 58.2
+            "date": "26.05.26",
+            "value": 59.8
           },
           {
-            "date": "26.06.01",
-            "value": 59.5
+            "date": "26.06.02",
+            "value": 57.0
           },
           {
-            "date": "26.06.08",
-            "value": 39.4
+            "date": "26.06.09",
+            "value": 33.8
           },
           {
-            "date": "26.06.15",
-            "value": 40.1
+            "date": "26.06.16",
+            "value": 39.5
           },
           {
-            "date": "26.06.23",
-            "value": 28.5
+            "date": "26.06.24",
+            "value": 26.5
           },
           {
-            "date": "26.06.30",
-            "value": 30.0
+            "date": "26.07.01",
+            "value": 31.6
           },
           {
-            "date": "26.07.08",
-            "value": 38.6
+            "date": "26.07.09",
+            "value": 44.7
           },
           {
-            "date": "26.07.15",
-            "value": 44.4
-          },
-          {
-            "date": "26.07.22",
-            "value": 44.4
-          },
-          {
-            "date": "26.07.29",
-            "value": 25.6
-          },
-          {
-            "date": "26.08.05",
-            "value": 60.2
-          },
-          {
-            "date": "26.08.12",
-            "value": 61.7
-          },
-          {
-            "date": "26.08.19",
-            "value": 56.6
-          },
-          {
-            "date": "26.08.26",
-            "value": 53.9
-          },
-          {
-            "date": "26.09.02",
-            "value": 46.1
-          },
-          {
-            "date": "26.09.10",
-            "value": 31.9
-          },
-          {
-            "date": "26.09.17",
-            "value": 29.5
-          },
-          {
-            "date": "26.09.24",
-            "value": 34.5
-          },
-          {
-            "date": "26.10.01",
-            "value": 29.2
-          },
-          {
-            "date": "26.10.08",
-            "value": 39.2
-          },
-          {
-            "date": "26.10.15",
-            "value": 32.0
-          },
-          {
-            "date": "26.10.22",
-            "value": 20.0
-          },
-          {
-            "date": "26.10.29",
-            "value": 30.8
-          },
-          {
-            "date": "26.11.05",
-            "value": 20.0
-          },
-          {
-            "date": "26.11.12",
-            "value": 40.3
-          },
-          {
-            "date": "26.11.19",
-            "value": 15.9
-          },
-          {
-            "date": "26.11.26",
-            "value": 21.3
-          },
-          {
-            "date": "26.12.03",
+            "date": "26.07.16",
             "value": 41.9
           },
           {
-            "date": "26.12.10",
-            "value": 24.5
+            "date": "26.07.23",
+            "value": 40.9
           },
           {
-            "date": "26.12.17",
+            "date": "26.07.30",
+            "value": 38.1
+          },
+          {
+            "date": "26.08.06",
+            "value": 59.7
+          },
+          {
+            "date": "26.08.13",
+            "value": 66.1
+          },
+          {
+            "date": "26.08.20",
+            "value": 51.4
+          },
+          {
+            "date": "26.08.27",
+            "value": 57.3
+          },
+          {
+            "date": "26.09.03",
+            "value": 47.5
+          },
+          {
+            "date": "26.09.11",
+            "value": 33.1
+          },
+          {
+            "date": "26.09.18",
+            "value": 28.5
+          },
+          {
+            "date": "26.09.25",
+            "value": 36.9
+          },
+          {
+            "date": "26.10.02",
+            "value": 38.2
+          },
+          {
+            "date": "26.10.09",
+            "value": 43.5
+          },
+          {
+            "date": "26.10.16",
+            "value": 18.2
+          },
+          {
+            "date": "26.10.23",
+            "value": 16.7
+          },
+          {
+            "date": "26.10.30",
+            "value": 26.3
+          },
+          {
+            "date": "26.11.06",
+            "value": 24.4
+          },
+          {
+            "date": "26.11.13",
             "value": 37.4
           },
           {
-            "date": "26.12.24",
-            "value": 52.4
+            "date": "26.11.20",
+            "value": 18.6
+          },
+          {
+            "date": "26.11.27",
+            "value": 29.5
+          },
+          {
+            "date": "26.12.04",
+            "value": 33.7
+          },
+          {
+            "date": "26.12.11",
+            "value": 27.8
+          },
+          {
+            "date": "26.12.18",
+            "value": 44.5
+          },
+          {
+            "date": "26.12.28",
+            "value": 50.7
           }
         ],
         "monthly": [
@@ -2265,7 +2265,11 @@
           },
           {
             "date": "12-30",
-            "value": 79.18
+            "value": 76.36
+          },
+          {
+            "date": "12-31",
+            "value": 79.19
           }
         ],
         "weekly": [
@@ -2375,7 +2379,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 79.18
+            "value": 79.19
           }
         ],
         "monthly": [
@@ -2457,7 +2461,7 @@
           },
           {
             "date": "2026-12",
-            "value": 79.18
+            "value": 79.19
           }
         ]
       }
@@ -2554,7 +2558,11 @@
           },
           {
             "date": "12-30",
-            "value": 3587.8
+            "value": 3533.6
+          },
+          {
+            "date": "12-31",
+            "value": 3588.0
           }
         ],
         "weekly": [
@@ -2664,7 +2672,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 3587.8
+            "value": 3588.0
           }
         ],
         "monthly": [
@@ -2746,15 +2754,15 @@
           },
           {
             "date": "2026-12",
-            "value": 3587.8
+            "value": 3588.0
           }
         ]
       }
     },
     "usdkrw": {
-      "price": 1329.36,
-      "diff": -1.19,
-      "pct": -0.09,
+      "price": 1327.38,
+      "diff": -3.17,
+      "pct": -0.24,
       "history": {
         "daily": [
           {
@@ -2847,7 +2855,7 @@
           },
           {
             "date": "12-31",
-            "value": 1329.36
+            "value": 1327.38
           }
         ],
         "weekly": [
@@ -2957,7 +2965,7 @@
           },
           {
             "date": "26.12.28",
-            "value": 1329.36
+            "value": 1327.28
           }
         ],
         "monthly": [
@@ -3055,7 +3063,7 @@
           },
           {
             "date": "2026-12",
-            "value": 1329.36
+            "value": 1327.38
           }
         ]
       }
@@ -3376,7 +3384,7 @@
       "price": 282.05,
       "diff": -3.5,
       "pct": -1.23,
-      "per": 14.73,
+      "per": 14.74,
       "pbr": 5.26,
       "roe": 44.29,
       "history": {
@@ -3685,7 +3693,7 @@
       "price": 387.54,
       "diff": 3.3,
       "pct": 0.86,
-      "per": 425.87,
+      "per": 430.6,
       "pbr": 17.16,
       "roe": 3.84,
       "history": {
@@ -3994,7 +4002,7 @@
       "price": 339.98,
       "diff": -3.42,
       "pct": -1.0,
-      "per": 37.86,
+      "per": 38.24,
       "pbr": 44.08,
       "roe": 142.26,
       "history": {
@@ -4612,7 +4620,7 @@
       "price": 271.84,
       "diff": -2.15,
       "pct": -0.78,
-      "per": 21.98,
+      "per": 21.96,
       "pbr": 4.79,
       "roe": 27.42,
       "history": {
@@ -5539,7 +5547,7 @@
       "price": 698.22,
       "diff": -14.13,
       "pct": -1.98,
-      "per": 6.43,
+      "per": 6.3,
       "pbr": 4.3,
       "roe": 104.48,
       "history": {
@@ -6159,6 +6167,29 @@
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "01",
+      "badgeTag": "Microsoft",
+      "category": "반도체·AI",
+      "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+      "summary": "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to comp...",
+      "keyPoints": [
+        "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to complete its spending plan.",
+        "Topic: IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?."
+      ],
+      "fullContent": "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to complete its spending plan.\nTopic: IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?.",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2232147678_jpg_9e7c3ea177.webp",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss"
+    },
+    {
+      "id": "bt-02",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "02",
       "badgeTag": "Tesla",
       "category": "반도체·AI",
       "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
@@ -6179,10 +6210,10 @@
       "url": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem?.tsrc=rss"
     },
     {
-      "id": "bt-02",
+      "id": "bt-03",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "02",
+      "badgeNum": "03",
       "badgeTag": "Microsoft",
       "category": "반도체·AI",
       "title": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
@@ -6192,7 +6223,7 @@
         "Topic: Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap."
       ],
       "fullContent": "Ives expects cybersecurity budgets to double within three years, potentially making the sector one of 2027’s biggest outperformers.\nTopic: Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap.",
-      "image": "",
+      "image": "https://news.stocktwits-cdn.com/Getty_Images_2239867148_jpg_8df22810c1.webp",
       "keywords": [
         "BigTech",
         "반도체·AI",
@@ -6200,32 +6231,6 @@
       ],
       "source": "Yahoo Finance",
       "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-msft-700-stock-rough-2026-probably-most-underestimated-large-cap/cN3GuI2RaXg?.tsrc=rss"
-    },
-    {
-      "id": "bt-03",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "03",
-      "badgeTag": "Microsoft",
-      "category": "반도체·AI",
-      "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
-      "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027.",
-      "keyPoints": [
-        "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027.",
-        "His outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work.",
-        "Suleyman also highlighted potential medical breakthroughs powered by AI and a higher risk of cyberattacks using advanced models.",
-        "Suleyman's 2027 AI forecast only captures one side of how Microsoft is thinking about artificial intelligence right now.",
-        "Ask Charlie which..."
-      ],
-      "fullContent": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027.\nHis outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work.\nSuleyman also highlighted potential medical breakthroughs powered by AI and a higher risk of cyberattacks using advanced models.\nSuleyman's 2027 AI forecast only captures one side of how Microsoft is thinking about artificial intelligence right now.\nAsk Charlie which...",
-      "image": "https://s.yimg.com/lo/mysterio/api/4205389b03e9daf5966a72f44d3be0f854ed1910ad971c2406adc619eb0ee5e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2fb89ed01f3911d46e18d848163ce4ef.jpg",
-      "keywords": [
-        "BigTech",
-        "반도체·AI",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss"
     },
     {
       "id": "bt-04",
@@ -6258,31 +6263,6 @@
       "regionLabel": "빅테크",
       "badgeNum": "05",
       "badgeTag": "Google",
-      "category": "증시·금융",
-      "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-      "summary": "The pace at which Google is improving its AI models gives investors a bigger concern than the break-in.",
-      "keyPoints": [
-        "The pace at which Google is improving its AI models gives investors a bigger concern than the break-in.",
-        "By Daniel Sparks – Dec 30, 2026 at 11:08PM EST",
-        "Google had already introduced newer models that outperformed both of the models the attacker obtained code from.",
-        "Google Cloud accounted for about 80% of the year-over-year increase in Alphabet's third-quarter operating income."
-      ],
-      "fullContent": "The pace at which Google is improving its AI models gives investors a bigger concern than the break-in.\nBy Daniel Sparks – Dec 30, 2026 at 11:08PM EST\nGoogle had already introduced newer models that outperformed both of the models the attacker obtained code from.\nGoogle Cloud accounted for about 80% of the year-over-year increase in Alphabet's third-quarter operating income.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&w=1200&op=resize",
-      "keywords": [
-        "BigTech",
-        "증시·금융",
-        "Yahoo Finance"
-      ],
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/?.tsrc=rss"
-    },
-    {
-      "id": "bt-06",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "06",
-      "badgeTag": "Google",
       "category": "환율·채권",
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
       "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part...",
@@ -6304,10 +6284,59 @@
       "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
     },
     {
+      "id": "bt-06",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "06",
+      "badgeTag": "Google",
+      "category": "반도체·AI",
+      "title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+      "summary": "Editor’s Note: This story has been updated to include a comment from a Google spokesperson.",
+      "keyPoints": [
+        "Editor’s Note: This story has been updated to include a comment from a Google spokesperson.",
+        "A federal judge reportedly rejected requests by Alphabet Inc.",
+        "(NASDAQ:GOOG), Meta Platforms Inc.",
+        ", and TikTok to block a California law restricting addictive social media features for children under 16, which takes effect Friday.",
+        "Judge Rejects Free Speech Defense U.S."
+      ],
+      "fullContent": "Editor’s Note: This story has been updated to include a comment from a Google spokesperson.\nA federal judge reportedly rejected requests by Alphabet Inc.\n(NASDAQ:GOOG), Meta Platforms Inc.\n, and TikTok to block a California law restricting addictive social media features for children under 16, which takes effect Friday.\nJudge Rejects Free Speech Defense U.S.",
+      "image": "https://s.yimg.com/lo/mysterio/api/536cb20b3fc0123a010bce164ecfad0d5f07619184c34facc5a5f62f3b55217e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2Fe1d2f55d82a9237aa7a7063ce683a7cf.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance · Semi/AI"
+      ],
+      "source": "Yahoo Finance · Semi/AI",
+      "url": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss"
+    },
+    {
       "id": "bt-07",
       "region": "global",
       "regionLabel": "빅테크",
       "badgeNum": "07",
+      "badgeTag": "NVIDIA",
+      "category": "반도체·AI",
+      "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+      "summary": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade.",
+      "keyPoints": [
+        "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade.",
+        "Topic: AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off."
+      ],
+      "fullContent": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade.\nTopic: AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off.",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2219371956_df82158ec3.jpg",
+      "keywords": [
+        "BigTech",
+        "반도체·AI",
+        "Yahoo Finance"
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss"
+    },
+    {
+      "id": "bt-08",
+      "region": "global",
+      "regionLabel": "빅테크",
+      "badgeNum": "08",
       "badgeTag": "NVIDIA",
       "category": "증시·금융",
       "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
@@ -6329,10 +6358,10 @@
       "url": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/?.tsrc=rss"
     },
     {
-      "id": "bt-08",
+      "id": "bt-09",
       "region": "global",
       "regionLabel": "빅테크",
-      "badgeNum": "08",
+      "badgeNum": "09",
       "badgeTag": "NVIDIA",
       "category": "증시·금융",
       "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
@@ -6352,30 +6381,6 @@
       ],
       "source": "Yahoo Finance · Semi/AI",
       "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss"
-    },
-    {
-      "id": "bt-09",
-      "region": "global",
-      "regionLabel": "빅테크",
-      "badgeNum": "09",
-      "badgeTag": "NVIDIA",
-      "category": "증시·금융",
-      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
-      "summary": "The cybersecurity company Rapid7’s collaboration with Nvidia comes as it attempts to revive revenue growth.",
-      "keyPoints": [
-        "The cybersecurity company Rapid7’s collaboration with Nvidia comes as it attempts to revive revenue growth.",
-        "Source: Yahoo Finance · Semi/AI (증시·금융).",
-        "Topic: Nvidia-linked stock hits 52-week high despite declining revenue."
-      ],
-      "fullContent": "The cybersecurity company Rapid7’s collaboration with Nvidia comes as it attempts to revive revenue growth.\nSource: Yahoo Finance · Semi/AI (증시·금융).\nTopic: Nvidia-linked stock hits 52-week high despite declining revenue.",
-      "image": "",
-      "keywords": [
-        "BigTech",
-        "증시·금융",
-        "Yahoo Finance · Semi/AI"
-      ],
-      "source": "Yahoo Finance · Semi/AI",
-      "url": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss"
     },
     {
       "id": "bt-10",
@@ -6518,9 +6523,9 @@
         "| Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
         "Dozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s.",
         "As the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge.",
-        "The EPA won’t pull the plug on its online archive just yet The EPA is delaying plans to take down 30 years of environmental records ."
+        "The EPA won’t pull the plug on its online archive just yet The EPA is delaying plans to take down 30 years of environmental records."
       ],
-      "fullContent": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb.\n| Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.\nDozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s.\nAs the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge.\nThe EPA won’t pull the plug on its online archive just yet The EPA is delaying plans to take down 30 years of environmental records .",
+      "fullContent": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb.\n| Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.\nDozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s.\nAs the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge.\nThe EPA won’t pull the plug on its online archive just yet The EPA is delaying plans to take down 30 years of environmental records.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "keywords": [
         "The Verge",
@@ -6663,23 +6668,23 @@
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "01",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "김철주 생보협회장 “연금보험 활성화…본업 강화·신사업 확대할 것”",
-      "summary": "김철주 생명보험협회장이 2027년에는 연금보험 활성화와 사업영역 확대를 통해 생명보험업계의 새로운 성장동력을 확보하겠다고 밝혔다.",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "“강제 이전 즉각 철회”…한은·예보 등 6개 금융기관 노조, 1만명 대규모 집회",
+      "summary": "“선정 근거·비용 공개하고 일방적 이전 계획 철회하라” 촉구 한은 노조 “밀실·졸속 결정” 비판…6개 노조 공동 결의문 채택정부의 2차 공공기관 지방 이전 추진에 반발하는 한국은행..",
       "keyPoints": [
-        "김철주 생명보험협회장이 2027년에는 연금보험 활성화와 사업영역 확대를 통해 생명보험업계의 새로운 성장동력을 확보하겠다고 밝혔다.",
-        "31일 김철주 회장은 2027년 신년사를 통해 2.."
+        "“선정 근거·비용 공개하고 일방적 이전 계획 철회하라” 촉구 한은 노조 “밀실·졸속 결정” 비판…6개 노조 공동 결의문 채택정부의 2차 공공기관 지방 이전 추진에 반발하는 한국은행..",
+        "입력 : 2026.12.31 14:46"
       ],
-      "fullContent": "김철주 생명보험협회장이 2027년에는 연금보험 활성화와 사업영역 확대를 통해 생명보험업계의 새로운 성장동력을 확보하겠다고 밝혔다.\n31일 김철주 회장은 2027년 신년사를 통해 2..",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.1cb41180ffa2417c955134c1a01f7ea9_R.png",
+      "fullContent": "“선정 근거·비용 공개하고 일방적 이전 계획 철회하라” 촉구 한은 노조 “밀실·졸속 결정” 비판…6개 노조 공동 결의문 채택정부의 2차 공공기관 지방 이전 추진에 반발하는 한국은행..\n입력 : 2026.12.31 14:46",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.9e0e6afbe1354d819b3e975954ece07d_R.jpg",
       "keywords": [
-        "거시·정책",
+        "환율·채권",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12246857"
+      "url": "https://www.mk.co.kr/news/economy/12246923"
     },
     {
       "id": "kr-02",
@@ -6688,21 +6693,21 @@
       "badgeNum": "02",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "대리점 53% “매출비중 줄어들 것”…이유 1위는 ‘경기침체’",
-      "summary": "공정위, 대리점거래 실태조사 매출비중 감소 전망 1년 새 7.8%P 늘어 단일본사 의존 업종, 불공정행위 경험률 2배공정거래위원회 대리점거래 실태조사에 참여한 대리점 절반 이상이 ..",
+      "title": "5세대 실손 나오고 ‘700 종신’ 사라지고 [2026 보험 결산]",
+      "summary": "2026년에는 보험업계 변화가 두드러졌다.",
       "keyPoints": [
-        "공정위, 대리점거래 실태조사 매출비중 감소 전망 1년 새 7.8%P 늘어 단일본사 의존 업종, 불공정행위 경험률 2배공정거래위원회 대리점거래 실태조사에 참여한 대리점 절반 이상이 ..",
-        "입력 : 2026.12.31 13:41"
+        "2026년에는 보험업계 변화가 두드러졌다.",
+        "5세대 실손보험이 출시되면서 보장과 보험료 구조가 달라졌고, 단기 환급률을 앞세운 ‘700 종신보험’ 판매에는 제동이 걸렸다."
       ],
-      "fullContent": "공정위, 대리점거래 실태조사 매출비중 감소 전망 1년 새 7.8%P 늘어 단일본사 의존 업종, 불공정행위 경험률 2배공정거래위원회 대리점거래 실태조사에 참여한 대리점 절반 이상이 ..\n입력 : 2026.12.31 13:41",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20250617.8e44aa81f777422e8cf8249d878b4e05_R.jpg",
+      "fullContent": "2026년에는 보험업계 변화가 두드러졌다.\n5세대 실손보험이 출시되면서 보장과 보험료 구조가 달라졌고, 단기 환급률을 앞세운 ‘700 종신보험’ 판매에는 제동이 걸렸다.",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.e55e85ca16ca4a2fb1b74bc234354b9d_R.png",
       "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12246853"
+      "url": "https://www.mk.co.kr/news/economy/12246884"
     },
     {
       "id": "kr-03",
@@ -6815,24 +6820,24 @@
       "badgeNum": "07",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
-      "title": "신보·기업은행, 해외 진출 중소·중견기업에 2000억원 협약보증 공급",
-      "summary": "신용보증기금과 IBK기업은행이 해외 진출을 추진하는 국내 중소·중견기업에 2000억원 규모의 협약보증을 공급한다.신보는 30일 기업은행과 '해외진출기업의 글로벌 성장을 위한 생산적 금융지원 업무협약'을 체결했다고 31일 밝혔다.",
+      "title": "판교~잠실 직결 길 열렸다…성남시, 숙원 4개 철도망 국가계획 뚫었다",
+      "summary": "경기 성남시의 숙원인 '경기남부광역철도' 신설 등 4개 핵심 철도사업이 향후 10년간의 국가 철도망 청사진에 최종 이름을 올렸다.",
       "keyPoints": [
-        "신용보증기금과 IBK기업은행이 해외 진출을 추진하는 국내 중소·중견기업에 2000억원 규모의 협약보증을 공급한다.신보는 30일 기업은행과 '해외진출기업의 글로벌 성장을 위한 생산적 금융지원 업무협약'을 체결했다고 31일 밝혔다.",
-        "이번 협약에 따라 기업은행은 신보에 총 46억원을 출연하고 신보는 이를 재원으로 2000억원 규모의 협약보증을 공급한다.",
-        "지원 대상은 해외 판로 개척과 현지 사업을 추진하는 국내 중소·중견기업이다.",
-        "신보는 국내 기업의 해외투자에 필요한 자금 조달을 돕는 '해외투자자금보증'과 해외법인의 현지 대출을 지원하는",
-        "기업은행 46억원 출연 대출금리 최대 1.3%포인트 감면"
+        "경기 성남시의 숙원인 '경기남부광역철도' 신설 등 4개 핵심 철도사업이 향후 10년간의 국가 철도망 청사진에 최종 이름을 올렸다.",
+        "판교테크노밸리를 중심으로 한 경기 남부 주요 업무 거점과 서울 강남권의 접근성이 획기적으로 개선될 전망이다.",
+        "성남시(시장 신상진)는 30일 국토교통부가 최종 확정·고시한 '제5차 국가철도망 구축계획(2026~2035년)'에 ▲경기남부광역철도 신설 ▲수서~평택 고속선 2복선화 ▲수도권광역급행철도(GTX)-D 노선 ▲GTX-F 노선 등 시가 역점 추진해 온 4개 사업이 원안대로 포함됐다고 31일 밝혔다.",
+        "성남시, 4개 철도사업 철도망 국가계획 확정 경기남부광역철도·수서~평택 2복선화 포함 기금 4000억 투입 예타 등 후속절차 속도전",
+        "성남시 제공 AD 원본보기 아이콘"
       ],
-      "fullContent": "신용보증기금과 IBK기업은행이 해외 진출을 추진하는 국내 중소·중견기업에 2000억원 규모의 협약보증을 공급한다.신보는 30일 기업은행과 '해외진출기업의 글로벌 성장을 위한 생산적 금융지원 업무협약'을 체결했다고 31일 밝혔다.\n이번 협약에 따라 기업은행은 신보에 총 46억원을 출연하고 신보는 이를 재원으로 2000억원 규모의 협약보증을 공급한다.\n지원 대상은 해외 판로 개척과 현지 사업을 추진하는 국내 중소·중견기업이다.\n신보는 국내 기업의 해외투자에 필요한 자금 조달을 돕는 '해외투자자금보증'과 해외법인의 현지 대출을 지원하는\n기업은행 46억원 출연 대출금리 최대 1.3%포인트 감면",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026072213474554243_1784695665.jpg",
+      "fullContent": "경기 성남시의 숙원인 '경기남부광역철도' 신설 등 4개 핵심 철도사업이 향후 10년간의 국가 철도망 청사진에 최종 이름을 올렸다.\n판교테크노밸리를 중심으로 한 경기 남부 주요 업무 거점과 서울 강남권의 접근성이 획기적으로 개선될 전망이다.\n성남시(시장 신상진)는 30일 국토교통부가 최종 확정·고시한 '제5차 국가철도망 구축계획(2026~2035년)'에 ▲경기남부광역철도 신설 ▲수서~평택 고속선 2복선화 ▲수도권광역급행철도(GTX)-D 노선 ▲GTX-F 노선 등 시가 역점 추진해 온 4개 사업이 원안대로 포함됐다고 31일 밝혔다.\n성남시, 4개 철도사업 철도망 국가계획 확정 경기남부광역철도·수서~평택 2복선화 포함 기금 4000억 투입 예타 등 후속절차 속도전\n성남시 제공 AD 원본보기 아이콘",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026123114352864338_1798695328.jpg",
       "keywords": [
         "반도체·AI",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026123113494081006"
+      "url": "https://view.asiae.co.kr/article/2026123114393898847"
     },
     {
       "id": "kr-08",
@@ -6841,24 +6846,24 @@
       "badgeNum": "08",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
-      "title": "수출입은행, 신임 전무이사에 위찬정 경영기획부문장 임명",
-      "summary": "한국수출입은행은 신임 전무이사에 위찬정 경영기획부문장(55)이 임명됐다고 31일 밝혔다.",
+      "title": "경사노위 위원장 \"청년·여성·비정규직 목소리 듣겠다…사회적 대화 확대\"",
+      "summary": "김지형 경제사회노동위원회(경사노위) 위원장이 내년 국민 참여를 확대해 한국형 사회적 대화 모델을 구축하겠다는 의지를 밝혔다.",
       "keyPoints": [
-        "한국수출입은행은 신임 전무이사에 위찬정 경영기획부문장(55)이 임명됐다고 31일 밝혔다.",
-        "임기는 내년 1월1일부터다.한국수출입은행법 제11조에 따라 수은 전무이사는 은행장의 제청을 거쳐 재정경제부 장관이 임명한다.",
-        "위 신임 전무이사는 수은에서 전주지점장, 여신총괄부장, 인사부장, 혁신성장금융부문장, 경영기획부문장 등 주요 보직을 두루 거친 조직관리·여신 전문가다.",
-        "기획·인사 등 조직관리 업무에서 역량을 발휘한 데 이어 인공지능(AI)·반도체, 배터리 산업 등에 대한 금융지원에서도 성과를 거뒀다는 평가를 받는다.",
-        "푸틴에 \"가능한 모든 지원 제공\" 약속한 北김정은"
+        "김지형 경제사회노동위원회(경사노위) 위원장이 내년 국민 참여를 확대해 한국형 사회적 대화 모델을 구축하겠다는 의지를 밝혔다.",
+        "노동시장 이중구조와 양극화 해소를 주요 의제로 삼고 지역과 업종 단위로 대화의 범위도 넓히겠다는 구상이다.",
+        "김 위원장은 31일 발표한 2027년 신년사에서 \"국민 참여의 문을 더 넓혀 '한국형 사회적 대화 모델'로 다져가겠다\"며 \"의제 발굴부터 시민과 함께하고, 공론화 방식을 더욱 다양하게 개발해 나가겠다\"고 말했다.",
+        "특히 기존 노사정 중심의 논의에서 소외되기 쉬운 계층의 참여를 확대하겠다는 방침을 강조했다.",
+        "2일 서울 중구 한국프레스센터에서 경제사회노동위원회가 한국노동조합총연맹, 한국경영자총협회, 대한상공회의소, 고용노동부와 함께 연 '새로운 사회적 대화의 출발과 과제' 토론회에서 김지형 경사노위 위원장이 개회사를 하고 있다."
       ],
-      "fullContent": "한국수출입은행은 신임 전무이사에 위찬정 경영기획부문장(55)이 임명됐다고 31일 밝혔다.\n임기는 내년 1월1일부터다.한국수출입은행법 제11조에 따라 수은 전무이사는 은행장의 제청을 거쳐 재정경제부 장관이 임명한다.\n위 신임 전무이사는 수은에서 전주지점장, 여신총괄부장, 인사부장, 혁신성장금융부문장, 경영기획부문장 등 주요 보직을 두루 거친 조직관리·여신 전문가다.\n기획·인사 등 조직관리 업무에서 역량을 발휘한 데 이어 인공지능(AI)·반도체, 배터리 산업 등에 대한 금융지원에서도 성과를 거뒀다는 평가를 받는다.\n푸틴에 \"가능한 모든 지원 제공\" 약속한 北김정은",
-      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026123113470764283_1798692427.png",
+      "fullContent": "김지형 경제사회노동위원회(경사노위) 위원장이 내년 국민 참여를 확대해 한국형 사회적 대화 모델을 구축하겠다는 의지를 밝혔다.\n노동시장 이중구조와 양극화 해소를 주요 의제로 삼고 지역과 업종 단위로 대화의 범위도 넓히겠다는 구상이다.\n김 위원장은 31일 발표한 2027년 신년사에서 \"국민 참여의 문을 더 넓혀 '한국형 사회적 대화 모델'로 다져가겠다\"며 \"의제 발굴부터 시민과 함께하고, 공론화 방식을 더욱 다양하게 개발해 나가겠다\"고 말했다.\n특히 기존 노사정 중심의 논의에서 소외되기 쉬운 계층의 참여를 확대하겠다는 방침을 강조했다.\n2일 서울 중구 한국프레스센터에서 경제사회노동위원회가 한국노동조합총연맹, 한국경영자총협회, 대한상공회의소, 고용노동부와 함께 연 '새로운 사회적 대화의 출발과 과제' 토론회에서 김지형 경사노위 위원장이 개회사를 하고 있다.",
+      "image": "https://cphoto.asiae.co.kr/listimglink/6/2026031310480174052_1773366481.jpg",
       "keywords": [
         "환율·채권",
         "아시아경제",
         "DailyBriefing"
       ],
       "source": "아시아경제",
-      "url": "https://view.asiae.co.kr/article/2026123113473976090"
+      "url": "https://view.asiae.co.kr/article/2026123114322888624"
     },
     {
       "id": "kr-09",
@@ -6867,15 +6872,15 @@
       "badgeNum": "09",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
-      "title": "美, 中 희토류 원료도 규제…공급망 재편에 韓 수혜 받나",
-      "summary": "미국이 새해부터 방산용 희토류 영구자석에 대한 중국산 사용 제한을 원료 생산 단계까지 확대한다.",
+      "title": "세밑 광화문 앞 메운 범금융노조…\"이전 결정, 기준 공개하라\"",
+      "summary": "“한 해가 이렇게 마무리될 줄은 몰랐습니다.” 2026년의 마지막 날인 31일, 굵은 눈발이 날리는 서울 광화문 동화면세점 앞 세종대로.",
       "keyPoints": [
-        "미국이 새해부터 방산용 희토류 영구자석에 대한 중국산 사용 제한을 원료 생산 단계까지 확대한다.",
-        "중국 이외 지역에서 영구자석을 생산하더라도 중국산 원료를 사용하면 미국 방산 조달시장 진입을 제한하는 탈중국 규제 정책을 본격 가동하는 것이다.",
-        "아직 걸음마 단계지만 해외 기업과 연계해 희토류 사업을 시작한 국내 소재기업들의 수혜 여부에도 관심이 쏠린다.",
+        "“한 해가 이렇게 마무리될 줄은 몰랐습니다.” 2026년의 마지막 날인 31일, 굵은 눈발이 날리는 서울 광화문 동화면세점 앞 세종대로.",
+        "서로 다른 일을 하는 6개 기관 노조위원장들은 모두 비슷한 말로 입을 뗐다.",
+        "한국은행과 예금보험공사, SGI서울보증, 한국투자공사(KIC), 한국교직원공제회, 대한무역투자진흥공사(코트라) 등 6개 기관 노조가 정부의 지...",
         "보도 출처는 이데일리이며 주요 분류는 글로벌·산업입니다."
       ],
-      "fullContent": "미국이 새해부터 방산용 희토류 영구자석에 대한 중국산 사용 제한을 원료 생산 단계까지 확대한다.\n중국 이외 지역에서 영구자석을 생산하더라도 중국산 원료를 사용하면 미국 방산 조달시장 진입을 제한하는 탈중국 규제 정책을 본격 가동하는 것이다.\n아직 걸음마 단계지만 해외 기업과 연계해 희토류 사업을 시작한 국내 소재기업들의 수혜 여부에도 관심이 쏠린다.\n보도 출처는 이데일리이며 주요 분류는 글로벌·산업입니다.",
+      "fullContent": "“한 해가 이렇게 마무리될 줄은 몰랐습니다.” 2026년의 마지막 날인 31일, 굵은 눈발이 날리는 서울 광화문 동화면세점 앞 세종대로.\n서로 다른 일을 하는 6개 기관 노조위원장들은 모두 비슷한 말로 입을 뗐다.\n한국은행과 예금보험공사, SGI서울보증, 한국투자공사(KIC), 한국교직원공제회, 대한무역투자진흥공사(코트라) 등 6개 기관 노조가 정부의 지...\n보도 출처는 이데일리이며 주요 분류는 글로벌·산업입니다.",
       "image": "",
       "keywords": [
         "글로벌·산업",
@@ -6883,7 +6888,7 @@
         "DailyBriefing"
       ],
       "source": "이데일리",
-      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02814246645684096"
+      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02833926645684096"
     },
     {
       "id": "kr-10",
@@ -6892,15 +6897,15 @@
       "badgeNum": "10",
       "badgeTag": "증시·금융",
       "category": "증시·금융",
-      "title": "네이버·두나무 결합 불허에 달라진 원화코인 셈법…\"업비트와 협력 주목\"",
-      "summary": "네이버파이낸셜과 두나무의 기업결합 불허로 원화 스테이블코인 사업을 준비하는 은행권의 제휴 셈법이 달라지고 있다.",
+      "title": "美, 中 희토류 원료도 규제…공급망 재편에 韓 수혜 받나",
+      "summary": "미국이 새해부터 방산용 희토류 영구자석에 대한 중국산 사용 제한을 원료 생산 단계까지 확대한다.",
       "keyPoints": [
-        "네이버파이낸셜과 두나무의 기업결합 불허로 원화 스테이블코인 사업을 준비하는 은행권의 제휴 셈법이 달라지고 있다.",
-        "은행권 일각에서는 국내 1위 가상자산 거래소 업비트의 유통망이 네이버 중심으로 묶일 가능성이 줄어들면서, 다른 컨소시엄에도 협력 기회가 넓어질 수 있다는 분석이 나온다.",
-        "발행 컨소시엄을 누구와 구성할지뿐 아니라 발행한 코인을 어디에서 유통하고 ...",
+        "미국이 새해부터 방산용 희토류 영구자석에 대한 중국산 사용 제한을 원료 생산 단계까지 확대한다.",
+        "중국 이외 지역에서 영구자석을 생산하더라도 중국산 원료를 사용하면 미국 방산 조달시장 진입을 제한하는 탈중국 규제 정책을 본격 가동하는 것이다.",
+        "아직 걸음마 단계지만 해외 기업과 연계해 희토류 사업을 시작한 국내 소재기업들의 수혜 여부에도 관심이 쏠린다.",
         "보도 출처는 이데일리이며 주요 분류는 증시·금융입니다."
       ],
-      "fullContent": "네이버파이낸셜과 두나무의 기업결합 불허로 원화 스테이블코인 사업을 준비하는 은행권의 제휴 셈법이 달라지고 있다.\n은행권 일각에서는 국내 1위 가상자산 거래소 업비트의 유통망이 네이버 중심으로 묶일 가능성이 줄어들면서, 다른 컨소시엄에도 협력 기회가 넓어질 수 있다는 분석이 나온다.\n발행 컨소시엄을 누구와 구성할지뿐 아니라 발행한 코인을 어디에서 유통하고 ...\n보도 출처는 이데일리이며 주요 분류는 증시·금융입니다.",
+      "fullContent": "미국이 새해부터 방산용 희토류 영구자석에 대한 중국산 사용 제한을 원료 생산 단계까지 확대한다.\n중국 이외 지역에서 영구자석을 생산하더라도 중국산 원료를 사용하면 미국 방산 조달시장 진입을 제한하는 탈중국 규제 정책을 본격 가동하는 것이다.\n아직 걸음마 단계지만 해외 기업과 연계해 희토류 사업을 시작한 국내 소재기업들의 수혜 여부에도 관심이 쏠린다.\n보도 출처는 이데일리이며 주요 분류는 증시·금융입니다.",
       "image": "",
       "keywords": [
         "증시·금융",
@@ -6908,7 +6913,7 @@
         "DailyBriefing"
       ],
       "source": "이데일리",
-      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02699446645684096"
+      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02814246645684096"
     },
     {
       "id": "kr-11",
@@ -6917,56 +6922,79 @@
       "badgeNum": "11",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "[신년사] 우상호 강원지사 \"내년을 민생 대전환의 해로 만들겠다\"",
-      "summary": "우상호 강원특별자치도지사는 31일 \"2027년을 '민생 대전환'의 해로 만들겠다\"고 밝혔다.",
+      "title": "특허심판원, 초고속심사 특허 취소신청 '우선심리' 내년 신설",
+      "summary": "지식재산처 특허심판원은 지식재산권 분쟁 조기 해결 등을 위해 우선심리·신속심판 요건을 확대하는 내용의 '심판사...",
       "keyPoints": [
-        "우상호 강원특별자치도지사는 31일 \"2027년을 '민생 대전환'의 해로 만들겠다\"고 밝혔다.",
-        "'강원 대전환 성과'를 일자리·소득으로…18개 시군 균형발전",
-        "우 지사는 이날 배포한 신년사를 통해 \"발전의 잣대는 도민의 살림살이\"라며 \"강원 대전환의 성과가 청년의 일자리로, 골목의 활기로, 가계의 여유로 이어져야 한다\"고 강조했다.",
-        "이를 위해 경제 성장과 교통망 확충, 18개 시군의 특성을 살린 지역 발전, 정주 여건 개선 등 세 가지 도정 운영 방향을 제시했다.",
-        "우 지사는 \"아시아 최대 규모의 동해 AI 데이터센터(DC)에 이어 춘천·강릉·원주에도 AI 데이터센터를 유치하겠다\"며 \"일감은 지역 업체에, 일자리는 강원 청년에게 먼저 돌아가게 하겠다\"고 말했다."
+        "지식재산처 특허심판원은 지식재산권 분쟁 조기 해결 등을 위해 우선심리·신속심판 요건을 확대하는 내용의 '심판사...",
+        "내년 1월부터 특허권 등 보호 위해 신속심판 개편",
+        "초고속심사로 등록된 특허에 취소신청이 제기될 경우, 특허권자의 신청에 따라 다른 사건보다 우선심리해 조기에 권리 불안정성을 해소할 수 있도록 했다.",
+        "지식재산처는 지난해 10월부터 수출촉진·첨단기술·창업기술 등 분야에서 초고속심사제도를 도입해 운영하고 있으나 초고속심사로 빠르게 특허권이 등록되었더라도 취소신청단계에서는 특허권자가 결과를 빠르게 받아볼 수 있는 절차가 미비했다.",
+        "이번 개정으로 초고속심사로 등록된 특허에 대해서는 우선심리를 통해 결과를 2.5개월 이내에 제공할 계획이다."
       ],
-      "fullContent": "우상호 강원특별자치도지사는 31일 \"2027년을 '민생 대전환'의 해로 만들겠다\"고 밝혔다.\n'강원 대전환 성과'를 일자리·소득으로…18개 시군 균형발전\n우 지사는 이날 배포한 신년사를 통해 \"발전의 잣대는 도민의 살림살이\"라며 \"강원 대전환의 성과가 청년의 일자리로, 골목의 활기로, 가계의 여유로 이어져야 한다\"고 강조했다.\n이를 위해 경제 성장과 교통망 확충, 18개 시군의 특성을 살린 지역 발전, 정주 여건 개선 등 세 가지 도정 운영 방향을 제시했다.\n우 지사는 \"아시아 최대 규모의 동해 AI 데이터센터(DC)에 이어 춘천·강릉·원주에도 AI 데이터센터를 유치하겠다\"며 \"일감은 지역 업체에, 일자리는 강원 청년에게 먼저 돌아가게 하겠다\"고 말했다.",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231089000062_01_i_P2.jpg",
+      "fullContent": "지식재산처 특허심판원은 지식재산권 분쟁 조기 해결 등을 위해 우선심리·신속심판 요건을 확대하는 내용의 '심판사...\n내년 1월부터 특허권 등 보호 위해 신속심판 개편\n초고속심사로 등록된 특허에 취소신청이 제기될 경우, 특허권자의 신청에 따라 다른 사건보다 우선심리해 조기에 권리 불안정성을 해소할 수 있도록 했다.\n지식재산처는 지난해 10월부터 수출촉진·첨단기술·창업기술 등 분야에서 초고속심사제도를 도입해 운영하고 있으나 초고속심사로 빠르게 특허권이 등록되었더라도 취소신청단계에서는 특허권자가 결과를 빠르게 받아볼 수 있는 절차가 미비했다.\n이번 개정으로 초고속심사로 등록된 특허에 대해서는 우선심리를 통해 결과를 2.5개월 이내에 제공할 계획이다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231104000063_02_i_P2.jpg",
       "keywords": [
         "거시·정책",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231089000062"
+      "url": "https://www.yna.co.kr/view/AKR20261231104000063"
     },
     {
       "id": "kr-12",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "12",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "케이위더스, 라오스국립대와 MOA 체결…항공·IT 전문인력 유치",
-      "summary": "외국인 인재 플랫폼 기업 케이위더스(대표 민아윤)가 라오스 대표 국립대학과 손잡고 항공·기계·IT 분야 전문인...",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "횡성경찰, 외국인 계절근로자 고용 농가 240명 예방교육",
+      "summary": "강원 횡성경찰서는 횡성군과 함께 외국인 계절근로자를 고용하는 농가 약 240명을 대상으로 범죄예방과 생활안전 ...",
       "keyPoints": [
-        "외국인 인재 플랫폼 기업 케이위더스(대표 민아윤)가 라오스 대표 국립대학과 손잡고 항공·기계·IT 분야 전문인...",
-        "한국어 교육·유학·E-7 취업·정착 4단계 연계…\"인재 순환 모델 구축\"",
-        "케이위더스는 지난 29일 라오스 수도 비엔티안의 라오스국립대학교와 글로벌 전문인재 육성을 위한 합의각서(MOA)를 체결했다고 31일 밝혔다.",
-        "양측은 단순 양해각서(MOU) 논의를 넘어 기관별 책임과 권한을 구체화한 MOA로 협력 수준을 한 단계 끌어올렸다.",
-        "1996년 설립된 라오스국립대는 라오스 유일의 국립 종합대학으로, 개교 이후 14만2천여 명의 졸업생을 배출했으며 현지 전체 대학 신입생의 절반 이상이 입학하는 명문이다."
+        "강원 횡성경찰서는 횡성군과 함께 외국인 계절근로자를 고용하는 농가 약 240명을 대상으로 범죄예방과 생활안전 ...",
+        "횡성군과 협력…인권보호·범죄예방·교통안전 중점",
+        "경찰은 지난 24일과 30∼31일 둔내복지회관에서 2027년 외국인 계절근로 프로그램 참여 농가를 대상으로 3차례 교육을 진행했다.",
+        "이번 교육은 외국인 근로자뿐 아니라 이들을 직접 고용하는 농가까지 범죄예방 교육 대상을 확대한 것이 특징이다.",
+        "교육에는 내년도 계절근로 프로그램 참여 예정인 450여 농가 가운데 약 240명이 참석했다."
       ],
-      "fullContent": "외국인 인재 플랫폼 기업 케이위더스(대표 민아윤)가 라오스 대표 국립대학과 손잡고 항공·기계·IT 분야 전문인...\n한국어 교육·유학·E-7 취업·정착 4단계 연계…\"인재 순환 모델 구축\"\n케이위더스는 지난 29일 라오스 수도 비엔티안의 라오스국립대학교와 글로벌 전문인재 육성을 위한 합의각서(MOA)를 체결했다고 31일 밝혔다.\n양측은 단순 양해각서(MOU) 논의를 넘어 기관별 책임과 권한을 구체화한 MOA로 협력 수준을 한 단계 끌어올렸다.\n1996년 설립된 라오스국립대는 라오스 유일의 국립 종합대학으로, 개교 이후 14만2천여 명의 졸업생을 배출했으며 현지 전체 대학 신입생의 절반 이상이 입학하는 명문이다.",
-      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231089700371_01_i_P2.jpg",
+      "fullContent": "강원 횡성경찰서는 횡성군과 함께 외국인 계절근로자를 고용하는 농가 약 240명을 대상으로 범죄예방과 생활안전 ...\n횡성군과 협력…인권보호·범죄예방·교통안전 중점\n경찰은 지난 24일과 30∼31일 둔내복지회관에서 2027년 외국인 계절근로 프로그램 참여 농가를 대상으로 3차례 교육을 진행했다.\n이번 교육은 외국인 근로자뿐 아니라 이들을 직접 고용하는 농가까지 범죄예방 교육 대상을 확대한 것이 특징이다.\n교육에는 내년도 계절근로 프로그램 참여 예정인 450여 농가 가운데 약 240명이 참석했다.",
+      "image": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231106000062_01_i_P2.jpg",
       "keywords": [
-        "반도체·AI",
+        "거시·정책",
         "연합뉴스",
         "DailyBriefing"
       ],
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231089700371"
+      "url": "https://www.yna.co.kr/view/AKR20261231106000062"
     },
     {
       "id": "kr-13",
       "region": "domestic",
       "regionLabel": "국내",
       "badgeNum": "13",
+      "badgeTag": "환율·채권",
+      "category": "환율·채권",
+      "title": "황성엽 “내년 대한민국 자본시장 ‘코리아 프리미엄’ 시대 열 것”",
+      "summary": "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다.",
+      "keyPoints": [
+        "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다.",
+        "금투협은 31일 황성엽 회장의 .."
+      ],
+      "fullContent": "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다.\n금투협은 31일 황성엽 회장의 ..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20260409.6c78bacc29514fd48c4bdb8ac83d02bb_R.jpg",
+      "keywords": [
+        "환율·채권",
+        "매일경제 증권",
+        "DailyBriefing"
+      ],
+      "source": "매일경제 증권",
+      "url": "https://www.mk.co.kr/news/stock/12246897"
+    },
+    {
+      "id": "kr-14",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "14",
       "badgeTag": "반도체·AI",
       "category": "반도체·AI",
       "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
@@ -6985,31 +7013,6 @@
       ],
       "source": "매일경제 증권",
       "url": "https://www.mk.co.kr/news/stock/12246858"
-    },
-    {
-      "id": "kr-14",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
-      "title": "[인사] 한양증권",
-      "summary": "겸임> 부사장 △IB총괄 兼 경영기획본부장 신훈식 승진> 전무 △AI운용부문장 윤재호 △CM부문장 박성주 상무대우 △리스크관리실장 오윤수 △경영기획실장 한연주 △경영지원실장 윤재후..",
-      "keyPoints": [
-        "겸임> 부사장 △IB총괄 兼 경영기획본부장 신훈식 승진> 전무 △AI운용부문장 윤재호 △CM부문장 박성주 상무대우 △리스크관리실장 오윤수 △경영기획실장 한연주 △경영지원실장 윤재후..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능",
-        "입력 : 2026.12.31 13:42"
-      ],
-      "fullContent": "겸임> 부사장 △IB총괄 兼 경영기획본부장 신훈식 승진> 전무 △AI운용부문장 윤재호 △CM부문장 박성주 상무대우 △리스크관리실장 오윤수 △경영기획실장 한연주 △경영지원실장 윤재후..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능\n입력 : 2026.12.31 13:42",
-      "image": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "keywords": [
-        "글로벌·산업",
-        "매일경제 증권",
-        "DailyBriefing"
-      ],
-      "source": "매일경제 증권",
-      "url": "https://www.mk.co.kr/news/society/12246855"
     },
     {
       "id": "kr-15",
@@ -7070,6 +7073,75 @@
       "badgeNum": "17",
       "badgeTag": "글로벌·산업",
       "category": "글로벌·산업",
+      "title": "서울경제진흥원 신임 대표에 이수연 서울시 경제실장",
+      "summary": "서울경제진흥원은 신임 대표로 이수연 전 서울특별시 경제실장이 취임한다고 밝혔다.",
+      "keyPoints": [
+        "서울경제진흥원은 신임 대표로 이수연 전 서울특별시 경제실장이 취임한다고 밝혔다.",
+        "이 신임 대표는 민간기업과 공공 영역을 두루 거치며 AI 기반 창업 활성화 정책을 제안해온 정책 전.."
+      ],
+      "fullContent": "서울경제진흥원은 신임 대표로 이수연 전 서울특별시 경제실장이 취임한다고 밝혔다.\n이 신임 대표는 민간기업과 공공 영역을 두루 거치며 AI 기반 창업 활성화 정책을 제안해온 정책 전..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-a.v1.20261230.e2d9d68d349343ebbb0083e8357a3197_R.jpg",
+      "keywords": [
+        "글로벌·산업",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12246865"
+    },
+    {
+      "id": "kr-18",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "18",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
+      "title": "김철주 생보협회장 “연금보험 활성화…본업 강화·신사업 확대할 것”",
+      "summary": "김철주 생명보험협회장이 2027년에는 연금보험 활성화와 사업영역 확대를 통해 생명보험업계의 새로운 성장동력을 확보하겠다고 밝혔다.",
+      "keyPoints": [
+        "김철주 생명보험협회장이 2027년에는 연금보험 활성화와 사업영역 확대를 통해 생명보험업계의 새로운 성장동력을 확보하겠다고 밝혔다.",
+        "31일 김철주 회장은 2027년 신년사를 통해 2.."
+      ],
+      "fullContent": "김철주 생명보험협회장이 2027년에는 연금보험 활성화와 사업영역 확대를 통해 생명보험업계의 새로운 성장동력을 확보하겠다고 밝혔다.\n31일 김철주 회장은 2027년 신년사를 통해 2..",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.1cb41180ffa2417c955134c1a01f7ea9_R.png",
+      "keywords": [
+        "증시·금융",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12246857"
+    },
+    {
+      "id": "kr-19",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "19",
+      "badgeTag": "거시·정책",
+      "category": "거시·정책",
+      "title": "대리점 53% “매출비중 줄어들 것”…이유 1위는 ‘경기침체’",
+      "summary": "공정위, 대리점거래 실태조사 매출비중 감소 전망 1년 새 7.8%P 늘어 단일본사 의존 업종, 불공정행위 경험률 2배공정거래위원회 대리점거래 실태조사에 참여한 대리점 절반 이상이 ..",
+      "keyPoints": [
+        "공정위, 대리점거래 실태조사 매출비중 감소 전망 1년 새 7.8%P 늘어 단일본사 의존 업종, 불공정행위 경험률 2배공정거래위원회 대리점거래 실태조사에 참여한 대리점 절반 이상이 ..",
+        "입력 : 2026.12.31 13:41"
+      ],
+      "fullContent": "공정위, 대리점거래 실태조사 매출비중 감소 전망 1년 새 7.8%P 늘어 단일본사 의존 업종, 불공정행위 경험률 2배공정거래위원회 대리점거래 실태조사에 참여한 대리점 절반 이상이 ..\n입력 : 2026.12.31 13:41",
+      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20250617.8e44aa81f777422e8cf8249d878b4e05_R.jpg",
+      "keywords": [
+        "거시·정책",
+        "매일경제",
+        "DailyBriefing"
+      ],
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12246853"
+    },
+    {
+      "id": "kr-20",
+      "region": "domestic",
+      "regionLabel": "국내",
+      "badgeNum": "20",
+      "badgeTag": "반도체·AI",
+      "category": "반도체·AI",
       "title": "이병래 손해보험협회장 “내실·혁신·신뢰 바탕으로 손보산업 새 도약”",
       "summary": "수익구조 정상화·신성장동력 등 과제 제시 실손 과잉 비급여 관리·車보험 누수 차단 치매보험금까지 신탁…사이버 위험 보장 강화이병래 손해보험협회장이 새해 손해보험업계의 경영 화두로 ..",
       "keyPoints": [
@@ -7079,85 +7151,12 @@
       "fullContent": "수익구조 정상화·신성장동력 등 과제 제시 실손 과잉 비급여 관리·車보험 누수 차단 치매보험금까지 신탁…사이버 위험 보장 강화이병래 손해보험협회장이 새해 손해보험업계의 경영 화두로 ..\n입력 : 2026.12.31 13:40",
       "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.9a2041b82c564fd4920758a436185b39_R.jpg",
       "keywords": [
-        "글로벌·산업",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12246852"
-    },
-    {
-      "id": "kr-18",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "18",
-      "badgeTag": "환율·채권",
-      "category": "환율·채권",
-      "title": "“한은은 가고 국책은행은 남나”…지방 이전 대상 6개 기관 노조 뭉쳤다",
-      "summary": "한은·예보·서울보증·KOTRA 등 6개 기관 노조, 지방이전 철회 요구 선정기준 불투명·협의 부족에 반발정부의 제2차 공공기관 지방 이전 계획에 반발하는 6개 기관 노동조합이 공..",
-      "keyPoints": [
-        "한은·예보·서울보증·KOTRA 등 6개 기관 노조, 지방이전 철회 요구 선정기준 불투명·협의 부족에 반발정부의 제2차 공공기관 지방 이전 계획에 반발하는 6개 기관 노동조합이 공..",
-        "입력 : 2026.12.31 13:26"
-      ],
-      "fullContent": "한은·예보·서울보증·KOTRA 등 6개 기관 노조, 지방이전 철회 요구 선정기준 불투명·협의 부족에 반발정부의 제2차 공공기관 지방 이전 계획에 반발하는 6개 기관 노동조합이 공..\n입력 : 2026.12.31 13:26",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.523da1c42b364f4796451e5425cec6ce_R.png",
-      "keywords": [
-        "환율·채권",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12246845"
-    },
-    {
-      "id": "kr-19",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "19",
-      "badgeTag": "거시·정책",
-      "category": "거시·정책",
-      "title": "김경환 주금공 사장 “주택연금 20주년…적극적 제도개선으로 노후 안전판 자리매김”",
-      "summary": "내년 주택연금 출시 20주년 신년사서 주택연금 혁신 강조 청년미래 보금자리론 등 8·13 대책 차질없는 이행도김경환 한국주택금융공사(주금공) 사장이 내년 주택연금 출시 20주년을..",
-      "keyPoints": [
-        "내년 주택연금 출시 20주년 신년사서 주택연금 혁신 강조 청년미래 보금자리론 등 8·13 대책 차질없는 이행도김경환 한국주택금융공사(주금공) 사장이 내년 주택연금 출시 20주년을..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설",
-        "입력 : 2026.12.31 12:14"
-      ],
-      "fullContent": "내년 주택연금 출시 20주년 신년사서 주택연금 혁신 강조 청년미래 보금자리론 등 8·13 대책 차질없는 이행도김경환 한국주택금융공사(주금공) 사장이 내년 주택연금 출시 20주년을..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 AI해설\n입력 : 2026.12.31 12:14",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.1c25783c9859414ebbd251a1006afb49_R.jpg",
-      "keywords": [
-        "거시·정책",
-        "매일경제",
-        "DailyBriefing"
-      ],
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12246826"
-    },
-    {
-      "id": "kr-20",
-      "region": "domestic",
-      "regionLabel": "국내",
-      "badgeNum": "20",
-      "badgeTag": "반도체·AI",
-      "category": "반도체·AI",
-      "title": "고령화가 기회로…생보협회, 연금·요양사업 키우고 수익 다변화",
-      "summary": "김철주 생명보험협회장 신년사김철주 생명보험협회장이 새해 생명보험 본업의 경쟁력을 강화하고 연금·요양 등 미래 성장동력 확보에 나서겠다고 밝혔다.",
-      "keyPoints": [
-        "김철주 생명보험협회장 신년사김철주 생명보험협회장이 새해 생명보험 본업의 경쟁력을 강화하고 연금·요양 등 미래 성장동력 확보에 나서겠다고 밝혔다.",
-        "31일 김 회장은 2027년 신년사..",
-        "공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
-        "편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설"
-      ],
-      "fullContent": "김철주 생명보험협회장 신년사김철주 생명보험협회장이 새해 생명보험 본업의 경쟁력을 강화하고 연금·요양 등 미래 성장동력 확보에 나서겠다고 밝혔다.\n31일 김 회장은 2027년 신년사..\n공유 글자 크기 편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설\n편의기능 공유 글자크기 인쇄 북마크 댓글 AI기능 추천질문 관련종목 AI해설",
-      "image": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.e986414fd7ab49bcb068a14815ab6c32_R.png",
-      "keywords": [
         "반도체·AI",
         "매일경제",
         "DailyBriefing"
       ],
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12246818"
+      "url": "https://www.mk.co.kr/news/economy/12246852"
     },
     {
       "id": "gl-01",
@@ -7167,14 +7166,14 @@
       "badgeTag": "거시·정책",
       "category": "거시·정책",
       "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure is one of the most significant motor industry actions by Washington in decades.",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "keyPoints": [
-        "The measure is one of the most significant motor industry actions by Washington in decades.",
+        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
         "By Peter Hoskins Business reporter",
-        "Published 20 minutes ago",
+        "Published 31 December 2026, 04:30 GMT Updated 23 minutes ago",
         "Topic: Trump signs legislation to ban Chinese cars from US market."
       ],
-      "fullContent": "The measure is one of the most significant motor industry actions by Washington in decades.\nBy Peter Hoskins Business reporter\nPublished 20 minutes ago\nTopic: Trump signs legislation to ban Chinese cars from US market.",
+      "fullContent": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.\nBy Peter Hoskins Business reporter\nPublished 31 December 2026, 04:30 GMT Updated 23 minutes ago\nTopic: Trump signs legislation to ban Chinese cars from US market.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
       "keywords": [
         "거시·정책",
@@ -7247,9 +7246,9 @@
         "The retailer shut down its website earlier this month after hackers gained access to its systems.",
         "By Helen Livingstone Reporting from Sydney",
         "Reporting from Sydney",
-        "Published 31 December 2026, 01:38 GMT Updated 2 hours ago"
+        "Published 31 December 2026, 01:38 GMT Updated 3 hours ago"
       ],
-      "fullContent": "The retailer shut down its website earlier this month after hackers gained access to its systems.\nBy Helen Livingstone Reporting from Sydney\nReporting from Sydney\nPublished 31 December 2026, 01:38 GMT Updated 2 hours ago",
+      "fullContent": "The retailer shut down its website earlier this month after hackers gained access to its systems.\nBy Helen Livingstone Reporting from Sydney\nReporting from Sydney\nPublished 31 December 2026, 01:38 GMT Updated 3 hours ago",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
       "keywords": [
         "글로벌·산업",
@@ -7453,6 +7452,29 @@
       "badgeNum": "13",
       "badgeTag": "환율·채권",
       "category": "환율·채권",
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+      "keyPoints": [
+        "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+        "Topic: Is the stock market open on New Year’s Eve and New Year’s Day?."
+      ],
+      "fullContent": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.\nTopic: Is the stock market open on New Year’s Eve and New Year’s Day?.",
+      "image": "https://images.mktw.net/im-59909071",
+      "keywords": [
+        "환율·채권",
+        "MarketWatch",
+        "DailyBriefing"
+      ],
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories"
+    },
+    {
+      "id": "gl-14",
+      "region": "global",
+      "regionLabel": "해외",
+      "badgeNum": "14",
+      "badgeTag": "글로벌·산업",
+      "category": "글로벌·산업",
       "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
       "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
       "keyPoints": [
@@ -7462,7 +7484,7 @@
       "fullContent": "“Both of my brothers have struggled with mental illness throughout their lives.”\nTopic: My late brother left 70% of his estate to his favorite charities. How can I undo this?.",
       "image": "https://images.mktw.net/im-25044000",
       "keywords": [
-        "환율·채권",
+        "글로벌·산업",
         "MarketWatch",
         "DailyBriefing"
       ],
@@ -7470,12 +7492,12 @@
       "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
     },
     {
-      "id": "gl-14",
+      "id": "gl-15",
       "region": "global",
       "regionLabel": "해외",
-      "badgeNum": "14",
-      "badgeTag": "글로벌·산업",
-      "category": "글로벌·산업",
+      "badgeNum": "15",
+      "badgeTag": "증시·금융",
+      "category": "증시·금융",
       "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
       "summary": "“He has given them until March 2027 to move out.”",
       "keyPoints": [
@@ -7485,35 +7507,12 @@
       "fullContent": "“He has given them until March 2027 to move out.”\nTopic: My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?.",
       "image": "https://images.mktw.net/im-64126630",
       "keywords": [
-        "글로벌·산업",
-        "MarketWatch",
-        "DailyBriefing"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
-    },
-    {
-      "id": "gl-15",
-      "region": "global",
-      "regionLabel": "해외",
-      "badgeNum": "15",
-      "badgeTag": "증시·금융",
-      "category": "증시·금융",
-      "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
-      "summary": "“I don’t like the idea of him being retired while I’m still working.”",
-      "keyPoints": [
-        "“I don’t like the idea of him being retired while I’m still working.”",
-        "Topic: My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?."
-      ],
-      "fullContent": "“I don’t like the idea of him being retired while I’m still working.”\nTopic: My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?.",
-      "image": "https://images.mktw.net/im-35585606",
-      "keywords": [
         "증시·금융",
         "MarketWatch",
         "DailyBriefing"
       ],
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
     },
     {
       "id": "gl-16",
@@ -7522,13 +7521,14 @@
       "badgeNum": "16",
       "badgeTag": "거시·정책",
       "category": "거시·정책",
-      "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-      "summary": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intellige...",
+      "title": "US to Impose 15% Tariff on Refined Copper Imports",
+      "summary": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan.",
       "keyPoints": [
-        "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.",
-        "Topic: Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite."
+        "The Trump administration will impose a 15% tariff on imports of refined copper from Jan.",
+        "The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan.",
+        "1, 2028, the White House said in a fact sheet."
       ],
-      "fullContent": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.\nTopic: Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite.",
+      "fullContent": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan.\nThe tariff, which includes copper alloys, is set to rise to 30% a year later on Jan.\n1, 2028, the White House said in a fact sheet.",
       "image": "",
       "keywords": [
         "거시·정책",
@@ -7536,7 +7536,7 @@
         "DailyBriefing"
       ],
       "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video"
     },
     {
       "id": "gl-17",
